@@ -65,6 +65,9 @@ async function fetchFeed({ url, label }) {
         }
       }
       const link = typeof it.link === "object" ? it.link["@_href"] || txt(it.link) : txt(it.link);
+      if (/^https?:\/\//.test(outlet)) {
+        try { outlet = new URL(outlet).hostname.replace(/^www\./, ""); } catch { /* keep */ }
+      }
       return {
         title,
         outlet: outlet || host,
@@ -117,6 +120,8 @@ async function readJson(p, fallback) {
 }
 
 // ---------------------------------------------------------------- AI steps
+const TOPICS = ["Regulation", "AI & search", "Competitors", "Ad tech", "CTV & video", "Privacy", "Markets", "Macro", "Big Tech", "Other"];
+
 const SYSTEM = `You are the editor of "Delta", a decision brief for the leadership team of Media.net, a global contextual-advertising company (contextual ads, search ads syndicated through the Yahoo/Bing network, publisher monetization, programmatic ad tech).
 Personas:
 - ceo: strategy, competition, regulation, platform shifts, M&A.
@@ -129,7 +134,7 @@ async function triage(cands) {
     .map((c) => `${c.cid} | outlets=${c.outlets} articles=${c.articles} | ${c.titles.slice(0, 3).join(" || ")}`)
     .join("\n");
   const prompt = `Score each candidate story for the brief.
-Return {"items":[{"id":"<cid>","topic":"1-3 word tag","iab":"IAB Content Taxonomy tier-1 category name","importance":0-100,"relevance":{"ceo":0-100,"sales":0-100,"cfo":0-100},"noise":true|false,"duplicate_of":"<cid of another candidate about the SAME event, or null>"}]}
+Return {"items":[{"id":"<cid>","topic":"exactly one of: ${TOPICS.join(" | ")}","iab":"IAB Content Taxonomy tier-1 category name","importance":0-100,"relevance":{"ceo":0-100,"sales":0-100,"cfo":0-100},"noise":true|false,"duplicate_of":"<cid of another candidate about the SAME event, or null>"}]}
 importance = general business significance. relevance = significance for that persona at Media.net.
 noise = true for listicles, promos, deals/coupons, sports, celebrity, stock-tip spam, or unclear items.
 
@@ -384,14 +389,14 @@ async function main() {
         tldr: d.tldr,
         bullets: (d.bullets || []).slice(0, 4),
         context: d.context,
-        topic: c.ai.topic,
+        topic: TOPICS.includes(c.ai.topic) ? c.ai.topic : "Other",
         iab: c.ai.iab,
         importance: c.ai.importance,
         relevance: c.ai.relevance,
         novelty: c.day === 1 ? 100 : c.memory && c.day > c.memory.day ? 65 : 40,
         day: c.day,
         new_today: c.day > 1 ? d.new_today || null : null,
-        consensus: d.consensus,
+        consensus: c.outlets <= 1 ? "single-source" : d.consensus === "contested" ? "contested" : "consistent",
         consensus_note: d.consensus_note,
         entities: d.entities || [],
         sentiment: d.sentiment,

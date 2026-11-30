@@ -18,6 +18,8 @@ Delta doesn't summarise 1,000 articles. It turns them into the 5–7 **changes**
 | Quiet signal (low coverage, high relevance) and Outside your bubble (anti filter-bubble) | `app.js` |
 | Listen mode (browser text-to-speech), Dig deeper / Not relevant feedback that tunes topic weights | `app.js` |
 | Live lab: run any article URL or text through Gemini, matched against today's stories | `api/analyze.js` |
+| Persona chooser with role context (first visit, switch any time) | `app.js` |
+| Refresh button: starts the GitHub workflow on demand and swaps in the new brief | `api/refresh.js` |
 
 ## How it stays fresh
 
@@ -37,6 +39,8 @@ GitHub Actions (cron, every 6 h)
 4. **Let the bot commit.** Settings → Actions → General → Workflow permissions → Read and write.
 5. **First live run.** On the Actions tab, open *Refresh brief* → Run workflow. In about 2 minutes a "Brief refresh" commit appears.
 6. **Vercel.** At https://vercel.com, sign in with GitHub → Add New → Project → import the repo. Use framework preset "Other". Add an environment variable `GEMINI_API_KEY`, then Deploy.
+
+**On-demand refresh (optional).** Create a fine-grained GitHub token limited to this repo with *Actions: Read and write* and *Contents: Read-only*, then add it in Vercel as `GH_TOKEN` and redeploy. Without it, the Refresh button explains that it isn't connected.
 
 To pin a model, add a repository variable `GEMINI_MODEL` (and the same Vercel env var), e.g. `gemini-2.5-flash`. The default tries `gemini-flash-latest`, then falls back to other Flash models.
 
