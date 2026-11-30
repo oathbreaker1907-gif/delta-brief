@@ -221,3 +221,6 @@
 .ab .sp-word .mark { display: block; flex: none; margin: 0 !important; translate: none; transform: none; position: static; vertical-align: middle; align-self: center; }
 .ab .stat__logo { align-items: center; }
 .ab .stat__logo img[alt="Media.net"] { transform: translateY(3px); }
+.jr__logo img.arc { max-height: 118px; }
+.tl__logo img.arc { height: 46px; margin-top: -8px; }
+@media (max-width: 639px) { .tl__logo img.arc { height: 38px; margin-top: -6px; } }
