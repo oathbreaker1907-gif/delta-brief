@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// Delta pipeline: fetch 1,000+ articles -> dedupe -> cluster into stories (local, free)
+// Spilld pipeline: fetch 1,000+ articles -> dedupe -> cluster into stories (local, free)
 // -> Gemini triage (one call) -> Gemini deep summaries on ~15 stories (a few calls)
 // -> story memory vs previous runs -> data/brief-latest.json
 //
@@ -22,7 +22,7 @@ const PERSONAS = ["ceo", "sales", "cfo"];
 // Paid-tier list price used only to illustrate cost (free tier costs nothing).
 const PRICE = { in: 0.3 / 1e6, out: 2.5 / 1e6 };
 
-const log = (...a) => console.log("[delta]", ...a);
+const log = (...a) => console.log("[spilld]", ...a);
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 const istDate = (d = new Date()) => new Date(d.getTime() + 5.5 * 3600e3).toISOString().slice(0, 10);
 
@@ -47,7 +47,7 @@ async function fetchFeed({ url, label }) {
   const ctrl = new AbortController();
   const t = setTimeout(() => ctrl.abort(), 20000);
   try {
-    const res = await fetch(url, { signal: ctrl.signal, headers: { "User-Agent": "Mozilla/5.0 (DeltaBrief prototype; RSS reader)" } });
+    const res = await fetch(url, { signal: ctrl.signal, headers: { "User-Agent": "Mozilla/5.0 (SpilldBrief prototype; RSS reader)" } });
     if (!res.ok) throw new Error(String(res.status));
     const xml = await res.text();
     const doc = parser.parse(xml);
@@ -122,7 +122,7 @@ async function readJson(p, fallback) {
 // ---------------------------------------------------------------- AI steps
 const TOPICS = ["Regulation", "AI & search", "Competitors", "Ad tech", "CTV & video", "Privacy", "Markets", "Macro", "Big Tech", "Other"];
 
-const SYSTEM = `You are the editor of "Delta", a decision brief for the leadership team of Media.net, a global contextual-advertising company (contextual ads, search ads syndicated through the Yahoo/Bing network, publisher monetization, programmatic ad tech).
+const SYSTEM = `You are the editor of "Spilld", a decision brief for the leadership team of Media.net, a global contextual-advertising company (contextual ads, search ads syndicated through the Yahoo/Bing network, publisher monetization, programmatic ad tech).
 Personas:
 - ceo: strategy, competition, regulation, platform shifts, M&A.
 - sales: advertisers, agencies, publishers, budgets, deals, client conversations.
@@ -143,6 +143,8 @@ ${lines}`;
   return geminiJson(prompt, { system: SYSTEM, temperature: 0.2 });
 }
 
+const USE_SEARCH = process.env.GEMINI_SEARCH !== "0";
+
 async function deepSummaries(batch) {
   const blocks = batch
     .map((s) => {
@@ -150,30 +152,62 @@ async function deepSummaries(batch) {
         ? `PREVIOUSLY (day ${s.memory.day}, last seen ${s.memory.last_seen}): ${s.memory.headline}. ${s.memory.tldr}`
         : "PREVIOUSLY: none (new story)";
       const src = s.sources
-        .map((a, i) => `[${i + 1}] ${a.outlet} — ${a.title}${a.snippet ? " — " + a.snippet.slice(0, 280) : ""}`)
+        .map((a, i) => `[${i + 1}] ${a.outlet}: ${a.title}${a.snippet ? " | " + a.snippet.slice(0, 280) : ""}`)
         .join("\n");
-      return `### id=${s.cid}\n${prev}\nSOURCES:\n${src}`;
+      const more = s.arts.slice(0, 14).map((a) => `- ${a.title}`).join("\n");
+      return `### id=${s.cid}\n${prev}\nNUMBERED SOURCES:\n${src}\nOTHER HEADLINES IN THIS CLUSTER:\n${more}`;
     })
     .join("\n\n");
-  const prompt = `Write brief entries for these stories using ONLY the numbered sources.
-Return {"stories":[{
+  const prompt = `You are writing dossier entries for Media.net's leaders. For each story:
+1. Work out what actually happened. ${USE_SEARCH ? "Use Google Search to read the latest reporting on it, so you have the facts, not just headlines." : "Use the sources and headlines given."}
+2. Write tight, specific copy: names, numbers, dates. No filler like "highlights", "underscores", "landscape", "navigate".
+3. Every "what_happened" bullet cites the numbered sources that support it. Never invent a figure.
+Return ONLY JSON: {"stories":[{
  "id":"<id>",
- "headline":"factual, <=12 words",
- "tldr":"<=25 words",
- "bullets":[{"text":"<=30 words","cites":[source numbers]}],   // 2-4 bullets, every bullet cites
- "context":"2-3 sentences of background for a reader with more time",
- "consensus":"consistent" | "contested" | "single-source",
- "consensus_note":"<=20 words; if contested, name which outlets disagree and on what",
- "new_today":"<=25 words on what changed vs PREVIOUSLY, or null if new story",
- "entities":["up to 6 companies/people/regulators"],
+ "headline":"plain and factual, <=11 words, no clickbait",
+ "one_liner":"what happened in <=18 words",
+ "what_happened":[{"text":"<=28 words, concrete","cites":[numbers]}],   // 2-3 bullets
+ "numbers":[{"value":"e.g. $2.1B, 18%, 3 Dec","label":"<=5 words"}],   // 0-3, only figures you actually found
+ "context":"<=40 words of background a busy reader needs",
+ "watch_next":"<=20 words: the next date, decision or signal to watch",
+ "consensus":"consistent" | "contested",
+ "consensus_note":"<=18 words; if contested, who disagrees about what",
+ "new_today":"<=22 words on what changed vs PREVIOUSLY, or null",
+ "entities":["up to 5"],
  "sentiment":"positive" | "negative" | "neutral" | "mixed",
- "so_what":{"ceo":"<=25 words, specific implication for Media.net","sales":"...","cfo":"..."},
- "ask_team":{"ceo":"one meeting-ready question, <=20 words","sales":"...","cfo":"..."}
+ "so_what":{"ceo":"<=16 words, punchy implication for Media.net","sales":"...","cfo":"..."},
+ "why":{"ceo":"<=45 words: why this matters to Media.net's CEO, with the mechanism (revenue, partners, regulation, competition)","sales":"... for the Head of Sales","cfo":"... for the CFO"},
+ "ask_team":{"ceo":"one meeting-ready question, <=18 words","sales":"...","cfo":"..."}
 }]}
-If sources are thin, say less rather than guessing.
 
 ${blocks}`;
-  return geminiJson(prompt, { system: SYSTEM, temperature: 0.3 });
+  if (USE_SEARCH) {
+    try {
+      return await geminiJson(prompt, { system: SYSTEM, temperature: 0.3, search: true, timeoutMs: 90000 });
+    } catch (e) {
+      log("search-grounded call failed, falling back to sources only:", e.message.slice(0, 160));
+    }
+  }
+  return geminiJson(prompt.replace("Use Google Search to read the latest reporting on it, so you have the facts, not just headlines.", "Use the sources and headlines given."), { system: SYSTEM, temperature: 0.3 });
+}
+
+// One call writes each role's digest: the day's through-line, themes, three moves and the quick lines.
+async function digest(stories) {
+  const lines = stories
+    .map((s) => `${s.id} | ${s.topic} | ${s.headline} | ${s.one_liner} | rel ceo=${s.relevance?.ceo} sales=${s.relevance?.sales} cfo=${s.relevance?.cfo} | so-what ceo: ${s.so_what?.ceo} / sales: ${s.so_what?.sales} / cfo: ${s.so_what?.cfo}`)
+    .join("\n");
+  const prompt = `Today's stories for Media.net's leadership:
+${lines}
+
+For EACH role (ceo, sales, cfo) write the 2-minute version of today for that person.
+Return ONLY JSON: {"ceo":{
+ "big_picture":"2 sentences, <=45 words: the one thread that ties today's news together for this role, and what it means for Media.net",
+ "themes":[{"name":"2-4 words","take":"<=18 words","ids":["story ids"]}],   // 2-3 themes covering that role's 6-7 most relevant stories
+ "moves":["3 concrete actions for this week, imperative, <=14 words each"],
+ "tea":[{"id":"story id","line":"<=20 words: what happened, then why it matters to this role"}]   // the 5 most important for this role, best first
+},"sales":{...},"cfo":{...}}
+Be specific. No filler words.`;
+  return geminiJson(prompt, { system: SYSTEM, temperature: 0.35 });
 }
 
 // Mock AI so the whole pipeline can be tested offline.
@@ -207,8 +241,11 @@ function mockDeep(batch) {
       stories: batch.map((s) => ({
         id: s.cid,
         headline: s.sources[0].title,
-        tldr: s.sources[0].snippet?.slice(0, 140) || s.sources[0].title,
-        bullets: s.sources.slice(0, 3).map((a, i) => ({ text: a.title, cites: [i + 1] })),
+        one_liner: s.sources[0].title,
+        what_happened: s.sources.slice(0, 3).map((a, i) => ({ text: a.title, cites: [i + 1] })),
+        numbers: [],
+        watch_next: "Sample: the next decision to watch.",
+        why: { ceo: "Sample reasoning for the CEO.", sales: "Sample reasoning for sales.", cfo: "Sample reasoning for the CFO." },
         context: "Sample data. Run the live pipeline with a Gemini key to generate real context.",
         consensus: s.sources.length > 1 ? "consistent" : "single-source",
         consensus_note: `${new Set(s.sources.map((a) => a.outlet)).size} outlets report the same core facts.`,
@@ -222,6 +259,19 @@ function mockDeep(batch) {
     model: "mock",
     usage: { input: 0, output: 0 },
   };
+}
+
+function mockDigest(stories) {
+  const one = (p) => {
+    const top = [...stories].sort((a, b) => (b.relevance?.[p] ?? 0) - (a.relevance?.[p] ?? 0));
+    return {
+      big_picture: "Sample edition. The live digest is written by Gemini on each run.",
+      themes: [{ name: "Top stories", take: "Sample theme.", ids: top.slice(0, 6).map((s) => s.id) }],
+      moves: ["Sample move one", "Sample move two", "Sample move three"],
+      tea: top.slice(0, 5).map((s) => ({ id: s.id, line: s.one_liner })),
+    };
+  };
+  return { data: { ceo: one("ceo"), sales: one("sales"), cfo: one("cfo") }, model: "mock", usage: { input: 0, output: 0 } };
 }
 
 // ---------------------------------------------------------------- main
@@ -386,9 +436,14 @@ async function main() {
       return {
         id: c.storyId,
         headline: d.headline,
-        tldr: d.tldr,
-        bullets: (d.bullets || []).slice(0, 4),
+        one_liner: d.one_liner || d.tldr,
+        tldr: d.one_liner || d.tldr,
+        what_happened: (d.what_happened || d.bullets || []).slice(0, 3),
+        bullets: (d.what_happened || d.bullets || []).slice(0, 3),
+        numbers: (d.numbers || []).filter((n) => n && n.value).slice(0, 3),
         context: d.context,
+        watch_next: d.watch_next || null,
+        why: d.why || null,
         topic: TOPICS.includes(c.ai.topic) ? c.ai.topic : "Other",
         iab: c.ai.iab,
         importance: c.ai.importance,
@@ -411,6 +466,27 @@ async function main() {
 
   if (!stories.length) throw new Error("No stories produced; keeping previous brief.");
 
+  // 9b. Role digests for "The tea" mode
+  let digests = null;
+  try {
+    const r = MOCK ? mockDigest(stories) : await digest(stories);
+    addUsage(r);
+    const ids = new Set(stories.map((s) => s.id));
+    digests = {};
+    for (const p of PERSONAS) {
+      const d = r.data?.[p];
+      if (!d) continue;
+      digests[p] = {
+        big_picture: d.big_picture || "",
+        themes: (d.themes || []).map((t) => ({ name: t.name, take: t.take, ids: (t.ids || []).filter((x) => ids.has(x)) })).filter((t) => t.ids.length),
+        moves: (d.moves || []).slice(0, 3),
+        tea: (d.tea || []).filter((t) => ids.has(t.id)).slice(0, 5),
+      };
+    }
+  } catch (e) {
+    log("digest failed:", e.message);
+  }
+
   const naiveIn = inWindow.length * 900,
     naiveOut = inWindow.length * 150;
   const brief = {
@@ -432,7 +508,7 @@ async function main() {
       outlets: new Set(unique.map((a) => a.outlet.toLowerCase())).size,
     },
     cost: {
-      gemini_calls: 1 + Math.ceil(chosen.length / 4),
+      gemini_calls: 2 + Math.ceil(chosen.length / 4),
       naive_calls: inWindow.length,
       actual_tokens: usage.input + usage.output,
       naive_tokens: naiveIn + naiveOut,
@@ -441,6 +517,8 @@ async function main() {
       price_note: "Illustrative at Gemini Flash paid-tier list price; this prototype runs on the free tier.",
     },
     runtime_seconds: Math.round((Date.now() - t0) / 1000),
+    grounded: USE_SEARCH && !MOCK,
+    digests,
     stories,
   };
 
@@ -475,6 +553,6 @@ async function main() {
 }
 
 main().catch((e) => {
-  console.error("[delta] FAILED:", e.message);
+  console.error("[spilld] FAILED:", e.message);
   process.exit(1);
 });

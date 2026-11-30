@@ -31,4 +31,4 @@ http.createServer(async (req, res) => {
     res.setHeader("Content-Type", TYPES[path.extname(p)] || "application/octet-stream");
     res.end(data);
   } catch { res.statusCode = 404; res.end("Not found"); }
-}).listen(process.env.PORT || 3000, () => console.log("Delta preview on http://localhost:" + (process.env.PORT || 3000)));
+}).listen(process.env.PORT || 3000, () => console.log("Spilld preview on http://localhost:" + (process.env.PORT || 3000)));

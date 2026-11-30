@@ -1,8 +1,10 @@
-# Delta: the daily brief for ad-tech leaders
+# Spilld: the daily news brief for Media.net's leaders
 
 Prototype for the Media.net APM case study (topic 2: summarise 1,000+ daily news articles for executives).
 
-Delta doesn't summarise 1,000 articles. It turns them into the 5–7 **changes** an executive needs to know about, says what each one means for their role, and fits the brief to the time they have.
+Spilld turns 1,000+ articles a day into what changed for Media.net's CEO, Head of Sales and CFO, in two modes: **The tea** (a 2-minute digest: the big picture, five lines, three moves) and **Full receipts** (a 10-minute read: every story with what happened, why it matters to that role, what to watch and every source).
+
+The design follows the taste skill's system (`assets/`, dealt palette green-black-bone, Geist, centred hero, word-highlight moment). Gemini runs with Google Search grounding when the model allows it (`GEMINI_SEARCH=0` turns it off) and falls back to the RSS sources otherwise.
 
 ## What it does
 

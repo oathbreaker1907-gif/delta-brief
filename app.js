@@ -1,31 +1,11 @@
-// Delta front end. Plain modules, no build step.
+// Spilld front end. Renders the brief, then loads the taste kit's scripts (system, motion, layout,
+// diagrams), so the kit finds finished markup: tabs, the hero entrance, the window loop, the moment.
 
-// ---------------------------------------------------------------- config
-const PERSONAS = {
-  ceo: {
-    role: "CEO",
-    title: "Chief Executive Officer",
-    icon: "i-compass",
-    owns: "Owns strategy, partnerships and the company's big bets. Thinks about competitors, platform shifts and regulators.",
-    watch: ["Regulation", "AI & search", "Competitors", "Big Tech"],
-  },
-  sales: {
-    role: "Head of Sales",
-    title: "Head of Sales",
-    icon: "i-target",
-    owns: "Owns advertiser, agency and publisher revenue. Needs talking points for this week's client calls.",
-    watch: ["Ad tech", "CTV & video", "AI & search", "Privacy"],
-  },
-  cfo: {
-    role: "CFO",
-    title: "Chief Financial Officer",
-    icon: "i-trend",
-    owns: "Owns forecasts, margins and cash. Watches rates, currency and anything that moves ad budgets.",
-    watch: ["Markets", "Macro", "Regulation", "Competitors"],
-  },
+const ROLES = {
+  ceo: { name: "CEO", long: "Chief Executive Officer" },
+  sales: { name: "Head of Sales", long: "Head of Sales" },
+  cfo: { name: "CFO", long: "Chief Financial Officer" },
 };
-const PERSONA_COLOR = { ceo: "var(--cobalt)", sales: "var(--teal)", cfo: "var(--amber)" };
-const BUDGET = { 2: 3, 5: 5, 15: 7 }; // minutes -> stories
 
 // ---------------------------------------------------------------- utils
 const $ = (s, el = document) => el.querySelector(s);
@@ -33,17 +13,14 @@ const $$ = (s, el = document) => [...el.querySelectorAll(s)];
 const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 const fmt = (n) => Number(n || 0).toLocaleString("en-US");
 const plural = (n, w) => `${fmt(n)} ${w}${Number(n) === 1 ? "" : "s"}`;
-const outletName = (o) => { try { return /^https?:/.test(o) ? new URL(o).hostname.replace(/^www\./, "") : o; } catch { return o; } };
-const usd = (n) => "$" + (Number(n) < 0.01 ? Number(n).toFixed(3) : Number(n).toFixed(2));
-const icon = (id, cls = "i") => `<svg class="${cls}" aria-hidden="true"><use href="#${id}"/></svg>`;
 const reduced = matchMedia("(prefers-reduced-motion: reduce)").matches;
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
-
+const outletName = (o) => { try { return /^https?:/.test(o) ? new URL(o).hostname.replace(/^www\./, "") : o; } catch { return o; } };
+const usd = (n) => "$" + (Number(n) < 0.01 ? Number(n).toFixed(3) : Number(n).toFixed(2));
 const store = {
-  get(k, d) { try { const v = localStorage.getItem("delta." + k); return v == null ? d : JSON.parse(v); } catch { return d; } },
-  set(k, v) { try { localStorage.setItem("delta." + k, JSON.stringify(v)); } catch { /* storage off */ } },
+  get(k, d) { try { const v = localStorage.getItem("spilld." + k); return v == null ? d : JSON.parse(v); } catch { return d; } },
+  set(k, v) { try { localStorage.setItem("spilld." + k, JSON.stringify(v)); } catch { /* storage off */ } },
 };
-
 function timeAgo(iso) {
   const m = Math.round((Date.now() - new Date(iso).getTime()) / 60000);
   if (m < 1) return "just now";
@@ -51,444 +28,330 @@ function timeAgo(iso) {
   const h = Math.round(m / 60);
   return h < 24 ? `${h} h ago` : `${Math.round(h / 24)} d ago`;
 }
-
-function toast(html, ms = 2600) {
+function toast(text, ms = 2800) {
   const t = $("#toast");
-  t.innerHTML = html;
+  t.textContent = text;
   t.classList.add("show");
   clearTimeout(toast._t);
   toast._t = setTimeout(() => t.classList.remove("show"), ms);
 }
 
-function countUp(el, to, ms = 700) {
-  const from = Number(el.dataset.v || 0);
-  el.dataset.v = to;
-  if (reduced || from === to) { el.textContent = fmt(to); return; }
-  const t0 = performance.now();
-  const step = (t) => {
-    const p = Math.min(1, (t - t0) / ms);
-    const e = 1 - Math.pow(1 - p, 3);
-    el.textContent = fmt(Math.round(from + (to - from) * e));
-    if (p < 1) requestAnimationFrame(step);
-  };
-  requestAnimationFrame(step);
-}
-
 // ---------------------------------------------------------------- state
 const state = {
   brief: null,
-  persona: store.get("persona", null),
-  minutes: store.get("minutes", 5),
+  role: ROLES[store.get("role", "")] ? store.get("role") : "ceo",
+  mode: store.get("mode", "tea") === "full" ? "full" : "tea",
   weights: store.get("weights", {}),
   hidden: new Set(store.get("hidden", [])),
-  open: new Set(),
+  done: new Set(store.get("done", [])),
 };
-if (!BUDGET[state.minutes]) state.minutes = 5;
 
-// ---------------------------------------------------------------- ranking
-function score(s, p) {
-  const w = state.weights[s.topic] ?? 1;
-  return (0.55 * (s.relevance?.[p] ?? 0) + 0.3 * (s.importance ?? 0) + 0.15 * (s.novelty ?? 50)) * w;
+// ---------------------------------------------------------------- data helpers (work with old and new brief formats)
+const S = (id) => state.brief.stories.find((s) => s.id === id);
+const one = (s) => s.one_liner || s.tldr || s.headline;
+const why = (s, r) => s.why?.[r] || s.so_what?.[r] || "";
+const facts = (s) => s.what_happened || s.bullets || [];
+function score(s, r) {
+  return (0.55 * (s.relevance?.[r] ?? 0) + 0.3 * (s.importance ?? 0) + 0.15 * (s.novelty ?? 50)) * (state.weights[s.topic] ?? 1);
 }
-function arrange() {
-  const p = state.persona || "ceo";
-  const all = state.brief.stories.filter((s) => !state.hidden.has(s.id));
-  const ranked = [...all].sort((a, b) => score(b, p) - score(a, p));
-  const main = ranked.filter((s) => !s.is_bubble_candidate).slice(0, BUDGET[state.minutes]);
-  const rest = ranked.filter((s) => !main.includes(s));
-  const quiet = rest
-    .filter((s) => !s.is_bubble_candidate && s.outlet_count <= 3 && (s.relevance?.[p] ?? 0) >= 55)
-    .sort((a, b) => b.relevance[p] - a.relevance[p])[0];
-  const bubble =
-    rest.find((s) => s.is_bubble_candidate) ||
-    rest.filter((s) => s !== quiet && (s.relevance?.[p] ?? 0) < 45).sort((a, b) => b.importance - a.importance)[0];
-  return { main, quiet, bubble };
+function ranked(r = state.role) {
+  return state.brief.stories.filter((s) => !state.hidden.has(s.id)).sort((a, b) => score(b, r) - score(a, r));
 }
-
-// ---------------------------------------------------------------- pieces
-function consHtml(s) {
-  const n = Math.min(s.outlet_count || 1, 8);
-  const bars = Array.from({ length: 8 }, (_, i) => `<i class="${i < n ? "on" : ""}"></i>`).join("");
-  const k = s.outlet_count <= 1 ? "single-source" : s.consensus === "contested" ? "contested" : "consistent";
-  const label = k === "contested" ? `Contested across ${s.outlet_count} outlets` : k === "single-source" ? "1 outlet so far" : `${s.outlet_count} outlets agree`;
-  const title = s.consensus_note ? ` title="${esc(s.consensus_note)}"` : "";
-  return `<span class="cons ${k}"${title}><span class="meter" aria-hidden="true">${bars}</span><span class="cl">${label}</span></span>`;
+function digest(r = state.role) {
+  const d = state.brief.digests?.[r];
+  const top = ranked(r).filter((s) => !s.is_bubble_candidate);
+  const okIds = (ids) => ids.filter((id) => S(id) && !state.hidden.has(id));
+  let tea = (d?.tea || []).filter((t) => S(t.id) && !state.hidden.has(t.id));
+  if (tea.length < 3) tea = top.slice(0, 5).map((s) => ({ id: s.id, line: `${one(s)} ${s.so_what?.[r] || ""}`.trim() }));
+  let themes = (d?.themes || []).map((t) => ({ ...t, ids: okIds(t.ids || []) })).filter((t) => t.ids.length);
+  if (!themes.length) {
+    const by = {};
+    top.slice(0, 7).forEach((s) => (by[s.topic] ||= []).push(s.id));
+    themes = Object.entries(by).map(([name, ids]) => ({ name, take: "", ids }));
+  }
+  const moves = d?.moves?.length ? d.moves : top.slice(0, 3).map((s) => s.ask_team?.[r]).filter(Boolean);
+  const picture = d?.big_picture || `${top.slice(0, 2).map((s) => s.so_what?.[r]).filter(Boolean).join(" ")}`;
+  return { tea, themes, moves, picture };
 }
-function dayTag(s) {
-  return s.day > 1 ? `<span class="tag day">Day ${s.day}</span>` : `<span class="tag new">New</span>`;
-}
-function metaHtml(s) {
-  return `<div class="card-meta">${dayTag(s)}<span class="tag">${esc(s.topic)}</span>${consHtml(s)}</div>`;
+function consensus(s) {
+  const n = s.outlet_count || 1;
+  const k = n <= 1 ? "single" : s.consensus === "contested" ? "contested" : "agree";
+  const bars = Array.from({ length: 6 }, (_, i) => `<i class="${i < Math.min(n, 6) ? "on" : ""}"></i>`).join("");
+  const label = k === "contested" ? `Contested across ${n} outlets` : k === "single" ? "1 outlet so far" : `${n} outlets agree`;
+  return `<span class="${k === "contested" ? "is-contested" : ""}" title="${esc(s.consensus_note || "")}"><span class="meter" aria-hidden="true">${bars}</span>${label}</span>`;
 }
 
-function cardHtml(s, i) {
-  const p = state.persona || "ceo";
-  const depth = state.minutes;
-  const open = depth >= 15 || state.open.has(s.id);
-  const did = `d-${i}`;
+// ---------------------------------------------------------------- render: hero, statement
+function renderHero() {
+  const b = state.brief, f = b.funnel, r = state.role;
+  const d = new Date(b.generated_at).toLocaleDateString("en-IN", { weekday: "short", day: "numeric", month: "short" });
+  $("#pillEdition").textContent = `Edition of ${d}`;
+  $("#pillUpdated").textContent = `Updated ${timeAgo(b.generated_at)}`;
+  $("#heroLead").textContent = `Spilld reads ${fmt(f.fetched)} articles from ${fmt(f.outlets)} outlets every six hours, then tells the CEO, Head of Sales and CFO what changed and what to do next, with every source.`;
+  const dg = digest(r);
+  $("#winRole").textContent = `${ROLES[r].name}, Media.net`;
+  $("#winPicture").textContent = dg.picture.split(/(?<=\.)\s/)[0] || "";
+  const list = $("#winList");
+  const items = dg.tea.slice(0, 3);
+  if (list.children.length !== 3) {
+    list.innerHTML = items.map(() => `<li data-step><span class="n"></span><span class="t"></span><span class="src"></span></li>`).join("");
+  }
+  [...list.children].forEach((li, i) => {
+    const t = items[i], s = t && S(t.id);
+    $(".n", li).textContent = i + 1;
+    const h = s ? s.headline : "";
+    $(".t", li).textContent = h.length > 72 ? h.slice(0, h.lastIndexOf(" ", 70)) + "…" : h;
+    $(".src", li).textContent = s ? plural(s.outlet_count, "outlet") : "";
+  });
+  $("#menuPicture").textContent = dg.picture.split(/(?<=\.)\s/)[0] || "The one thread through today's news.";
+}
+
+let momentsMod = null;
+async function renderStatement() {
+  const r = state.role;
+  $("#picRole").textContent = ROLES[r].name;
+  const text = digest(r).picture || "Today's overview is being written.";
+  const sec = $("#picture");
+  const html = esc(text).replace(/Media\.net/, "<strong>Media.net</strong>");
+  if (momentsMod && sec.hasAttribute("data-moment-mounted")) {
+    momentsMod.unmountAll(sec.parentElement);
+    $("#pictureText").innerHTML = html;
+    momentsMod.mount(sec);
+  } else {
+    $("#pictureText").innerHTML = html;
+  }
+}
+
+// ---------------------------------------------------------------- render: reader
+function renderStatus() {
+  if (refreshing) return;
+  const b = state.brief;
+  const next = new Date(new Date(b.generated_at).getTime() + (b.refresh_hours || 6) * 3600e3);
+  const mins = Math.max(0, Math.round((next - Date.now()) / 60000));
+  $("#status").textContent = `Updated ${timeAgo(b.generated_at)}. ${mins > 0 ? `Next automatic refresh in ${mins >= 60 ? Math.round(mins / 60) + " h" : mins + " min"}.` : "Automatic refresh due."}${b.grounded ? " Facts checked against live Google Search results." : ""}`;
+}
+
+function renderTea(animate) {
+  const r = state.role, dg = digest(r);
+  const list = $("#teaList");
+  list.innerHTML = dg.tea
+    .map((t, i) => {
+      const s = S(t.id);
+      return `<li style="--i:${i}">
+        <p class="line"><span class="n">${i + 1}</span>${esc(t.line)}</p>
+        <div class="tea-meta"><span>${esc(s.topic)}</span>${consensus(s)}${s.day > 1 ? `<span>Day ${s.day}</span>` : ""}<a class="link" href="#st-${esc(s.id)}" data-open="${esc(s.id)}">See the receipts</a></div>
+      </li>`;
+    })
+    .join("");
+  $("#moves").innerHTML = dg.moves
+    .map((m, i) => {
+      const key = `${state.brief.generated_at}:${r}:${i}`;
+      return `<li><label><input type="checkbox" data-move="${esc(key)}" ${state.done.has(key) ? "checked" : ""}><span>${esc(m)}</span></label></li>`;
+    })
+    .join("");
+  $("#themes").innerHTML = dg.themes.map((t) => `<li><b>${esc(t.name)}</b>${t.take ? `<span>${esc(t.take)}</span>` : ""}</li>`).join("");
+  if (animate && !reduced) { list.classList.remove("swap"); void list.offsetWidth; list.classList.add("swap"); }
+}
+
+function dossierHtml(s, i) {
+  const r = state.role;
   const cites = (arr) =>
-    (arr || [])
-      .filter((n) => s.sources?.[n - 1])
-      .map((n) => `<a class="cite" href="${esc(s.sources[n - 1].url)}" target="_blank" rel="noopener" title="${esc(outletName(s.sources[n - 1].outlet))}">[${n}]</a>`)
-      .join("");
-
-  let top = `<p class="sowhat"><b>So what:</b> ${esc(s.so_what?.[p])}</p>`;
-  if (depth >= 5 && s.new_today) top += `<p class="newtoday"><b>New today:</b> <mark>${esc(s.new_today)}</mark></p>`;
-  if (depth >= 5) top += `<p class="tldr">${esc(s.tldr)}</p>`;
-
-  let detail = "";
-  if (depth < 5 && s.new_today) detail += `<p class="newtoday" style="margin:0 0 12px"><b>New today:</b> <mark>${esc(s.new_today)}</mark></p>`;
-  if (depth < 5) detail += `<p class="context" style="color:var(--ink-2)">${esc(s.tldr)}</p>`;
-  if (s.bullets?.length) detail += `<ul class="bullets">${s.bullets.map((b) => `<li>${esc(b.text)}${cites(b.cites)}</li>`).join("")}</ul>`;
-  if (s.context) detail += `<p class="context">${esc(s.context)}</p>`;
-  if (s.ask_team?.[p])
-    detail += `<div class="ask"><p><span class="k">Ask your team</span>${esc(s.ask_team[p])}</p><button class="mini" type="button" data-act="copy-q" aria-label="Copy question">${icon("i-copy")}</button></div>`;
-  if (s.sources?.length)
-    detail += `<ul class="sources">${s.sources
-      .map((a, k) => `<li><a href="${esc(a.url)}" target="_blank" rel="noopener"><span class="n">${k + 1}</span><span>${esc(outletName(a.outlet))}</span>${icon("i-arrow")}</a></li>`)
-      .join("")}</ul>`;
-  detail += `<div class="actions">
-      <button class="btn sm" type="button" data-act="more">${icon("i-up")}More like this</button>
-      <button class="btn sm" type="button" data-act="hide">${icon("i-hide")}Not relevant</button>
-      <button class="btn sm" type="button" data-act="share">${icon("i-copy")}Copy for my team</button>
-    </div>`;
-
-  return `<li class="card${open ? " open" : ""}" data-id="${esc(s.id)}" style="--i:${i};--pc:${PERSONA_COLOR[p]}">
-    <div class="card-main">
-      <span class="rank">${String(i + 1).padStart(2, "0")}</span>
-      <h3><button class="toggle" type="button" aria-expanded="${open}" aria-controls="${did}">${esc(s.headline)}</button></h3>
-      <span class="chev" aria-hidden="true">${icon("i-chev")}</span>
-      ${metaHtml(s)}
-      ${top}
+    (arr || []).filter((n) => s.sources?.[n - 1]).map((n) => `<a class="cite" href="${esc(s.sources[n - 1].url)}" target="_blank" rel="noopener" title="${esc(outletName(s.sources[n - 1].outlet))}">${n}</a>`).join("");
+  const nums = (s.numbers || []).filter((n) => n.value);
+  return `<article class="card dossier" id="st-${esc(s.id)}" data-id="${esc(s.id)}" style="--i:${i}">
+    <div class="dossier__head">
+      <div class="chips">${s.day > 1 ? `<span class="chip chip--day">Day ${s.day}</span>` : `<span class="chip">New</span>`}<span class="chip">${esc(s.topic)}</span>${consensus(s)}</div>
+      <h4>${esc(s.headline)}</h4>
+      <p class="one">${esc(one(s))}</p>
+      ${nums.length ? `<dl class="facts">${nums.map((n) => `<div><dt>${esc(n.label)}</dt><dd>${esc(n.value)}</dd></div>`).join("")}</dl>` : ""}
     </div>
-    <div class="detail" id="${did}" ${open ? "" : "hidden"}>${detail}</div>
-  </li>`;
-}
-
-function miniHtml(s) {
-  const p = state.persona || "ceo";
-  const src = s.sources?.[0];
-  return `<article class="mini-story">
-    <h3>${src ? `<a href="${esc(src.url)}" target="_blank" rel="noopener">${esc(s.headline)}</a>` : esc(s.headline)}</h3>
-    <p>${esc(s.so_what?.[p])}</p>
-    ${metaHtml(s)}
+    <div class="dcol">
+      ${s.new_today ? `<p class="newtoday"><b>New today:</b> ${esc(s.new_today)}</p>` : ""}
+      <div><h5>What happened</h5><ul>${facts(s).map((b) => `<li>${esc(b.text)}${cites(b.cites)}</li>`).join("")}</ul></div>
+      ${s.context ? `<div><h5>Background</h5><p>${esc(s.context)}</p></div>` : ""}
+      ${s.watch_next ? `<div><h5>Watch next</h5><p>${esc(s.watch_next)}</p></div>` : ""}
+    </div>
+    <div class="dcol">
+      <div><h5>Why it matters to Media.net's ${esc(ROLES[r].name)}</h5><p>${esc(why(s, r))}</p></div>
+      ${s.ask_team?.[r] ? `<div class="ask"><p><b>Ask your team:</b> ${esc(s.ask_team[r])}</p></div>` : ""}
+      <div><h5>Receipts</h5><ol class="receipts">${(s.sources || []).map((a, k) => `<li><span class="k">${k + 1}</span><a href="${esc(a.url)}" target="_blank" rel="noopener">${esc(a.title)} <span>${esc(outletName(a.outlet))}</span></a></li>`).join("")}</ol></div>
+    </div>
+    <div class="dossier__acts">
+      <button class="btn btn--secondary btn--sm" type="button" data-act="more">More like this</button>
+      <button class="btn btn--secondary btn--sm" type="button" data-act="hide">Not relevant</button>
+      <button class="btn btn--secondary btn--sm" type="button" data-act="share">Copy for my team</button>
+    </div>
   </article>`;
 }
 
-// ---------------------------------------------------------------- hero visual
-function buildFlow(outCount) {
-  const svg = $("#flowViz");
-  const W = 440, H = 200;
-  // deterministic pseudo-random so the picture is stable between renders
-  let seed = 7;
-  const rnd = () => ((seed = (seed * 16807) % 2147483647) / 2147483647);
-  const outs = Array.from({ length: outCount }, (_, i) => ({ x: 404, y: H / 2 + (i - (outCount - 1) / 2) * 24 }));
-  let g = "";
-  // faint lanes into each output
-  outs.forEach((o) => {
-    g += `<path class="lane" d="M150 ${o.y + (rnd() - 0.5) * 60} C 260 ${H / 2 + (rnd() - 0.5) * 80}, 320 ${o.y}, ${o.x - 12} ${o.y}"/>`;
-  });
-  // the article cloud
-  for (let i = 0; i < 90; i++) {
-    const x = 12 + rnd() * 150, y = 16 + rnd() * (H - 32);
-    g += `<circle class="d" cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="${(1.2 + rnd() * 1.3).toFixed(1)}"/>`;
-  }
-  // a few dots travel from the cloud to the outputs
-  for (let i = 0; i < 26; i++) {
-    const x = 60 + rnd() * 100, y = 20 + rnd() * (H - 40);
-    const o = outs[i % outs.length];
-    const dur = 2.6 + rnd() * 1.4;
-    g += `<circle class="d mover" cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="2" style="--tx:${(o.x - x).toFixed(1)}px;--ty:${(o.y - y).toFixed(1)}px;--dur:${dur.toFixed(2)}s;--delay:${(-rnd() * dur).toFixed(2)}s"/>`;
-  }
-  outs.forEach((o) => {
-    g += `<circle class="out-ring" cx="${o.x}" cy="${o.y}" r="9"/><circle class="out" cx="${o.x}" cy="${o.y}" r="5"/>`;
-  });
-  svg.innerHTML = g;
+function renderFull(animate) {
+  const r = state.role, dg = digest(r);
+  const top = ranked(r).filter((s) => !s.is_bubble_candidate).slice(0, 7).map((s) => s.id);
+  const used = new Set();
+  const blocks = dg.themes
+    .map((t) => {
+      const ids = t.ids.filter((id) => !used.has(id));
+      ids.forEach((id) => used.add(id));
+      return ids.length ? { ...t, ids } : null;
+    })
+    .filter(Boolean);
+  const rest = top.filter((id) => !used.has(id));
+  if (rest.length) blocks.push({ name: "Also today", take: "", ids: rest });
+  let i = 0;
+  const box = $("#dossiers");
+  box.innerHTML = blocks
+    .map((t) => `<div class="theme-block"><h3>${esc(t.name)}</h3>${t.take ? `<p class="take">${esc(t.take)}</p>` : ""}<div class="dossiers">${t.ids.map((id) => dossierHtml(S(id), i++)).join("")}</div></div>`)
+    .join("");
+  if (animate && !reduced) $$(".dossiers", box).forEach((d) => { d.classList.remove("swap"); void d.offsetWidth; d.classList.add("swap"); });
 }
 
-// ---------------------------------------------------------------- render
-function greeting() {
-  const h = new Date().getHours();
-  const part = h < 12 ? "Good morning" : h < 17 ? "Good afternoon" : "Good evening";
-  const d = new Date(state.brief.generated_at).toLocaleDateString("en-IN", { weekday: "long", day: "numeric", month: "long" });
-  return `${part}. Here is ${d}'s edition.`;
-}
-
-function renderHero(animate) {
-  const p = PERSONAS[state.persona || "ceo"];
-  const n = arrange().main.length;
-  $("#greet").textContent = greeting();
-  const line = $("#heroLine");
-  const html = `<span class="count">${n}</span> ${n === 1 ? "thing" : "things"} changed for the ${esc(p.role)}.`;
-  if (animate && !reduced && line.innerHTML) {
-    line.animate([{ transform: "translateY(0)" }, { transform: "translateY(-105%)" }], { duration: 160, easing: "cubic-bezier(.2,.8,.2,1)", fill: "forwards" }).onfinish = () => {
-      line.innerHTML = html;
-      line.animate([{ transform: "translateY(105%)" }, { transform: "translateY(0)" }], { duration: 420, easing: "cubic-bezier(.22,1,.36,1)", fill: "forwards" });
-    };
-  } else line.innerHTML = html;
-
-  const f = state.brief.funnel;
-  $("#flowNums").innerHTML = `<b>${fmt(f.fetched)}</b> articles <span class="sep"></span> <b>${fmt(f.clusters)}</b> stories <span class="sep"></span> <b>${n}</b> for you <span class="how">How it works${icon("i-arrow")}</span>`;
-  buildFlow(n);
-}
-
-function renderStatus() {
-  const b = state.brief;
-  const el = $("#status");
-  if (refreshing.on) return;
-  el.classList.remove("busy");
-  const next = new Date(new Date(b.generated_at).getTime() + (b.refresh_hours || 6) * 3600e3);
-  const mins = Math.max(0, Math.round((next - Date.now()) / 60000));
-  const nextTxt = mins > 0 ? `Next automatic refresh in ${mins >= 60 ? Math.round(mins / 60) + " h" : mins + " min"}.` : "Automatic refresh due.";
-  el.innerHTML = `<span class="dot" aria-hidden="true"></span><span><b>Updated ${timeAgo(b.generated_at)}.</b> <span class="hide-sm">${nextTxt}</span></span>`;
-}
-
-function renderPersona() {
-  const key = state.persona || "ceo";
-  const p = PERSONAS[key];
-  for (const el of [$("#pillAvatar"), $("#whoAvatar")]) {
-    el.dataset.p = key;
-    el.innerHTML = icon(p.icon);
-  }
-  $("#pillRole").textContent = p.role;
-  $("#whoH").textContent = p.title;
-  $("#whoOwns").textContent = p.owns;
-  $("#whoWatch").innerHTML = p.watch.map((t) => `<li>${esc(t)}</li>`).join("");
-}
-
-function renderFeed(animate) {
-  const { main, quiet, bubble } = arrange();
-  const list = $("#cards");
-  list.innerHTML = main.map(cardHtml).join("");
-  $("#empty").hidden = main.length > 0;
-  if (animate && !reduced) {
-    list.classList.remove("swap");
-    void list.offsetWidth;
-    list.classList.add("swap");
-  }
-  const cont = main.filter((s) => s.day > 1).length;
-  const p = PERSONAS[state.persona || "ceo"];
-  $("#feedSub").textContent = `Ranked for the ${p.role}.` + (cont ? ` ${cont} ${cont === 1 ? "story continues" : "stories continue"} from earlier days.` : "");
-  $("#quietTile").hidden = !quiet;
-  $("#quiet").innerHTML = quiet ? miniHtml(quiet) : "";
-  $("#bubbleTile").hidden = !bubble;
-  $("#bubble").innerHTML = bubble ? miniHtml(bubble) : "";
-  renderTuning();
-}
-
-function renderTuning() {
-  const entries = Object.entries(state.weights).filter(([, w]) => w !== 1);
-  $("#tuningTile").hidden = !entries.length && !state.hidden.size;
-  $("#tuning").innerHTML =
-    entries.map(([t, w]) => `<li>${w > 1 ? "More" : "Less"} ${esc(t)}</li>`).join("") + (state.hidden.size ? `<li>${state.hidden.size} hidden</li>` : "");
-}
-
-function renderSeg() {
-  const btns = $$("#seg button");
-  const i = btns.findIndex((b) => Number(b.dataset.m) === state.minutes);
-  btns.forEach((b, k) => b.setAttribute("aria-checked", String(k === i)));
-  $(".seg-ind").style.transform = `translateX(${i * 100}%)`;
-}
-
-function renderAll({ animate = false } = {}) {
-  $("#sampleBanner").hidden = !state.brief.sample;
-  renderPersona();
-  renderSeg();
-  renderHero(animate);
-  renderFeed(animate);
+function renderReader(animate) {
+  const r = state.role;
+  $("#brief").classList.toggle("is-full", state.mode === "full");
+  $("#briefRole").textContent = ROLES[r].name;
+  const n = digest(r).tea.length;
+  $("#briefSub").textContent = state.mode === "tea" ? `${n} lines, three moves, two minutes.` : "Every story in full, with its sources.";
+  $$("#roles [data-role]").forEach((b) => b.setAttribute("aria-checked", String(b.dataset.role === r)));
+  renderTea(animate);
+  renderFull(animate);
   renderStatus();
 }
 
-// ---------------------------------------------------------------- dialogs
-let lastFocus = null;
-function openDialog(id) {
-  const ov = $("#" + id);
-  lastFocus = document.activeElement;
-  ov.hidden = false;
-  ov.classList.remove("closing");
-  document.body.classList.add("locked");
-  const first = $("[aria-checked='true'], input, button:not(.close)", ov) || $("button", ov);
-  setTimeout(() => first?.focus(), 30);
+// ---------------------------------------------------------------- render: signals, pipeline
+function miniHtml(s) {
+  const r = state.role, src = s.sources?.[0];
+  return `<div class="mini"><h3>${src ? `<a href="${esc(src.url)}" target="_blank" rel="noopener">${esc(s.headline)}</a>` : esc(s.headline)}</h3>
+    <p>${esc(s.so_what?.[r] || one(s))}</p><div class="tea-meta"><span>${esc(s.topic)}</span>${consensus(s)}</div></div>`;
 }
-function closeDialog(id) {
-  const ov = $("#" + id);
-  if (ov.hidden) return;
-  ov.classList.add("closing");
-  setTimeout(() => {
-    ov.hidden = true;
-    ov.classList.remove("closing");
-    if ($$(".overlay").every((o) => o.hidden)) document.body.classList.remove("locked");
-    lastFocus?.focus?.();
-  }, reduced ? 0 : 120);
-}
-document.addEventListener("keydown", (e) => {
-  const open = $$(".overlay").find((o) => !o.hidden);
-  if (!open) return;
-  if (e.key === "Escape") return closeDialog(open.id);
-  if (e.key === "Tab") {
-    const f = $$("button, a[href], input, textarea, summary, [tabindex]:not([tabindex='-1'])", open).filter((x) => !x.disabled && x.offsetParent !== null);
-    if (!f.length) return;
-    const a = f[0], z = f[f.length - 1];
-    if (e.shiftKey && document.activeElement === a) { z.focus(); e.preventDefault(); }
-    else if (!e.shiftKey && document.activeElement === z) { a.focus(); e.preventDefault(); }
+function renderSignals() {
+  const r = state.role, all = ranked(r);
+  const main = new Set(all.filter((s) => !s.is_bubble_candidate).slice(0, 7).map((s) => s.id));
+  const rest = all.filter((s) => !main.has(s.id));
+  const quiet = rest.filter((s) => !s.is_bubble_candidate && s.outlet_count <= 3 && (s.relevance?.[r] ?? 0) >= 55)[0] || rest.find((s) => !s.is_bubble_candidate);
+  const bubble = rest.find((s) => s.is_bubble_candidate) || rest.filter((s) => s !== quiet && (s.relevance?.[r] ?? 0) < 45).sort((a, b) => b.importance - a.importance)[0];
+  $("#quiet").innerHTML = quiet ? miniHtml(quiet) : `<p>Nothing quiet today.</p>`;
+  $("#bubble").innerHTML = bubble ? miniHtml(bubble) : `<p>Nothing outside your usual topics today.</p>`;
+  const outlets = state.brief.funnel.outlets || 300;
+  // quiet: of all the outlets read today, only a few carry this story
+  const lit = quiet?.outlet_count || 1;
+  let dots = "";
+  for (let i = 0; i < 96; i++) dots += `<circle cx="${8 + (i % 16) * 19}" cy="${10 + Math.floor(i / 16) * 19}" r="4.5" fill="${i < lit ? "var(--ground-accent)" : "var(--ground-muted)"}" opacity="${i < lit ? 1 : 0.28}"/>`;
+  $("#quietViz").innerHTML = `<svg viewBox="0 0 300 116" role="img" aria-label="${lit} of ${fmt(outlets)} outlets carry this story">${dots}</svg>`;
+  // bubble: low score for every role, high importance overall
+  if (bubble) {
+    const bars = [["CEO", bubble.relevance?.ceo], ["Sales", bubble.relevance?.sales], ["CFO", bubble.relevance?.cfo], ["All news", bubble.importance]];
+    $("#bubbleViz").innerHTML = `<svg viewBox="0 0 300 116" role="img" aria-label="Scores: ${bars.map(([k, v]) => `${k} ${v ?? 0}`).join(", ")}">${bars
+      .map(([k, v], i) => `<text x="0" y="${20 + i * 28}" font-size="13" fill="var(--ground-ink)">${k}</text><rect x="74" y="${9 + i * 28}" width="220" height="14" rx="7" fill="var(--ground-muted)" opacity=".22"/><rect x="74" y="${9 + i * 28}" width="${(2.2 * (v ?? 0)).toFixed(0)}" height="14" rx="7" fill="${i === 3 ? "var(--ground-accent)" : "var(--ground-muted)"}"/>`)
+      .join("")}</svg>`;
   }
-});
-$$(".overlay").forEach((ov) => {
-  ov.addEventListener("click", (e) => {
-    if (e.target === ov || e.target.closest("[data-close]")) closeDialog(ov.id);
-  });
-});
-
-// persona chooser
-function renderRoles() {
-  const cur = state.persona || "ceo";
-  $("#roles").innerHTML = Object.entries(PERSONAS)
-    .map(
-      ([k, p]) => `<button class="role" type="button" role="radio" aria-checked="${k === cur && !!state.persona}" data-p="${k}">
-        <span class="avatar lg" data-p="${k}">${icon(p.icon)}</span>
-        <h3>${esc(p.title)}</h3>
-        <p>${esc(p.owns)}</p>
-        <span class="watch">Ranks higher</span>
-        <ul class="chips">${p.watch.map((t) => `<li>${esc(t)}</li>`).join("")}</ul>
-      </button>`
-    )
-    .join("");
 }
-$("#roles").setAttribute("role", "radiogroup");
-$("#roles").setAttribute("aria-label", "Role");
-$("#roles").addEventListener("click", (e) => {
-  const b = e.target.closest(".role");
-  if (!b) return;
-  const changed = b.dataset.p !== state.persona;
-  state.persona = b.dataset.p;
-  store.set("persona", state.persona);
-  $$(".role").forEach((r) => r.setAttribute("aria-checked", String(r === b)));
-  setTimeout(() => {
-    closeDialog("chooser");
-    if (changed) {
-      state.open.clear();
-      renderAll({ animate: true });
-      toast(`${icon("i-check")} Brief re-ranked for the ${esc(PERSONAS[state.persona].role)}.`);
-    }
-  }, reduced ? 0 : 140);
-});
-function openChooser() {
-  renderRoles();
-  openDialog("chooser");
-}
-$("#personaPill").addEventListener("click", openChooser);
-$("#switchBtn").addEventListener("click", openChooser);
-$("#chooserClose").addEventListener("click", () => {
-  if (!state.persona) { state.persona = "ceo"; store.set("persona", "ceo"); renderAll(); }
-  closeDialog("chooser");
-});
-
-// pipeline drawer
-$("#flowBtn").addEventListener("click", () => {
+function renderPipeline() {
   const b = state.brief, f = b.funnel, c = b.cost;
-  const n = arrange().main.length;
+  const n = digest().tea.length;
+  $("#howSub").textContent = `Today's run took ${b.runtime_seconds || 60} seconds.`;
   const steps = [
-    [f.fetched, `articles fetched from ${f.feeds_ok} news feeds`],
-    [f.in_window, "published in the last 36 hours"],
-    [f.unique, `unique articles from ${fmt(f.outlets)} outlets`],
-    [f.clusters, "stories after grouping similar articles"],
-    [f.triaged, "stories scored by Gemini for each role"],
-    [n, "in your brief"],
+    [f.fetched, `articles from ${f.feeds_ok} news feeds`],
+    [f.unique, `unique, from ${fmt(f.outlets)} outlets`],
+    [f.clusters, "stories after grouping"],
+    [f.triaged, "scored by Gemini for each role"],
+    [n, "in your tea"],
   ];
   const max = Math.log10(Math.max(f.fetched, 10));
-  $("#steps").innerHTML = steps
-    .map(([v, l], i) => `<li><span class="num" data-to="${v}">0</span><span class="lbl">${esc(l)}</span><span class="bar"><i style="--w:${Math.max(0.03, Math.log10(Math.max(v, 1)) / max).toFixed(3)};--dl:${i * 60}ms"></i></span></li>`)
+  $("#funnel").innerHTML = steps
+    .map(([v, l]) => `<li><b>${fmt(v)}</b><span>${esc(l)}</span><span class="bar"><i style="--w:${Math.max(0.03, Math.log10(Math.max(v, 1)) / max).toFixed(3)}"></i></span></li>`)
     .join("");
-  const when = new Date(b.generated_at).toLocaleString("en-IN", { hour: "numeric", minute: "2-digit", day: "numeric", month: "short" });
-  $("#drawerSub").textContent = `Built ${when} in ${b.runtime_seconds || "under 60"} seconds using ${b.model}.`;
-  const usW = Math.max(0.015, c.gemini_calls / c.naive_calls);
-  $("#costBars").innerHTML = `
-    <div class="cost-row"><div class="top"><span>Summarise every article</span><b>${fmt(c.naive_calls)} calls, ${usd(c.naive_usd)}</b></div><div class="bar"><i style="--w:1"></i></div></div>
-    <div class="cost-row us"><div class="top"><span>Delta</span><b>${fmt(c.gemini_calls)} calls, ${usd(c.actual_usd)}</b></div><div class="bar"><i style="--w:${usW.toFixed(3)}"></i></div></div>
-    <p class="cost-note">${esc(c.price_note)}</p>`;
-  openDialog("drawer");
-  $$("#steps .num").forEach((el) => countUp(el, Number(el.dataset.to), 800));
-});
+  $("#cost").textContent = `${fmt(c.gemini_calls)} Gemini calls instead of ${fmt(c.naive_calls)}: about ${usd(c.actual_usd)} a run at paid prices, against ${usd(c.naive_usd)} for summarising every article. This prototype runs on the free tier.`;
+  const spec = {
+    layout: "lanes",
+    alt: `${fmt(f.fetched)} articles go through Gemini once and come out as three briefs: CEO, Head of Sales and CFO.`,
+    curve: "curve",
+    input: { label: "Feeds", icon: "ui:rss", meta: `${fmt(f.fetched)} articles` },
+    core: { label: "Gemini", icon: "gemini" },
+    lanes: [
+      { label: "CEO", icon: "ui:compass", meta: "Strategy" },
+      { label: "Sales", icon: "ui:target", meta: "Clients" },
+      { label: "CFO", icon: "ui:trending-up", meta: "Money" },
+    ],
+    output: { label: "Brief", icon: "ui:check", done: true },
+  };
+  $("#pipeDiagram").dataset.diagram = JSON.stringify(spec);
+}
 
-// ---------------------------------------------------------------- feed interactions
-function bumpTopic(topic, f) {
-  if (!topic) return;
+function renderAll(animate = false) {
+  renderHero();
+  renderReader(animate);
+  renderSignals();
+  renderPipeline();
+}
+
+// ---------------------------------------------------------------- interactions
+function setMode(mode, scroll) {
+  state.mode = mode;
+  store.set("mode", mode);
+  const tab = $(`#tab-${mode}`);
+  if (tab.getAttribute("aria-selected") !== "true") tab.click();
+  renderReader(true);
+  if (scroll) $("#brief").scrollIntoView({ behavior: reduced ? "auto" : "smooth" });
+}
+async function setRole(role) {
+  if (!ROLES[role] || role === state.role) return;
+  state.role = role;
+  store.set("role", role);
+  renderAll(true);
+  await renderStatement();
+  toast(`Re-ranked for Media.net's ${ROLES[role].name}.`);
+}
+
+document.addEventListener("click", (e) => {
+  const m = e.target.closest("[data-set-mode]");
+  if (m) { e.preventDefault(); setMode(m.dataset.setMode, true); return; }
+  const r = e.target.closest("[data-set-role]");
+  if (r) { e.preventDefault(); setRole(r.dataset.setRole); $("#brief").scrollIntoView({ behavior: reduced ? "auto" : "smooth" }); return; }
+  const o = e.target.closest("[data-open]");
+  if (o) {
+    e.preventDefault();
+    setMode("full", false);
+    const el = document.getElementById(`st-${o.dataset.open}`);
+    el?.scrollIntoView({ behavior: reduced ? "auto" : "smooth", block: "start" });
+    el?.querySelector("h4")?.setAttribute("tabindex", "-1");
+    setTimeout(() => el?.querySelector("h4")?.focus({ preventScroll: true }), reduced ? 0 : 500);
+  }
+});
+$$("#brief [role=tab]").forEach((t) => t.addEventListener("click", () => {
+  if (state.mode === t.dataset.mode) return;
+  state.mode = t.dataset.mode;
+  store.set("mode", state.mode);
+  renderReader(true);
+}));
+$("#roles").addEventListener("click", (e) => { const b = e.target.closest("[data-role]"); if (b) setRole(b.dataset.role); });
+$("#roles").addEventListener("keydown", (e) => {
+  if (!["ArrowRight", "ArrowLeft"].includes(e.key)) return;
+  const btns = $$("#roles [data-role]");
+  const i = btns.indexOf(document.activeElement);
+  const n = btns[(i + (e.key === "ArrowRight" ? 1 : -1) + btns.length) % btns.length];
+  n.focus(); n.click(); e.preventDefault();
+});
+$("#moves").addEventListener("change", (e) => {
+  const k = e.target.dataset.move;
+  if (!k) return;
+  e.target.checked ? state.done.add(k) : state.done.delete(k);
+  store.set("done", [...state.done].slice(-60));
+});
+function bump(topic, f) {
   state.weights[topic] = Math.min(2, Math.max(0.4, +((state.weights[topic] ?? 1) * f).toFixed(2)));
   store.set("weights", state.weights);
 }
-const findStory = (id) => state.brief.stories.find((s) => s.id === id);
-
-$("#cards").addEventListener("click", async (e) => {
-  const card = e.target.closest(".card");
-  if (!card) return;
-  const s = findStory(card.dataset.id);
+$("#dossiers").addEventListener("click", async (e) => {
   const act = e.target.closest("[data-act]")?.dataset.act;
-  const p = state.persona || "ceo";
-  if (!act) {
-    // anywhere on the card's top area toggles it (links keep working)
-    if (e.target.closest("a") || !e.target.closest(".card-main")) return;
-    const open = !card.classList.contains("open");
-    card.classList.toggle("open", open);
-    $(".detail", card).hidden = !open;
-    $(".toggle", card).setAttribute("aria-expanded", String(open));
-    open ? state.open.add(s.id) : state.open.delete(s.id);
-    return;
-  }
-  if (act === "more") {
-    bumpTopic(s.topic, 1.2);
-    renderFeed(true);
-    renderHero(false);
-    toast(`${icon("i-check")} You'll see more ${esc(s.topic)}.`);
-  } else if (act === "hide") {
-    state.hidden.add(s.id);
-    store.set("hidden", [...state.hidden]);
-    bumpTopic(s.topic, 0.8);
-    renderFeed(true);
-    renderHero(false);
-    toast(`${icon("i-check")} Hidden. You'll see less ${esc(s.topic)}.`);
-  } else if (act === "share" || act === "copy-q") {
-    const text =
-      act === "copy-q"
-        ? s.ask_team?.[p]
-        : `${s.headline}\n${s.tldr}\n${s.new_today ? "New today: " + s.new_today + "\n" : ""}So what: ${s.so_what?.[p]}\nQuestion for the team: ${s.ask_team?.[p]}\nSource: ${s.sources?.[0]?.url || ""}`;
-    try {
-      await navigator.clipboard.writeText(text);
-      toast(`${icon("i-check")} Copied. Paste it into Slack or email.`);
-    } catch {
-      toast("This browser blocked copying.");
-    }
+  if (!act) return;
+  const s = S(e.target.closest(".dossier").dataset.id), r = state.role;
+  if (act === "more") { bump(s.topic, 1.2); renderAll(true); toast(`You'll see more ${s.topic}.`); }
+  if (act === "hide") { state.hidden.add(s.id); store.set("hidden", [...state.hidden]); bump(s.topic, 0.8); renderAll(true); toast(`Hidden. Less ${s.topic} from now on.`); }
+  if (act === "share") {
+    const text = `${s.headline}\n${one(s)}\nWhy it matters to Media.net: ${why(s, r)}\nQuestion for the team: ${s.ask_team?.[r] || ""}\nSource: ${s.sources?.[0]?.url || ""}`;
+    try { await navigator.clipboard.writeText(text); toast("Copied. Paste it into Slack or email."); } catch { toast("This browser blocked copying."); }
   }
 });
-
-$("#seg").addEventListener("click", (e) => {
-  const b = e.target.closest("button[data-m]");
-  if (!b || Number(b.dataset.m) === state.minutes) return;
-  state.minutes = Number(b.dataset.m);
-  store.set("minutes", state.minutes);
-  state.open.clear();
-  renderSeg();
-  renderHero(true);
-  renderFeed(true);
-});
-$("#seg").addEventListener("keydown", (e) => {
-  if (!["ArrowRight", "ArrowLeft"].includes(e.key)) return;
-  const btns = $$("#seg button");
-  const i = btns.indexOf(document.activeElement);
-  const n = btns[(i + (e.key === "ArrowRight" ? 1 : -1) + 3) % 3];
-  n.focus();
-  n.click();
-  e.preventDefault();
-});
-$("#resetTuning").addEventListener("click", () => {
-  state.weights = {};
-  state.hidden.clear();
-  store.set("weights", {});
-  store.set("hidden", []);
-  renderFeed(true);
-  renderHero(false);
-  toast(`${icon("i-check")} Tuning reset.`);
-});
-$("#unhide").addEventListener("click", () => $("#resetTuning").click());
 
 // ---------------------------------------------------------------- listen
 const synth = window.speechSynthesis;
@@ -499,175 +362,137 @@ function stopListening() {
   const b = $("#listenBtn");
   b.setAttribute("aria-pressed", "false");
   $(".lbl", b).textContent = "Listen";
-  $$(".card.reading").forEach((c) => c.classList.remove("reading"));
+  $$(".is-reading").forEach((x) => x.classList.remove("is-reading"));
 }
 $("#listenBtn").addEventListener("click", () => {
   if (!synth) return toast("This browser can't read aloud.");
   if (speaking) return stopListening();
-  const { main } = arrange();
-  const p = state.persona || "ceo";
+  const r = state.role, dg = digest(r);
   speaking = true;
-  const b = $("#listenBtn");
-  b.setAttribute("aria-pressed", "true");
-  $(".lbl", b).textContent = "Stop";
+  $("#listenBtn").setAttribute("aria-pressed", "true");
+  $("#listenBtn .lbl").textContent = "Stop";
   const voice = synth.getVoices().find((v) => /en-(IN|GB|US)/.test(v.lang));
-  const say = (text, onstart, onend) => {
-    const u = new SpeechSynthesisUtterance(text);
-    if (voice) u.voice = voice;
-    u.rate = 1.05;
-    if (onstart) u.onstart = onstart;
-    if (onend) u.onend = onend;
-    synth.speak(u);
-  };
-  say(`Your ${state.minutes} minute brief for the ${PERSONAS[p].role}. ${main.length} stories.`);
-  main.forEach((s, i) => {
-    const parts = [`Story ${i + 1}. ${s.headline}.`];
-    if (s.new_today) parts.push(`New today: ${s.new_today}`);
-    if (state.minutes >= 5) parts.push(s.tldr);
-    parts.push(`So what: ${s.so_what?.[p] || ""}`);
-    say(
-      parts.join(" "),
-      () => {
-        $$(".card.reading").forEach((c) => c.classList.remove("reading"));
-        const el = $(`#cards .card[data-id="${CSS.escape(s.id)}"]`);
-        el?.classList.add("reading");
-        el?.scrollIntoView({ block: "nearest", behavior: reduced ? "auto" : "smooth" });
-      },
-      i === main.length - 1 ? stopListening : null
-    );
-  });
+  const say = (t, end) => { const u = new SpeechSynthesisUtterance(t); if (voice) u.voice = voice; u.rate = 1.05; if (end) u.onend = end; synth.speak(u); };
+  say(`The tea for Media.net's ${ROLES[r].name}. ${dg.picture}`);
+  dg.tea.forEach((t, i) => say(`${i + 1}. ${t.line}`));
+  say(`Your moves this week. ${dg.moves.join(". ")}.`, stopListening);
 });
 
 // ---------------------------------------------------------------- on-demand refresh
-const refreshing = { on: false };
-function setBusy(text, url) {
-  const el = $("#status");
-  el.classList.add("busy");
-  el.innerHTML = `<span class="dot" aria-hidden="true"></span><span><b>${esc(text)}</b>${url ? ` <a class="run-link hide-sm" href="${esc(url)}" target="_blank" rel="noopener">View run</a>` : ""}</span>`;
-}
-function applyBrief(next) {
-  const oldIds = new Set(state.brief.stories.map((s) => s.id));
-  const fresh = next.stories.filter((s) => !oldIds.has(s.id)).length;
-  state.brief = next;
-  state.hidden.clear();
-  store.set("hidden", []);
-  store.set("edition", next.generated_at);
-  renderAll({ animate: true });
-  return fresh;
+let refreshing = false;
+function busy(text, url) {
+  $("#status").innerHTML = `${esc(text)}${url ? ` <a href="${esc(url)}" target="_blank" rel="noopener">View the run</a>` : ""}`;
 }
 async function refreshNow() {
-  if (refreshing.on) return;
+  if (refreshing) return;
   const btn = $("#refreshBtn");
-  refreshing.on = true;
-  btn.classList.add("spinning");
-  btn.disabled = true;
-  setBusy("Starting a fresh run");
+  refreshing = true;
+  btn.classList.add("is-busy");
+  $(".lbl", btn).textContent = "Refreshing";
+  busy("Starting a fresh run.");
   try {
     const r = await fetch("/api/refresh", { method: "POST" });
     const d = await r.json().catch(() => ({}));
-    if (!r.ok) throw new Error(d.error || `Refresh service returned ${r.status}.`);
-    if (d.state === "fresh") {
-      refreshing.on = false;
-      renderStatus();
-      toast(`${icon("i-check")} Already fresh. The last run finished ${timeAgo(d.run.updated_at)}.`);
-      return;
-    }
-    const prevId = d.state === "running" ? null : d.previous;
+    if (!r.ok) throw new Error(d.error || `The refresh service returned ${r.status}.`);
+    if (d.state === "fresh") { toast(`Already fresh: the last run finished ${timeAgo(d.run.updated_at)}.`); return; }
+    const prev = d.state === "running" ? null : d.previous;
     const t0 = Date.now();
     let run = d.run || null;
     while (Date.now() - t0 < 10 * 60e3) {
       await sleep(5000);
-      const s = await fetch("/api/refresh", { cache: "no-store" }).then((x) => x.json());
-      run = s.run;
-      if (!run || run.id === prevId) { setBusy("Starting a fresh run"); continue; }
+      run = (await fetch("/api/refresh", { cache: "no-store" }).then((x) => x.json())).run;
+      if (!run || run.id === prev) { busy("Starting a fresh run."); continue; }
       const secs = Math.round((Date.now() - new Date(run.started_at).getTime()) / 1000);
       const clock = `${Math.floor(secs / 60)}:${String(secs % 60).padStart(2, "0")}`;
-      if (run.status === "queued") setBusy("Queued on GitHub", run.url);
-      else if (run.status === "in_progress") setBusy(`${secs < 25 ? "Reading 1,000+ articles" : "Gemini is writing your brief"} ${clock}`, run.url);
+      if (run.status === "queued") busy("Queued on GitHub.", run.url);
+      else if (run.status === "in_progress") busy(`${secs < 25 ? "Reading over a thousand articles" : "Gemini is writing the briefs"}, ${clock}.`, run.url);
       else break;
     }
-    if (!run || run.status !== "completed") throw new Error("The refresh is taking longer than usual. It will appear when it finishes.");
-    if (run.conclusion !== "success") throw new Error("The refresh run failed, so you're still seeing the last brief.");
-    setBusy("Publishing");
+    if (!run || run.status !== "completed") throw new Error("The refresh is taking longer than usual. It will show up when it finishes.");
+    if (run.conclusion !== "success") throw new Error("The refresh run failed, so this is still the last brief.");
+    busy("Publishing.");
     const next = await fetch("/api/refresh?brief=1", { cache: "no-store" }).then((x) => x.json());
-    refreshing.on = false;
-    const fresh = applyBrief(next);
-    toast(`${icon("i-check")} Brief updated. ${fresh ? plural(fresh, "new story") : "No new stories"} since the last run.`, 3600);
+    const old = new Set(state.brief.stories.map((s) => s.id));
+    const fresh = next.stories.filter((s) => !old.has(s.id)).length;
+    state.brief = next;
+    state.hidden.clear();
+    store.set("hidden", []);
+    refreshing = false;
+    renderAll(true);
+    await renderStatement();
+    toast(`Brief updated: ${fresh ? plural(fresh, "new story") : "no new stories"} since the last run.`, 3600);
   } catch (err) {
-    refreshing.on = false;
-    renderStatus();
-    toast(esc(err.message), 4200);
+    toast(err.message, 4200);
   } finally {
-    refreshing.on = false;
-    btn.classList.remove("spinning");
-    btn.disabled = false;
+    refreshing = false;
+    btn.classList.remove("is-busy");
+    $(".lbl", btn).textContent = "Refresh now";
+    renderStatus();
   }
 }
 $("#refreshBtn").addEventListener("click", refreshNow);
 
-// ---------------------------------------------------------------- article lab
-$("#labOpen").addEventListener("click", () => openDialog("lab"));
+// ---------------------------------------------------------------- article checker
 $("#labForm").addEventListener("submit", async (e) => {
   e.preventDefault();
-  const url = $("#labUrl").value.trim();
-  const text = $("#labText").value.trim();
-  const out = $("#labOut");
-  if (!url && !text) {
-    out.innerHTML = `<p class="err">Add a link or paste the article text, then try again.</p>`;
+  const input = $("#labUrl"), err = $("#labErr"), out = $("#labOut"), btn = $("#labBtn");
+  const url = input.value.trim();
+  err.textContent = "";
+  input.removeAttribute("aria-invalid");
+  if (!/^https?:\/\/\S+\.\S+/.test(url)) {
+    input.setAttribute("aria-invalid", "true");
+    err.textContent = "Write a full link that starts with https://";
+    input.focus();
     return;
   }
-  const btn = $("#labBtn");
   btn.disabled = true;
-  btn.innerHTML = `<span class="spinner" aria-hidden="true"></span>Analysing`;
+  btn.textContent = "Analysing";
   out.innerHTML = "";
   try {
-    const res = await fetch("/api/analyze", {
-      method: "POST",
-      headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({ url, text, headlines: state.brief.stories.map((s) => s.headline) }),
-    });
+    const res = await fetch("/api/analyze", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ url, headlines: state.brief.stories.map((s) => s.headline) }) });
     const d = await res.json().catch(() => ({}));
-    if (!res.ok) throw new Error(d.error || `The analysis service returned ${res.status}.`);
-    const p = state.persona || "ceo";
+    if (!res.ok) throw new Error(d.error || `The checker returned ${res.status}.`);
+    const r = state.role;
     const match = Number.isInteger(d.matched_index) && state.brief.stories[d.matched_index];
-    const sc = (k) =>
-      `<div class="score">${esc(PERSONAS[k].role)}<b>${d.relevance?.[k] ?? "-"}</b><span class="track"><i style="--w:${(d.relevance?.[k] ?? 0) / 100}"></i></span></div>`;
-    out.innerHTML = `<div class="lab-res">
+    out.innerHTML = `<article class="card lab-res">
+      <p class="t-label">${esc(d.topic)}. Checked by ${esc(d.model)} in ${(d.ms / 1000).toFixed(1)} s</p>
       <h3>${esc(d.headline)}</h3>
-      <div class="card-meta" style="margin:0"><span class="tag">${esc(d.topic)}</span><span class="tag">${esc(d.sentiment)}</span></div>
-      <p class="tldr">${esc(d.tldr)}</p>
-      <p class="match">${match ? `Same story as <b>${esc(match.headline)}</b>, so Delta would add it as another source.` : "Not in today's brief. Delta would treat it as a new story."}</p>
-      <div class="scores">${sc("ceo")}${sc("sales")}${sc("cfo")}</div>
-      <p class="sowhat" style="--pc:${PERSONA_COLOR[p]};margin:0 0 12px"><b>So what for the ${esc(PERSONAS[p].role)}:</b> ${esc(d.so_what?.[p])}</p>
-      <div class="ask"><p><span class="k">Ask your team</span>${esc(d.ask_team?.[p])}</p></div>
-      <p class="cost-note">Analysed by ${esc(d.model)} in ${(d.ms / 1000).toFixed(1)} s</p>
-    </div>`;
-  } catch (err) {
-    out.innerHTML = `<p class="err">${esc(err.message)}</p>`;
+      <p>${esc(d.tldr)}</p>
+      <dl class="facts scores">${Object.keys(ROLES).map((k) => `<div><dt>Score for the ${esc(ROLES[k].name)}</dt><dd>${d.relevance?.[k] ?? "-"}</dd></div>`).join("")}</dl>
+      <p>${match ? `Same story as <b>${esc(match.headline)}</b> in today's brief, so Spilld would add it there as another source.` : "Not in today's brief, so Spilld would treat it as a new story."}</p>
+      <p><b>Why it matters to Media.net's ${esc(ROLES[r].name)}:</b> ${esc(d.so_what?.[r])}</p>
+      <div class="ask"><p><b>Ask your team:</b> ${esc(d.ask_team?.[r])}</p></div>
+    </article>`;
+  } catch (x) {
+    err.textContent = x.message;
   } finally {
     btn.disabled = false;
-    btn.textContent = "Analyse with Gemini";
+    btn.textContent = "Analyse the article";
   }
 });
 
 // ---------------------------------------------------------------- boot
 async function boot() {
   let brief;
-  try {
-    brief = await fetch(`/data/brief-latest.json?t=${Date.now()}`, { cache: "no-store" }).then((r) => r.json());
-  } catch {
-    brief = await fetch("/data/sample-brief.json").then((r) => r.json());
-  }
+  try { brief = await fetch(`data/brief-latest.json?t=${Date.now()}`, { cache: "no-store" }).then((r) => r.json()); }
+  catch { brief = await fetch("data/sample-brief.json").then((r) => r.json()); }
   if (store.get("edition", null) !== brief.generated_at) {
     state.hidden.clear();
     store.set("hidden", []);
     store.set("edition", brief.generated_at);
   }
   state.brief = brief;
+  // the mode shown at load is there on the first frame
+  $("#tab-tea").setAttribute("aria-selected", String(state.mode === "tea"));
+  $("#tab-full").setAttribute("aria-selected", String(state.mode === "full"));
+  $("#panel-tea").hidden = state.mode !== "tea";
+  $("#panel-full").hidden = state.mode !== "full";
   renderAll();
-  // hero entrance, once
-  requestAnimationFrame(() => requestAnimationFrame(() => $(".hero").classList.add("entered")));
-  setInterval(() => { if (!refreshing.on) renderStatus(); }, 60000);
-  if (!state.persona) setTimeout(openChooser, reduced ? 0 : 650);
+  await renderStatement();
+  // the kit, on finished markup
+  await import("./assets/system.js");
+  await Promise.all([import("./assets/motion/motion.js"), import("./assets/layout/layout.js"), import("./assets/diagrams/mount.js")]);
+  momentsMod = await import("./assets/moments/moments.js");
+  setInterval(() => { renderStatus(); $("#pillUpdated").textContent = `Updated ${timeAgo(state.brief.generated_at)}`; }, 60000);
 }
 boot();

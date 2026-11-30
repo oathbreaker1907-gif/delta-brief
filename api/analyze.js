@@ -33,7 +33,7 @@ async function fetchArticle(url) {
   const ctrl = new AbortController();
   const t = setTimeout(() => ctrl.abort(), 12000);
   try {
-    const res = await fetch(u, { signal: ctrl.signal, headers: { "User-Agent": "Mozilla/5.0 (DeltaBrief prototype)" } });
+    const res = await fetch(u, { signal: ctrl.signal, headers: { "User-Agent": "Mozilla/5.0 (SpilldBrief prototype)" } });
     if (!res.ok) throw new Error(String(res.status));
     const html = await res.text();
     const title = (html.match(/<title[^>]*>([^<]*)<\/title>/i) || [])[1] || "";
@@ -60,7 +60,7 @@ export default async function handler(req, res) {
 
     const heads = (Array.isArray(headlines) ? headlines : []).slice(0, 25).map((h, i) => `${i}: ${String(h).slice(0, 160)}`).join("\n");
 
-    const system = `You are the editor of "Delta", a decision brief for the leadership team of Media.net, a global contextual-advertising company (contextual ads, search ads via the Yahoo/Bing network, publisher monetization, programmatic ad tech).
+    const system = `You are the editor of "Spilld", a decision brief for the leadership team of Media.net, a global contextual-advertising company (contextual ads, search ads via the Yahoo/Bing network, publisher monetization, programmatic ad tech).
 Personas: ceo (strategy, competition, regulation), sales (advertisers, agencies, publishers, budgets), cfo (revenue risk, markets, rates, costs).
 Use only the article. Never invent facts or numbers. Output JSON only.`;
 
