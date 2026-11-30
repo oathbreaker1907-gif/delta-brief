@@ -1,0 +1,766 @@
+{
+ "generated_at": "2026-11-29T22:12:11Z",
+ "edition_date": "2026-11-29",
+ "sample": true,
+ "model": "sample",
+ "refresh_hours": 6,
+ "funnel": {
+  "feeds_ok": 46,
+  "feeds_total": 49,
+  "fetched": 2140,
+  "in_window": 1386,
+  "unique": 1112,
+  "clusters": 214,
+  "multi_outlet_clusters": 87,
+  "triaged": 57,
+  "summarized": 11,
+  "outlets": 318
+ },
+ "cost": {
+  "gemini_calls": 4,
+  "naive_calls": 1386,
+  "actual_tokens": 46000,
+  "naive_tokens": 1455300,
+  "actual_usd": 0.031,
+  "naive_usd": 0.894,
+  "price_note": "Illustrative at Gemini Flash paid-tier list price; this prototype runs on the free tier."
+ },
+ "runtime_seconds": 48,
+ "stories": [
+  {
+   "id": "s1",
+   "headline": "Court weighs forcing Google to sell its AdX exchange",
+   "tldr": "DOJ argued for an AdX divestiture; Google offered behavioural fixes instead. A ruling on the remedy is expected next quarter.",
+   "bullets": [
+    {
+     "text": "DOJ asked the court to order a sale of AdX and open-source parts of Google's auction logic.",
+     "cites": [
+      1,
+      2
+     ]
+    },
+    {
+     "text": "Google proposed interoperability commitments and argued a sale would hurt publishers.",
+     "cites": [
+      3
+     ]
+    },
+    {
+     "text": "Several publisher groups filed in support of divestiture.",
+     "cites": [
+      4
+     ]
+    }
+   ],
+   "context": "The case follows an earlier ruling that Google illegally monopolised parts of the ad tech stack. Remedies range from conduct rules to structural separation of the exchange and the publisher ad server.",
+   "topic": "Regulation",
+   "iab": "Business and Finance",
+   "importance": 88,
+   "relevance": {
+    "ceo": 95,
+    "sales": 70,
+    "cfo": 72
+   },
+   "novelty": 65,
+   "day": 4,
+   "new_today": "Publisher groups formally backed divestiture today, and the judge set a timeline for final arguments.",
+   "consensus": "contested",
+   "consensus_note": "Reuters and Bloomberg differ on how soon a ruling could land.",
+   "entities": [
+    "Google",
+    "DOJ",
+    "AdX"
+   ],
+   "sentiment": "mixed",
+   "so_what": {
+    "ceo": "A structural split would reopen the supply path; a window to win publisher demand partnerships.",
+    "sales": "Publishers will ask how a split changes their yield; prepare a one-page answer.",
+    "cfo": "Model upside if AdX take rates fall and demand diversifies."
+   },
+   "ask_team": {
+    "ceo": "What is our play if AdX is spun out within 18 months?",
+    "sales": "Which top publishers depend most on AdX demand today?",
+    "cfo": "What happens to our margins if exchange fees drop 20%?"
+   },
+   "outlet_count": 12,
+   "article_count": 31,
+   "sources": [
+    {
+     "outlet": "Reuters",
+     "title": "DOJ presses court to order Google AdX divestiture",
+     "url": "https://example.com/sample",
+     "published": "2026-11-29T22:12:11Z"
+    },
+    {
+     "outlet": "Bloomberg",
+     "title": "Judge weighs Google ad tech remedy",
+     "url": "https://example.com/sample",
+     "published": "2026-11-29T22:12:11Z"
+    },
+    {
+     "outlet": "AdExchanger",
+     "title": "Google argues remedy should stop short of AdX sale",
+     "url": "https://example.com/sample",
+     "published": "2026-11-29T22:12:11Z"
+    },
+    {
+     "outlet": "Digiday",
+     "title": "Publishers back DOJ call for divestiture",
+     "url": "https://example.com/sample",
+     "published": "2026-11-29T22:12:11Z"
+    }
+   ],
+   "is_bubble_candidate": false
+  },
+  {
+   "id": "s2",
+   "headline": "OpenAI widens ChatGPT ads test to more advertisers",
+   "tldr": "OpenAI is onboarding more brands into its ChatGPT ads pilot, with agencies starting to carve out test budgets.",
+   "bullets": [
+    {
+     "text": "The pilot now includes more advertisers across retail and travel.",
+     "cites": [
+      1
+     ]
+    },
+    {
+     "text": "Agencies say early budgets are coming from search and social test lines.",
+     "cites": [
+      2,
+      3
+     ]
+    }
+   ],
+   "context": "Conversational AI is emerging as a new ad surface that competes with search for intent-driven budgets.",
+   "topic": "AI & search",
+   "iab": "Business and Finance",
+   "importance": 80,
+   "relevance": {
+    "ceo": 90,
+    "sales": 88,
+    "cfo": 60
+   },
+   "novelty": 65,
+   "day": 2,
+   "new_today": "Agencies confirmed test budgets moving from search lines for the first time.",
+   "consensus": "consistent",
+   "consensus_note": "Five outlets report the same core facts.",
+   "entities": [
+    "OpenAI",
+    "ChatGPT"
+   ],
+   "sentiment": "neutral",
+   "so_what": {
+    "ceo": "Intent budgets may move from search to chat; contextual-in-chat could be a new product line.",
+    "sales": "Advertisers will ask if we can buy AI-chat inventory; have a point of view.",
+    "cfo": "Watch search syndication revenue for early leakage."
+   },
+   "ask_team": {
+    "ceo": "Should we build contextual ads for AI assistants and answer engines?",
+    "sales": "Which of our advertisers are testing ChatGPT ads?",
+    "cfo": "How much search revenue is exposed if 5% of queries move to chat?"
+   },
+   "outlet_count": 5,
+   "article_count": 14,
+   "sources": [
+    {
+     "outlet": "The Verge",
+     "title": "OpenAI expands ChatGPT ads test",
+     "url": "https://example.com/sample",
+     "published": "2026-11-29T22:12:11Z"
+    },
+    {
+     "outlet": "Adweek",
+     "title": "Agencies weigh ChatGPT ads",
+     "url": "https://example.com/sample",
+     "published": "2026-11-29T22:12:11Z"
+    },
+    {
+     "outlet": "Digiday",
+     "title": "ChatGPT ads pricing details emerge",
+     "url": "https://example.com/sample",
+     "published": "2026-11-29T22:12:11Z"
+    }
+   ],
+   "is_bubble_candidate": false
+  },
+  {
+   "id": "s3",
+   "headline": "AI Overviews keep cutting publishers' search clicks",
+   "tldr": "A new study finds click-through on queries with AI Overviews fell further, hitting publisher ad revenue.",
+   "bullets": [
+    {
+     "text": "Click-through on queries showing AI Overviews declined again over the quarter.",
+     "cites": [
+      1
+     ]
+    },
+    {
+     "text": "Mid-size publishers report the largest referral losses.",
+     "cites": [
+      2
+     ]
+    }
+   ],
+   "context": "Fewer clicks means fewer pageviews to monetise, which matters to any company paid on publisher traffic.",
+   "topic": "AI & search",
+   "iab": "Business and Finance",
+   "importance": 76,
+   "relevance": {
+    "ceo": 85,
+    "sales": 80,
+    "cfo": 82
+   },
+   "novelty": 65,
+   "day": 3,
+   "new_today": "A second independent study now confirms the decline.",
+   "consensus": "consistent",
+   "consensus_note": "Three outlets cite similar figures.",
+   "entities": [
+    "Google",
+    "AI Overviews"
+   ],
+   "sentiment": "negative",
+   "so_what": {
+    "ceo": "Our publisher partners' traffic is the base of our revenue; diversification is urgent.",
+    "sales": "Expect publishers to push for higher yield per page; lead with contextual CPMs.",
+    "cfo": "Stress-test revenue for a 10-15% pageview decline at partners."
+   },
+   "ask_team": {
+    "ceo": "Which partners lost the most search traffic this quarter?",
+    "sales": "Can we offer a yield guarantee pilot to top publishers?",
+    "cfo": "What is our revenue sensitivity to partner pageviews?"
+   },
+   "outlet_count": 3,
+   "article_count": 6,
+   "sources": [
+    {
+     "outlet": "Search Engine Land",
+     "title": "AI Overviews cut publisher clicks, study finds",
+     "url": "https://example.com/sample",
+     "published": "2026-11-29T22:12:11Z"
+    },
+    {
+     "outlet": "Digiday",
+     "title": "Publishers report referral drop",
+     "url": "https://example.com/sample",
+     "published": "2026-11-29T22:12:11Z"
+    }
+   ],
+   "is_bubble_candidate": false
+  },
+  {
+   "id": "s4",
+   "headline": "Trade Desk shares fall on cautious guidance",
+   "tldr": "The Trade Desk guided revenue below expectations, citing macro caution and CTV pricing; shares fell sharply after hours.",
+   "bullets": [
+    {
+     "text": "Guidance came in below analyst estimates.",
+     "cites": [
+      1,
+      2
+     ]
+    },
+    {
+     "text": "Management pointed to slower spend from some large advertisers.",
+     "cites": [
+      2
+     ]
+    },
+    {
+     "text": "Several analysts cut price targets.",
+     "cites": [
+      3
+     ]
+    }
+   ],
+   "context": "TTD is the bellwether for open-internet programmatic, so its outlook shapes sentiment across ad tech.",
+   "topic": "Markets",
+   "iab": "Business and Finance",
+   "importance": 70,
+   "relevance": {
+    "ceo": 70,
+    "sales": 60,
+    "cfo": 90
+   },
+   "novelty": 100,
+   "day": 1,
+   "new_today": null,
+   "consensus": "consistent",
+   "consensus_note": "Reuters, CNBC and Bloomberg align on the numbers.",
+   "entities": [
+    "The Trade Desk"
+   ],
+   "sentiment": "negative",
+   "so_what": {
+    "ceo": "A soft open-web outlook pressures valuations sector-wide.",
+    "sales": "Expect tougher budget negotiations in Q1.",
+    "cfo": "Revisit Q1 revenue assumptions for programmatic demand."
+   },
+   "ask_team": {
+    "ceo": "Is the slowdown TTD-specific or open-web wide?",
+    "sales": "Are any top DSP partners signalling budget cuts?",
+    "cfo": "Do we need to revise Q1 programmatic forecasts?"
+   },
+   "outlet_count": 6,
+   "article_count": 19,
+   "sources": [
+    {
+     "outlet": "Reuters",
+     "title": "Trade Desk shares slide after guidance",
+     "url": "https://example.com/sample",
+     "published": "2026-11-29T22:12:11Z"
+    },
+    {
+     "outlet": "CNBC",
+     "title": "Trade Desk guidance disappoints",
+     "url": "https://example.com/sample",
+     "published": "2026-11-29T22:12:11Z"
+    },
+    {
+     "outlet": "Bloomberg",
+     "title": "Analysts cut Trade Desk targets",
+     "url": "https://example.com/sample",
+     "published": "2026-11-29T22:12:11Z"
+    }
+   ],
+   "is_bubble_candidate": false
+  },
+  {
+   "id": "s5",
+   "headline": "India's DPDP rules raise the consent bar for ad targeting",
+   "tldr": "New rules set consent-manager norms; advertisers using personal data for targeting need clearer, revocable consent.",
+   "bullets": [
+    {
+     "text": "Rules define registered consent managers and revocation requirements.",
+     "cites": [
+      1
+     ]
+    },
+    {
+     "text": "Industry bodies seek clarity on behavioural advertising.",
+     "cites": [
+      2,
+      3
+     ]
+    }
+   ],
+   "context": "The Digital Personal Data Protection Act is India's first comprehensive privacy law; enforcement details are now landing.",
+   "topic": "Regulation",
+   "iab": "Business and Finance",
+   "importance": 68,
+   "relevance": {
+    "ceo": 78,
+    "sales": 74,
+    "cfo": 50
+   },
+   "novelty": 65,
+   "day": 2,
+   "new_today": "Industry bodies today asked for a longer compliance runway.",
+   "consensus": "consistent",
+   "consensus_note": "Economic Times, Mint and MediaPost agree.",
+   "entities": [
+    "MeitY",
+    "DPDP Act"
+   ],
+   "sentiment": "mixed",
+   "so_what": {
+    "ceo": "Consent friction favours contextual over behavioural; a positioning gift in India.",
+    "sales": "Pitch contextual as the DPDP-safe option to Indian advertisers.",
+    "cfo": "Budget for compliance work but expect demand tailwind."
+   },
+   "ask_team": {
+    "ceo": "How do we market contextual as DPDP-ready?",
+    "sales": "Which Indian clients rely most on behavioural targeting?",
+    "cfo": "What will compliance cost us in India?"
+   },
+   "outlet_count": 4,
+   "article_count": 9,
+   "sources": [
+    {
+     "outlet": "Economic Times",
+     "title": "DPDP rules set consent norms",
+     "url": "https://example.com/sample",
+     "published": "2026-11-29T22:12:11Z"
+    },
+    {
+     "outlet": "Mint",
+     "title": "Advertisers prepare for DPDP consent rules",
+     "url": "https://example.com/sample",
+     "published": "2026-11-29T22:12:11Z"
+    },
+    {
+     "outlet": "MediaPost",
+     "title": "India privacy rules and ad targeting",
+     "url": "https://example.com/sample",
+     "published": "2026-11-29T22:12:11Z"
+    }
+   ],
+   "is_bubble_candidate": false
+  },
+  {
+   "id": "s6",
+   "headline": "Chrome confirms timeline for cookie choice prompt",
+   "tldr": "Google confirmed when Chrome users will see a third-party cookie choice prompt; analysts expect lower addressable inventory.",
+   "bullets": [
+    {
+     "text": "The prompt rolls out in phases starting next year.",
+     "cites": [
+      1
+     ]
+    },
+    {
+     "text": "Analysts expect a meaningful share of users to opt out.",
+     "cites": [
+      2
+     ]
+    }
+   ],
+   "context": "Instead of removing third-party cookies, Google moved to a user-choice model, which still shrinks cookie-based targeting.",
+   "topic": "Privacy",
+   "iab": "Business and Finance",
+   "importance": 72,
+   "relevance": {
+    "ceo": 82,
+    "sales": 76,
+    "cfo": 58
+   },
+   "novelty": 100,
+   "day": 1,
+   "new_today": null,
+   "consensus": "contested",
+   "consensus_note": "AdExchanger and The Verge differ on expected opt-out rates.",
+   "entities": [
+    "Google Chrome"
+   ],
+   "sentiment": "mixed",
+   "so_what": {
+    "ceo": "Every opt-out makes contextual relatively more valuable.",
+    "sales": "Use the timeline to start cookieless test campaigns now.",
+    "cfo": "Model upside from contextual demand as cookie reach falls."
+   },
+   "ask_team": {
+    "ceo": "Are we ready to absorb buyers moving off cookies?",
+    "sales": "Which agencies want cookieless tests this quarter?",
+    "cfo": "What is the revenue upside if cookie reach drops 30%?"
+   },
+   "outlet_count": 4,
+   "article_count": 8,
+   "sources": [
+    {
+     "outlet": "AdExchanger",
+     "title": "Chrome cookie prompt timeline",
+     "url": "https://example.com/sample",
+     "published": "2026-11-29T22:12:11Z"
+    },
+    {
+     "outlet": "The Verge",
+     "title": "Chrome's cookie choice prompt explained",
+     "url": "https://example.com/sample",
+     "published": "2026-11-29T22:12:11Z"
+    }
+   ],
+   "is_bubble_candidate": false
+  },
+  {
+   "id": "s7",
+   "headline": "Microsoft ad revenue grows on Bing and Copilot",
+   "tldr": "Microsoft reported search and news advertising growth, citing Bing volume and new Copilot ad placements.",
+   "bullets": [
+    {
+     "text": "Search and news advertising revenue grew year on year.",
+     "cites": [
+      1
+     ]
+    },
+    {
+     "text": "Copilot ad formats were cited as a contributor.",
+     "cites": [
+      2
+     ]
+    }
+   ],
+   "context": "Microsoft's search ad network is a key demand and supply partner across the industry.",
+   "topic": "Ad tech",
+   "iab": "Business and Finance",
+   "importance": 60,
+   "relevance": {
+    "ceo": 72,
+    "sales": 70,
+    "cfo": 75
+   },
+   "novelty": 100,
+   "day": 1,
+   "new_today": null,
+   "consensus": "consistent",
+   "consensus_note": "Two outlets report the same results.",
+   "entities": [
+    "Microsoft",
+    "Bing",
+    "Copilot"
+   ],
+   "sentiment": "positive",
+   "so_what": {
+    "ceo": "Healthy Bing demand supports syndicated search revenue.",
+    "sales": "Use Copilot formats as a talking point with search advertisers.",
+    "cfo": "Positive read-through for search-linked revenue."
+   },
+   "ask_team": {
+    "ceo": "How do Copilot ad formats change our syndication deal?",
+    "sales": "Are search advertisers asking about Copilot?",
+    "cfo": "Does this change our search revenue forecast?"
+   },
+   "outlet_count": 2,
+   "article_count": 4,
+   "sources": [
+    {
+     "outlet": "CNBC",
+     "title": "Microsoft ad revenue rises",
+     "url": "https://example.com/sample",
+     "published": "2026-11-29T22:12:11Z"
+    },
+    {
+     "outlet": "Financial Times",
+     "title": "Microsoft search ads grow",
+     "url": "https://example.com/sample",
+     "published": "2026-11-29T22:12:11Z"
+    }
+   ],
+   "is_bubble_candidate": false
+  },
+  {
+   "id": "s8",
+   "headline": "Yahoo DSP adds curated publisher deals for contextual buyers",
+   "tldr": "Yahoo DSP launched curated deals packaging publisher inventory with contextual signals.",
+   "bullets": [
+    {
+     "text": "The deals bundle premium publisher supply with contextual targeting.",
+     "cites": [
+      1
+     ]
+    }
+   ],
+   "context": "Curation is a fast-growing way for buyers to access premium supply without cookies.",
+   "topic": "Ad tech",
+   "iab": "Business and Finance",
+   "importance": 42,
+   "relevance": {
+    "ceo": 74,
+    "sales": 80,
+    "cfo": 40
+   },
+   "novelty": 100,
+   "day": 1,
+   "new_today": null,
+   "consensus": "single-source",
+   "consensus_note": "Only one outlet has reported this so far.",
+   "entities": [
+    "Yahoo DSP"
+   ],
+   "sentiment": "neutral",
+   "so_what": {
+    "ceo": "A partner moving into contextual curation is both an opportunity and a competitive signal.",
+    "sales": "Ask Yahoo about joint curated packages with our contextual signals.",
+    "cfo": "Small now; watch for revenue-share implications."
+   },
+   "ask_team": {
+    "ceo": "Partner or competitor: where does Yahoo's curation sit?",
+    "sales": "Can we co-sell curated packages with Yahoo?",
+    "cfo": "Any rev-share risk in this move?"
+   },
+   "outlet_count": 1,
+   "article_count": 1,
+   "sources": [
+    {
+     "outlet": "AdExchanger",
+     "title": "Yahoo DSP adds publisher curation deals",
+     "url": "https://example.com/sample",
+     "published": "2026-11-29T22:12:11Z"
+    }
+   ],
+   "is_bubble_candidate": false
+  },
+  {
+   "id": "s9",
+   "headline": "CTV ad fraud ring spoofed streaming apps",
+   "tldr": "Researchers exposed a fraud operation that spoofed CTV inventory across streaming apps.",
+   "bullets": [
+    {
+     "text": "The scheme faked app identities to sell non-existent CTV impressions.",
+     "cites": [
+      1,
+      2
+     ]
+    }
+   ],
+   "context": "CTV commands premium CPMs, which makes it a target for spoofing.",
+   "topic": "Ad tech",
+   "iab": "Business and Finance",
+   "importance": 55,
+   "relevance": {
+    "ceo": 60,
+    "sales": 68,
+    "cfo": 45
+   },
+   "novelty": 100,
+   "day": 1,
+   "new_today": null,
+   "consensus": "consistent",
+   "consensus_note": "Two outlets cite the same research.",
+   "entities": [
+    "CTV"
+   ],
+   "sentiment": "negative",
+   "so_what": {
+    "ceo": "Brand safety and verification are buying criteria; a trust story to tell.",
+    "sales": "Expect advertisers to ask about our verification stack.",
+    "cfo": "Minor direct exposure."
+   },
+   "ask_team": {
+    "ceo": "Are any of our CTV supply paths exposed?",
+    "sales": "Do we have a verification one-pager for clients?",
+    "cfo": "Any refunds or clawbacks risk?"
+   },
+   "outlet_count": 2,
+   "article_count": 3,
+   "sources": [
+    {
+     "outlet": "TechCrunch",
+     "title": "CTV ad fraud operation uncovered",
+     "url": "https://example.com/sample",
+     "published": "2026-11-29T22:12:11Z"
+    },
+    {
+     "outlet": "MediaPost",
+     "title": "Researchers uncover CTV fraud",
+     "url": "https://example.com/sample",
+     "published": "2026-11-29T22:12:11Z"
+    }
+   ],
+   "is_bubble_candidate": false
+  },
+  {
+   "id": "s10",
+   "headline": "Fed holds rates and signals patience on cuts",
+   "tldr": "The Federal Reserve held rates steady and signalled no rush to cut; tech stocks dipped.",
+   "bullets": [
+    {
+     "text": "Rates unchanged; guidance pointed to patience.",
+     "cites": [
+      1
+     ]
+    },
+    {
+     "text": "Nasdaq fell modestly after the decision.",
+     "cites": [
+      2
+     ]
+    }
+   ],
+   "context": "Rate expectations drive advertiser budgets and tech valuations.",
+   "topic": "Markets",
+   "iab": "Business and Finance",
+   "importance": 74,
+   "relevance": {
+    "ceo": 50,
+    "sales": 35,
+    "cfo": 80
+   },
+   "novelty": 100,
+   "day": 1,
+   "new_today": null,
+   "consensus": "consistent",
+   "consensus_note": "Bloomberg and WSJ align.",
+   "entities": [
+    "Federal Reserve"
+   ],
+   "sentiment": "neutral",
+   "so_what": {
+    "ceo": "Higher-for-longer keeps advertiser caution in place.",
+    "sales": "Expect continued scrutiny of performance budgets.",
+    "cfo": "Keep cost discipline; FX and funding costs stay elevated."
+   },
+   "ask_team": {
+    "ceo": "Does our 2027 plan assume rate cuts?",
+    "sales": "Are clients delaying Q1 commitments?",
+    "cfo": "What is our FX exposure if the dollar stays strong?"
+   },
+   "outlet_count": 8,
+   "article_count": 22,
+   "sources": [
+    {
+     "outlet": "Bloomberg",
+     "title": "Fed holds rates steady",
+     "url": "https://example.com/sample",
+     "published": "2026-11-29T22:12:11Z"
+    },
+    {
+     "outlet": "WSJ",
+     "title": "Nasdaq dips after Fed decision",
+     "url": "https://example.com/sample",
+     "published": "2026-11-29T22:12:11Z"
+    }
+   ],
+   "is_bubble_candidate": false
+  },
+  {
+   "id": "s11",
+   "headline": "Red Sea disruption pushes freight rates up again",
+   "tldr": "Shipping disruption in the Red Sea is raising freight costs, a pressure on retail and consumer brands.",
+   "bullets": [
+    {
+     "text": "Freight rates rose for a second week.",
+     "cites": [
+      1,
+      2
+     ]
+    }
+   ],
+   "context": "Rising supply-chain costs often lead consumer brands to trim marketing budgets.",
+   "topic": "Global trade",
+   "iab": "Business and Finance",
+   "importance": 66,
+   "relevance": {
+    "ceo": 30,
+    "sales": 38,
+    "cfo": 40
+   },
+   "novelty": 100,
+   "day": 1,
+   "new_today": null,
+   "consensus": "consistent",
+   "consensus_note": "Three outlets agree.",
+   "entities": [
+    "Red Sea"
+   ],
+   "sentiment": "negative",
+   "so_what": {
+    "ceo": "Not core to us, but CPG and retail advertisers may cut spend.",
+    "sales": "Watch CPG and retail clients for budget pullbacks.",
+    "cfo": "A second-order risk to Q1 retail ad revenue."
+   },
+   "ask_team": {
+    "ceo": "Are our retail advertisers exposed to shipping costs?",
+    "sales": "Should we pre-empt budget cuts with flexible deals?",
+    "cfo": "How much revenue comes from CPG and retail?"
+   },
+   "outlet_count": 7,
+   "article_count": 18,
+   "sources": [
+    {
+     "outlet": "Reuters",
+     "title": "Red Sea disruption pushes up freight rates",
+     "url": "https://example.com/sample",
+     "published": "2026-11-29T22:12:11Z"
+    },
+    {
+     "outlet": "Financial Times",
+     "title": "Freight rates climb again",
+     "url": "https://example.com/sample",
+     "published": "2026-11-29T22:12:11Z"
+    }
+   ],
+   "is_bubble_candidate": true
+  }
+ ]
+}

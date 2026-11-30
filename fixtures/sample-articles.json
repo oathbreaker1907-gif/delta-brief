@@ -1,0 +1,306 @@
+[
+ {
+  "title": "Judge weighs Google ad tech antitrust remedy as DOJ pushes AdX divestiture",
+  "outlet": "Reuters",
+  "url": "https://example.com/sample/1",
+  "snippet": "Sample fixture article for offline testing.",
+  "feed": "fixture-0",
+  "published": ""
+ },
+ {
+  "title": "DOJ presses court to order Google AdX divestiture in ad tech antitrust case",
+  "outlet": "Bloomberg",
+  "url": "https://example.com/sample/2",
+  "snippet": "Sample fixture article for offline testing.",
+  "feed": "fixture-1",
+  "published": ""
+ },
+ {
+  "title": "Google argues ad tech antitrust remedy should stop short of AdX sale",
+  "outlet": "AdExchanger",
+  "url": "https://example.com/sample/3",
+  "snippet": "Sample fixture article for offline testing.",
+  "feed": "fixture-2",
+  "published": ""
+ },
+ {
+  "title": "Publishers back DOJ call for Google ad exchange divestiture in antitrust remedy",
+  "outlet": "Digiday",
+  "url": "https://example.com/sample/4",
+  "snippet": "Sample fixture article for offline testing.",
+  "feed": "fixture-0",
+  "published": ""
+ },
+ {
+  "title": "What a Google AdX divestiture would mean for ad tech antitrust and publishers",
+  "outlet": "Adweek",
+  "url": "https://example.com/sample/5",
+  "snippet": "Sample fixture article for offline testing.",
+  "feed": "fixture-1",
+  "published": ""
+ },
+ {
+  "title": "Chrome third-party cookies: Google confirms user-choice prompt rollout timeline",
+  "outlet": "The Verge",
+  "url": "https://example.com/sample/6",
+  "snippet": "Sample fixture article for offline testing.",
+  "feed": "fixture-0",
+  "published": ""
+ },
+ {
+  "title": "Advertisers react to Chrome third-party cookies user-choice prompt",
+  "outlet": "CNBC",
+  "url": "https://example.com/sample/7",
+  "snippet": "Sample fixture article for offline testing.",
+  "feed": "fixture-1",
+  "published": ""
+ },
+ {
+  "title": "Chrome cookies prompt could cut addressable programmatic inventory, analysts say",
+  "outlet": "Financial Times",
+  "url": "https://example.com/sample/8",
+  "snippet": "Sample fixture article for offline testing.",
+  "feed": "fixture-2",
+  "published": ""
+ },
+ {
+  "title": "OpenAI expands ChatGPT ads test to more advertisers",
+  "outlet": "Axios",
+  "url": "https://example.com/sample/9",
+  "snippet": "Sample fixture article for offline testing.",
+  "feed": "fixture-0",
+  "published": ""
+ },
+ {
+  "title": "ChatGPT ads test widens as OpenAI courts agency budgets",
+  "outlet": "Economic Times",
+  "url": "https://example.com/sample/10",
+  "snippet": "Sample fixture article for offline testing.",
+  "feed": "fixture-1",
+  "published": ""
+ },
+ {
+  "title": "Agencies weigh ChatGPT ads as OpenAI expands advertising test",
+  "outlet": "Mint",
+  "url": "https://example.com/sample/11",
+  "snippet": "Sample fixture article for offline testing.",
+  "feed": "fixture-2",
+  "published": ""
+ },
+ {
+  "title": "OpenAI ChatGPT ads pricing details emerge for advertisers",
+  "outlet": "MediaPost",
+  "url": "https://example.com/sample/12",
+  "snippet": "Sample fixture article for offline testing.",
+  "feed": "fixture-0",
+  "published": ""
+ },
+ {
+  "title": "Publishers report search referral traffic drop from Google AI Overviews",
+  "outlet": "TechCrunch",
+  "url": "https://example.com/sample/13",
+  "snippet": "Sample fixture article for offline testing.",
+  "feed": "fixture-0",
+  "published": ""
+ },
+ {
+  "title": "Google AI Overviews publishers traffic decline deepens, study finds",
+  "outlet": "WSJ",
+  "url": "https://example.com/sample/14",
+  "snippet": "Sample fixture article for offline testing.",
+  "feed": "fixture-1",
+  "published": ""
+ },
+ {
+  "title": "Study: AI Overviews cut publishers click-through on search results",
+  "outlet": "Reuters",
+  "url": "https://example.com/sample/15",
+  "snippet": "Sample fixture article for offline testing.",
+  "feed": "fixture-2",
+  "published": ""
+ },
+ {
+  "title": "The Trade Desk shares slide after cautious revenue guidance",
+  "outlet": "Bloomberg",
+  "url": "https://example.com/sample/16",
+  "snippet": "Sample fixture article for offline testing.",
+  "feed": "fixture-0",
+  "published": ""
+ },
+ {
+  "title": "Trade Desk revenue guidance disappoints, shares fall in late trading",
+  "outlet": "AdExchanger",
+  "url": "https://example.com/sample/17",
+  "snippet": "Sample fixture article for offline testing.",
+  "feed": "fixture-1",
+  "published": ""
+ },
+ {
+  "title": "Analysts cut Trade Desk targets after revenue guidance miss",
+  "outlet": "Digiday",
+  "url": "https://example.com/sample/18",
+  "snippet": "Sample fixture article for offline testing.",
+  "feed": "fixture-2",
+  "published": ""
+ },
+ {
+  "title": "Connected TV advertising spend forecast to grow as streamers add ad tiers",
+  "outlet": "Adweek",
+  "url": "https://example.com/sample/19",
+  "snippet": "Sample fixture article for offline testing.",
+  "feed": "fixture-0",
+  "published": ""
+ },
+ {
+  "title": "CTV advertising budgets shift from linear TV, survey of advertisers shows",
+  "outlet": "The Verge",
+  "url": "https://example.com/sample/20",
+  "snippet": "Sample fixture article for offline testing.",
+  "feed": "fixture-1",
+  "published": ""
+ },
+ {
+  "title": "Retail media network ad spend growth slows as advertisers demand measurement",
+  "outlet": "CNBC",
+  "url": "https://example.com/sample/21",
+  "snippet": "Sample fixture article for offline testing.",
+  "feed": "fixture-0",
+  "published": ""
+ },
+ {
+  "title": "Retail media networks face advertiser push for standard measurement",
+  "outlet": "Financial Times",
+  "url": "https://example.com/sample/22",
+  "snippet": "Sample fixture article for offline testing.",
+  "feed": "fixture-1",
+  "published": ""
+ },
+ {
+  "title": "Microsoft advertising revenue rises on Bing search and Copilot ads",
+  "outlet": "Axios",
+  "url": "https://example.com/sample/23",
+  "snippet": "Sample fixture article for offline testing.",
+  "feed": "fixture-0",
+  "published": ""
+ },
+ {
+  "title": "Microsoft search advertising revenue grows, Copilot ads cited",
+  "outlet": "Economic Times",
+  "url": "https://example.com/sample/24",
+  "snippet": "Sample fixture article for offline testing.",
+  "feed": "fixture-1",
+  "published": ""
+ },
+ {
+  "title": "India DPDP Act rules: consent manager norms set for digital advertisers",
+  "outlet": "Mint",
+  "url": "https://example.com/sample/25",
+  "snippet": "Sample fixture article for offline testing.",
+  "feed": "fixture-0",
+  "published": ""
+ },
+ {
+  "title": "DPDP Act data protection rules raise consent bar for ad targeting in India",
+  "outlet": "MediaPost",
+  "url": "https://example.com/sample/26",
+  "snippet": "Sample fixture article for offline testing.",
+  "feed": "fixture-1",
+  "published": ""
+ },
+ {
+  "title": "Indian digital advertisers prepare for DPDP Act consent rules",
+  "outlet": "TechCrunch",
+  "url": "https://example.com/sample/27",
+  "snippet": "Sample fixture article for offline testing.",
+  "feed": "fixture-2",
+  "published": ""
+ },
+ {
+  "title": "Federal Reserve holds interest rates, signals patience on cuts",
+  "outlet": "WSJ",
+  "url": "https://example.com/sample/28",
+  "snippet": "Sample fixture article for offline testing.",
+  "feed": "fixture-0",
+  "published": ""
+ },
+ {
+  "title": "Fed holds rates steady; markets trim bets on early cuts",
+  "outlet": "Reuters",
+  "url": "https://example.com/sample/29",
+  "snippet": "Sample fixture article for offline testing.",
+  "feed": "fixture-1",
+  "published": ""
+ },
+ {
+  "title": "Nasdaq tech stocks dip after Fed holds interest rates",
+  "outlet": "Bloomberg",
+  "url": "https://example.com/sample/30",
+  "snippet": "Sample fixture article for offline testing.",
+  "feed": "fixture-2",
+  "published": ""
+ },
+ {
+  "title": "Mid-size DSP launches contextual advertising targeting using page-level AI signals",
+  "outlet": "AdExchanger",
+  "url": "https://example.com/sample/31",
+  "snippet": "Sample fixture article for offline testing.",
+  "feed": "fixture-0",
+  "published": ""
+ },
+ {
+  "title": "Yahoo DSP adds publisher curation deals for contextual advertising buyers",
+  "outlet": "Digiday",
+  "url": "https://example.com/sample/32",
+  "snippet": "Sample fixture article for offline testing.",
+  "feed": "fixture-0",
+  "published": ""
+ },
+ {
+  "title": "Ad fraud scheme spoofed CTV inventory across streaming apps, researchers say",
+  "outlet": "Adweek",
+  "url": "https://example.com/sample/33",
+  "snippet": "Sample fixture article for offline testing.",
+  "feed": "fixture-0",
+  "published": ""
+ },
+ {
+  "title": "Researchers uncover CTV ad fraud operation spoofing streaming apps",
+  "outlet": "The Verge",
+  "url": "https://example.com/sample/34",
+  "snippet": "Sample fixture article for offline testing.",
+  "feed": "fixture-1",
+  "published": ""
+ },
+ {
+  "title": "Red Sea shipping disruption pushes up freight rates again",
+  "outlet": "CNBC",
+  "url": "https://example.com/sample/35",
+  "snippet": "Sample fixture article for offline testing.",
+  "feed": "fixture-0",
+  "published": ""
+ },
+ {
+  "title": "Freight rates climb as Red Sea shipping disruption returns",
+  "outlet": "Financial Times",
+  "url": "https://example.com/sample/36",
+  "snippet": "Sample fixture article for offline testing.",
+  "feed": "fixture-1",
+  "published": ""
+ },
+ {
+  "title": "Global shipping disruption raises supply chain cost concerns",
+  "outlet": "Axios",
+  "url": "https://example.com/sample/37",
+  "snippet": "Sample fixture article for offline testing.",
+  "feed": "fixture-2",
+  "published": ""
+ },
+ {
+  "title": "10 best smart TVs to buy this holiday season",
+  "outlet": "Economic Times",
+  "url": "https://example.com/sample/38",
+  "snippet": "Sample fixture article for offline testing.",
+  "feed": "fixture-0",
+  "published": ""
+ }
+]

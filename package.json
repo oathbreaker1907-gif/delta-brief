@@ -1,0 +1,23 @@
+{
+  "name": "delta-brief",
+  "version": "1.0.0",
+  "description": "",
+  "directories": {
+    "lib": "lib"
+  },
+  "scripts": {
+    "pipeline": "node scripts/pipeline.mjs",
+    "pipeline:mock": "MOCK=1 node scripts/pipeline.mjs",
+    "dev": "node scripts/dev-server.mjs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "fast-xml-parser": "^5.12.1"
+  },
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  }
+}

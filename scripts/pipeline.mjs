@@ -1,0 +1,475 @@
+#!/usr/bin/env node
+// Delta pipeline: fetch 1,000+ articles -> dedupe -> cluster into stories (local, free)
+// -> Gemini triage (one call) -> Gemini deep summaries on ~15 stories (a few calls)
+// -> story memory vs previous runs -> data/brief-latest.json
+//
+// Run:  GEMINI_API_KEY=... node scripts/pipeline.mjs
+// Mock: MOCK=1 node scripts/pipeline.mjs   (uses fixtures, no network, no AI)
+
+import fs from "node:fs/promises";
+import path from "node:path";
+import { fileURLToPath } from "node:url";
+import { XMLParser } from "fast-xml-parser";
+import { allFeedUrls } from "./feeds.mjs";
+import { buildVectors, clusterArticles, topTerms, termOverlap, tokenize } from "./cluster.mjs";
+import { geminiJson } from "../lib/gemini.js";
+
+const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
+const DATA = path.join(ROOT, "data");
+const MOCK = process.env.MOCK === "1";
+const WINDOW_HOURS = 36;
+const PERSONAS = ["ceo", "sales", "cfo"];
+// Paid-tier list price used only to illustrate cost (free tier costs nothing).
+const PRICE = { in: 0.3 / 1e6, out: 2.5 / 1e6 };
+
+const log = (...a) => console.log("[delta]", ...a);
+const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+const istDate = (d = new Date()) => new Date(d.getTime() + 5.5 * 3600e3).toISOString().slice(0, 10);
+
+// Words that make a story more likely to matter to an ad-tech leadership team.
+const DOMAIN = [
+  "ad", "ads", "advert", "advertising", "advertiser", "advertisers", "adtech", "programmatic", "publisher", "publishers",
+  "cookie", "cookies", "privacy", "sandbox", "contextual", "ctv", "streaming", "retail", "media", "dsp", "ssp",
+  "antitrust", "doj", "ftc", "search", "bing", "yahoo", "google", "microsoft", "meta", "amazon", "openai", "chatgpt",
+  "perplexity", "trade", "desk", "criteo", "magnite", "pubmatic", "applovin", "taboola", "outbrain", "teads",
+  "brand", "safety", "fraud", "cpm", "revenue", "earnings", "marketing", "agency", "agencies", "wpp", "publicis",
+  "omnicom", "dpdp", "gdpr", "dma", "regulation", "ai",
+];
+const DOMAIN_SET = new Set(DOMAIN);
+
+// ---------------------------------------------------------------- fetch
+const parser = new XMLParser({ ignoreAttributes: false, attributeNamePrefix: "@_", textNodeName: "#text" });
+const txt = (v) => (v == null ? "" : typeof v === "object" ? v["#text"] ?? "" : String(v));
+const stripHtml = (s) =>
+  txt(s).replace(/<[^>]+>/g, " ").replace(/&nbsp;/g, " ").replace(/&amp;/g, "&").replace(/&#39;|&apos;/g, "'").replace(/&quot;/g, '"').replace(/\s+/g, " ").trim();
+
+async function fetchFeed({ url, label }) {
+  const ctrl = new AbortController();
+  const t = setTimeout(() => ctrl.abort(), 20000);
+  try {
+    const res = await fetch(url, { signal: ctrl.signal, headers: { "User-Agent": "Mozilla/5.0 (DeltaBrief prototype; RSS reader)" } });
+    if (!res.ok) throw new Error(String(res.status));
+    const xml = await res.text();
+    const doc = parser.parse(xml);
+    const items = doc?.rss?.channel?.item ?? doc?.feed?.entry ?? [];
+    const arr = Array.isArray(items) ? items : [items];
+    const host = new URL(url).hostname.replace("www.", "");
+    return arr.map((it) => {
+      let title = stripHtml(it.title);
+      let outlet = txt(it.source) || "";
+      if (host === "news.google.com") {
+        const m = title.match(/^(.*) - ([^-]{2,60})$/);
+        if (m) {
+          title = m[1].trim();
+          outlet = outlet || m[2].trim();
+        }
+      }
+      const link = typeof it.link === "object" ? it.link["@_href"] || txt(it.link) : txt(it.link);
+      return {
+        title,
+        outlet: outlet || host,
+        url: link,
+        published: new Date(txt(it.pubDate) || txt(it.published) || txt(it.updated) || Date.now()).toISOString(),
+        snippet: host === "news.google.com" ? "" : stripHtml(it.description || it.summary || it["content:encoded"] || "").slice(0, 400),
+        feed: label,
+      };
+    });
+  } finally {
+    clearTimeout(t);
+  }
+}
+
+async function fetchAll() {
+  const feeds = allFeedUrls();
+  const out = [];
+  let ok = 0;
+  const queue = [...feeds];
+  async function worker() {
+    while (queue.length) {
+      const f = queue.shift();
+      try {
+        const items = await fetchFeed(f);
+        out.push(...items);
+        ok++;
+      } catch (e) {
+        log("feed failed:", f.label, e.message);
+      }
+    }
+  }
+  await Promise.all(Array.from({ length: 6 }, worker));
+  return { articles: out, feedsOk: ok, feedsTotal: feeds.length };
+}
+
+// ---------------------------------------------------------------- helpers
+function normTitle(t) {
+  return t.toLowerCase().replace(/[^a-z0-9 ]/g, "").replace(/\s+/g, " ").trim();
+}
+function domainHits(text) {
+  return tokenize(text).filter((w) => DOMAIN_SET.has(w)).length;
+}
+
+async function readJson(p, fallback) {
+  try {
+    return JSON.parse(await fs.readFile(p, "utf8"));
+  } catch {
+    return fallback;
+  }
+}
+
+// ---------------------------------------------------------------- AI steps
+const SYSTEM = `You are the editor of "Delta", a decision brief for the leadership team of Media.net, a global contextual-advertising company (contextual ads, search ads syndicated through the Yahoo/Bing network, publisher monetization, programmatic ad tech).
+Personas:
+- ceo: strategy, competition, regulation, platform shifts, M&A.
+- sales: advertisers, agencies, publishers, budgets, deals, client conversations.
+- cfo: revenue risk, margins, markets, interest rates, FX, funding, costs.
+Be factual and terse. Never invent facts or numbers that are not in the sources. Output JSON only.`;
+
+async function triage(cands) {
+  const lines = cands
+    .map((c) => `${c.cid} | outlets=${c.outlets} articles=${c.articles} | ${c.titles.slice(0, 3).join(" || ")}`)
+    .join("\n");
+  const prompt = `Score each candidate story for the brief.
+Return {"items":[{"id":"<cid>","topic":"1-3 word tag","iab":"IAB Content Taxonomy tier-1 category name","importance":0-100,"relevance":{"ceo":0-100,"sales":0-100,"cfo":0-100},"noise":true|false,"duplicate_of":"<cid of another candidate about the SAME event, or null>"}]}
+importance = general business significance. relevance = significance for that persona at Media.net.
+noise = true for listicles, promos, deals/coupons, sports, celebrity, stock-tip spam, or unclear items.
+
+Candidates:
+${lines}`;
+  return geminiJson(prompt, { system: SYSTEM, temperature: 0.2 });
+}
+
+async function deepSummaries(batch) {
+  const blocks = batch
+    .map((s) => {
+      const prev = s.memory
+        ? `PREVIOUSLY (day ${s.memory.day}, last seen ${s.memory.last_seen}): ${s.memory.headline}. ${s.memory.tldr}`
+        : "PREVIOUSLY: none (new story)";
+      const src = s.sources
+        .map((a, i) => `[${i + 1}] ${a.outlet} — ${a.title}${a.snippet ? " — " + a.snippet.slice(0, 280) : ""}`)
+        .join("\n");
+      return `### id=${s.cid}\n${prev}\nSOURCES:\n${src}`;
+    })
+    .join("\n\n");
+  const prompt = `Write brief entries for these stories using ONLY the numbered sources.
+Return {"stories":[{
+ "id":"<id>",
+ "headline":"factual, <=12 words",
+ "tldr":"<=25 words",
+ "bullets":[{"text":"<=30 words","cites":[source numbers]}],   // 2-4 bullets, every bullet cites
+ "context":"2-3 sentences of background for a reader with more time",
+ "consensus":"consistent" | "contested" | "single-source",
+ "consensus_note":"<=20 words; if contested, name which outlets disagree and on what",
+ "new_today":"<=25 words on what changed vs PREVIOUSLY, or null if new story",
+ "entities":["up to 6 companies/people/regulators"],
+ "sentiment":"positive" | "negative" | "neutral" | "mixed",
+ "so_what":{"ceo":"<=25 words, specific implication for Media.net","sales":"...","cfo":"..."},
+ "ask_team":{"ceo":"one meeting-ready question, <=20 words","sales":"...","cfo":"..."}
+}]}
+If sources are thin, say less rather than guessing.
+
+${blocks}`;
+  return geminiJson(prompt, { system: SYSTEM, temperature: 0.3 });
+}
+
+// Mock AI so the whole pipeline can be tested offline.
+function mockTriage(cands) {
+  const kw = (t, words) => words.some((w) => t.toLowerCase().includes(w));
+  return {
+    data: {
+      items: cands.map((c) => {
+        const t = c.titles.join(" ");
+        const ad = domainHits(t);
+        const fin = kw(t, ["rate", "stock", "earnings", "revenue", "fed", "rbi", "funding", "ipo", "shares"]) ? 30 : 0;
+        const sales = kw(t, ["advertiser", "agency", "budget", "publisher", "retail media", "ctv", "brand"]) ? 25 : 0;
+        const base = Math.min(90, 25 + ad * 9);
+        return {
+          id: c.cid,
+          topic: kw(t, ["antitrust", "doj", "ftc", "regulat", "dpdp", "dma"]) ? "Regulation" : kw(t, ["ai", "openai", "chatgpt", "perplexity"]) ? "AI & search" : fin ? "Markets" : kw(t, ["ctv", "stream"]) ? "CTV" : kw(t, ["cookie", "privacy"]) ? "Privacy" : "Ad tech",
+          iab: "Business and Finance",
+          importance: Math.min(95, 30 + c.outlets * 8),
+          relevance: { ceo: base, sales: Math.min(95, base - 10 + sales), cfo: Math.min(95, base - 20 + fin * 1.5) },
+          noise: false,
+        };
+      }),
+    },
+    model: "mock",
+    usage: { input: 0, output: 0 },
+  };
+}
+function mockDeep(batch) {
+  return {
+    data: {
+      stories: batch.map((s) => ({
+        id: s.cid,
+        headline: s.sources[0].title,
+        tldr: s.sources[0].snippet?.slice(0, 140) || s.sources[0].title,
+        bullets: s.sources.slice(0, 3).map((a, i) => ({ text: a.title, cites: [i + 1] })),
+        context: "Sample data. Run the live pipeline with a Gemini key to generate real context.",
+        consensus: s.sources.length > 1 ? "consistent" : "single-source",
+        consensus_note: `${new Set(s.sources.map((a) => a.outlet)).size} outlets report the same core facts.`,
+        new_today: s.memory ? "Sample: follow-up coverage since the previous brief." : null,
+        entities: [],
+        sentiment: "neutral",
+        so_what: { ceo: "Sample implication for strategy.", sales: "Sample implication for client conversations.", cfo: "Sample implication for revenue risk." },
+        ask_team: { ceo: "Sample question for the leadership team?", sales: "Sample question for sales?", cfo: "Sample question for finance?" },
+      })),
+    },
+    model: "mock",
+    usage: { input: 0, output: 0 },
+  };
+}
+
+// ---------------------------------------------------------------- main
+async function main() {
+  const t0 = Date.now();
+  const today = istDate();
+
+  // 1. Ingest
+  let raw, feedsOk, feedsTotal;
+  if (MOCK) {
+    raw = await readJson(path.join(ROOT, "fixtures", "sample-articles.json"), []);
+    const now = Date.now();
+    raw = raw.map((a, i) => ({ ...a, published: new Date(now - (i % 30) * 3600e3).toISOString() }));
+    feedsOk = feedsTotal = new Set(raw.map((a) => a.feed)).size;
+  } else {
+    ({ articles: raw, feedsOk, feedsTotal } = await fetchAll());
+  }
+  log(`fetched ${raw.length} articles from ${feedsOk}/${feedsTotal} feeds`);
+  if (raw.length < 20 && !MOCK) throw new Error("Too few articles fetched; keeping previous brief.");
+
+  // 2. Window + exact dedupe
+  const cutoff = Date.now() - WINDOW_HOURS * 3600e3;
+  let inWindow = raw.filter((a) => a.title && new Date(a.published).getTime() >= cutoff);
+  if (inWindow.length < 50) inWindow = raw.filter((a) => a.title);
+  const seen = new Set();
+  const unique = [];
+  for (const a of inWindow) {
+    const k = normTitle(a.title);
+    const u = (a.url || "").split("?")[0];
+    if (seen.has(k) || (u && seen.has(u))) continue;
+    seen.add(k);
+    if (u) seen.add(u);
+    unique.push(a);
+  }
+  log(`${inWindow.length} in window, ${unique.length} after exact dedupe`);
+
+  // 3. Cluster (local, free)
+  const vecs = buildVectors(unique);
+  const clusters = clusterArticles(vecs).map((c, i) => {
+    const arts = c.members.map((m) => unique[m]).sort((a, b) => new Date(b.published) - new Date(a.published));
+    const outlets = new Set(arts.map((a) => a.outlet.toLowerCase())).size;
+    const titles = arts.map((a) => a.title);
+    const dh = domainHits(titles.slice(0, 5).join(" "));
+    const newest = new Date(arts[0].published).getTime();
+    const recency = Math.max(0, 1 - (Date.now() - newest) / (WINDOW_HOURS * 3600e3));
+    return {
+      cid: `c${i}`,
+      arts,
+      outlets,
+      articles: arts.length,
+      titles,
+      terms: topTerms(c.centroid),
+      domain: dh,
+      prior: Math.log2(1 + arts.length) * 2 + outlets * 1.5 + Math.min(dh, 6) * 2 + recency * 3,
+    };
+  });
+  const multi = clusters.filter((c) => c.outlets > 1).length;
+  log(`${clusters.length} story clusters (${multi} multi-outlet)`);
+
+  // 4. Candidate set for AI triage: biggest stories + low-coverage, on-domain ones (quiet signals)
+  const byPrior = [...clusters].sort((a, b) => b.prior - a.prior);
+  const top = byPrior.slice(0, 45);
+  const quiet = clusters
+    .filter((c) => c.outlets <= 2 && c.domain >= 3 && !top.includes(c))
+    .sort((a, b) => b.domain - a.domain)
+    .slice(0, 12);
+  const cands = [...top, ...quiet];
+
+  let usage = { input: 0, output: 0 };
+  let modelUsed = "mock";
+  const addUsage = (r) => {
+    usage.input += r.usage.input;
+    usage.output += r.usage.output;
+    modelUsed = r.model;
+  };
+
+  // 5. Triage (1 Gemini call)
+  const tri = MOCK ? mockTriage(cands) : await triage(cands);
+  addUsage(tri);
+  const triMap = new Map((tri.data.items || []).map((x) => [x.id, x]));
+  // AI-assisted dedupe: fold candidates Gemini marks as the same event into one story
+  const byCid = new Map(cands.map((c) => [c.cid, c]));
+  for (const x of tri.data.items || []) {
+    const target = x.duplicate_of && byCid.get(x.duplicate_of);
+    const src = byCid.get(x.id);
+    if (target && src && target !== src && !triMap.get(target.cid)?.duplicate_of) {
+      target.arts = [...target.arts, ...src.arts];
+      target.articles = target.arts.length;
+      target.outlets = new Set(target.arts.map((a) => a.outlet.toLowerCase())).size;
+      target.titles = [...target.titles, ...src.titles];
+      x.noise = true; // drop the duplicate
+    }
+  }
+  const scored = cands
+    .map((c) => ({ ...c, ai: triMap.get(c.cid) }))
+    .filter((c) => c.ai && !c.ai.noise);
+  const maxOutlets = Math.max(...scored.map((c) => c.outlets), 1);
+  const combined = (c, p) => 0.55 * (c.ai.relevance?.[p] ?? 0) + 0.3 * (c.ai.importance ?? 0) + 15 * (c.outlets / maxOutlets);
+
+  // 6. Pick stories worth a deep summary: union of each persona's top 8, plus quiet + bubble picks
+  const pick = new Set();
+  for (const p of PERSONAS) {
+    [...scored].sort((a, b) => combined(b, p) - combined(a, p)).slice(0, 8).forEach((c) => pick.add(c));
+    const q = scored.filter((c) => c.outlets <= 3 && (c.ai.relevance?.[p] ?? 0) >= 55 && !pick.has(c)).sort((a, b) => b.ai.relevance[p] - a.ai.relevance[p])[0];
+    if (q) pick.add(q);
+  }
+  const bubble = scored
+    .filter((c) => !pick.has(c) && PERSONAS.every((p) => (c.ai.relevance?.[p] ?? 0) < 45))
+    .sort((a, b) => b.ai.importance - a.ai.importance || b.outlets - a.outlets)[0];
+  if (bubble) pick.add(bubble);
+  const chosen = [...pick].slice(0, 20);
+
+  // 7. Story memory: match against stories from previous runs
+  const memory = await readJson(path.join(DATA, "stories-memory.json"), []);
+  const fiveDaysAgo = istDate(new Date(Date.now() - 5 * 864e5));
+  for (const c of chosen) {
+    let best = null,
+      bestScore = 0;
+    for (const m of memory) {
+      if (m.last_seen < fiveDaysAgo) continue;
+      const s = termOverlap(c.terms, m.terms);
+      if (s > bestScore) {
+        bestScore = s;
+        best = m;
+      }
+    }
+    if (best && bestScore >= 0.4) {
+      const isSameDay = best.dates.includes(today);
+      c.memory = { ...best, day: best.dates.length };
+      c.storyId = best.id;
+      c.day = isSameDay ? best.dates.length : best.dates.length + 1;
+      c.continuing = !(isSameDay && best.dates.length === 1);
+    } else {
+      c.storyId = `s-${today}-${c.cid}`;
+      c.day = 1;
+    }
+    // sources: prefer distinct outlets, up to 8
+    const byOutlet = new Map();
+    for (const a of c.arts) if (!byOutlet.has(a.outlet)) byOutlet.set(a.outlet, a);
+    c.sources = [...byOutlet.values()].slice(0, 8);
+  }
+
+  // 8. Deep summaries (batches of 4 -> ~5 Gemini calls)
+  const deep = new Map();
+  for (let i = 0; i < chosen.length; i += 4) {
+    const batch = chosen.slice(i, i + 4);
+    try {
+      const r = MOCK ? mockDeep(batch) : await deepSummaries(batch);
+      addUsage(r);
+      (r.data.stories || []).forEach((s) => deep.set(s.id, s));
+    } catch (e) {
+      log("deep summary batch failed:", e.message);
+    }
+    if (!MOCK) await sleep(4000); // stay inside free-tier RPM
+  }
+
+  // 9. Assemble output
+  const stories = chosen
+    .filter((c) => deep.has(c.cid))
+    .map((c) => {
+      const d = deep.get(c.cid);
+      return {
+        id: c.storyId,
+        headline: d.headline,
+        tldr: d.tldr,
+        bullets: (d.bullets || []).slice(0, 4),
+        context: d.context,
+        topic: c.ai.topic,
+        iab: c.ai.iab,
+        importance: c.ai.importance,
+        relevance: c.ai.relevance,
+        novelty: c.day === 1 ? 100 : c.memory && c.day > c.memory.day ? 65 : 40,
+        day: c.day,
+        new_today: c.day > 1 ? d.new_today || null : null,
+        consensus: d.consensus,
+        consensus_note: d.consensus_note,
+        entities: d.entities || [],
+        sentiment: d.sentiment,
+        so_what: d.so_what,
+        ask_team: d.ask_team,
+        outlet_count: c.outlets,
+        article_count: c.articles,
+        sources: c.sources.map((a) => ({ outlet: a.outlet, title: a.title, url: a.url, published: a.published })),
+        is_bubble_candidate: c === bubble,
+      };
+    });
+
+  if (!stories.length) throw new Error("No stories produced; keeping previous brief.");
+
+  const naiveIn = inWindow.length * 900,
+    naiveOut = inWindow.length * 150;
+  const brief = {
+    generated_at: new Date().toISOString(),
+    edition_date: today,
+    sample: MOCK,
+    model: modelUsed,
+    refresh_hours: 6,
+    funnel: {
+      feeds_ok: feedsOk,
+      feeds_total: feedsTotal,
+      fetched: raw.length,
+      in_window: inWindow.length,
+      unique: unique.length,
+      clusters: clusters.length,
+      multi_outlet_clusters: multi,
+      triaged: cands.length,
+      summarized: stories.length,
+      outlets: new Set(unique.map((a) => a.outlet.toLowerCase())).size,
+    },
+    cost: {
+      gemini_calls: 1 + Math.ceil(chosen.length / 4),
+      naive_calls: inWindow.length,
+      actual_tokens: usage.input + usage.output,
+      naive_tokens: naiveIn + naiveOut,
+      actual_usd: +(usage.input * PRICE.in + usage.output * PRICE.out).toFixed(4),
+      naive_usd: +(naiveIn * PRICE.in + naiveOut * PRICE.out).toFixed(4),
+      price_note: "Illustrative at Gemini Flash paid-tier list price; this prototype runs on the free tier.",
+    },
+    runtime_seconds: Math.round((Date.now() - t0) / 1000),
+    stories,
+  };
+
+  // 10. Persist: latest brief, daily archive, story memory (14-day rolling)
+  await fs.mkdir(path.join(DATA, "archive"), { recursive: true });
+  await fs.writeFile(path.join(DATA, "brief-latest.json"), JSON.stringify(brief, null, 1));
+  if (!MOCK) await fs.writeFile(path.join(DATA, "archive", `${today}.json`), JSON.stringify(brief));
+  const memMap = new Map(memory.map((m) => [m.id, m]));
+  for (const c of chosen) {
+    const d = deep.get(c.cid);
+    if (!d) continue;
+    const prev = memMap.get(c.storyId);
+    memMap.set(c.storyId, {
+      id: c.storyId,
+      headline: d.headline,
+      tldr: d.tldr,
+      terms: c.terms,
+      dates: [...new Set([...(prev?.dates || []), today])],
+      first_seen: prev?.first_seen || today,
+      last_seen: today,
+    });
+  }
+  const cutoffMem = istDate(new Date(Date.now() - 14 * 864e5));
+  const memOut = [...memMap.values()].filter((m) => m.last_seen >= cutoffMem);
+  if (!MOCK) await fs.writeFile(path.join(DATA, "stories-memory.json"), JSON.stringify(memOut, null, 1));
+
+  // prune archive older than 10 days
+  for (const f of await fs.readdir(path.join(DATA, "archive"))) {
+    if (f.slice(0, 10) < istDate(new Date(Date.now() - 10 * 864e5))) await fs.unlink(path.join(DATA, "archive", f));
+  }
+  log(`done: ${stories.length} stories, ${brief.cost.gemini_calls} Gemini calls, ${brief.runtime_seconds}s`);
+}
+
+main().catch((e) => {
+  console.error("[delta] FAILED:", e.message);
+  process.exit(1);
+});

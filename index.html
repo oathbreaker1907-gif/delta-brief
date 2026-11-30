@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Delta: the daily brief for ad-tech leaders</title>
+  <meta name="description" content="1,000+ articles a day, clustered into stories and turned into a 2, 5 or 15 minute brief of what changed and why it matters." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/styles.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><path d='M16 4 L29 27 H3 Z' fill='%231B1F3B'/><path d='M16 12 L22.5 23.5 H9.5 Z' fill='%23F2B705'/></svg>" />
+</head>
+<body>
+  <a class="skip" href="#brief">Skip to the brief</a>
+
+  <header class="masthead">
+    <div class="brand">
+      <svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><path d="M16 4 L29 27 H3 Z" /><path class="mark-inner" d="M16 12 L22.5 23.5 H9.5 Z" /></svg>
+      <div>
+        <span class="wordmark">Delta</span>
+        <span class="tagline">What changed since yesterday, and why it matters to you</span>
+      </div>
+    </div>
+    <div class="edition" id="edition" aria-live="polite"></div>
+    <button class="listen" id="listenBtn" type="button" aria-pressed="false">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4z"/><path d="M16 8.5a5 5 0 0 1 0 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      <span>Listen to brief</span>
+    </button>
+  </header>
+
+  <div class="sample-banner" id="sampleBanner" hidden>
+    This is a sample edition with illustrative stories. The live brief replaces it after the first scheduled run.
+  </div>
+
+  <div class="layout">
+    <aside class="rail" aria-label="Brief settings">
+      <section class="rail-block">
+        <h2 class="rail-h">Reading as</h2>
+        <div class="persona" role="radiogroup" aria-label="Persona" id="persona">
+          <button role="radio" data-p="ceo" aria-checked="true">CEO</button>
+          <button role="radio" data-p="sales" aria-checked="false">Head of Sales</button>
+          <button role="radio" data-p="cfo" aria-checked="false">CFO</button>
+        </div>
+        <p class="rail-note" id="personaNote"></p>
+      </section>
+
+      <section class="rail-block">
+        <h2 class="rail-h">How today's brief was made</h2>
+        <ol class="funnel" id="funnel"></ol>
+        <p class="cost" id="cost"></p>
+      </section>
+
+      <section class="rail-block" id="tuningBlock" hidden>
+        <h2 class="rail-h">Your tuning</h2>
+        <ul class="tuning" id="tuning"></ul>
+        <button class="text-btn" id="resetTuning" type="button">Reset tuning</button>
+      </section>
+    </aside>
+
+    <main id="brief" class="main" tabindex="-1">
+      <section class="budget" aria-labelledby="budgetQ">
+        <h1 id="budgetQ" class="budget-q">How long do you have?</h1>
+        <div class="budget-dial" role="radiogroup" aria-labelledby="budgetQ" id="budget">
+          <button role="radio" data-m="2" aria-checked="false"><span class="num">2</span><span class="unit">min</span><span class="what">Headlines and the so-what</span></button>
+          <button role="radio" data-m="5" aria-checked="true"><span class="num">5</span><span class="unit">min</span><span class="what">Plus what's new and the key facts</span></button>
+          <button role="radio" data-m="15" aria-checked="false"><span class="num">15</span><span class="unit">min</span><span class="what">Plus background, sources and team questions</span></button>
+        </div>
+        <p class="budget-summary" id="budgetSummary"></p>
+      </section>
+
+      <ol class="stories" id="stories"></ol>
+
+      <section class="aside-story quiet" id="quietBlock" hidden aria-labelledby="quietH">
+        <h2 id="quietH">Quiet signal</h2>
+        <p class="aside-why">Few outlets have picked this up yet, but it scores high for your role.</p>
+        <div id="quiet"></div>
+      </section>
+
+      <section class="aside-story bubble" id="bubbleBlock" hidden aria-labelledby="bubbleH">
+        <h2 id="bubbleH">Outside your bubble</h2>
+        <p class="aside-why">Big news that your personalisation would normally filter out. One a day, on purpose.</p>
+        <div id="bubble"></div>
+      </section>
+
+      <section class="lab" aria-labelledby="labH">
+        <h2 id="labH">Run any article through Delta</h2>
+        <p class="lab-intro">Paste a link or the article text. Gemini classifies it, scores it for each role, checks whether it belongs to a story already in today's brief, and writes the so-what.</p>
+        <form id="labForm">
+          <label for="labUrl">Article link</label>
+          <input id="labUrl" type="url" placeholder="https://…" autocomplete="off" />
+          <label for="labText">or paste the text</label>
+          <textarea id="labText" rows="5" placeholder="Paste article text here"></textarea>
+          <button type="submit" class="primary" id="labBtn">Analyse with Gemini</button>
+        </form>
+        <div id="labOut" class="lab-out" aria-live="polite"></div>
+      </section>
+
+      <footer class="foot">
+        <p>Delta is a product prototype built for the Media.net APM case study. Sources are public RSS feeds; every summary links back to the original reporting. Summaries are AI-generated and can contain mistakes, so check the cited sources before acting.</p>
+      </footer>
+    </main>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="/app.js" type="module"></script>
+</body>
+</html>
