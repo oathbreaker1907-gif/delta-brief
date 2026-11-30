@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en" data-type="software" data-radius="soft" data-ground="sage" data-buttons="arrow" data-motion>
+<html lang="en" data-type="software" data-radius="soft" data-ground="sky" data-buttons="arrow" data-motion>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -11,7 +11,7 @@
 <meta property="og:image" content="share.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
-<meta name="theme-color" content="#161c1a">
+<meta name="theme-color" content="#ffffff">
 <meta name="site-kind" content="software">
 <meta name="page-type" content="software">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -25,10 +25,10 @@
 <link rel="stylesheet" href="assets/icons/icon.css">
 <style>
 :root {
-  --p-bg: #161c1a; --p-surface: #1f2725; --p-ink: #e3e2da; --p-muted: #8e948d;
-  --p-accent: #9fc7b8; --p-accent-ink: #161c1a; --p-action: #9fc7b8; --p-action-ink: #161c1a;
-  --p-inv-bg: #e3e2da; --p-inv-surface: #d3d2cb; --p-inv-ink: #161c1a; --p-inv-muted: #555a55;
-  --p-inv-accent: #161c1a; --p-inv-accent-ink: #e3e2da; --p-inv-action: #161c1a; --p-inv-action-ink: #e3e2da;
+  --p-bg: #ffffff; --p-surface: #f4f5f7; --p-ink: #14161b; --p-muted: #5c6270;
+  --p-accent: #d63343; --p-accent-ink: #ffffff; --p-action: #d63343; --p-action-ink: #ffffff;
+  --p-inv-bg: #14161b; --p-inv-surface: #212328; --p-inv-ink: #ffffff; --p-inv-muted: #9c9da0;
+  --p-inv-accent: #d63343; --p-inv-accent-ink: #ffffff; --p-inv-action: #d63343; --p-inv-action-ink: #ffffff;
   --font-display: "Geist", system-ui, sans-serif;
   --font-text: "Geist", system-ui, sans-serif;
   --font-mono: "Geist Mono", ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
@@ -48,8 +48,8 @@
 </head>
 <!-- type: software
      deal: hero centred, nav nav-mega, close close-type, footer footer-dark, rhythm surface-pairs, buttons arrow, mark arc,
-           palette green-black-bone (a near-black ground with a muted green: a calm, after-hours reading room for a
-           product people open every morning), type geist (Geist + Geist Mono)
+           palette: the client's own colours through start.mjs brand (Media.net's white ground, near-black ink and the
+           red of its logo, darkened to #d63343 so white button text passes 4.5:1), type geist (Geist + Geist Mono)
      moments: word-highlight in #picture (the day's one statement, lit word by word as it crosses the screen)
      effect: none; the hero window loop (data-ly-steps) and the pipeline diagram's pulse are the page's loops -->
 <body>
@@ -80,11 +80,12 @@
           </div>
         </div>
       </div>
-      <div class="nav__item"><a class="nav__link" href="#picture">Overview</a></div>
+      <div class="nav__item"><a class="nav__link" href="#start">Roles</a></div>
       <div class="nav__item"><a class="nav__link" href="#signals">Signals</a></div>
       <div class="nav__item"><a class="nav__link" href="#how">Pipeline</a></div>
     </nav>
     <div class="nav__actions">
+      <a class="nav__link" href="#start" id="navRole">Reading as CEO</a>
       <a class="btn btn--primary" href="#brief" data-set-mode="tea">Read the tea</a>
     </div>
     <button class="nav__toggle" type="button" aria-expanded="false" aria-label="Menu">
@@ -117,6 +118,45 @@
     </div></div>
   </section>
 
+  <section class="section" id="start" aria-labelledby="start-h" style="--hm: 2">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="start-h">Pick your role at Media.net. <span class="muted">The whole brief re-ranks for it.</span></h2>
+      </div>
+      <div class="grid role-cards" role="radiogroup" aria-label="Your role at Media.net" id="roleCards">
+        <button class="card role-card span-4" type="button" role="radio" aria-checked="true" data-role="ceo">
+          <span class="rc-top"><span class="rc-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88z"/></svg></span><span class="rc-check" aria-hidden="true"></span></span>
+          <span class="rc-name">I'm the CEO</span>
+          <span class="rc-own">Runs strategy and partnerships. Needs to know what rivals, platforms and regulators did.</span>
+        
+          <span class="rc-viz-l">What ranks higher for you</span>
+          <span class="panel rc-viz"><svg viewBox="0 0 300 120" role="img" aria-label="Regulation 90, AI and search 85, Ad tech 60, Markets 45"><text x="0" y="22" font-size="12" fill="var(--ground-ink)">Regulation</text><rect x="100" y="10" width="196" height="14" rx="7" fill="var(--ground-muted)" opacity=".2"/><rect x="100" y="10" width="176" height="14" rx="7" fill="var(--ground-accent)"/><text x="0" y="50" font-size="12" fill="var(--ground-ink)">AI and search</text><rect x="100" y="38" width="196" height="14" rx="7" fill="var(--ground-muted)" opacity=".2"/><rect x="100" y="38" width="166" height="14" rx="7" fill="var(--ground-accent)"/><text x="0" y="78" font-size="12" fill="var(--ground-ink)">Ad tech</text><rect x="100" y="66" width="196" height="14" rx="7" fill="var(--ground-muted)" opacity=".2"/><rect x="100" y="66" width="117" height="14" rx="7" fill="var(--ground-accent)"/><text x="0" y="106" font-size="12" fill="var(--ground-ink)">Markets</text><rect x="100" y="94" width="196" height="14" rx="7" fill="var(--ground-muted)" opacity=".2"/><rect x="100" y="94" width="88" height="14" rx="7" fill="var(--ground-accent)"/></svg></span>
+        </button>
+        <button class="card role-card span-4" type="button" role="radio" aria-checked="false" data-role="sales">
+          <span class="rc-top"><span class="rc-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg></span><span class="rc-check" aria-hidden="true"></span></span>
+          <span class="rc-name">I'm the Head of Sales</span>
+          <span class="rc-own">Owns advertiser, agency and publisher revenue. Needs talking points for today's client calls.</span>
+        
+          <span class="rc-viz-l">What ranks higher for you</span>
+          <span class="panel rc-viz"><svg viewBox="0 0 300 120" role="img" aria-label="Regulation 45, AI and search 75, Ad tech 90, Markets 30"><text x="0" y="22" font-size="12" fill="var(--ground-ink)">Regulation</text><rect x="100" y="10" width="196" height="14" rx="7" fill="var(--ground-muted)" opacity=".2"/><rect x="100" y="10" width="88" height="14" rx="7" fill="var(--ground-accent)"/><text x="0" y="50" font-size="12" fill="var(--ground-ink)">AI and search</text><rect x="100" y="38" width="196" height="14" rx="7" fill="var(--ground-muted)" opacity=".2"/><rect x="100" y="38" width="147" height="14" rx="7" fill="var(--ground-accent)"/><text x="0" y="78" font-size="12" fill="var(--ground-ink)">Ad tech</text><rect x="100" y="66" width="196" height="14" rx="7" fill="var(--ground-muted)" opacity=".2"/><rect x="100" y="66" width="176" height="14" rx="7" fill="var(--ground-accent)"/><text x="0" y="106" font-size="12" fill="var(--ground-ink)">Markets</text><rect x="100" y="94" width="196" height="14" rx="7" fill="var(--ground-muted)" opacity=".2"/><rect x="100" y="94" width="58" height="14" rx="7" fill="var(--ground-accent)"/></svg></span>
+        </button>
+        <button class="card role-card span-4" type="button" role="radio" aria-checked="false" data-role="cfo">
+          <span class="rc-top"><span class="rc-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M22 7 13.5 15.5 8.5 10.5 2 17"/><path d="M16 7h6v6"/></svg></span><span class="rc-check" aria-hidden="true"></span></span>
+          <span class="rc-name">I'm the CFO</span>
+          <span class="rc-own">Owns forecasts, margins and cash. Needs anything that moves rates, currency or ad budgets.</span>
+        
+          <span class="rc-viz-l">What ranks higher for you</span>
+          <span class="panel rc-viz"><svg viewBox="0 0 300 120" role="img" aria-label="Regulation 65, AI and search 40, Ad tech 35, Markets 90"><text x="0" y="22" font-size="12" fill="var(--ground-ink)">Regulation</text><rect x="100" y="10" width="196" height="14" rx="7" fill="var(--ground-muted)" opacity=".2"/><rect x="100" y="10" width="127" height="14" rx="7" fill="var(--ground-accent)"/><text x="0" y="50" font-size="12" fill="var(--ground-ink)">AI and search</text><rect x="100" y="38" width="196" height="14" rx="7" fill="var(--ground-muted)" opacity=".2"/><rect x="100" y="38" width="78" height="14" rx="7" fill="var(--ground-accent)"/><text x="0" y="78" font-size="12" fill="var(--ground-ink)">Ad tech</text><rect x="100" y="66" width="196" height="14" rx="7" fill="var(--ground-muted)" opacity=".2"/><rect x="100" y="66" width="68" height="14" rx="7" fill="var(--ground-accent)"/><text x="0" y="106" font-size="12" fill="var(--ground-ink)">Markets</text><rect x="100" y="94" width="196" height="14" rx="7" fill="var(--ground-muted)" opacity=".2"/><rect x="100" y="94" width="176" height="14" rx="7" fill="var(--ground-accent)"/></svg></span>
+        </button>
+      </div>
+      <ol class="how-steps">
+        <li><b>1. Pick your role</b><span>Above. Everything on the page re-ranks for it.</span></li>
+        <li><b>2. Pick your reading mode</b><span><i>The tea</i> is the 2-minute summary. <i>Full receipts</i> is every story with its sources.</span></li>
+        <li><b>3. Act on it</b><span>Tick off your moves, or copy a story to your team in one click.</span></li>
+      </ol>
+    </div>
+  </section>
+
   <!-- word-highlight: the day's one statement for the chosen role -->
   <section class="section statement" id="picture" data-moment="word-highlight" aria-labelledby="picture-h">
     <div class="wrap">
@@ -130,12 +170,13 @@
       <div class="section-head section-head--row">
         <h2 id="brief-h">Today's brief for Media.net's <span id="briefRole">CEO</span>. <span class="muted" id="briefSub">Ranked for this role.</span></h2>
       </div>
+      <p class="reading-as">You're reading as <b id="asRole">the CEO of Media.net</b>. <a class="link" href="#start">Change role</a></p>
       <div class="toolbar">
         <div class="tabs" role="tablist" aria-label="Reading mode">
-          <button class="tab" role="tab" id="tab-tea" aria-controls="panel-tea" aria-selected="true" data-mode="tea">The tea, 2 min</button>
-          <button class="tab" role="tab" id="tab-full" aria-controls="panel-full" aria-selected="false" data-mode="full">Full receipts, 10 min</button>
+          <button class="tab" role="tab" id="tab-tea" aria-controls="panel-tea" aria-selected="true" data-mode="tea">The tea: 2-minute summary</button>
+          <button class="tab" role="tab" id="tab-full" aria-controls="panel-full" aria-selected="false" data-mode="full">Full receipts: every story with sources</button>
         </div>
-        <div class="roles" role="radiogroup" aria-label="Your role at Media.net" id="roles">
+        <div class="roles" role="radiogroup" aria-label="Your role at Media.net" id="roles"><span class="roles-l" aria-hidden="true">Role</span>
           <button class="tab" role="radio" aria-checked="true" data-role="ceo">CEO</button>
           <button class="tab" role="radio" aria-checked="false" data-role="sales">Head of Sales</button>
           <button class="tab" role="radio" aria-checked="false" data-role="cfo">CFO</button>
@@ -146,6 +187,12 @@
         </div>
       </div>
       <p class="status t-small" id="status" aria-live="polite"></p>
+      <dl class="legend">
+        <div><dt>New today / Day 3</dt><dd>first time we've seen the story, or how many days we've tracked it</dd></div>
+        <div><dt>4 outlets agree</dt><dd>four news sites report the same facts</dd></div>
+        <div><dt>Contested</dt><dd>sources disagree, so check the receipts</dd></div>
+        <div><dt>Receipts</dt><dd>the original articles behind each line</dd></div>
+      </dl>
 
       <div role="tabpanel" id="panel-tea" aria-labelledby="tab-tea">
         <div class="grid tea">
@@ -176,17 +223,17 @@
       </div>
       <div class="grid">
         <article class="card span-4" id="quietCard">
-          <p class="t-label">Quiet signal</p>
+          <p class="t-label">Quiet signal: few sites have this yet, but it matters to your role</p>
           <div id="quiet"></div>
           <div class="panel" id="quietViz"></div>
         </article>
         <article class="card span-4" id="bubbleCard">
-          <p class="t-label">Outside your bubble</p>
+          <p class="t-label">Outside your bubble: big news your ranking would normally skip</p>
           <div id="bubble"></div>
           <div class="panel" id="bubbleViz"></div>
         </article>
         <article class="card span-4 lab">
-          <p class="t-label">Check any article</p>
+          <p class="t-label">Check any article against today's brief</p>
           <form id="labForm" novalidate>
             <div class="field">
               <label for="labUrl">Article link</label>
@@ -211,7 +258,7 @@
         <article class="card span-7">
           <h3>One pass, three readers</h3>
           <p>Articles are grouped into stories on our side for free, so Gemini reads stories, not articles, then writes one brief per role.</p>
-          <div class="panel"><div class="dg" id="pipeDiagram" data-diagram></div></div>
+          <div class="panel"><div class="dg" id="pipeDiagram" data-diagram data-dg-still></div></div>
         </article>
         <article class="card span-5">
           <h3>Today's run in numbers</h3>

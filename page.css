@@ -5,17 +5,17 @@
 @media (max-width: 479px) { .for-co { display: none; } }
 
 /* ---------------------------------------------------------------- hero window: the live tea, as the product shows it */
-.sp-win { border-radius: 16px; background: #121715; color: #e3e2da; box-shadow: 0 0 0 1px rgb(255 255 255 / .08), 0 40px 80px -40px rgb(0 0 0 / .8); overflow: hidden; text-align: left; }
-.sp-win__bar { display: flex; align-items: center; gap: var(--s-3); height: 44px; padding: 0 var(--s-4); border-bottom: 1px solid rgb(255 255 255 / .07); font-size: 13px; color: #9ba29a; }
-.sp-win__bar b { color: #e3e2da; font-weight: 500; }
+.sp-win { border-radius: 16px; background: #ffffff; color: var(--ink); box-shadow: 0 0 0 1px rgb(20 22 27 / .10), 0 40px 80px -40px rgb(20 22 27 / .35); overflow: hidden; text-align: left; }
+.sp-win__bar { display: flex; align-items: center; gap: var(--s-3); height: 44px; padding: 0 var(--s-4); border-bottom: 1px solid var(--line); font-size: 13px; color: var(--muted); }
+.sp-win__bar b { color: var(--ink); font-weight: 500; }
 .sp-win__bar .sp { flex: 1; }
-.sp-win__dots { display: inline-flex; gap: 6px; } .sp-win__dots i { width: 10px; height: 10px; border-radius: 50%; background: rgb(255 255 255 / .14); }
+.sp-win__dots { display: inline-flex; gap: 6px; } .sp-win__dots i { width: 10px; height: 10px; border-radius: 50%; background: #d9dce2; }
 .sp-win__body { padding: var(--s-4) var(--s-5) var(--s-5); display: grid; gap: var(--s-3); }
-.sp-win__pic { margin: 0; font-size: 15px; line-height: 1.5; color: #e3e2da; max-width: 70ch; }
+.sp-win__pic { margin: 0; font-size: 15px; line-height: 1.5; color: var(--ink); max-width: 70ch; }
 .sp-win__list { list-style: none; margin: 0; padding: 0; display: grid; gap: 2px; }
-.sp-win__list li { position: relative; display: block; height: 40px; padding: 0 92px 0 34px; border-radius: 10px; background: rgb(255 255 255 / .04); font-size: 14px; line-height: 40px; white-space: nowrap; }
+.sp-win__list li { position: relative; display: block; height: 40px; padding: 0 92px 0 34px; border-radius: 10px; background: var(--surface); font-size: 14px; line-height: 40px; white-space: nowrap; }
 .sp-win__list .n { position: absolute; left: 12px; color: var(--accent); font-weight: 500; }
-.sp-win__list .src { position: absolute; right: 12px; color: #b9beb6; font-size: 13px; }
+.sp-win__list .src { position: absolute; right: 12px; color: var(--muted); font-size: 13px; }
 .sp-win__pic { max-width: 100%; }
 @media (max-width: 639px) { .sp-win__pic { display: none; } .sp-win__list li { padding: 9px 12px 9px 34px; height: auto; line-height: 1.4; white-space: normal; font-size: 13px; } .sp-win__list .n { top: 9px; } .sp-win__list .src { display: none; } }
 
@@ -137,4 +137,51 @@ main > section.reader.is-full { height: auto; min-height: 200vh; min-height: 200
 #signals .panel .ic-big { width: 64px; height: 64px; color: var(--ground-ink); }
 @media (max-width: 639px) { #how .panel { --p-h: 380px; } }
 /* the pipeline diagram stands on a deep green panel, so its labels read in the light ink */
-#how .panel { --ground-bg: #24302b; --ground-surface: #2c3a34; --ground-ink: #e3e2da; --ground-muted: #b9c2bb; --ground-accent: #9fc7b8; background: #24302b; }
+#how .panel { --ground-bg: #f4f5f7; --ground-surface: #ffffff; --ground-ink: #14161b; --ground-muted: #5c6270; --ground-accent: #d63343; background: #f4f5f7; }
+
+/* role cards: the choice that drives the whole page */
+.role-card { text-align: left; cursor: pointer; display: grid; gap: var(--s-3); align-content: start; padding: var(--s-6); border: 1.5px solid var(--line); font: inherit; color: var(--ink); transition: border-color 180ms cubic-bezier(.2,.8,.2,1), transform 180ms cubic-bezier(.2,.8,.2,1); }
+.role-card:hover { border-color: var(--line-strong); transform: translateY(-2px); }
+.role-card[aria-checked="true"] { border-color: var(--accent); box-shadow: 0 0 0 3px color-mix(in oklab, var(--accent) 16%, transparent); }
+.rc-top { display: flex; justify-content: space-between; align-items: center; }
+.rc-ic { width: 44px; height: 44px; border-radius: 12px; display: grid; place-items: center; background: var(--surface); color: var(--ink); }
+.role-card[aria-checked="true"] .rc-ic { background: var(--accent); color: #fff; }
+.rc-ic svg { width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.rc-check { width: 22px; height: 22px; border-radius: 50%; border: 1.5px solid var(--line-strong); }
+.role-card[aria-checked="true"] .rc-check { border-color: var(--accent); background: var(--accent) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M6 12.5l4 4 8-9' fill='none' stroke='white' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center / 14px no-repeat; }
+.rc-name { font: var(--display-weight) 24px/1.2 var(--font-display); letter-spacing: -0.02em; }
+.rc-own { font-size: 16px; line-height: 1.5; }
+.rc-see { font-size: 15px; line-height: 1.5; color: var(--ink); padding-top: var(--s-3); border-top: 1px solid var(--line); }
+.how-steps { list-style: none; margin: 40px 0 0; padding: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--gutter); }
+.how-steps li { display: grid; gap: var(--s-1); }
+.how-steps b { font-weight: 500; font-size: 17px; }
+.how-steps span { font-size: 16px; line-height: 1.5; }
+@media (max-width: 899px) { .how-steps { grid-template-columns: 1fr; gap: var(--s-4); } }
+.reading-as { margin: calc(-1 * var(--s-5)) 0 var(--s-5); font-size: 16px; }
+.reading-as b { font-weight: 500; color: var(--accent); }
+.roles { align-items: center; }
+.roles-l { font-size: var(--t-small); color: var(--muted); margin-right: var(--s-1); }
+.roles .tab[aria-checked="true"] { background: var(--accent); border-color: var(--accent); color: #fff; }
+.legend { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: var(--s-3) var(--gutter); margin: 0 0 var(--s-6); padding: 0; font-size: 14px; }
+.legend div { display: grid; gap: 2px; } .legend dt { font-weight: 500; } .legend dd { margin: 0; color: var(--ink); line-height: 1.45; }
+@media (max-width: 899px) { .legend { grid-template-columns: 1fr 1fr; } }
+.status { margin-bottom: var(--s-3); }
+
+
+.role-card { padding: var(--s-5); gap: var(--s-2); background: #fff; }
+.role-card .rc-viz { background: var(--surface) !important; }
+.rc-viz { --p-h: 230px; display: grid; place-items: center; margin-top: var(--s-3); padding: var(--s-4); border-radius: var(--r-md); background: var(--surface) !important; }
+.rc-viz::before, .rc-viz::after { display: none; }
+.rc-viz svg { width: 100%; height: auto; max-height: 190px; display: block; }
+.role-card[aria-checked="true"] .rc-viz svg { --ground-accent: #d63343; }
+.role-card .rc-viz svg { --ground-accent: #8b909b; }
+.how-steps { margin-top: var(--s-6); }
+
+.rc-viz-l { font-size: 13px; color: var(--muted); }
+@media (max-width: 639px) { #start .how-steps { display: none; } .tea-meta { flex-direction: column; align-items: flex-start; gap: var(--s-1); } .rc-viz { --p-h: 170px; } }
+.rc-viz { --p-h: 220px; }
+@media (max-width: 639px) { #signals .panel { --p-h: 110px; } }
+
+.role-card { display: flex; flex-direction: column; }
+.role-card .rc-viz-l { margin-top: auto; padding-top: var(--s-3); font-size: 14px; color: var(--ink); font-weight: 500; }
+.rc-viz { --p-h: 190px; margin-top: var(--s-2); }

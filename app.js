@@ -139,7 +139,7 @@ function renderTea(animate) {
       const s = S(t.id);
       return `<li style="--i:${i}">
         <p class="line"><span class="n">${i + 1}</span>${esc(t.line)}</p>
-        <div class="tea-meta"><span>${esc(s.topic)}</span>${consensus(s)}${s.day > 1 ? `<span>Day ${s.day}</span>` : ""}<a class="link" href="#st-${esc(s.id)}" data-open="${esc(s.id)}">See the receipts</a></div>
+        <div class="tea-meta"><span>${s.day > 1 ? `Day ${s.day} of this story` : "New today"}</span><span>${esc(s.topic)}</span>${consensus(s)}<a class="link" href="#st-${esc(s.id)}" data-open="${esc(s.id)}">See the receipts</a></div>
       </li>`;
     })
     .join("");
@@ -160,7 +160,7 @@ function dossierHtml(s, i) {
   const nums = (s.numbers || []).filter((n) => n.value);
   return `<article class="card dossier" id="st-${esc(s.id)}" data-id="${esc(s.id)}" style="--i:${i}">
     <div class="dossier__head">
-      <div class="chips">${s.day > 1 ? `<span class="chip chip--day">Day ${s.day}</span>` : `<span class="chip">New</span>`}<span class="chip">${esc(s.topic)}</span>${consensus(s)}</div>
+      <div class="chips">${s.day > 1 ? `<span class="chip chip--day">Day ${s.day} of this story</span>` : `<span class="chip">New today</span>`}<span class="chip">${esc(s.topic)}</span>${consensus(s)}</div>
       <h4>${esc(s.headline)}</h4>
       <p class="one">${esc(one(s))}</p>
       ${nums.length ? `<dl class="facts">${nums.map((n) => `<div><dt>${esc(n.label)}</dt><dd>${esc(n.value)}</dd></div>`).join("")}</dl>` : ""}
@@ -211,7 +211,9 @@ function renderReader(animate) {
   $("#briefRole").textContent = ROLES[r].name;
   const n = digest(r).tea.length;
   $("#briefSub").textContent = state.mode === "tea" ? `${n} lines, three moves, two minutes.` : "Every story in full, with its sources.";
-  $$("#roles [data-role]").forEach((b) => b.setAttribute("aria-checked", String(b.dataset.role === r)));
+  $$("#roles [data-role], #roleCards [data-role]").forEach((b) => b.setAttribute("aria-checked", String(b.dataset.role === r)));
+  $("#asRole").textContent = `the ${ROLES[r].name} of Media.net`;
+  $("#navRole").textContent = `Reading as ${ROLES[r].name}`;
   renderTea(animate);
   renderFull(animate);
   renderStatus();
@@ -299,7 +301,7 @@ async function setRole(role) {
   store.set("role", role);
   renderAll(true);
   await renderStatement();
-  toast(`Re-ranked for Media.net's ${ROLES[role].name}.`);
+  toast(`Now reading as Media.net's ${ROLES[role].name}. Everything is re-ranked for this role.`);
 }
 
 document.addEventListener("click", (e) => {
@@ -324,6 +326,7 @@ $$("#brief [role=tab]").forEach((t) => t.addEventListener("click", () => {
   renderReader(true);
 }));
 $("#roles").addEventListener("click", (e) => { const b = e.target.closest("[data-role]"); if (b) setRole(b.dataset.role); });
+$("#roleCards").addEventListener("click", (e) => { const b = e.target.closest("[data-role]"); if (b) setRole(b.dataset.role); });
 $("#roles").addEventListener("keydown", (e) => {
   if (!["ArrowRight", "ArrowLeft"].includes(e.key)) return;
   const btns = $$("#roles [data-role]");
