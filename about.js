@@ -146,6 +146,11 @@ function tlUpdate() {
   if (lbl && txt && lbl.textContent !== txt) {
     if (reduce) lbl.textContent = txt;
     else { lbl.classList.add("swap"); clearTimeout(lbl._t); lbl._t = setTimeout(() => { lbl.textContent = txt; lbl.classList.remove("swap"); }, 200); }
+    document.querySelectorAll("#jrStage .jr__logo").forEach(l => {
+      const on = l.dataset.k === txt;
+      if (l.classList.contains("is-on") && !on) { l.classList.add("is-out"); setTimeout(() => l.classList.remove("is-out"), 500); }
+      l.classList.toggle("is-on", on);
+    });
   }
 }
 addEventListener("scroll", () => { if (!tlTick) { tlTick = true; requestAnimationFrame(tlUpdate); } }, { passive: true });

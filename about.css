@@ -158,3 +158,66 @@
 @media (max-width: 860px) { .jr { grid-template-columns: 1fr; } .jr__side { position: static; } .jr__now { display: none; } }
 @media (max-width: 639px) { .ab-name { white-space: normal; } }
 @media (max-width: 639px) { .chip-f.c2 { top: 56%; } .chip-f.c3 { bottom: 26%; } }
+
+/* ---------- numbers v2: smaller values, logos on top ---------- */
+.stats { gap: 14px; }
+.stat { min-height: 0; padding: 22px 22px 24px; justify-content: flex-start; gap: 0; }
+.stat__logo { height: 32px; display: flex; align-items: center; gap: 12px; margin-bottom: 26px; }
+.stat__logo img { height: 30px; width: auto; display: block; }
+.stat__logo img[alt="Air India"] { height: 18px; }
+.stat__logo img[alt="Media.net"] { height: 14px; }
+.stat__v { margin: 0; font-size: 17px; color: var(--p-muted); display: flex; align-items: baseline; gap: 8px; }
+.stat__v b { font-size: clamp(32px, 3vw, 42px); color: var(--p-ink); font-weight: 500; letter-spacing: -0.04em; line-height: 1; font-variant-numeric: tabular-nums; }
+.stat > span { margin-top: 10px; font-size: 14.5px; }
+.sp-word { display: inline-flex; align-items: center; gap: 6px; font-weight: 600; font-size: 18px; letter-spacing: -0.02em; color: var(--p-ink); }
+.sp-word .mark { width: 18px; height: 18px; color: var(--p-accent); background: var(--p-accent); }
+.sp-word.big { font-size: 40px; gap: 10px; }
+.sp-word.big .mark { width: 38px; height: 38px; }
+
+/* ---------- journey: logo stage on the left, small logos on cards ---------- */
+.jr__stage { position: relative; height: 150px; margin: 4px 0 18px; border-radius: 20px; background: #fff; box-shadow: 0 0 0 1px #e8e9ed, 0 24px 50px -34px rgba(20,22,27,.4); overflow: hidden; }
+.jr__stage::after { content: ""; position: absolute; inset: 0; background: radial-gradient(240px circle at 85% 10%, rgba(214,51,67,.07), transparent 70%); pointer-events: none; }
+.jr__logo { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 10px; opacity: 0; transform: translateY(14px) scale(.97); transition: opacity .45s cubic-bezier(.2,.8,.2,1), transform .55s cubic-bezier(.2,.8,.2,1); }
+.jr__logo.is-on { opacity: 1; transform: none; }
+.jr__logo.is-out { opacity: 0; transform: translateY(-14px) scale(.97); }
+.jr__logo img { max-height: 64px; max-width: 70%; width: auto; }
+.jr__logo[data-k="Air India"] { flex-direction: row; gap: 22px; }
+.jr__logo[data-k="Air India"] img { max-height: 44px; max-width: 46%; }
+.jr__logo[data-k="Air India"] img.tata { max-height: 70px; }
+.jr__logo img.mn { max-height: 24px; }
+.jr__sub { font-size: 14px; font-weight: 500; color: var(--p-ink); }
+.jr__for { font-size: 12px; color: var(--p-muted); margin: -4px 0 -4px; }
+.jr__now b { font-size: clamp(28px, 2.8vw, 40px); }
+.tl__item { padding-right: 140px; }
+.tl__logo { position: absolute; top: 24px; right: 24px; display: flex; align-items: center; gap: 10px; opacity: .9; }
+.tl__logo img { height: 26px; width: auto; max-width: 110px; filter: grayscale(.15); transition: filter .3s, transform .3s; }
+.tl__logo img[alt="Air India"] { height: 16px; }
+.tl__logo img[alt="Media.net"] { height: 14px; }
+.tl__item:hover .tl__logo img { filter: none; transform: scale(1.04); }
+@media (max-width: 639px) {
+  .tl__item { padding-right: 20px; padding-top: 58px; }
+  .tl__logo { left: 20px; right: auto; top: 20px; }
+  .tl__logo img { height: 22px; }
+  .stat { padding: 16px 14px 18px; }
+  .stat__logo { height: 26px; margin-bottom: 16px; gap: 8px; }
+  .stat__logo img { height: 22px; }
+  .stat__logo img[alt="Air India"] { height: 12px; }
+  .stat__logo img[alt="Media.net"] { height: 10px; }
+  .sp-word { font-size: 14px; } .sp-word .mark { width: 14px; height: 14px; }
+  .stat__v { font-size: 14px; flex-wrap: wrap; gap: 4px; }
+  .stat__v b { font-size: 28px; }
+  .stat > span { font-size: 12.5px; }
+}
+.ab .stats > .stat { flex-direction: column; justify-content: flex-start; gap: 0; }
+.ab .stat__logo img { height: 34px; }
+.ab .stat__logo img[alt="Air India"] { height: 20px; }
+.ab .stat__logo img[alt="Media.net"] { height: 16px; }
+@media (max-width: 639px) {
+  .ab .stat__logo img { height: 24px; }
+  .ab .stat__logo img[alt="Air India"] { height: 12px; }
+  .ab .stat__logo img[alt="Media.net"] { height: 10px; }
+}
+.ab .sp-word { line-height: 1; }
+.ab .sp-word .mark { display: block; flex: none; margin: 0 !important; translate: none; transform: none; position: static; vertical-align: middle; align-self: center; }
+.ab .stat__logo { align-items: center; }
+.ab .stat__logo img[alt="Media.net"] { transform: translateY(3px); }

@@ -138,8 +138,11 @@ function renderTea(animate) {
     .map((t, i) => {
       const s = S(t.id);
       return `<li style="--i:${i}">
-        <p class="line"><span class="n">${i + 1}</span>${esc(t.line)}</p>
-        <div class="tea-meta"><span>${s.day > 1 ? `Day ${s.day} of this story` : "New today"}</span><span>${esc(s.topic)}</span>${consensus(s)}<a class="link" href="#st-${esc(s.id)}" data-open="${esc(s.id)}">See the receipts</a></div>
+        <span class="n" aria-hidden="true">${i + 1}</span>
+        <div class="tea-body">
+          <p class="line"><span class="sr-only">${i + 1}. </span>${esc(t.line)}</p>
+          <div class="tea-meta"><span class="tea-tag">${s.day > 1 ? `Day ${s.day} of this story` : "New today"}</span><span class="tea-tag">${esc(s.topic)}</span>${consensus(s)}<a class="link" href="#st-${esc(s.id)}" data-open="${esc(s.id)}">See the receipts</a></div>
+        </div>
       </li>`;
     })
     .join("");
@@ -556,36 +559,38 @@ function buildTrail() {
   for (const svg of [back, front]) { svg.setAttribute("viewBox", `0 0 ${W} ${docH}`); svg.style.height = docH + "px"; }
   const secs = [$(".hero"), ...SECTIONS.slice(1).map(([id]) => document.getElementById(id))].filter(Boolean);
   const boxes = secs.map(contentBox);
-  // waypoints: one wander point inside each section, one signpost in each gap between sections
-  let seed = 11;
-  const rnd = () => ((seed = (seed * 16807) % 2147483647) / 2147483647);
-  const pts = [{ x: W * 0.5, y: boxes[0].top + 30 }];
-  const signs = [];
+  // waypoints: the thread keeps to the page's side margin inside each section and only
+  // crosses to the other margin in the gap between two sections, where nothing is written
+  const wrap = document.querySelector("main .wrap");
+  const wl = wrap ? wrap.getBoundingClientRect().left : 40;
+  const gutter = Math.max(10, Math.min(48, wl * 0.5));
+  const X = (side) => (side ? W - gutter : gutter);
   let side = 0;
+  const pts = [{ x: X(0), y: boxes[0].top + 40 }];
+  const signs = [];
   secs.forEach((sec, i) => {
     const b = boxes[i];
     if (i > 0) {
-      const gapTop = boxes[i - 1].bottom, gapBot = b.top;
+      const gapTop = boxes[i - 1].bottom, gapBot = b.top, gh = gapBot - gapTop;
       const gy = (gapTop + gapBot) / 2;
-      const sx = W * (side ? 0.68 : 0.32);
+      pts.push({ x: X(side), y: gapTop + Math.min(30, gh * 0.15) });
+      side = 1 - side;
+      const sx = W * 0.5;
       pts.push({ x: sx, y: gy });
-      if (gapBot - gapTop > 120 && SIGN[sec.id]) signs.push({ x: sx, y: gy, id: sec.id });
+      if (gh > 120 && SIGN[sec.id]) signs.push({ x: sx, y: gy, id: sec.id });
+      pts.push({ x: X(side), y: gapBot - Math.min(30, gh * 0.15) });
     }
-    side = 1 - side;
-    const h = b.bottom - b.top;
-    if (h > 200) {
-      pts.push({ x: W * (side ? 0.86 + rnd() * 0.06 : 0.08 + rnd() * 0.06), y: b.top + h * 0.35 });
-      pts.push({ x: W * (side ? 0.18 + rnd() * 0.1 : 0.72 + rnd() * 0.1), y: b.top + h * 0.75 });
-    }
+    pts.push({ x: X(side), y: b.top + (b.bottom - b.top) * 0.5 });
   });
-  pts.push({ x: W * 0.5, y: docH - 40 });
+  pts.push({ x: X(side), y: docH - 40 });
   for (let i = 1; i < pts.length; i++) if (pts[i].y < pts[i - 1].y + 40) pts[i].y = pts[i - 1].y + 40;
   // Catmull-Rom through the waypoints, as cubic Béziers
   let d = `M ${pts[0].x.toFixed(1)} ${pts[0].y.toFixed(1)}`;
   for (let i = 0; i < pts.length - 1; i++) {
     const p0 = pts[i - 1] || pts[i], p1 = pts[i], p2 = pts[i + 1], p3 = pts[i + 2] || p2;
-    const c1 = { x: p1.x + (p2.x - p0.x) / 6, y: p1.y + (p2.y - p0.y) / 6 };
-    const c2 = { x: p2.x - (p3.x - p1.x) / 6, y: p2.y - (p3.y - p1.y) / 6 };
+    const cx = (x) => Math.min(W - 6, Math.max(6, x));
+    const c1 = { x: cx(p1.x + (p2.x - p0.x) / 6), y: p1.y + (p2.y - p0.y) / 6 };
+    const c2 = { x: cx(p2.x - (p3.x - p1.x) / 6), y: p2.y - (p3.y - p1.y) / 6 };
     d += ` C ${c1.x.toFixed(1)} ${c1.y.toFixed(1)}, ${c2.x.toFixed(1)} ${c2.y.toFixed(1)}, ${p2.x.toFixed(1)} ${p2.y.toFixed(1)}`;
   }
   $$(".th-base, .th-done").forEach((p) => p.setAttribute("d", d));
