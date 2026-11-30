@@ -21,16 +21,28 @@ async function gh(path, init = {}) {
       Authorization: `Bearer ${process.env.GH_TOKEN}`,
       Accept: "application/vnd.github+json",
       "X-GitHub-Api-Version": "2022-11-28",
-      "User-Agent": "delta-brief",
+      "User-Agent": "spilld",
       ...(init.headers || {}),
     },
   });
   return res;
 }
 
+// Turns a GitHub error into a sentence that says what to fix.
+function explain(status, body, doing) {
+  const r = repo();
+  let msg = "";
+  try { msg = JSON.parse(body).message || ""; } catch {}
+  if (status === 401) return { error: `GitHub rejected the token, so it couldn't ${doing}. It has expired or was copied wrong: make a new one, paste it into GH_TOKEN on Vercel, then redeploy.`, code: "bad_token" };
+  if (status === 404) return { error: `GitHub can't see ${r} with this token, so it couldn't ${doing}. Give the token access to ${r}, or set GH_REPO on Vercel to the right owner/name.`, code: "no_repo" };
+  if (status === 403 || /not accessible/i.test(msg)) return { error: `The token can read ${r} but isn't allowed to ${doing}. On GitHub, edit the token and set Actions to "Read and write" for ${r}.`, code: "no_actions_write" };
+  if (status === 422) return { error: `GitHub couldn't ${doing}: ${msg || "the workflow file or branch name doesn't match"}.`, code: "bad_workflow" };
+  return { error: `GitHub said ${status} when trying to ${doing}${msg ? `: ${msg}` : ""}.`, code: "github" };
+}
+
 async function latestRun() {
   const res = await gh(`/actions/workflows/${WORKFLOW}/runs?per_page=1`);
-  if (!res.ok) throw Object.assign(new Error(`GitHub said ${res.status} when reading runs.`), { status: res.status });
+  if (!res.ok) { const e = explain(res.status, await res.text(), "read the refresh runs"); throw Object.assign(new Error(e.error), { status: res.status, code: e.code }); }
   const run = (await res.json()).workflow_runs?.[0];
   if (!run) return null;
   return {
@@ -51,6 +63,18 @@ export default async function handler(req, res) {
   try {
     if (req.method === "GET") {
       const q = req.query || Object.fromEntries(new URL(req.url, "http://x").searchParams);
+      if (q.check) {
+        // GET /api/refresh?check=1 : checks each permission the refresh needs, without starting anything
+        const out = { repo: repo(), token: "set" };
+        const rr = await gh("");
+        out.repo_access = rr.ok ? "ok" : explain(rr.status, await rr.text(), "read the repo").error;
+        const ra = await gh(`/actions/workflows/${WORKFLOW}`);
+        out.actions_read = ra.ok ? "ok" : explain(ra.status, await ra.text(), "read the workflow").error;
+        const rc = await gh(`/contents/data/brief-latest.json?ref=main`, { method: "HEAD" });
+        out.contents_read = rc.ok ? "ok" : `GitHub said ${rc.status}`;
+        out.note = "Actions write can only be tested by starting a run: press Refresh on the site.";
+        return res.status(200).json(out);
+      }
       if (q.brief) {
         const r = await gh(`/contents/data/brief-latest.json?ref=main`, { headers: { Accept: "application/vnd.github.raw+json" } });
         if (!r.ok) return res.status(502).json({ error: "Couldn't read the latest brief from GitHub." });
@@ -77,10 +101,10 @@ export default async function handler(req, res) {
     });
     if (d.status !== 204) {
       const t = await d.text();
-      return res.status(502).json({ error: `GitHub refused to start the refresh (${d.status}). Check the token's Actions permission.`, detail: t.slice(0, 200) });
+      return res.status(502).json({ ...explain(d.status, t, "start the refresh"), detail: t.slice(0, 300) });
     }
     return res.status(202).json({ state: "started", previous: run?.id || null });
   } catch (e) {
-    return res.status(502).json({ error: e.message || "Couldn't reach GitHub." });
+    return res.status(502).json({ error: e.message || "Couldn't reach GitHub.", code: e.code || "network" });
   }
 }

@@ -127,6 +127,13 @@ Personas:
 - ceo: strategy, competition, regulation, platform shifts, M&A.
 - sales: advertisers, agencies, publishers, budgets, deals, client conversations.
 - cfo: revenue risk, margins, markets, interest rates, FX, funding, costs.
+House style, for every field you write:
+- Lead with who did what: "Google cut its ad-tech take rate to 15%", not "A significant development in ad tech".
+- Use the concrete detail: a name, a number, a date, a product. If the sources have no number, don't invent one.
+- Plain verbs, active voice, present tense for news. No hype and no hedging.
+- Never use: underscores, highlights, signals, landscape, navigate, pivotal, crucial, robust, leverage, amid, mounting, evolving, game-changer, paradigm, delve, showcase, "it remains to be seen".
+- Never start a sentence with "This", "It" or "In a move".
+- Media.net's lines of business are: search ads syndicated through Yahoo and Bing; contextual display ads; the publisher network it monetizes; programmatic ad tech. Name the line that is affected.
 Be factual and terse. Never invent facts or numbers that are not in the sources. Output JSON only.`;
 
 async function triage(cands) {
@@ -160,12 +167,12 @@ async function deepSummaries(batch) {
     .join("\n\n");
   const prompt = `You are writing dossier entries for Media.net's leaders. For each story:
 1. Work out what actually happened. ${USE_SEARCH ? "Use Google Search to read the latest reporting on it, so you have the facts, not just headlines." : "Use the sources and headlines given."}
-2. Write tight, specific copy: names, numbers, dates. No filler like "highlights", "underscores", "landscape", "navigate".
+2. Write tight, specific copy: names, numbers, dates, in the house style.
 3. Every "what_happened" bullet cites the numbered sources that support it. Never invent a figure.
 Return ONLY JSON: {"stories":[{
  "id":"<id>",
  "headline":"plain and factual, <=11 words, no clickbait",
- "one_liner":"what happened in <=18 words",
+ "one_liner":"<=18 words: who did what, with the key number or date if the sources give one. Facts only, no opinion",
  "what_happened":[{"text":"<=28 words, concrete","cites":[numbers]}],   // 2-3 bullets
  "numbers":[{"value":"e.g. $2.1B, 18%, 3 Dec","label":"<=5 words"}],   // 0-3, only figures you actually found
  "context":"<=40 words of background a busy reader needs",
@@ -175,7 +182,7 @@ Return ONLY JSON: {"stories":[{
  "new_today":"<=22 words on what changed vs PREVIOUSLY, or null",
  "entities":["up to 5"],
  "sentiment":"positive" | "negative" | "neutral" | "mixed",
- "so_what":{"ceo":"<=16 words, punchy implication for Media.net","sales":"...","cfo":"..."},
+ "so_what":{"ceo":"<=16 words: the consequence for Media.net in this role's terms, naming the affected line of business. e.g. 'Gives our contextual pitch a ready answer for privacy-first advertisers'","sales":"... in client and revenue terms","cfo":"... in revenue, margin or cash terms"},
  "why":{"ceo":"<=45 words: why this matters to Media.net's CEO, with the mechanism (revenue, partners, regulation, competition)","sales":"... for the Head of Sales","cfo":"... for the CFO"},
  "ask_team":{"ceo":"one meeting-ready question, <=18 words","sales":"...","cfo":"..."}
 }]}
@@ -192,22 +199,103 @@ ${blocks}`;
 }
 
 // One call writes each role's digest: the day's through-line, themes, three moves and the quick lines.
-async function digest(stories) {
-  const lines = stories
-    .map((s) => `${s.id} | ${s.topic} | ${s.headline} | ${s.one_liner} | rel ceo=${s.relevance?.ceo} sales=${s.relevance?.sales} cfo=${s.relevance?.cfo} | so-what ceo: ${s.so_what?.ceo} / sales: ${s.so_what?.sales} / cfo: ${s.so_what?.cfo}`)
-    .join("\n");
-  const prompt = `Today's stories for Media.net's leadership:
-${lines}
+const BANNED = /\b(underscor\w*|highlight\w*|signal(s|ing)?|landscape|navigat\w*|pivotal|crucial|robust|leverag\w*|amid|mounting|evolving|game[- ]chang\w*|paradigm|delv\w*|showcas\w*|remains to be seen)\b/i;
+const words = (t) => String(t || "").trim().split(/\s+/).filter(Boolean).length;
 
-For EACH role (ceo, sales, cfo) write the 2-minute version of today for that person.
-Return ONLY JSON: {"ceo":{
- "big_picture":"2 sentences, <=45 words: the one thread that ties today's news together for this role, and what it means for Media.net",
- "themes":[{"name":"2-4 words","take":"<=18 words","ids":["story ids"]}],   // 2-3 themes covering that role's 6-7 most relevant stories
- "moves":["3 concrete actions for this week, imperative, <=14 words each"],
- "tea":[{"id":"story id","line":"<=20 words: what happened, then why it matters to this role"}]   // the 5 most important for this role, best first
-},"sales":{...},"cfo":{...}}
-Be specific. No filler words.`;
-  return geminiJson(prompt, { system: SYSTEM, temperature: 0.35 });
+function digestInput(stories) {
+  return stories
+    .map((s) => {
+      const nums = (s.numbers || []).map((n) => `${n.value} ${n.label}`).join("; ");
+      return [
+        `id=${s.id} | ${s.topic} | outlets=${s.outlet_count} | ${s.day > 1 ? `day ${s.day}` : "new today"}`,
+        `  fact: ${s.one_liner}`,
+        nums ? `  numbers: ${nums}` : "",
+        `  relevance: ceo=${s.relevance?.ceo} sales=${s.relevance?.sales} cfo=${s.relevance?.cfo}`,
+        `  so-what: ceo: ${s.so_what?.ceo} | sales: ${s.so_what?.sales} | cfo: ${s.so_what?.cfo}`,
+        s.watch_next ? `  watch: ${s.watch_next}` : "",
+      ].filter(Boolean).join("\n");
+    })
+    .join("\n");
+}
+
+async function digest(stories, feedback = "") {
+  const prompt = `Today's stories for Media.net's leadership:
+${digestInput(stories)}
+
+For EACH role (ceo, sales, cfo) write the 2-minute version of today for that person. Each role gets its own picks and its own words; don't copy one role's text into another.
+
+Rules:
+- tea: the 5 stories that matter most to THIS role, best first. Rank by the role's relevance score, then by how many outlets carry it, then by new over old. Five different stories; no two about the same event.
+  - "line" is the fact: who did what, with the number or date if there is one. <=18 words. No opinion.
+  - "so_what" is what it means for Media.net in this role's terms, naming the line of business. <=14 words.
+  Good: {"line":"Google must open its ad exchange to rivals by March, a US judge ruled.","so_what":"Opens room for our programmatic stack with publishers who wanted out of AdX."}
+  Bad:  {"line":"A landmark ruling highlights the evolving ad-tech landscape.","so_what":"This could have significant implications for the industry."}
+- big_picture: 2 sentences, <=45 words. Sentence 1 names the pattern and two stories that show it. Sentence 2 says what it means for Media.net and this role.
+- themes: 2 or 3, covering the role's 6-7 most relevant stories. "name" 2-4 words, "take" <=16 words and says something, not a label.
+- moves: 3 actions for this week. Start with a verb, name who does it or with whom, and say by when. <=16 words each. Never "monitor", "explore", "consider", "keep an eye on". Each move points at one story id.
+  Good: "Brief the top 10 agencies on the AdX ruling before Friday's QBRs."
+  Bad: "Monitor regulatory developments closely."
+${feedback ? `\nYour last draft broke these rules; fix them:\n${feedback}\n` : ""}
+Return ONLY JSON: {"ceo":{"big_picture":"...","themes":[{"name":"...","take":"...","ids":["id"]}],"moves":[{"text":"...","id":"story id"}],"tea":[{"id":"story id","line":"...","so_what":"..."}]},"sales":{...},"cfo":{...}}`;
+  return geminiJson(prompt, { system: SYSTEM, temperature: 0.3 });
+}
+
+// Checks a role digest against the house rules. Returns a list of problems.
+function digestProblems(d, p) {
+  const out = [];
+  const tea = d?.tea || [];
+  if (tea.length < 5) out.push(`${p}: tea has ${tea.length} items, needs 5`);
+  if (new Set(tea.map((t) => t.id)).size !== tea.length) out.push(`${p}: tea repeats a story`);
+  tea.forEach((t, i) => {
+    if (words(t.line) > 22) out.push(`${p}: tea ${i + 1} line is ${words(t.line)} words`);
+    if (words(t.so_what) > 18) out.push(`${p}: tea ${i + 1} so_what is ${words(t.so_what)} words`);
+    if (!t.so_what) out.push(`${p}: tea ${i + 1} has no so_what`);
+    const bad = `${t.line} ${t.so_what}`.match(BANNED);
+    if (bad) out.push(`${p}: tea ${i + 1} uses "${bad[0]}"`);
+  });
+  (d?.moves || []).forEach((m, i) => {
+    const t = typeof m === "string" ? m : m?.text;
+    if (/^(monitor|explore|consider|keep an eye)/i.test(t || "")) out.push(`${p}: move ${i + 1} starts with "${(t || "").split(" ")[0]}"`);
+    if (words(t) > 18) out.push(`${p}: move ${i + 1} is ${words(t)} words`);
+  });
+  const bp = d?.big_picture || "";
+  if (words(bp) > 55) out.push(`${p}: big_picture is ${words(bp)} words`);
+  if (BANNED.test(bp)) out.push(`${p}: big_picture uses "${bp.match(BANNED)[0]}"`);
+  return out;
+}
+
+// Makes a role digest safe to show: known ids only, five distinct stories, clean lines.
+function polishDigest(d, p, stories) {
+  const byId = new Map(stories.map((s) => [s.id, s]));
+  const clean = (t, max) => (t && words(t) <= max && !BANNED.test(t) ? String(t).trim() : null);
+  const seen = new Set();
+  const tea = [];
+  for (const t of d?.tea || []) {
+    const s = byId.get(t.id);
+    if (!s || seen.has(t.id)) continue;
+    seen.add(t.id);
+    tea.push({ id: t.id, line: clean(t.line, 24) || s.one_liner || s.tldr || s.headline, so_what: clean(t.so_what, 20) || s.so_what?.[p] || "" });
+  }
+  // fill up to five from the role's ranking
+  const ranked = [...stories].filter((s) => !s.is_bubble_candidate).sort((a, b) => (b.relevance?.[p] ?? 0) - (a.relevance?.[p] ?? 0) || (b.outlet_count || 0) - (a.outlet_count || 0));
+  for (const s of ranked) {
+    if (tea.length >= 5) break;
+    if (seen.has(s.id)) continue;
+    seen.add(s.id);
+    tea.push({ id: s.id, line: s.one_liner || s.tldr || s.headline, so_what: s.so_what?.[p] || "" });
+  }
+  const moves = (d?.moves || [])
+    .map((m) => (typeof m === "string" ? { text: m } : m))
+    .filter((m) => m?.text && !/^(monitor|explore|consider|keep an eye)/i.test(m.text))
+    .slice(0, 3)
+    .map((m) => ({ text: m.text.trim(), id: byId.has(m.id) ? m.id : null }));
+  return {
+    big_picture: d?.big_picture || "",
+    themes: (d?.themes || []).map((t) => ({ name: t.name, take: t.take, ids: (t.ids || []).filter((x) => byId.has(x)) })).filter((t) => t.ids.length).slice(0, 3),
+    moves: moves.map((m) => m.text),
+    move_ids: moves.map((m) => m.id),
+    tea: tea.slice(0, 5),
+  };
 }
 
 // Mock AI so the whole pipeline can be tested offline.
@@ -468,21 +556,26 @@ async function main() {
 
   // 9b. Role digests for "The tea" mode
   let digests = null;
+  let digestCalls = 1;
   try {
-    const r = MOCK ? mockDigest(stories) : await digest(stories);
+    let r = MOCK ? mockDigest(stories) : await digest(stories);
     addUsage(r);
-    const ids = new Set(stories.map((s) => s.id));
-    digests = {};
-    for (const p of PERSONAS) {
-      const d = r.data?.[p];
-      if (!d) continue;
-      digests[p] = {
-        big_picture: d.big_picture || "",
-        themes: (d.themes || []).map((t) => ({ name: t.name, take: t.take, ids: (t.ids || []).filter((x) => ids.has(x)) })).filter((t) => t.ids.length),
-        moves: (d.moves || []).slice(0, 3),
-        tea: (d.tea || []).filter((t) => ids.has(t.id)).slice(0, 5),
-      };
+    let problems = PERSONAS.flatMap((p) => digestProblems(r.data?.[p], p));
+    if (problems.length > 2 && !MOCK) {
+      log(`digest: ${problems.length} rule breaks, asking for one rewrite`);
+      try {
+        digestCalls++;
+        const r2 = await digest(stories, problems.slice(0, 12).map((x) => `- ${x}`).join("\n"));
+        addUsage(r2);
+        const p2 = PERSONAS.flatMap((p) => digestProblems(r2.data?.[p], p));
+        if (p2.length < problems.length) { r = r2; problems = p2; }
+      } catch (e) {
+        log("digest rewrite failed:", e.message);
+      }
     }
+    log(`digest: ${problems.length} rule breaks left, fixed in code`);
+    digests = {};
+    for (const p of PERSONAS) if (r.data?.[p]) digests[p] = polishDigest(r.data[p], p, stories);
   } catch (e) {
     log("digest failed:", e.message);
   }
@@ -508,7 +601,7 @@ async function main() {
       outlets: new Set(unique.map((a) => a.outlet.toLowerCase())).size,
     },
     cost: {
-      gemini_calls: 2 + Math.ceil(chosen.length / 4),
+      gemini_calls: 2 + Math.ceil(chosen.length / 4) + digestCalls - 1,
       naive_calls: inWindow.length,
       actual_tokens: usage.input + usage.output,
       naive_tokens: naiveIn + naiveOut,

@@ -62,7 +62,7 @@ function digest(r = state.role) {
   const top = ranked(r).filter((s) => !s.is_bubble_candidate);
   const okIds = (ids) => ids.filter((id) => S(id) && !state.hidden.has(id));
   let tea = (d?.tea || []).filter((t) => S(t.id) && !state.hidden.has(t.id));
-  if (tea.length < 3) tea = top.slice(0, 5).map((s) => ({ id: s.id, line: `${one(s)} ${s.so_what?.[r] || ""}`.trim() }));
+  if (tea.length < 3) tea = top.slice(0, 5).map((s) => ({ id: s.id, line: one(s), so_what: s.so_what?.[r] || "" }));
   let themes = (d?.themes || []).map((t) => ({ ...t, ids: okIds(t.ids || []) })).filter((t) => t.ids.length);
   if (!themes.length) {
     const by = {};
@@ -141,6 +141,7 @@ function renderTea(animate) {
         <span class="n" aria-hidden="true">${i + 1}</span>
         <div class="tea-body">
           <p class="line"><span class="sr-only">${i + 1}. </span>${esc(t.line)}</p>
+          ${t.so_what ? `<p class="tea-sw"><span>For Media.net</span>${esc(t.so_what)}</p>` : ""}
           <div class="tea-meta"><span class="tea-tag">${s.day > 1 ? `Day ${s.day} of this story` : "New today"}</span><span class="tea-tag">${esc(s.topic)}</span>${consensus(s)}<a class="link" href="#st-${esc(s.id)}" data-open="${esc(s.id)}">See the receipts</a></div>
         </div>
       </li>`;
@@ -385,7 +386,7 @@ $("#listenBtn").addEventListener("click", () => {
   const voice = synth.getVoices().find((v) => /en-(IN|GB|US)/.test(v.lang));
   const say = (t, end) => { const u = new SpeechSynthesisUtterance(t); if (voice) u.voice = voice; u.rate = 1.05; if (end) u.onend = end; synth.speak(u); };
   say(`The tea for Media.net's ${ROLES[r].name}. ${dg.picture}`);
-  dg.tea.forEach((t, i) => say(`${i + 1}. ${t.line}`));
+  dg.tea.forEach((t, i) => say(`${i + 1}. ${t.line}${t.so_what ? ` For us: ${t.so_what}` : ""}`));
   say(`Your moves this week. ${dg.moves.join(". ")}.`, stopListening);
 });
 
@@ -394,7 +395,8 @@ let refreshing = false;
 function busy(text, url) {
   $("#status").innerHTML = `${esc(text)}${url ? ` <a href="${esc(url)}" target="_blank" rel="noopener">View the run</a>` : ""}`;
 }
-async function refreshNow() {
+async function refreshNow(auto = false) {
+  auto = auto === true;
   if (refreshing) return;
   const btn = $("#refreshBtn");
   refreshing = true;
@@ -405,7 +407,7 @@ async function refreshNow() {
     const r = await fetch("/api/refresh", { method: "POST" });
     const d = await r.json().catch(() => ({}));
     if (!r.ok) throw new Error(d.error || `The refresh service returned ${r.status}.`);
-    if (d.state === "fresh") { toast(`Already fresh: the last run finished ${timeAgo(d.run.updated_at)}.`); return; }
+    if (d.state === "fresh") { if (!auto) toast(`Already fresh: the last run finished ${timeAgo(d.run.updated_at)}.`); await syncLatest(); return; }
     const prev = d.state === "running" ? null : d.previous;
     const t0 = Date.now();
     let run = d.run || null;
@@ -433,7 +435,8 @@ async function refreshNow() {
     await renderStatement();
     toast(`Brief updated: ${fresh ? plural(fresh, "new story") : "no new stories"} since the last run.`, 3600);
   } catch (err) {
-    toast(err.message, 4200);
+    if (auto) console.warn("[spilld] auto refresh:", err.message);
+    else toast(err.message, 7000);
   } finally {
     refreshing = false;
     btn.classList.remove("is-busy");
@@ -441,7 +444,36 @@ async function refreshNow() {
     renderStatus();
   }
 }
-$("#refreshBtn").addEventListener("click", refreshNow);
+$("#refreshBtn").addEventListener("click", () => refreshNow());
+
+// The deployed copy of the brief can lag the repo by a minute or two after a run,
+// so on load we ask GitHub for the newest one and swap it in if it is newer.
+async function syncLatest() {
+  try {
+    const r = await fetch("/api/refresh?brief=1", { cache: "no-store" });
+    if (!r.ok) return false;
+    const next = await r.json();
+    if (!next?.stories?.length || new Date(next.generated_at) <= new Date(state.brief.generated_at)) return false;
+    state.brief = next;
+    renderAll(true);
+    await renderStatement();
+    rebuild();
+    return true;
+  } catch { return false; }
+}
+// If the brief is older than its schedule (GitHub's timer can run late), start a run once per visit.
+async function keepFresh() {
+  const synced = await syncLatest();
+  if (synced) toast("Loaded the newest brief.");
+  const ageH = (Date.now() - new Date(state.brief.generated_at).getTime()) / 36e5;
+  const due = (state.brief.refresh_hours || 6) + 0.5;
+  let tried = false;
+  try { tried = sessionStorage.getItem("spilld:auto") === state.brief.generated_at; } catch {}
+  if (ageH > due && !tried) {
+    try { sessionStorage.setItem("spilld:auto", state.brief.generated_at); } catch {}
+    refreshNow(true);
+  }
+}
 
 // ---------------------------------------------------------------- article checker
 $("#labForm").addEventListener("submit", async (e) => {
@@ -765,5 +797,6 @@ async function boot() {
   buildTrail();
   updateDock();
   setInterval(() => { renderStatus(); $("#pillUpdated").textContent = `Updated ${timeAgo(state.brief.generated_at)}`; }, 60000);
+  if (location.hostname !== "localhost") keepFresh();
 }
 boot();
