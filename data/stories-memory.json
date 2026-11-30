@@ -1,8 +1,7 @@
 [
  {
   "id": "s-2026-11-30-c289",
-  "headline": "Big Tech Declares Code Red Amid Growing Crises",
-  "tldr": "Google, OpenAI, and Microsoft have each declared internal 'Code Red' states to address mounting strategic and technological crises.",
+  "headline": "Big Tech Declares Code Red Amid Multiple Crises",
   "terms": [
    "google_openai",
    "openai_microsoft",
@@ -25,8 +24,7 @@
  },
  {
   "id": "s-2026-11-30-c107",
-  "headline": "The Trade Desk CEO Criticizes Last-Click Attribution",
-  "tldr": "The Trade Desk CEO argues that reliance on last-click attribution slows down brand growth.",
+  "headline": "The Trade Desk CEO criticizes last-click attribution",
   "terms": [
    "desk_ceo",
    "ceo_blames",
@@ -37,8 +35,8 @@
    "trade_desk",
    "blames",
    "last-click",
-   "slow",
    "desk",
+   "slow",
    "brand"
   ],
   "dates": [
@@ -49,21 +47,20 @@
  },
  {
   "id": "s-2026-11-30-c109",
-  "headline": "AccuWeather Sued Over Tracking Rechewed Cookie Consents",
-  "tldr": "AccuWeather faces a lawsuit alleging it continued tracking site visitors who explicitly rejected cookies.",
+  "headline": "YouTube US TV viewership surpasses major streaming competitors combined",
   "terms": [
-   "visitors_rejected",
-   "rejected_cookies",
-   "visitors",
-   "cookies",
-   "rejected",
-   "accuweather_faces",
-   "faces_lawsuit",
-   "lawsuit_claiming",
-   "claiming_tracked",
-   "tracked_visitors",
-   "royal_caribbean",
-   "caribbean_sued"
+   "disney_amazon",
+   "amazon_peacock",
+   "paramount_combined",
+   "peacock_paramount",
+   "combined",
+   "viewership",
+   "peacock",
+   "paramount",
+   "youtube",
+   "disney",
+   "youtube_viewership",
+   "viewership_tops"
   ],
   "dates": [
    "2026-11-30"
@@ -73,13 +70,12 @@
  },
  {
   "id": "s-2026-11-30-c20",
-  "headline": "Magnite Benefits from Google Antitrust Ruling and CTV",
-  "tldr": "Magnite gains from the Google antitrust ruling and highlights its Connected TV platform leadership toward 2027.",
+  "headline": "Magnite gains from Google antitrust ruling and CTV growth",
   "terms": [
    "google_antitrust",
    "antitrust_ruling",
-   "ruling",
    "antitrust",
+   "ruling",
    "magnite_gains",
    "gains_google",
    "ruling_boo",
@@ -97,8 +93,7 @@
  },
  {
   "id": "s-2026-11-30-c282",
-  "headline": "OpenAI Details Ad Selection Logic for ChatGPT",
-  "tldr": "OpenAI reveals the mechanics behind how advertisements are targeted and displayed to users within ChatGPT.",
+  "headline": "OpenAI details ad selection logic for ChatGPT",
   "terms": [
    "openai_decides",
    "decides_chatgpt",
@@ -107,8 +102,8 @@
    "decides",
    "show",
    "openai",
-   "chatgpt",
-   "ads"
+   "ads",
+   "chatgpt"
   ],
   "dates": [
    "2026-11-30"
@@ -119,7 +114,6 @@
  {
   "id": "s-2026-11-30-c60",
   "headline": "OpenAI Expands Advertising Ambitions in Australia",
-  "tldr": "OpenAI increases its commercial focus on the Australian market as ChatGPT marks its fourth anniversary.",
   "terms": [
    "chatgpt_turns",
    "turns_four",
@@ -129,10 +123,10 @@
    "australian_advertising",
    "advertising_ambitions",
    "ambitions_marketing-interactive",
+   "four",
    "ramps",
-   "ambitions",
-   "turns",
-   "four"
+   "marketing-interactive",
+   "australian"
   ],
   "dates": [
    "2026-11-30"
@@ -142,21 +136,20 @@
  },
  {
   "id": "s-2026-11-30-c518",
-  "headline": "Economists Expect RBI Rate Hikes Amid Rising Inflation",
-  "tldr": "Major financial institutions project the RBI will raise repo rates to 6%, with some calling for a 50 bps hike.",
+  "headline": "Indian Spacetech Startup Astrobase Raises $75 Million in Series A",
   "terms": [
-   "rate",
-   "bps",
-   "hike",
-   "rate_hike",
-   "repo_rate",
-   "sbi",
-   "rbi",
-   "repo",
-   "rbi_rate",
-   "december",
-   "sbi_research",
-   "research"
+   "astrobase_raises",
+   "astrobase",
+   "raises",
+   "raises_$75",
+   "$75_million",
+   "reusable_rockets",
+   "startup_astrobase",
+   "$75",
+   "million",
+   "reusable",
+   "rockets",
+   "startup"
   ],
   "dates": [
    "2026-11-30"
@@ -235,8 +228,7 @@
  },
  {
   "id": "s-2026-11-30-c19",
-  "headline": "AI Platform Updates and Retail Shopping Trends",
-  "tldr": "November 2026 platform updates highlight the growth of AI-powered shopping and new features from major tech players.",
+  "headline": "AI agents begin controlling holiday ad budgets and platform updates",
   "terms": [
    "need_know",
    "know",
@@ -259,21 +251,20 @@
  },
  {
   "id": "s-2026-11-30-c149",
-  "headline": "Digital Marketing Navigates Autumn AI Search Changes",
-  "tldr": "Recent digital marketing adjustments guide businesses on leveraging autumn AI search updates for operational benefit.",
+  "headline": "Ten AI ad generators for Meta ads utilized by agencies",
   "terms": [
-   "digital_marketing",
-   "autumn_digital",
-   "marketing_changes",
-   "digital",
-   "marketing",
-   "autumn",
-   "marketing_search",
-   "search_updates",
-   "updates_actually",
-   "actually_help",
-   "help_business",
-   "changes"
+   "generators_meta",
+   "meta_ads",
+   "ads_tools",
+   "tools_agencies",
+   "agencies_use",
+   "use_scale",
+   "scale_creative",
+   "generators",
+   "scale",
+   "creative",
+   "use",
+   "agencies"
   ],
   "dates": [
    "2026-11-30"
@@ -307,7 +298,6 @@
  {
   "id": "s-2026-11-30-c415",
   "headline": "Yen Stabilizes as Markets Weigh December Federal Reserve Rate Hike",
-  "tldr": "The Japanese Yen stabilized following Ueda's rate hike signals, while markets debated whether a December Fed move shows credibility or stubbornness.",
   "terms": [
    "december_rate",
    "rate_hike",
@@ -330,8 +320,7 @@
  },
  {
   "id": "s-2026-11-30-c423",
-  "headline": "Wall Street Rebounds 5.6% as Jobs Data and Fed Signals Loom",
-  "tldr": "Wall Street surged 5.6% over the week, with investors now turning their attention to upcoming US jobs data and Fed rate signals.",
+  "headline": "Wall Street Rebounds 5.6% Ahead of Jobs Data and Fed Signals",
   "terms": [
    "wall_street",
    "wall",
@@ -417,6 +406,190 @@
    "rocket",
    "startup_ipo",
    "ipo_tracker"
+  ],
+  "dates": [
+   "2026-11-30"
+  ],
+  "first_seen": "2026-11-30",
+  "last_seen": "2026-11-30"
+ },
+ {
+  "id": "s-2026-11-30-c328",
+  "headline": "OpenAI challenges Delhi High Court copyright ruling on overseas AI training",
+  "terms": [
+   "openai_challenges",
+   "copyright",
+   "training",
+   "copyright_law",
+   "overseas_training",
+   "openai",
+   "challenges",
+   "ruling",
+   "law",
+   "overseas",
+   "delhi",
+   "indian_copyright"
+  ],
+  "dates": [
+   "2026-11-30"
+  ],
+  "first_seen": "2026-11-30",
+  "last_seen": "2026-11-30"
+ },
+ {
+  "id": "s-2026-11-30-c4",
+  "headline": "Magnite Outlines 2027 Connected TV Outlook",
+  "terms": [
+   "magnite_outlook",
+   "outlook_connected",
+   "connected_platform",
+   "platform_solidifies",
+   "solidifies_leadership",
+   "leadership_streaming",
+   "streaming_ads",
+   "solidifies",
+   "connected",
+   "leadership",
+   "platform",
+   "outlook"
+  ],
+  "dates": [
+   "2026-11-30"
+  ],
+  "first_seen": "2026-11-30",
+  "last_seen": "2026-11-30"
+ },
+ {
+  "id": "s-2026-11-30-c460",
+  "headline": "Global Central Banks Weigh December Rate Decisions",
+  "terms": [
+   "raise_rates",
+   "rates",
+   "raise",
+   "rates_december",
+   "december",
+   "rates_again",
+   "likely_raise",
+   "rbi_raise",
+   "rates_bps",
+   "fed",
+   "again",
+   "rbi"
+  ],
+  "dates": [
+   "2026-11-30"
+  ],
+  "first_seen": "2026-11-30",
+  "last_seen": "2026-11-30"
+ },
+ {
+  "id": "s-2026-11-30-c330",
+  "headline": "OpenAI Countersues Apple Over AI Hardware Trade Secrets",
+  "terms": [
+   "openai_countersues",
+   "countersues_apple",
+   "apple",
+   "trade_secrets",
+   "trade",
+   "openai",
+   "countersues",
+   "iphone",
+   "maker",
+   "secrets",
+   "apple_alleged",
+   "alleged_trade"
+  ],
+  "dates": [
+   "2026-11-30"
+  ],
+  "first_seen": "2026-11-30",
+  "last_seen": "2026-11-30"
+ },
+ {
+  "id": "s-2026-11-30-c101",
+  "headline": "Bosch achieves 72% higher ROAS with Amazon DSP AI",
+  "terms": [
+   "ai-powered_advertising",
+   "ai-powered",
+   "advertising_platform",
+   "platform_unveiled",
+   "advertising",
+   "unveiled",
+   "platform",
+   "bosch_achieves",
+   "achieves_72%",
+   "72%_higher",
+   "higher_roas",
+   "roas_amazon"
+  ],
+  "dates": [
+   "2026-11-30"
+  ],
+  "first_seen": "2026-11-30",
+  "last_seen": "2026-11-30"
+ },
+ {
+  "id": "s-2026-11-30-c464",
+  "headline": "Markets Weigh December Fed Rate Hike Amid 3.3% Core PCE",
+  "terms": [
+   "december_fed",
+   "fed_rate",
+   "rate_hike",
+   "december",
+   "hike",
+   "fed",
+   "rate",
+   "polymarket_prices",
+   "prices_95%",
+   "95%_chance",
+   "chance_december",
+   "pce_3.3%"
+  ],
+  "dates": [
+   "2026-11-30"
+  ],
+  "first_seen": "2026-11-30",
+  "last_seen": "2026-11-30"
+ },
+ {
+  "id": "s-2026-11-30-c434",
+  "headline": "Nasdaq Futures and Asian Stocks Rise on AI and Tech Gains",
+  "terms": [
+   "nasdaq_futures",
+   "futures_rise",
+   "futures",
+   "nasdaq",
+   "stocks",
+   "rise",
+   "stocks_nasdaq",
+   "asian_stocks",
+   "rise_tech",
+   "asian",
+   "tech_stocks",
+   "dow_nasdaq"
+  ],
+  "dates": [
+   "2026-11-30"
+  ],
+  "first_seen": "2026-11-30",
+  "last_seen": "2026-11-30"
+ },
+ {
+  "id": "s-2026-11-30-c210",
+  "headline": "Magnite Insider Katie Evans Sells Over $1.02 Million in Stock",
+  "terms": [
+   "katie",
+   "evans",
+   "katie_seitz",
+   "seitz_evans",
+   "magnite",
+   "seitz",
+   "officer",
+   "magnite_katie",
+   "evans_officer",
+   "officer_september",
+   "form_magnite",
+   "evans_sells"
   ],
   "dates": [
    "2026-11-30"
