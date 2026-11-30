@@ -296,6 +296,7 @@ function setMode(mode, scroll) {
   const tab = $(`#tab-${mode}`);
   if (tab.getAttribute("aria-selected") !== "true") tab.click();
   renderReader(true);
+  rebuild();
   if (scroll) $("#brief").scrollIntoView({ behavior: reduced ? "auto" : "smooth" });
 }
 async function setRole(role) {
@@ -304,6 +305,7 @@ async function setRole(role) {
   store.set("role", role);
   renderAll(true);
   await renderStatement();
+  rebuild();
   toast(`Now reading as Media.net's ${ROLES[role].name}. Everything is re-ranked for this role.`);
 }
 
@@ -518,65 +520,159 @@ function renderStream() {
   $("#streamCount").textContent = fmt(state.brief.funnel.fetched);
 }
 
-// ---------------------------------------------------------------- scroll trail + dock
+// ---------------------------------------------------------------- the thread: a path that flows through the page
+// Two layers share one path. The back layer sits under the text (faint); the front layer is cut out wherever
+// there is text or a card, so the thread seems to slip behind words and surface again in open space.
+// Signposts sit on the thread in the gaps between sections and say what comes next.
 const SECTIONS = [["top", "Top"], ["start", "Roles"], ["picture", "Big picture"], ["brief", "Your brief"], ["signals", "Signals"], ["how", "Pipeline"], ["contact", "The end"]];
-let trail = null;
-function buildTrail() {
-  const svg = $("#trail");
-  const docH = document.documentElement.scrollHeight - (svg.getBoundingClientRect().top + scrollY);
-  const W = document.documentElement.clientWidth;
-  svg.setAttribute("height", docH);
-  svg.setAttribute("viewBox", `0 0 ${W} ${docH}`);
-  svg.style.height = docH + "px";
-  const wrap = $("main .wrap");
-  const wr = wrap.getBoundingClientRect();
-  const edge = wr.left + parseFloat(getComputedStyle(wrap).paddingLeft);
-  const L = Math.max(10, edge / 2), R = W - L;
-  const secs = SECTIONS.slice(1).map(([id]) => document.getElementById(id)).filter(Boolean);
-  const off = svg.getBoundingClientRect().top + scrollY;
-  const top = (el) => el.getBoundingClientRect().top + scrollY - off;
-  // on phones the hero text runs edge to edge, so the trail starts below it
-  const heroR = $(".hero").getBoundingClientRect();
-  let x = L, y = (W < 640 ? heroR.bottom - 24 : heroR.top + 120) + scrollY - off;
-  let d = `M ${x} ${y}`;
-  const nodes = [];
-  secs.forEach((el, i) => {
-    const t = top(el);
-    const pad = parseFloat(getComputedStyle(el).paddingTop) || 80;
-    const y0 = t + pad * 0.2, y1 = t + pad * 0.7;
-    const nx = x === L ? R : L;
-    const k = (y1 - y0) * 0.65;
-    d += ` L ${x} ${y0} C ${x} ${y0 + k}, ${nx} ${y1 - k}, ${nx} ${y1}`;
-    nodes.push({ x: (x + nx) / 2, y: (y0 + y1) / 2, id: el.id });
-    x = nx; y = y1;
+const SIGN = {
+  start: ["Next: pick your role", "The whole brief re-ranks for it"],
+  picture: ["Next: the big picture", "Today, in one sentence"],
+  brief: ["Next: your brief", "Five lines and three moves"],
+  signals: ["Next: signals", "What your ranking would miss"],
+  how: ["Next: how it works", "1,000+ articles, a handful of AI calls"],
+  contact: ["That's today's brief", "Read the tea again any time"],
+};
+let thread = null;
+const NS = "http://www.w3.org/2000/svg";
+const svgTop = () => $("#trail").getBoundingClientRect().top + scrollY;
+function contentBox(sec) {
+  const wrap = sec.querySelector(".wrap") || sec;
+  let top = Infinity, bottom = -Infinity;
+  [...wrap.children].forEach((c) => {
+    const r = c.getBoundingClientRect();
+    if (!r.height || getComputedStyle(c).display === "none") return;
+    top = Math.min(top, r.top); bottom = Math.max(bottom, r.bottom);
   });
-  d += ` L ${x} ${docH - 60}`;
-  $("#trailBase").setAttribute("d", d);
-  $("#trailDone").setAttribute("d", d);
-  $("#trailNodes").innerHTML = nodes.map((n) => `<circle class="trail__node" cx="${n.x}" cy="${n.y}" r="4.5" data-id="${n.id}"/>`).join("");
-  const path = $("#trailDone");
-  const len = path.getTotalLength();
-  const samples = [];
-  for (let i = 0; i <= 600; i++) { const l = (len * i) / 600; samples.push([l, path.getPointAtLength(l).y]); }
-  path.style.strokeDasharray = `${len} ${len}`;
-  trail = { len, samples, nodes };
-  moveTrail();
+  const o = scrollY - svgTop();
+  return { top: top + o, bottom: bottom + o };
 }
-function moveTrail() {
-  if (!trail) return;
-  const target = scrollY + innerHeight * 0.55 - ($("#trail").getBoundingClientRect().top + scrollY);
-  let lo = 0;
-  while (lo < trail.samples.length - 1 && trail.samples[lo + 1][1] <= target) lo++;
-  const l = trail.samples[lo][0];
-  const path = $("#trailDone");
-  path.style.strokeDashoffset = String(trail.len - l);
-  const pt = path.getPointAtLength(l);
-  $("#trailDot").setAttribute("transform", `translate(${pt.x} ${pt.y})`);
-  $$("#trailNodes circle").forEach((c) => c.classList.toggle("is-on", Number(c.getAttribute("cy")) <= target));
-  const pageTarget = scrollY + innerHeight * 0.55;
-  // dock: show after the hero, name the section under the reading line
+function buildTrail() {
+  const back = $("#trail"), front = $("#trailF");
+  if (!back || !front || !state.brief) return;
+  const off = svgTop();
+  const docH = document.documentElement.scrollHeight - off;
+  const W = document.documentElement.clientWidth;
+  for (const svg of [back, front]) { svg.setAttribute("viewBox", `0 0 ${W} ${docH}`); svg.style.height = docH + "px"; }
+  const secs = [$(".hero"), ...SECTIONS.slice(1).map(([id]) => document.getElementById(id))].filter(Boolean);
+  const boxes = secs.map(contentBox);
+  // waypoints: one wander point inside each section, one signpost in each gap between sections
+  let seed = 11;
+  const rnd = () => ((seed = (seed * 16807) % 2147483647) / 2147483647);
+  const pts = [{ x: W * 0.5, y: boxes[0].top + 30 }];
+  const signs = [];
+  let side = 0;
+  secs.forEach((sec, i) => {
+    const b = boxes[i];
+    if (i > 0) {
+      const gapTop = boxes[i - 1].bottom, gapBot = b.top;
+      const gy = (gapTop + gapBot) / 2;
+      const sx = W * (side ? 0.68 : 0.32);
+      pts.push({ x: sx, y: gy });
+      if (gapBot - gapTop > 120 && SIGN[sec.id]) signs.push({ x: sx, y: gy, id: sec.id });
+    }
+    side = 1 - side;
+    const h = b.bottom - b.top;
+    if (h > 200) {
+      pts.push({ x: W * (side ? 0.86 + rnd() * 0.06 : 0.08 + rnd() * 0.06), y: b.top + h * 0.35 });
+      pts.push({ x: W * (side ? 0.18 + rnd() * 0.1 : 0.72 + rnd() * 0.1), y: b.top + h * 0.75 });
+    }
+  });
+  pts.push({ x: W * 0.5, y: docH - 40 });
+  for (let i = 1; i < pts.length; i++) if (pts[i].y < pts[i - 1].y + 40) pts[i].y = pts[i - 1].y + 40;
+  // Catmull-Rom through the waypoints, as cubic Béziers
+  let d = `M ${pts[0].x.toFixed(1)} ${pts[0].y.toFixed(1)}`;
+  for (let i = 0; i < pts.length - 1; i++) {
+    const p0 = pts[i - 1] || pts[i], p1 = pts[i], p2 = pts[i + 1], p3 = pts[i + 2] || p2;
+    const c1 = { x: p1.x + (p2.x - p0.x) / 6, y: p1.y + (p2.y - p0.y) / 6 };
+    const c2 = { x: p2.x - (p3.x - p1.x) / 6, y: p2.y - (p3.y - p1.y) / 6 };
+    d += ` C ${c1.x.toFixed(1)} ${c1.y.toFixed(1)}, ${c2.x.toFixed(1)} ${c2.y.toFixed(1)}, ${p2.x.toFixed(1)} ${p2.y.toFixed(1)}`;
+  }
+  $$(".th-base, .th-done").forEach((p) => p.setAttribute("d", d));
+  // the cut-outs: every block of text and every card, padded a little, so the thread passes behind them
+  const holes = $("#tmaskHoles");
+  holes.innerHTML = "";
+  const o = scrollY - off;
+  const blocks = $$("main h1, main h2, main h3, main h4, main p, main li, main dl, main label, main input, main .btn, main .tab, main .pill, main .card, main .panel, main .rerank, main .stream__win, main .radar, main .hero__window, footer.closing .wrap > *")
+    .filter((el) => !el.closest(".card, .rerank, .stream__win, .hero__window") || el.matches(".card, .rerank, .stream__win, .hero__window"));
+  const frag = document.createDocumentFragment();
+  for (const el of blocks) {
+    const r = el.getBoundingClientRect();
+    if (r.width < 2 || r.height < 2) continue;
+    const rect = document.createElementNS(NS, "rect");
+    const pad = 10;
+    rect.setAttribute("x", (r.left - pad).toFixed(1)); rect.setAttribute("y", (r.top + o - pad).toFixed(1));
+    rect.setAttribute("width", (r.width + pad * 2).toFixed(1)); rect.setAttribute("height", (r.height + pad * 2).toFixed(1));
+    rect.setAttribute("rx", "14");
+    frag.appendChild(rect);
+  }
+  holes.appendChild(frag);
+  $("#tmaskAll").setAttribute("width", W); $("#tmaskAll").setAttribute("height", docH);
+  // samples along the path: length, x, y (y made monotonic for the scroll lookup)
+  const path = $("#trailF .th-done");
+  const len = path.getTotalLength();
+  const N = 1600, S = new Float32Array((N + 1) * 3);
+  let maxY = -Infinity;
+  for (let i = 0; i <= N; i++) {
+    const l = (len * i) / N, p = path.getPointAtLength(l);
+    maxY = Math.max(maxY, p.y);
+    S[i * 3] = l; S[i * 3 + 1] = p.x; S[i * 3 + 2] = maxY;
+  }
+  $$(".th-done").forEach((p) => { p.style.strokeDasharray = `${len} ${len}`; });
+  // section nodes where the thread crosses each section's top, and the signposts in the gaps
+  const nodes = $("#trailNodes");
+  nodes.innerHTML = signs.map((g) => `<circle class="trail__node" cx="${g.x}" cy="${g.y}" r="5"/>`).join("");
+  const box = $("#signs");
+  box.style.height = docH + "px";
+  box.innerHTML = signs
+    .map((g) => `<a class="sign" href="#${g.id}" style="left:${g.x}px;top:${g.y}px" data-y="${g.y}"><b>${esc(SIGN[g.id][0])}</b><span>${esc(SIGN[g.id][1])}</span></a>`)
+    .join("");
+  thread = { len, S, N, signs };
+  tgtL = lengthAtY(readingY());
+  curL = tgtL;
+  paint(curL);
+}
+const readingY = () => scrollY + innerHeight * 0.55 - svgTop();
+function lengthAtY(y) {
+  const { S, N } = thread;
+  if (y <= S[2]) return 0;
+  let lo = 0, hi = N;
+  while (lo < hi) { const m = (lo + hi) >> 1; if (S[m * 3 + 2] < y) lo = m + 1; else hi = m; }
+  const i = Math.max(1, lo), y0 = S[(i - 1) * 3 + 2], y1 = S[i * 3 + 2];
+  const t = y1 > y0 ? (y - y0) / (y1 - y0) : 1;
+  return S[(i - 1) * 3] + (S[i * 3] - S[(i - 1) * 3]) * Math.min(1, Math.max(0, t));
+}
+let curL = 0, tgtL = 0, running = false, lastT = 0;
+function paint(l) {
+  if (!thread) return;
+  const off = String(thread.len - l);
+  $$(".th-done").forEach((p) => (p.style.strokeDashoffset = off));
+  const p = thread.path || (thread.path = $("#trailF .th-done"));
+  const pt = p.getPointAtLength(l);
+  $("#trailDot").setAttribute("transform", `translate(${pt.x.toFixed(2)} ${pt.y.toFixed(2)})`);
+  const y = pt.y;
+  $$("#signs .sign").forEach((s) => s.classList.toggle("is-on", Math.abs(+s.dataset.y - y) < innerHeight * 0.45 || +s.dataset.y < y));
+  $$("#trailNodes circle").forEach((c) => c.classList.toggle("is-on", +c.getAttribute("cy") <= y + 2));
+}
+function frame(now) {
+  const dt = Math.min(0.05, (now - lastT) / 1000);
+  lastT = now;
+  curL += (tgtL - curL) * (1 - Math.exp(-dt * 10));   // frame-rate independent easing: smooth at 60 or 120 Hz
+  if (Math.abs(tgtL - curL) < 0.4) curL = tgtL;
+  paint(curL);
+  if (curL !== tgtL) requestAnimationFrame(frame);
+  else running = false;
+}
+function onScrollThread() {
+  if (!thread) return;
+  tgtL = lengthAtY(readingY());
+  if (reduced) { curL = tgtL; paint(curL); return; }
+  if (!running) { running = true; lastT = performance.now(); requestAnimationFrame(frame); }
+}
+function updateDock() {
   const dock = $("#dock");
   dock.classList.toggle("is-on", scrollY > innerHeight * 0.6);
+  const pageTarget = scrollY + innerHeight * 0.55;
   let cur = 0;
   SECTIONS.forEach(([id], i) => { const el = id === "top" ? $(".hero") : document.getElementById(id); if (el && el.getBoundingClientRect().top + scrollY <= pageTarget) cur = i; });
   $("#dockSec").textContent = SECTIONS[cur][1];
@@ -584,20 +680,22 @@ function moveTrail() {
   const frac = Math.min(1, scrollY / Math.max(1, document.documentElement.scrollHeight - innerHeight));
   $("#dockFill").style.strokeDashoffset = String(94.25 * (1 - frac));
 }
-let trailRaf = 0;
 let movingT = 0;
 addEventListener("scroll", () => {
-  cancelAnimationFrame(trailRaf);
-  trailRaf = requestAnimationFrame(moveTrail);
+  onScrollThread();
+  updateDock();
   const dock = $("#dock");
   if (!dock.contains(document.activeElement)) dock.classList.add("is-moving");
   clearTimeout(movingT);
   movingT = setTimeout(() => dock.classList.remove("is-moving"), 450);
 }, { passive: true });
-let trailT = 0;
-const rebuild = () => { clearTimeout(trailT); trailT = setTimeout(buildTrail, 120); };
+let trailT = 0, lastH = 0, lastW = 0;
+const rebuild = () => { clearTimeout(trailT); trailT = setTimeout(() => { thread = null; buildTrail(); updateDock(); }, 150); };
 addEventListener("resize", rebuild);
-new ResizeObserver(rebuild).observe(document.body);
+new ResizeObserver(() => {
+  const h = document.documentElement.scrollHeight, w = document.documentElement.clientWidth;
+  if (h !== lastH || w !== lastW) { lastH = h; lastW = w; rebuild(); }
+}).observe(document.body);
 
 // dock buttons drive the same controls as the toolbar, and mirror their state
 $("#dockListen").addEventListener("click", () => $("#listenBtn").click());
@@ -614,6 +712,27 @@ $("#dockPause").addEventListener("click", (e) => {
   e.currentTarget.setAttribute("aria-pressed", String(on));
   e.currentTarget.setAttribute("aria-label", on ? "Play animations" : "Pause animations");
 });
+
+// ---------------------------------------------------------------- refresh countdown (beside the pipeline heading)
+function tickClock() {
+  if (!state.brief) return;
+  const span = (state.brief.refresh_hours || 6) * 3600e3;
+  const next = new Date(state.brief.generated_at).getTime() + span;
+  const left = Math.max(0, next - Date.now());
+  const h = Math.floor(left / 3600e3), m = Math.floor((left % 3600e3) / 60e3), sec = Math.floor((left % 60e3) / 1000);
+  $("#clockT").textContent = left ? `${h} h ${String(m).padStart(2, "0")} m ${String(sec).padStart(2, "0")} s` : "due now";
+  $("#clockFill").style.strokeDashoffset = String(326.7 * (left / span));
+  const ticks = $("#clockTicks");
+  if (!ticks.childElementCount) {
+    ticks.innerHTML = Array.from({ length: 60 }, (_, i) => {
+      const a = (i / 60) * Math.PI * 2, r1 = 40, r2 = i % 5 ? 43 : 45;
+      return `<line x1="${60 + r1 * Math.cos(a)}" y1="${60 + r1 * Math.sin(a)}" x2="${60 + r2 * Math.cos(a)}" y2="${60 + r2 * Math.sin(a)}"/>`;
+    }).join("");
+  }
+  const sNow = new Date().getSeconds();
+  [...ticks.children].forEach((l, i) => l.classList.toggle("on", i <= sNow));
+}
+setInterval(tickClock, 1000);
 
 // ---------------------------------------------------------------- boot
 async function boot() {
@@ -632,12 +751,14 @@ async function boot() {
   $("#panel-tea").hidden = state.mode !== "tea";
   $("#panel-full").hidden = state.mode !== "full";
   renderAll();
+  tickClock();
   await renderStatement();
   // the kit, on finished markup
   await import("./assets/system.js");
   await Promise.all([import("./assets/motion/motion.js"), import("./assets/layout/layout.js"), import("./assets/diagrams/mount.js")]);
   momentsMod = await import("./assets/moments/moments.js");
   buildTrail();
+  updateDock();
   setInterval(() => { renderStatus(); $("#pillUpdated").textContent = `Updated ${timeAgo(state.brief.generated_at)}`; }, 60000);
 }
 boot();

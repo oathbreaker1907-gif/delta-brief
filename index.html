@@ -83,6 +83,7 @@
       <div class="nav__item"><a class="nav__link" href="#start">Roles</a></div>
       <div class="nav__item"><a class="nav__link" href="#signals">Signals</a></div>
       <div class="nav__item"><a class="nav__link" href="#how">Pipeline</a></div>
+      <div class="nav__item"><a class="nav__link" href="about.html">About</a></div>
     </nav>
     <div class="nav__actions">
       <a class="nav__link" href="#start" id="navRole">Reading as CEO</a>
@@ -272,14 +273,20 @@
 
   <section class="section" id="how" aria-labelledby="how-h">
     <div class="wrap">
-      <div class="section-head">
-        <h2 id="how-h">How Spilld reads the news. <span class="muted" id="howSub">Every six hours, in about a minute.</span></h2>
+      <div class="grid start-head">
+        <div class="section-head span-7">
+          <h2 id="how-h">How Spilld reads the news. <span class="muted" id="howSub">Every six hours, in about a minute.</span></h2>
+        </div>
+        <div class="clock span-5" aria-live="off">
+          <svg class="clock__ring" viewBox="0 0 120 120" aria-hidden="true"><circle cx="60" cy="60" r="52" class="clock__track"/><circle cx="60" cy="60" r="52" class="clock__fill" id="clockFill"/><g class="clock__ticks" id="clockTicks"></g></svg>
+          <div><p class="clock__l">Next automatic refresh in</p><p class="clock__t" id="clockT">--</p><p class="clock__s">Or press Refresh now to run it straight away.</p></div>
+        </div>
       </div>
       <div class="grid">
         <article class="card span-7">
           <h3>One pass, three readers</h3>
           <p>Articles are grouped into stories on our side for free, so Gemini reads stories, not articles, then writes one brief per role.</p>
-          <div class="panel"><div class="dg" id="pipeDiagram" data-diagram data-dg-still></div></div>
+          <div class="panel"><div class="dg" id="pipeDiagram" data-diagram></div></div>
         </article>
         <article class="card span-5">
           <h3>Today's run in numbers</h3>
@@ -292,7 +299,12 @@
 </main>
 
 <footer class="footer closing footer--dark ground-inverse" id="contact" aria-labelledby="close-h">
-  <svg class="trail" id="trail" aria-hidden="true"><path class="trail__base" id="trailBase"/><path class="trail__done" id="trailDone"/><g id="trailNodes"></g><g class="trail__dot" id="trailDot"><circle class="trail__halo" r="14"/><circle class="trail__core" r="6"/></g></svg>
+  <svg class="trail trail--back" id="trail" aria-hidden="true"><path class="trail__base th-base"/><path class="trail__done th-done"/></svg>
+  <svg class="trail trail--front" id="trailF" aria-hidden="true">
+    <defs><mask id="tmask" maskUnits="userSpaceOnUse"><rect id="tmaskAll" x="0" y="0" width="100" height="100" fill="#fff"/><g id="tmaskHoles" fill="#000"></g></mask></defs>
+    <g mask="url(#tmask)"><path class="trail__base th-base"/><path class="trail__done th-done"/><g id="trailNodes"></g></g><g class="trail__dot" id="trailDot"><circle class="trail__halo" r="14"/><circle class="trail__core" r="6"/></g>
+  </svg>
+  <div class="signs" id="signs"></div>
   <div class="wrap">
     <div class="closing__cta close--type">
       <div class="section-head">

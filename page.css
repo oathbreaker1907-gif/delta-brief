@@ -294,3 +294,62 @@ html.calm .stream__list, html.calm .radar__sweep, html.calm .radar__blip, html.c
   .tools .act-btn { flex: 1 1 0; min-width: 0; padding: 0 10px; font-size: 14px; }
   .tools .act-btn .lbl { overflow: hidden; text-overflow: ellipsis; }
 }
+
+/* ================================================================ the thread, two layers */
+.trail--back { z-index: 0; }
+.trail--back .trail__base { stroke: var(--line-strong); opacity: .55; }
+.trail--back .trail__done { stroke: var(--accent); opacity: .22; }
+.trail--front { z-index: 3; }
+.trail .trail__base { stroke-dasharray: none; stroke-width: 1.5; }
+.trail--front .trail__base { stroke: #c9ccd3; stroke-dasharray: 1 6; stroke-width: 2; }
+.trail__done { stroke-width: 2.5; will-change: stroke-dashoffset; }
+#trailDot { will-change: transform; }
+.signs { position: absolute; top: 0; left: 0; width: 100%; z-index: 4; pointer-events: none; }
+.sign { position: absolute; transform: translate(-50%, -50%) scale(.92); opacity: 0; pointer-events: auto; display: grid; gap: 2px; padding: 10px 16px 10px 34px; border-radius: 14px; background: #fff; color: var(--ink); text-decoration: none; box-shadow: 0 0 0 1px var(--line), 0 14px 30px -18px rgb(20 22 27 / .45); transition: opacity 420ms cubic-bezier(.22,1,.36,1), transform 420ms cubic-bezier(.22,1,.36,1), box-shadow 180ms ease; white-space: nowrap; }
+.sign::before { content: ""; position: absolute; left: 14px; top: 50%; width: 9px; height: 9px; margin-top: -4.5px; border-radius: 50%; background: var(--accent); box-shadow: 0 0 0 0 color-mix(in oklab, var(--accent) 45%, transparent); animation: sign-ping 2.4s cubic-bezier(.2,.8,.2,1) infinite; }
+.sign b { font-weight: 500; font-size: 14px; } .sign span { font-size: 12.5px; color: var(--muted); }
+.sign.is-on { opacity: 1; transform: translate(-50%, -50%) scale(1); }
+.sign:hover { box-shadow: 0 0 0 1px var(--accent), 0 18px 34px -16px rgb(20 22 27 / .5); transform: translate(-50%, calc(-50% - 2px)) scale(1); }
+@keyframes sign-ping { 0% { box-shadow: 0 0 0 0 color-mix(in oklab, var(--accent) 45%, transparent); } 80%, 100% { box-shadow: 0 0 0 10px transparent; } }
+html.calm .sign::before { animation-play-state: paused; }
+@media (prefers-reduced-motion: reduce) { .sign { transition: none; opacity: 1; transform: translate(-50%, -50%); } .sign::before { animation: none; } }
+@media (max-width: 639px) { .sign { padding: 8px 12px 8px 28px; } .sign::before { left: 11px; } .sign span { display: none; } }
+
+/* the thread lives in the footer's markup but draws over the light page: fixed colours, not the footer's inverse ones */
+.trail, .signs { --accent: #d63343; --line-strong: #c9ccd3; --line: #e3e5ea; --ink: #14161b; --muted: #5c6270; --bg: #ffffff; }
+.sign { color: #14161b; } .sign b { color: #14161b; } .sign span { color: #5c6270; }
+
+/* live countdown beside the pipeline heading */
+.clock { display: flex; align-items: center; gap: var(--s-5); justify-self: stretch; padding: var(--s-4) var(--s-5); border: 1px solid var(--line); border-radius: var(--r-lg, 16px); background: #fff; }
+.clock__ring { width: 104px; height: 104px; flex: none; transform: rotate(-90deg); }
+.clock__track { fill: none; stroke: var(--surface); stroke-width: 8; }
+.clock__fill { fill: none; stroke: var(--accent); stroke-width: 8; stroke-linecap: round; stroke-dasharray: 326.7; transition: stroke-dashoffset 900ms cubic-bezier(.2,.8,.2,1); }
+.clock__ticks line { stroke: var(--line-strong); stroke-width: 1.5; }
+.clock__ticks line.on { stroke: var(--accent); }
+.clock__l, .clock__s { margin: 0; font-size: 13px; color: var(--muted); }
+.clock__t { margin: 2px 0 4px; font: var(--display-weight) 30px/1.1 var(--font-display); letter-spacing: -0.02em; font-variant-numeric: tabular-nums; }
+@media (max-width: 1023px) { .clock { display: none; } }
+
+/* ================================================================ phones: sections size to their content */
+@media (max-width: 639px) {
+  main > section:not(.hero), footer.closing { height: auto !important; min-height: 0 !important; padding-top: 72px; padding-bottom: 64px; }
+  .statement .mo-wh__text { font-size: 30px; }
+  .tools { flex-direction: column; align-items: stretch; }
+  .tools .act-btn { width: 100%; justify-content: center; }
+  .toolbar { gap: var(--s-3); }
+  .tabs { width: 100%; } .tabs .tab { flex: 1; justify-content: center; text-align: center; white-space: normal; line-height: 1.25; padding-block: 8px; height: auto; min-height: 44px; }
+  .roles { width: 100%; } .roles .tab { flex: 1; justify-content: center; }
+  .trail--back { opacity: .3; }
+  .trail--front .trail__base { opacity: .6; }
+  .tea-list .line { font-size: 16.5px; }
+  .dossier { padding: var(--s-5); }
+  .dossier__head h4 { font-size: 20px; }
+  .reading-as { margin-top: calc(-1 * var(--s-3)); }
+  .legend { font-size: 13px; }
+  .role-card { padding: var(--s-4); }
+  .rc-name { font-size: 21px; }
+}
+@media (max-width: 639px) {
+  main > section:not(.hero), footer.closing { padding-top: 64px !important; padding-bottom: 56px !important; }
+  .tools .act-btn { flex: none; height: 48px; min-height: 48px; }
+}
