@@ -70,69 +70,75 @@
  },
  {
   "id": "s-2026-11-30-c20",
-  "headline": "Magnite gains from Google antitrust ruling and CTV growth",
+  "headline": "Magnite gains from Google antitrust ruling and Connected TV growth",
   "terms": [
    "google_antitrust",
    "antitrust_ruling",
    "antitrust",
    "ruling",
+   "magnite",
    "magnite_gains",
    "gains_google",
    "ruling_boo",
-   "magnite",
-   "google",
    "boo",
+   "google",
    "magnite_leads",
-   "leads_tech"
+   "tech_strong"
   ],
   "dates": [
-   "2026-11-30"
+   "2026-11-30",
+   "2026-12-01"
   ],
   "first_seen": "2026-11-30",
-  "last_seen": "2026-11-30"
+  "last_seen": "2026-12-01"
  },
  {
   "id": "s-2026-11-30-c282",
-  "headline": "OpenAI details ad selection logic for ChatGPT",
+  "headline": "OpenAI details ad selection logic and updates agent builder",
   "terms": [
+   "chatgpt_ads",
    "openai_decides",
    "decides_chatgpt",
-   "chatgpt_ads",
    "ads_show",
-   "decides",
-   "show",
+   "chatgpt",
    "openai",
    "ads",
-   "chatgpt"
+   "one",
+   "decides",
+   "show",
+   "openai_retires",
+   "retires_one"
   ],
   "dates": [
-   "2026-11-30"
+   "2026-11-30",
+   "2026-12-01"
   ],
   "first_seen": "2026-11-30",
-  "last_seen": "2026-11-30"
+  "last_seen": "2026-12-01"
  },
  {
   "id": "s-2026-11-30-c60",
-  "headline": "OpenAI Expands Advertising Ambitions in Australia",
+  "headline": "OpenAI expands advertising operations in Australia",
   "terms": [
    "chatgpt_turns",
+   "turns",
+   "turns_users",
+   "users_1.2b",
+   "chatgpt",
+   "1.2b",
+   "users",
    "turns_four",
    "four_openai",
    "openai_ramps",
    "ramps_australian",
-   "australian_advertising",
-   "advertising_ambitions",
-   "ambitions_marketing-interactive",
-   "four",
-   "ramps",
-   "marketing-interactive",
-   "australian"
+   "australian_advertising"
   ],
   "dates": [
-   "2026-11-30"
+   "2026-11-30",
+   "2026-12-01"
   ],
   "first_seen": "2026-11-30",
-  "last_seen": "2026-11-30"
+  "last_seen": "2026-12-01"
  },
  {
   "id": "s-2026-11-30-c518",
@@ -228,7 +234,7 @@
  },
  {
   "id": "s-2026-11-30-c19",
-  "headline": "AI agents begin controlling holiday ad budgets and platform updates",
+  "headline": "AI agents begin controlling holiday ad budgets",
   "terms": [
    "need_know",
    "know",
@@ -244,10 +250,11 @@
    "shopping_retail"
   ],
   "dates": [
-   "2026-11-30"
+   "2026-11-30",
+   "2026-12-01"
   ],
   "first_seen": "2026-11-30",
-  "last_seen": "2026-11-30"
+  "last_seen": "2026-12-01"
  },
  {
   "id": "s-2026-11-30-c149",
@@ -343,27 +350,27 @@
  },
  {
   "id": "s-2026-11-30-c440",
-  "headline": "Indian Markets Focus on RBI Policy, GDP Data, and Crude Oil",
-  "tldr": "Dalal Street enters the week focused on upcoming RBI monetary policy, GDP data, crude oil prices, and foreign investor flows.",
+  "headline": "US stock markets open higher as technology stocks recover",
   "terms": [
+   "stock_market",
+   "market",
+   "stock",
    "gdp_data",
    "rbi_policy",
-   "policy_gdp",
    "gdp",
+   "market_2026-11-30",
+   "market_nasdaq",
+   "data_rbi",
    "policy",
-   "crude_oil",
-   "stock_market",
-   "data",
-   "rbi",
-   "market",
-   "oil",
-   "crude"
+   "nasdaq",
+   "policy_gdp"
   ],
   "dates": [
-   "2026-11-30"
+   "2026-11-30",
+   "2026-12-01"
   ],
   "first_seen": "2026-11-30",
-  "last_seen": "2026-11-30"
+  "last_seen": "2026-12-01"
  },
  {
   "id": "s-2026-11-30-c515",
@@ -415,26 +422,27 @@
  },
  {
   "id": "s-2026-11-30-c328",
-  "headline": "OpenAI challenges Delhi High Court copyright ruling on overseas AI training",
+  "headline": "OpenAI challenges Delhi High Court copyright ruling on training",
   "terms": [
-   "openai_challenges",
-   "copyright",
-   "training",
    "copyright_law",
    "overseas_training",
-   "openai",
-   "challenges",
-   "ruling",
-   "law",
+   "copyright",
+   "training",
    "overseas",
-   "delhi",
-   "indian_copyright"
+   "openai",
+   "openai_challenges",
+   "law",
+   "indian_copyright",
+   "ruling",
+   "challenges_delhi",
+   "challenges"
   ],
   "dates": [
-   "2026-11-30"
+   "2026-11-30",
+   "2026-12-01"
   ],
   "first_seen": "2026-11-30",
-  "last_seen": "2026-11-30"
+  "last_seen": "2026-12-01"
  },
  {
   "id": "s-2026-11-30-c4",
@@ -484,49 +492,51 @@
  },
  {
   "id": "s-2026-11-30-c330",
-  "headline": "OpenAI Countersues Apple Over AI Hardware Trade Secrets",
+  "headline": "OpenAI Countersues Apple Over Trade Secrets and Supplier Pressure",
   "terms": [
+   "theft_supplier",
    "openai_countersues",
    "countersues_apple",
-   "apple",
-   "trade_secrets",
+   "trade_secret",
    "trade",
+   "apple",
    "openai",
    "countersues",
-   "iphone",
-   "maker",
-   "secrets",
-   "apple_alleged",
-   "alleged_trade"
+   "secret",
+   "theft",
+   "supplier",
+   "openai_countersuing"
   ],
   "dates": [
-   "2026-11-30"
+   "2026-11-30",
+   "2026-12-01"
   ],
   "first_seen": "2026-11-30",
-  "last_seen": "2026-11-30"
+  "last_seen": "2026-12-01"
  },
  {
   "id": "s-2026-11-30-c101",
-  "headline": "Bosch achieves 72% higher ROAS with Amazon DSP AI",
+  "headline": "Bosch records 72% higher ROAS with Amazon DSP AI",
   "terms": [
-   "ai-powered_advertising",
-   "ai-powered",
-   "advertising_platform",
-   "platform_unveiled",
-   "advertising",
-   "unveiled",
-   "platform",
    "bosch_achieves",
    "achieves_72%",
    "72%_higher",
    "higher_roas",
-   "roas_amazon"
+   "roas_amazon",
+   "amazon_dsp",
+   "dsp_ai-powered",
+   "advertising_solutions",
+   "ai-powered_advertising",
+   "72%",
+   "roas",
+   "dsp"
   ],
   "dates": [
-   "2026-11-30"
+   "2026-11-30",
+   "2026-12-01"
   ],
   "first_seen": "2026-11-30",
-  "last_seen": "2026-11-30"
+  "last_seen": "2026-12-01"
  },
  {
   "id": "s-2026-11-30-c464",
@@ -596,5 +606,280 @@
   ],
   "first_seen": "2026-11-30",
   "last_seen": "2026-11-30"
+ },
+ {
+  "id": "s-2026-12-01-c31",
+  "headline": "Google Plans Search Agent and AI Console Click Data for 2027",
+  "terms": [
+   "google_search",
+   "search",
+   "google",
+   "search_console",
+   "console",
+   "click_data",
+   "agent",
+   "click",
+   "become",
+   "features",
+   "search_agent",
+   "agent_roadmap"
+  ],
+  "dates": [
+   "2026-12-01"
+  ],
+  "first_seen": "2026-12-01",
+  "last_seen": "2026-12-01"
+ },
+ {
+  "id": "s-2026-12-01-c365",
+  "headline": "Apple Signs News Publishers to Power Siri AI Responses",
+  "terms": [
+   "siri",
+   "apple",
+   "publishers",
+   "responses",
+   "siri_responses",
+   "deals",
+   "power",
+   "publishers_power",
+   "deals_publishers",
+   "apple_signs",
+   "power_siri",
+   "publishers_make"
+  ],
+  "dates": [
+   "2026-12-01"
+  ],
+  "first_seen": "2026-12-01",
+  "last_seen": "2026-12-01"
+ },
+ {
+  "id": "s-2026-12-01-c220",
+  "headline": "Trump Warns Europe Against Implementing 3% Digital Tax",
+  "terms": [
+   "trump_warns",
+   "warns_europe",
+   "europe_off",
+   "off_digital",
+   "digital_tax",
+   "tax_google",
+   "google_meta",
+   "meta_amazon",
+   "amazon_here",
+   "here_lose",
+   "lose",
+   "trump"
+  ],
+  "dates": [
+   "2026-12-01"
+  ],
+  "first_seen": "2026-12-01",
+  "last_seen": "2026-12-01"
+ },
+ {
+  "id": "s-2026-12-01-c198",
+  "headline": "Meta avoids EU fine by introducing two-click reporting tool",
+  "terms": [
+   "reporting_illegal",
+   "illegal_content",
+   "illegal",
+   "reporting",
+   "content",
+   "meta_finally",
+   "finally_makes",
+   "makes_reporting",
+   "content_facebook",
+   "instagram_easier",
+   "facebook_instagram",
+   "meta"
+  ],
+  "dates": [
+   "2026-12-01"
+  ],
+  "first_seen": "2026-12-01",
+  "last_seen": "2026-12-01"
+ },
+ {
+  "id": "s-2026-12-01-c519",
+  "headline": "EU prepares gatekeeper rules for Amazon and Microsoft cloud",
+  "terms": [
+   "amazon_microsoft",
+   "microsoft_cloud",
+   "cloud",
+   "microsoft",
+   "amazon",
+   "gatekeeper_rules",
+   "gatekeeper",
+   "cloud_services",
+   "rules_sources",
+   "cloud_units",
+   "tech_gatekeeper",
+   "gatekeepers"
+  ],
+  "dates": [
+   "2026-12-01"
+  ],
+  "first_seen": "2026-12-01",
+  "last_seen": "2026-12-01"
+ },
+ {
+  "id": "s-2026-12-01-c28",
+  "headline": "Wisevoter report finds less than half of programmatic ad spend reaches quality media",
+  "terms": [
+   "half_programmatic",
+   "programmatic_spend",
+   "spend_reaches",
+   "reaches_quality",
+   "quality_media",
+   "programmatic",
+   "quality",
+   "reaches",
+   "spend",
+   "half",
+   "media"
+  ],
+  "dates": [
+   "2026-12-01"
+  ],
+  "first_seen": "2026-12-01",
+  "last_seen": "2026-12-01"
+ },
+ {
+  "id": "s-2026-12-01-c200",
+  "headline": "Amazon ad sales surpass YouTube revenue",
+  "terms": [
+   "amazon_now",
+   "now_sells",
+   "sells_ads",
+   "ads_youtube",
+   "youtube_agents",
+   "agents_don",
+   "don_look",
+   "look_ads",
+   "ads_nasdaq",
+   "nasdaq_amzn",
+   "ads",
+   "amzn"
+  ],
+  "dates": [
+   "2026-12-01"
+  ],
+  "first_seen": "2026-12-01",
+  "last_seen": "2026-12-01"
+ },
+ {
+  "id": "s-2026-12-01-c192",
+  "headline": "Meta reports surge in Muse AI users and Cyber Week traffic",
+  "terms": [
+   "meta_muse",
+   "meta",
+   "muse",
+   "revenue",
+   "meta_meta",
+   "muse_unlock",
+   "unlock_revenue",
+   "revenue_stream",
+   "muse_drives",
+   "drives_70%",
+   "70%_agent",
+   "agent_traffic"
+  ],
+  "dates": [
+   "2026-12-01"
+  ],
+  "first_seen": "2026-12-01",
+  "last_seen": "2026-12-01"
+ },
+ {
+  "id": "s-2026-12-01-c719",
+  "headline": "Economists forecast Reserve Bank of India rate hike",
+  "terms": [
+   "bps",
+   "rate",
+   "rbi",
+   "december",
+   "hike",
+   "bps_december",
+   "rate_hike",
+   "repo_rate",
+   "repo",
+   "rbi_rate",
+   "sbi",
+   "rate_bps"
+  ],
+  "dates": [
+   "2026-12-01"
+  ],
+  "first_seen": "2026-12-01",
+  "last_seen": "2026-12-01"
+ },
+ {
+  "id": "s-2026-12-01-c631",
+  "headline": "Deutsche Bank projects three more Federal Reserve rate hikes",
+  "terms": [
+   "rate_hikes",
+   "hikes",
+   "fed_rate",
+   "rate",
+   "fed",
+   "hikes_impact",
+   "impact_markets",
+   "markets",
+   "wobbling_stock",
+   "market_means",
+   "means_fed",
+   "philippine_peso"
+  ],
+  "dates": [
+   "2026-12-01"
+  ],
+  "first_seen": "2026-12-01",
+  "last_seen": "2026-12-01"
+ },
+ {
+  "id": "s-2026-12-01-c639",
+  "headline": "Bond markets demand higher interest rates to inflate away debt",
+  "terms": [
+   "higher_interest",
+   "interest_rates",
+   "higher",
+   "interest",
+   "rates",
+   "economy_withstand",
+   "withstand_higher",
+   "data_ease",
+   "ease_calls",
+   "calls_higher",
+   "withstand",
+   "economy"
+  ],
+  "dates": [
+   "2026-12-01"
+  ],
+  "first_seen": "2026-12-01",
+  "last_seen": "2026-12-01"
+ },
+ {
+  "id": "s-2026-12-01-c20",
+  "headline": "The Trade Desk delivers strong Q3 advertising software earnings",
+  "terms": [
+   "advertising_software",
+   "software_earnings",
+   "earnings_trade",
+   "desk_simply",
+   "simply_best",
+   "trade_desk",
+   "simply",
+   "software",
+   "earnings",
+   "desk",
+   "trade",
+   "best"
+  ],
+  "dates": [
+   "2026-12-01"
+  ],
+  "first_seen": "2026-12-01",
+  "last_seen": "2026-12-01"
  }
 ]
