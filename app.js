@@ -214,6 +214,7 @@ function renderReader(animate) {
   $$("#roles [data-role], #roleCards [data-role]").forEach((b) => b.setAttribute("aria-checked", String(b.dataset.role === r)));
   $("#asRole").textContent = `the ${ROLES[r].name} of Media.net`;
   $("#navRole").textContent = `Reading as ${ROLES[r].name}`;
+  $("#dockRole span").textContent = ROLES[r].name;
   renderTea(animate);
   renderFull(animate);
   renderStatus();
@@ -280,6 +281,8 @@ function renderPipeline() {
 }
 
 function renderAll(animate = false) {
+  renderRerank();
+  renderStream();
   renderHero();
   renderReader(animate);
   renderSignals();
@@ -364,7 +367,7 @@ function stopListening() {
   synth?.cancel();
   const b = $("#listenBtn");
   b.setAttribute("aria-pressed", "false");
-  $(".lbl", b).textContent = "Listen";
+  $(".lbl", b).textContent = "Listen to the brief";
   $$(".is-reading").forEach((x) => x.classList.remove("is-reading"));
 }
 $("#listenBtn").addEventListener("click", () => {
@@ -373,7 +376,7 @@ $("#listenBtn").addEventListener("click", () => {
   const r = state.role, dg = digest(r);
   speaking = true;
   $("#listenBtn").setAttribute("aria-pressed", "true");
-  $("#listenBtn .lbl").textContent = "Stop";
+  $("#listenBtn .lbl").textContent = "Stop listening";
   const voice = synth.getVoices().find((v) => /en-(IN|GB|US)/.test(v.lang));
   const say = (t, end) => { const u = new SpeechSynthesisUtterance(t); if (voice) u.voice = voice; u.rate = 1.05; if (end) u.onend = end; synth.speak(u); };
   say(`The tea for Media.net's ${ROLES[r].name}. ${dg.picture}`);
@@ -474,6 +477,144 @@ $("#labForm").addEventListener("submit", async (e) => {
   }
 });
 
+// ---------------------------------------------------------------- live re-rank widget (beside the role heading)
+const RK_H = 26;
+function renderRerank(role = state.role) {
+  const list = $("#rerank");
+  if (!list || !state.brief) return;
+  $("#rerankRole").textContent = ROLES[role].name;
+  const pool = [...new Set(Object.keys(ROLES).flatMap((r) => ranked(r).filter((s) => !s.is_bubble_candidate).slice(0, 4).map((s) => s.id)))];
+  if (list.dataset.edition !== state.brief.generated_at) {
+    list.dataset.edition = state.brief.generated_at;
+    list.innerHTML = pool.map((id) => `<li data-id="${esc(id)}"><span class="rk"></span><span class="tt">${esc(S(id).headline)}</span><span class="bar"><i></i></span></li>`).join("");
+  }
+  const order = ranked(role).filter((s) => pool.includes(s.id)).slice(0, 4).map((s) => s.id);
+  $$("li", list).forEach((li) => {
+    const i = order.indexOf(li.dataset.id);
+    const prev = li.dataset.pos;
+    li.style.transform = `translateY(${(i < 0 ? 4 : i) * RK_H}px)`;
+    li.style.opacity = i < 0 ? "0" : "1";
+    $(".rk", li).textContent = i < 0 ? "" : i + 1;
+    $(".bar i", li).style.transform = `scaleX(${((S(li.dataset.id).relevance?.[role] ?? 0) / 100).toFixed(2)})`;
+    if (prev !== undefined && String(i) !== prev && i >= 0 && !reduced) { li.classList.remove("flash"); void li.offsetWidth; li.classList.add("flash"); }
+    li.dataset.pos = String(i);
+  });
+}
+$$("#roleCards [data-role]").forEach((c) => {
+  c.addEventListener("mouseenter", () => renderRerank(c.dataset.role));
+  c.addEventListener("focus", () => renderRerank(c.dataset.role));
+  c.addEventListener("mouseleave", () => renderRerank());
+});
+
+// ---------------------------------------------------------------- headline stream (beside the big picture)
+function renderStream() {
+  const ul = $("#stream");
+  if (!ul || !state.brief) return;
+  const hot = new Set(digest().tea.map((t) => t.id));
+  const items = state.brief.stories
+    .map((s) => `<li class="${hot.has(s.id) ? "hot" : ""}"><span>${esc(s.headline)}</span><span class="o">${plural(s.outlet_count, "outlet")}</span></li>`)
+    .join("");
+  ul.innerHTML = items + items; // doubled so the upward loop is seamless
+  $("#streamCount").textContent = fmt(state.brief.funnel.fetched);
+}
+
+// ---------------------------------------------------------------- scroll trail + dock
+const SECTIONS = [["top", "Top"], ["start", "Roles"], ["picture", "Big picture"], ["brief", "Your brief"], ["signals", "Signals"], ["how", "Pipeline"], ["contact", "The end"]];
+let trail = null;
+function buildTrail() {
+  const svg = $("#trail");
+  const docH = document.documentElement.scrollHeight - (svg.getBoundingClientRect().top + scrollY);
+  const W = document.documentElement.clientWidth;
+  svg.setAttribute("height", docH);
+  svg.setAttribute("viewBox", `0 0 ${W} ${docH}`);
+  svg.style.height = docH + "px";
+  const wrap = $("main .wrap");
+  const wr = wrap.getBoundingClientRect();
+  const edge = wr.left + parseFloat(getComputedStyle(wrap).paddingLeft);
+  const L = Math.max(10, edge / 2), R = W - L;
+  const secs = SECTIONS.slice(1).map(([id]) => document.getElementById(id)).filter(Boolean);
+  const off = svg.getBoundingClientRect().top + scrollY;
+  const top = (el) => el.getBoundingClientRect().top + scrollY - off;
+  // on phones the hero text runs edge to edge, so the trail starts below it
+  const heroR = $(".hero").getBoundingClientRect();
+  let x = L, y = (W < 640 ? heroR.bottom - 24 : heroR.top + 120) + scrollY - off;
+  let d = `M ${x} ${y}`;
+  const nodes = [];
+  secs.forEach((el, i) => {
+    const t = top(el);
+    const pad = parseFloat(getComputedStyle(el).paddingTop) || 80;
+    const y0 = t + pad * 0.2, y1 = t + pad * 0.7;
+    const nx = x === L ? R : L;
+    const k = (y1 - y0) * 0.65;
+    d += ` L ${x} ${y0} C ${x} ${y0 + k}, ${nx} ${y1 - k}, ${nx} ${y1}`;
+    nodes.push({ x: (x + nx) / 2, y: (y0 + y1) / 2, id: el.id });
+    x = nx; y = y1;
+  });
+  d += ` L ${x} ${docH - 60}`;
+  $("#trailBase").setAttribute("d", d);
+  $("#trailDone").setAttribute("d", d);
+  $("#trailNodes").innerHTML = nodes.map((n) => `<circle class="trail__node" cx="${n.x}" cy="${n.y}" r="4.5" data-id="${n.id}"/>`).join("");
+  const path = $("#trailDone");
+  const len = path.getTotalLength();
+  const samples = [];
+  for (let i = 0; i <= 600; i++) { const l = (len * i) / 600; samples.push([l, path.getPointAtLength(l).y]); }
+  path.style.strokeDasharray = `${len} ${len}`;
+  trail = { len, samples, nodes };
+  moveTrail();
+}
+function moveTrail() {
+  if (!trail) return;
+  const target = scrollY + innerHeight * 0.55 - ($("#trail").getBoundingClientRect().top + scrollY);
+  let lo = 0;
+  while (lo < trail.samples.length - 1 && trail.samples[lo + 1][1] <= target) lo++;
+  const l = trail.samples[lo][0];
+  const path = $("#trailDone");
+  path.style.strokeDashoffset = String(trail.len - l);
+  const pt = path.getPointAtLength(l);
+  $("#trailDot").setAttribute("transform", `translate(${pt.x} ${pt.y})`);
+  $$("#trailNodes circle").forEach((c) => c.classList.toggle("is-on", Number(c.getAttribute("cy")) <= target));
+  const pageTarget = scrollY + innerHeight * 0.55;
+  // dock: show after the hero, name the section under the reading line
+  const dock = $("#dock");
+  dock.classList.toggle("is-on", scrollY > innerHeight * 0.6);
+  let cur = 0;
+  SECTIONS.forEach(([id], i) => { const el = id === "top" ? $(".hero") : document.getElementById(id); if (el && el.getBoundingClientRect().top + scrollY <= pageTarget) cur = i; });
+  $("#dockSec").textContent = SECTIONS[cur][1];
+  $("#dockStep").textContent = `${cur + 1} of ${SECTIONS.length} sections`;
+  const frac = Math.min(1, scrollY / Math.max(1, document.documentElement.scrollHeight - innerHeight));
+  $("#dockFill").style.strokeDashoffset = String(94.25 * (1 - frac));
+}
+let trailRaf = 0;
+let movingT = 0;
+addEventListener("scroll", () => {
+  cancelAnimationFrame(trailRaf);
+  trailRaf = requestAnimationFrame(moveTrail);
+  const dock = $("#dock");
+  if (!dock.contains(document.activeElement)) dock.classList.add("is-moving");
+  clearTimeout(movingT);
+  movingT = setTimeout(() => dock.classList.remove("is-moving"), 450);
+}, { passive: true });
+let trailT = 0;
+const rebuild = () => { clearTimeout(trailT); trailT = setTimeout(buildTrail, 120); };
+addEventListener("resize", rebuild);
+new ResizeObserver(rebuild).observe(document.body);
+
+// dock buttons drive the same controls as the toolbar, and mirror their state
+$("#dockListen").addEventListener("click", () => $("#listenBtn").click());
+$("#dockRefresh").addEventListener("click", () => $("#refreshBtn").click());
+new MutationObserver(() => {
+  $("#dockListen").setAttribute("aria-pressed", $("#listenBtn").getAttribute("aria-pressed"));
+  $("#dockListen span").textContent = $("#listenBtn").getAttribute("aria-pressed") === "true" ? "Stop" : "Listen";
+  $("#dockRefresh").classList.toggle("is-busy", $("#refreshBtn").classList.contains("is-busy"));
+  $("#dockRefresh span").textContent = $("#refreshBtn").classList.contains("is-busy") ? "Refreshing" : "Refresh";
+}).observe($("#brief .tools"), { subtree: true, attributes: true, childList: true, characterData: true });
+$("#dockPause").addEventListener("click", (e) => {
+  const on = !document.documentElement.classList.contains("calm");
+  document.documentElement.classList.toggle("calm", on);
+  e.currentTarget.setAttribute("aria-pressed", String(on));
+  e.currentTarget.setAttribute("aria-label", on ? "Play animations" : "Pause animations");
+});
+
 // ---------------------------------------------------------------- boot
 async function boot() {
   let brief;
@@ -496,6 +637,7 @@ async function boot() {
   await import("./assets/system.js");
   await Promise.all([import("./assets/motion/motion.js"), import("./assets/layout/layout.js"), import("./assets/diagrams/mount.js")]);
   momentsMod = await import("./assets/moments/moments.js");
+  buildTrail();
   setInterval(() => { renderStatus(); $("#pillUpdated").textContent = `Updated ${timeAgo(state.brief.generated_at)}`; }, 60000);
 }
 boot();

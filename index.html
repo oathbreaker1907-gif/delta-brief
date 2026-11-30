@@ -120,8 +120,14 @@
 
   <section class="section" id="start" aria-labelledby="start-h" style="--hm: 2">
     <div class="wrap">
-      <div class="section-head">
-        <h2 id="start-h">Pick your role at Media.net. <span class="muted">The whole brief re-ranks for it.</span></h2>
+      <div class="grid start-head">
+        <div class="section-head span-7">
+          <h2 id="start-h">Pick your role at Media.net. <span class="muted">The whole brief re-ranks for it.</span></h2>
+        </div>
+        <div class="rerank span-5" aria-hidden="true">
+          <p class="rerank__l">Today's top stories, ranked for the <b id="rerankRole">CEO</b></p>
+          <ol class="rerank__list" id="rerank"></ol>
+        </div>
       </div>
       <div class="grid role-cards" role="radiogroup" aria-label="Your role at Media.net" id="roleCards">
         <button class="card role-card span-4" type="button" role="radio" aria-checked="true" data-role="ceo">
@@ -161,7 +167,13 @@
   <section class="section statement" id="picture" data-moment="word-highlight" aria-labelledby="picture-h">
     <div class="wrap">
       <h2 class="t-label" id="picture-h">The big picture for Media.net's <span id="picRole">CEO</span></h2>
-      <p class="mo-wh__text" id="pictureText">Loading today's overview.</p>
+      <div class="grid pic-grid">
+        <p class="mo-wh__text span-7" id="pictureText">Loading today's overview.</p>
+        <div class="stream span-5" aria-hidden="true">
+          <p class="stream__l"><span id="streamCount">1,000+</span> articles in, one sentence out</p>
+          <div class="stream__win"><ul class="stream__list" id="stream"></ul></div>
+        </div>
+      </div>
     </div>
   </section>
 
@@ -182,8 +194,8 @@
           <button class="tab" role="radio" aria-checked="false" data-role="cfo">CFO</button>
         </div>
         <div class="tools">
-          <button class="btn btn--secondary btn--sm" type="button" id="listenBtn" aria-pressed="false"><span class="eq" aria-hidden="true"><i></i><i></i><i></i></span><span class="lbl">Listen</span></button>
-          <button class="btn btn--secondary btn--sm" type="button" id="refreshBtn"><span class="lbl">Refresh now</span></button>
+          <button class="btn btn--primary act-btn" type="button" id="listenBtn" aria-pressed="false"><svg class="act-ic ic-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M11 5 6 9H2v6h4l5 4V5z"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/></svg><span class="eq" aria-hidden="true"><i></i><i></i><i></i></span><span class="lbl">Listen to the brief</span></button>
+          <button class="btn btn--primary act-btn" type="button" id="refreshBtn"><svg class="act-ic ic-spin" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12a9 9 0 0 0-9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/><path d="M3 12a9 9 0 0 0 9 9 9.75 9.75 0 0 0 6.74-2.74L21 16"/><path d="M16 16h5v5"/></svg><span class="lbl">Refresh now</span></button>
         </div>
       </div>
       <p class="status t-small" id="status" aria-live="polite"></p>
@@ -218,8 +230,17 @@
 
   <section class="section" id="signals" aria-labelledby="signals-h">
     <div class="wrap">
-      <div class="section-head">
-        <h2 id="signals-h">Signals your ranking would miss. <span class="muted">Plus a checker for any article you find.</span></h2>
+      <div class="grid start-head">
+        <div class="section-head span-7">
+          <h2 id="signals-h">Signals your ranking would miss. <span class="muted">Plus a checker for any article you find.</span></h2>
+        </div>
+        <svg class="radar span-5" viewBox="0 0 200 200" aria-hidden="true">
+          <defs><linearGradient id="sweepG" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#d63343" stop-opacity="0"/><stop offset="1" stop-color="#d63343" stop-opacity=".35"/></linearGradient></defs>
+          <circle cx="100" cy="100" r="96" class="radar__ring"/><circle cx="100" cy="100" r="64" class="radar__ring"/><circle cx="100" cy="100" r="32" class="radar__ring"/>
+          <path d="M100 4v192M4 100h192" class="radar__ring"/>
+          <g class="radar__sweep"><path d="M100 100 L100 4 A96 96 0 0 1 183 52 Z" fill="url(#sweepG)"/></g>
+          <circle cx="146" cy="58" r="5" class="radar__blip b1"/><circle cx="62" cy="132" r="4" class="radar__blip b2"/><circle cx="128" cy="150" r="4" class="radar__blip b3"/><circle cx="72" cy="66" r="3" class="radar__blip b4"/>
+        </svg>
       </div>
       <div class="grid">
         <article class="card span-4" id="quietCard">
@@ -271,6 +292,7 @@
 </main>
 
 <footer class="footer closing footer--dark ground-inverse" id="contact" aria-labelledby="close-h">
+  <svg class="trail" id="trail" aria-hidden="true"><path class="trail__base" id="trailBase"/><path class="trail__done" id="trailDone"/><g id="trailNodes"></g><g class="trail__dot" id="trailDot"><circle class="trail__halo" r="14"/><circle class="trail__core" r="6"/></g></svg>
   <div class="wrap">
     <div class="closing__cta close--type">
       <div class="section-head">
@@ -297,6 +319,13 @@
   </div>
 </footer>
 
+<div class="dock" id="dock" aria-label="Quick actions">
+  <div class="dock__prog" aria-live="off"><svg class="dock__ring" viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="18" r="15" class="dock__track"/><circle cx="18" cy="18" r="15" class="dock__fill" id="dockFill"/></svg><span><b id="dockSec">Roles</b><span class="dock__sub" id="dockStep">2 of 6</span></span></div>
+  <button class="dock__btn" type="button" id="dockListen" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11 5 6 9H2v6h4l5 4V5z"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/></svg><span>Listen</span></button>
+  <button class="dock__btn dock__btn--solid" type="button" id="dockRefresh"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12a9 9 0 0 0-9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/><path d="M3 12a9 9 0 0 0 9 9 9.75 9.75 0 0 0 6.74-2.74L21 16"/><path d="M16 16h5v5"/></svg><span>Refresh</span></button>
+  <a class="dock__btn dock__role" href="#start" id="dockRole"><span>CEO</span></a>
+  <button class="dock__btn dock__pause" type="button" id="dockPause" aria-pressed="false" aria-label="Pause animations"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5v14M15 5v14"/></svg></button>
+</div>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 <script type="module" src="app.js"></script>
 </body>

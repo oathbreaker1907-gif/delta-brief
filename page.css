@@ -184,4 +184,113 @@ main > section.reader.is-full { height: auto; min-height: 200vh; min-height: 200
 
 .role-card { display: flex; flex-direction: column; }
 .role-card .rc-viz-l { margin-top: auto; padding-top: var(--s-3); font-size: 14px; color: var(--ink); font-weight: 500; }
-.rc-viz { --p-h: 190px; margin-top: var(--s-2); }
+.rc-viz { --p-h: 128px; margin-top: var(--s-2); }
+
+/* ================================================================ scroll trail: a path that weaves through the page */
+.trail { position: absolute; top: 0; left: 0; width: 100%; z-index: 0; pointer-events: none; overflow: visible; }
+footer.closing { position: static; }
+.trail__base { fill: none; stroke: var(--line-strong); stroke-width: 1.5; stroke-dasharray: 2 7; stroke-linecap: round; }
+.trail__done { fill: none; stroke: var(--accent); stroke-width: 2.5; stroke-linecap: round; }
+.trail__node { fill: var(--bg); stroke: var(--line-strong); stroke-width: 1.5; transition: fill 240ms cubic-bezier(.2,.8,.2,1), stroke 240ms cubic-bezier(.2,.8,.2,1), r 240ms cubic-bezier(.2,.8,.2,1); }
+.trail__node.is-on { fill: var(--accent); stroke: var(--accent); r: 6px; }
+.trail__core { fill: var(--accent); stroke: #fff; stroke-width: 2.5; }
+.trail__halo { fill: var(--accent); opacity: .18; transform-box: fill-box; transform-origin: center; animation: trail-pulse 1.8s cubic-bezier(.2,.8,.2,1) infinite; }
+@keyframes trail-pulse { 0% { transform: scale(.5); opacity: .35; } 100% { transform: scale(1.6); opacity: 0; } }
+.footer .trail__base { stroke: rgb(255 255 255 / .2); }
+
+/* ================================================================ live re-rank widget beside the role heading */
+.start-head { align-items: end; margin-bottom: var(--s-6); }
+.start-head > .section-head { margin-bottom: 0; }
+.rerank { border: 1px solid var(--line); border-radius: var(--r-lg, 16px); padding: var(--s-3) var(--s-4); background: #fff; }
+.rerank__l { margin: 0 0 var(--s-2); font-size: 13px; color: var(--muted); }
+.rerank__l b { color: var(--accent); font-weight: 500; }
+.rerank__list { list-style: none; margin: 0; padding: 0; position: relative; height: calc(4 * 26px); }
+.rerank__list li { position: absolute; left: 0; right: 0; height: 22px; display: grid; grid-template-columns: 18px 1fr 64px; gap: 8px; align-items: center; font-size: 13px; transition: transform 520ms cubic-bezier(.22,1,.36,1), opacity 300ms ease; }
+.rerank__list .rk { color: var(--accent); font-weight: 500; }
+.rerank__list .tt { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.rerank__list .bar { height: 6px; border-radius: 3px; background: var(--surface); overflow: hidden; }
+.rerank__list .bar i { display: block; height: 100%; background: var(--accent); border-radius: 3px; transform-origin: left; transition: transform 520ms cubic-bezier(.22,1,.36,1); }
+.rerank__list li.flash { animation: rk-flash 700ms ease; }
+@keyframes rk-flash { 0% { background: color-mix(in oklab, var(--accent) 12%, transparent); } 100% { background: transparent; } }
+
+/* ================================================================ headline stream beside the big picture */
+.pic-grid { align-items: center; }
+.stream__l { margin: 0 0 var(--s-3); font-size: 13px; color: var(--muted); }
+.stream__l span { color: var(--accent); font-weight: 500; }
+.stream__win { height: 360px; overflow: hidden; -webkit-mask-image: linear-gradient(transparent, #000 18%, #000 70%, transparent); mask-image: linear-gradient(transparent, #000 18%, #000 70%, transparent); }
+.stream__list { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; animation: stream-up 40s linear infinite; }
+.stream__list li { display: grid; grid-template-columns: 8px 1fr auto; gap: 10px; align-items: center; padding: 9px 12px; border-radius: 10px; background: var(--surface); font-size: 13px; line-height: 1.35; }
+.stream__list li::before { content: ""; width: 6px; height: 6px; border-radius: 50%; background: var(--line-strong); }
+.stream__list li.hot::before { background: var(--accent); box-shadow: 0 0 0 4px color-mix(in oklab, var(--accent) 18%, transparent); }
+.stream__list li.hot { background: #fff; box-shadow: 0 0 0 1px color-mix(in oklab, var(--accent) 35%, transparent); }
+.stream__list .o { color: var(--muted); font-size: 12px; white-space: nowrap; }
+@keyframes stream-up { from { transform: translateY(0); } to { transform: translateY(-50%); } }
+.stream__win:hover .stream__list { animation-play-state: paused; }
+
+/* ================================================================ radar beside Signals */
+.radar { width: 170px; height: 170px; }
+.radar__ring { fill: none; stroke: var(--line-strong); stroke-width: 1; }
+.radar__sweep { transform-origin: 100px 100px; animation: radar-spin 3.6s linear infinite; }
+.radar__blip { fill: var(--accent); opacity: 0; animation: radar-blip 3.6s linear infinite; }
+.radar__blip.b1 { animation-delay: .35s; } .radar__blip.b2 { animation-delay: 2.1s; } .radar__blip.b3 { animation-delay: 1.5s; } .radar__blip.b4 { animation-delay: 3s; }
+@keyframes radar-spin { to { transform: rotate(360deg); } }
+@keyframes radar-blip { 0% { opacity: 1; } 60% { opacity: .1; } 100% { opacity: 0; } }
+
+/* ================================================================ action buttons in the toolbar */
+.act-btn { gap: 8px; }
+.act-ic { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+#listenBtn[aria-pressed="true"] { background: color-mix(in oklab, var(--action) 86%, var(--ink)); }
+#listenBtn[aria-pressed="true"] .ic-play { display: none; }
+#refreshBtn.is-busy .ic-spin, #dockRefresh.is-busy svg { animation: radar-spin 900ms linear infinite; }
+#refreshBtn.is-busy { opacity: .85; }
+.tools { gap: var(--s-3); }
+
+/* ================================================================ floating dock */
+.dock { position: fixed; left: 50%; bottom: 18px; z-index: 45; display: flex; align-items: center; gap: 6px; padding: 6px; border-radius: calc(var(--r-btn) + 6px); background: rgb(20 22 27 / .92); color: #fff; box-shadow: 0 18px 40px -12px rgb(20 22 27 / .5); -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px); transform: translate(-50%, 140%); opacity: 0; transition: transform 320ms cubic-bezier(.22,1,.36,1), opacity 240ms ease; }
+.dock.is-on { transform: translate(-50%, 0); opacity: 1; }
+.dock__prog { display: flex; align-items: center; gap: 8px; padding: 0 12px 0 4px; font-size: 13px; line-height: 1.15; min-width: 150px; }
+.dock__prog b { display: block; font-weight: 500; }
+.dock__sub { color: #a9adb6; font-size: 12px; }
+.dock__ring { width: 36px; height: 36px; transform: rotate(-90deg); }
+.dock__track { fill: none; stroke: rgb(255 255 255 / .16); stroke-width: 3; }
+.dock__fill { fill: none; stroke: #ff5a69; stroke-width: 3; stroke-linecap: round; stroke-dasharray: 94.25; stroke-dashoffset: 94.25; transition: stroke-dashoffset 120ms linear; }
+.dock__btn { display: inline-flex; align-items: center; gap: 7px; height: 44px; padding: 0 16px; border-radius: var(--r-btn); border: 0; background: rgb(255 255 255 / .1); color: #fff; font: 500 14px/1 var(--font-text); cursor: pointer; text-decoration: none; transition: background-color 150ms ease, transform 150ms cubic-bezier(.2,.8,.2,1); }
+.dock__btn:hover { background: rgb(255 255 255 / .2); transform: translateY(-1px); }
+.dock__btn:active { transform: translateY(1px) scale(.985); }
+.dock__btn svg { width: 17px; height: 17px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.dock__btn--solid { background: var(--accent); }
+.dock__btn--solid:hover { background: #e0404f; }
+.dock__btn[aria-pressed="true"] { background: #fff; color: var(--ink); }
+.dock__role::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: #ff5a69; }
+.dock__pause { width: 44px; padding: 0; justify-content: center; }
+.dock__pause[aria-pressed="true"] svg { display: none; }
+.dock__pause[aria-pressed="true"]::after { content: "▶"; font-size: 13px; }
+.dock:focus-within { opacity: 1; }
+footer.closing { padding-bottom: 96px; }
+
+/* one switch pauses every ambient loop on the page */
+html.calm .stream__list, html.calm .radar__sweep, html.calm .radar__blip, html.calm .trail__halo, html.calm .eq i { animation-play-state: paused !important; }
+
+@media (max-width: 1023px) { .start-head > *, .pic-grid > * { grid-column: 1 / -1; } .stream, .rerank, .radar { display: none; } }
+@media (max-width: 639px) {
+  .dock { left: 8px; right: 8px; transform: translateY(140%); justify-content: space-between; }
+  .dock.is-on { transform: none; }
+  .dock__prog { min-width: 0; padding-right: 4px; } .dock__sub { display: none; }
+  .dock__btn span { display: none; } .dock__btn { width: 44px; padding: 0; justify-content: center; }
+  .dock__role { width: auto !important; padding: 0 12px !important; } .dock__role span { display: inline; }
+  .act-btn { flex: 1; justify-content: center; padding: 0 12px; }
+}
+@media (prefers-reduced-motion: reduce) { .stream__list, .radar__sweep, .radar__blip, .trail__halo { animation: none !important; } .radar__blip { opacity: .8; } }
+@media (max-width: 1023px) { .pic-grid .stream { display: block; margin-top: var(--s-6); } .stream__win { height: 260px; } }
+
+/* the dock steps aside while the page is moving, and comes back the moment scrolling stops */
+.dock.is-on.is-moving { transform: translate(-50%, 140%); opacity: 0; }
+@media (max-width: 639px) { .dock.is-on.is-moving { transform: translateY(140%); } .trail__halo { display: none; } }
+.rc-viz { --p-h: 112px; }
+#start .how-steps { margin-top: var(--s-4); }
+#signals .start-head { align-items: start; }
+@media (max-width: 639px) {
+  .tools { flex-wrap: wrap; }
+  .tools .act-btn { flex: 1 1 0; min-width: 0; padding: 0 10px; font-size: 14px; }
+  .tools .act-btn .lbl { overflow: hidden; text-overflow: ellipsis; }
+}
