@@ -1,551 +1,340 @@
 {
- "generated_at": "2026-11-29T22:12:11Z",
- "edition_date": "2026-11-29",
- "sample": true,
- "model": "sample",
+ "generated_at": "2026-11-30T09:10:17.465Z",
+ "edition_date": "2026-11-30",
+ "sample": false,
+ "model": "gemini-flash-lite-latest",
  "refresh_hours": 6,
  "funnel": {
-  "feeds_ok": 46,
+  "feeds_ok": 47,
   "feeds_total": 49,
-  "fetched": 2140,
-  "in_window": 1386,
-  "unique": 1112,
-  "clusters": 214,
-  "multi_outlet_clusters": 87,
-  "triaged": 57,
-  "summarized": 11,
-  "outlets": 318
+  "fetched": 1050,
+  "in_window": 812,
+  "unique": 695,
+  "clusters": 558,
+  "multi_outlet_clusters": 46,
+  "triaged": 45,
+  "summarized": 18,
+  "outlets": 346
  },
  "cost": {
-  "gemini_calls": 4,
-  "naive_calls": 1386,
-  "actual_tokens": 46000,
-  "naive_tokens": 1455300,
-  "actual_usd": 0.031,
-  "naive_usd": 0.894,
+  "gemini_calls": 6,
+  "naive_calls": 812,
+  "actual_tokens": 17803,
+  "naive_tokens": 852600,
+  "actual_usd": 0.0311,
+  "naive_usd": 0.5237,
   "price_note": "Illustrative at Gemini Flash paid-tier list price; this prototype runs on the free tier."
  },
- "runtime_seconds": 48,
+ "runtime_seconds": 55,
  "stories": [
   {
-   "id": "s1",
-   "headline": "Court weighs forcing Google to sell its AdX exchange",
-   "tldr": "DOJ argued for an AdX divestiture; Google offered behavioural fixes instead. A ruling on the remedy is expected next quarter.",
+   "id": "s-2026-11-30-c289",
+   "headline": "Big Tech Declares Code Red Amid Growing Crises",
+   "tldr": "Google, OpenAI, and Microsoft have each declared internal 'Code Red' states to address mounting strategic and technological crises.",
    "bullets": [
     {
-     "text": "DOJ asked the court to order a sale of AdX and open-source parts of Google's auction logic.",
+     "text": "Google, OpenAI, and Microsoft declared 'Code Red' states in response to varied industry and competitive crises.",
      "cites": [
       1,
       2
      ]
     },
     {
-     "text": "Google proposed interoperability commitments and argued a sale would hurt publishers.",
+     "text": "The urgent measures highlight growing pressures across search, AI models, and platform dominance.",
      "cites": [
-      3
-     ]
-    },
-    {
-     "text": "Several publisher groups filed in support of divestiture.",
-     "cites": [
-      4
+      1,
+      2
      ]
     }
    ],
-   "context": "The case follows an earlier ruling that Google illegally monopolised parts of the ad tech stack. Remedies range from conduct rules to structural separation of the exchange and the publisher ad server.",
-   "topic": "Regulation",
-   "iab": "Business and Finance",
-   "importance": 88,
+   "context": "Major technology firms face intensifying pressure from shifting market dynamics, competitive threats in generative AI, and regulatory scrutiny. Declaring a 'Code Red' signals emergency internal mobilization to protect core franchises.",
+   "topic": "Big Tech Code Red",
+   "iab": "Technology and Computing",
+   "importance": 85,
    "relevance": {
-    "ceo": 95,
-    "sales": 70,
-    "cfo": 72
+    "ceo": 90,
+    "sales": 60,
+    "cfo": 40
    },
-   "novelty": 65,
-   "day": 4,
-   "new_today": "Publisher groups formally backed divestiture today, and the judge set a timeline for final arguments.",
-   "consensus": "contested",
-   "consensus_note": "Reuters and Bloomberg differ on how soon a ruling could land.",
+   "novelty": 100,
+   "day": 1,
+   "new_today": null,
+   "consensus": "consistent",
+   "consensus_note": "Both sources confirm Code Red declarations by Google, OpenAI, and Microsoft.",
    "entities": [
     "Google",
-    "DOJ",
-    "AdX"
+    "OpenAI",
+    "Microsoft"
    ],
-   "sentiment": "mixed",
+   "sentiment": "negative",
    "so_what": {
-    "ceo": "A structural split would reopen the supply path; a window to win publisher demand partnerships.",
-    "sales": "Publishers will ask how a split changes their yield; prepare a one-page answer.",
-    "cfo": "Model upside if AdX take rates fall and demand diversifies."
+    "ceo": "Platform instability creates openings for publisher alliances and alternative contextual distribution networks.",
+    "sales": "Clients navigating platform panic may reallocate experimental budgets toward verified contextual solutions.",
+    "cfo": "Monitor partner platform volatility for potential systemic impacts on search monetization."
    },
    "ask_team": {
-    "ceo": "What is our play if AdX is spun out within 18 months?",
-    "sales": "Which top publishers depend most on AdX demand today?",
-    "cfo": "What happens to our margins if exchange fees drop 20%?"
+    "ceo": "How do platform 'Code Red' states alter our risk exposure on the Yahoo/Bing network?",
+    "sales": "Are advertisers asking about platform stability during agency quarterly reviews?",
+    "cfo": "Do these platform emergencies threaten any shared traffic acquisition cost structures?"
    },
-   "outlet_count": 12,
-   "article_count": 31,
+   "outlet_count": 2,
+   "article_count": 2,
    "sources": [
     {
-     "outlet": "Reuters",
-     "title": "DOJ presses court to order Google AdX divestiture",
-     "url": "https://example.com/sample",
-     "published": "2026-11-29T22:12:11Z"
+     "outlet": "TechGig",
+     "title": "Google, OpenAI, Microsoft declare 'Code Red' for varied crises",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxORzVqVWZHTWdMX2t1UXc3MXY4akstX1p4UklrSnJHUVdTM0xJOXduQVA3ZHd3N1hoVjlGRWVUcVhobUFFamZkZWVHZ2tpNEZzdmRNZUJKWkdVSzROSWhfYlhydUhfdmhLZkFDUW1pWHIyV015R0JLaTZpOXl4cjJ6UmtjLWdLZU0yNEpFLXVZYTJSQ1d2OEZpb2NJRjROQ1BkUFhyYnhtWXNsUdIBqgFBVV95cUxORzVqVWZHTWdMX2t1UXc3MXY4akstX1p4UklrSnJHUVdTM0xJOXduQVA3ZHd3N1hoVjlGRWVUcVhobUFFamZkZWVHZ2tpNEZzdmRNZUJKWkdVSzROSWhfYlhydUhfdmhLZkFDUW1pWHIyV015R0JLaTZpOXl4cjJ6UmtjLWdLZU0yNEpFLXVZYTJSQ1d2OEZpb2NJRjROQ1BkUFhyYnhtWXNsUQ?oc=5",
+     "published": "2026-11-29T23:31:18.000Z"
     },
     {
-     "outlet": "Bloomberg",
-     "title": "Judge weighs Google ad tech remedy",
-     "url": "https://example.com/sample",
-     "published": "2026-11-29T22:12:11Z"
-    },
-    {
-     "outlet": "AdExchanger",
-     "title": "Google argues remedy should stop short of AdX sale",
-     "url": "https://example.com/sample",
-     "published": "2026-11-29T22:12:11Z"
-    },
-    {
-     "outlet": "Digiday",
-     "title": "Publishers back DOJ call for divestiture",
-     "url": "https://example.com/sample",
-     "published": "2026-11-29T22:12:11Z"
+     "outlet": "The420",
+     "title": "Google, OpenAI and Microsoft Hit ‘Code Red’: What Went Wrong?",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9lZi1VeDhTOXBIR3NIYjJFeUpudUJKZzBNRm5VUGtTQW9OazJfTnRwcVdIT3NubzZrZXMyZ3VjeUp4M21qXzhNUXJpZmNZYXdqWXUzdEtfekdEcG5TT29LVg?oc=5",
+     "published": "2026-11-29T05:18:04.000Z"
     }
    ],
    "is_bubble_candidate": false
   },
   {
-   "id": "s2",
-   "headline": "OpenAI widens ChatGPT ads test to more advertisers",
-   "tldr": "OpenAI is onboarding more brands into its ChatGPT ads pilot, with agencies starting to carve out test budgets.",
+   "id": "s-2026-11-30-c107",
+   "headline": "The Trade Desk CEO Criticizes Last-Click Attribution",
+   "tldr": "The Trade Desk CEO argues that reliance on last-click attribution slows down brand growth.",
    "bullets": [
     {
-     "text": "The pilot now includes more advertisers across retail and travel.",
+     "text": "The Trade Desk CEO publicly blamed last-click attribution models for inhibiting brand growth.",
+     "cites": [
+      1
+     ]
+    }
+   ],
+   "context": "Attribution methodology remains a foundational debate in digital advertising, shifting budgets between performance marketing and upper-funnel brand campaigns.",
+   "topic": "Trade Desk Last-Click Critique",
+   "iab": "Advertising",
+   "importance": 80,
+   "relevance": {
+    "ceo": 90,
+    "sales": 85,
+    "cfo": 60
+   },
+   "novelty": 100,
+   "day": 1,
+   "new_today": null,
+   "consensus": "single-source",
+   "consensus_note": "Reported solely by The Keyword via The Trade Desk CEO statements.",
+   "entities": [
+    "The Trade Desk"
+   ],
+   "sentiment": "neutral",
+   "so_what": {
+    "ceo": "As attribution models evolve past last-click, our contextual and intent data gains strategic differentiation.",
+    "sales": "Use attribution debates to pitch brand advertisers on rich contextual targeting over legacy conversion metrics.",
+    "cfo": "Attribution shifts could alter publisher yield values across programmatic channels."
+   },
+   "ask_team": {
+    "ceo": "Can we leverage the anti-last-click sentiment to position our contextual ads for brand budgets?",
+    "sales": "Are buyers shifting measurement frameworks away from last-click in current RFP cycles?",
+    "cfo": "What margin impact would a broader industry move away from last-click attribution have on us?"
+   },
+   "outlet_count": 1,
+   "article_count": 1,
+   "sources": [
+    {
+     "outlet": "https://www.thekeyword.co/",
+     "title": "The Trade Desk CEO Blames Last-Click for Slow Brand Growth",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE0xVnNIdTZBb0NKZTFNSFNERHBIY2Z0eUg1aGFXR1hWWjJDQy1TenpwaHRTLVA4VDhSY1ZzVjBSU3RMVjZzeXZ0TTZnaEVUNERSRjdObVgxZzVvWS1hUzV2cHV6dHhZMlVkZEV4ek9DRnZZUmM?oc=5",
+     "published": "2026-11-29T19:36:00.000Z"
+    }
+   ],
+   "is_bubble_candidate": false
+  },
+  {
+   "id": "s-2026-11-30-c109",
+   "headline": "AccuWeather Sued Over Tracking Rechewed Cookie Consents",
+   "tldr": "AccuWeather faces a lawsuit alleging it continued tracking site visitors who explicitly rejected cookies.",
+   "bullets": [
+    {
+     "text": "A lawsuit alleges AccuWeather tracked visitors who opted out of or rejected cookies.",
+     "cites": [
+      1
+     ]
+    }
+   ],
+   "context": "Privacy litigation continues to target publishers and data providers for non-compliant tracking practices following user consent rejections.",
+   "topic": "Cookie Tracking Lawsuits",
+   "iab": "Law, Gov and Politics",
+   "importance": 75,
+   "relevance": {
+    "ceo": 85,
+    "sales": 60,
+    "cfo": 60
+   },
+   "novelty": 100,
+   "day": 1,
+   "new_today": null,
+   "consensus": "single-source",
+   "consensus_note": "Reported exclusively by PPC Land.",
+   "entities": [
+    "AccuWeather"
+   ],
+   "sentiment": "negative",
+   "so_what": {
+    "ceo": "Privacy lawsuits reinforce the necessity of strict compliance in publisher monetization and data handling.",
+    "sales": "Assure brand clients of our rigorous consent management practices to mitigate liability.",
+    "cfo": "Legal risks around user tracking elevate compliance monitoring costs across ad-tech vendors."
+   },
+   "ask_team": {
+    "ceo": "Do our publisher onboarding contracts fully indemnify us against cookie-consent litigation?",
+    "sales": "Are publishers asking about our compliance frameworks in light of AccuWeather's lawsuit?",
+    "cfo": "What is our exposure if privacy compliance audits become more aggressive industry-wide?"
+   },
+   "outlet_count": 1,
+   "article_count": 2,
+   "sources": [
+    {
+     "outlet": "PPC Land",
+     "title": "AccuWeather faces lawsuit claiming it tracked visitors who rejected cookies",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOMXBmVkJ4NDZrYlAtbGJmU05TWXdUcEstVWNTN21ZMlVJLVNkOVYyTW80TkZhZXdZSnBmRU9tSVJQLWRGTkdCQmhrcEM4OHZjcWR6TGkwVWRTLWh5aHNrdlV5a2ZSZ2RCd0ktcENlM2lyUGVOTkxHS1BvSm9TdHF3SEN0X0EzTUZ4U1JvbTBHOEhKajFVSk55Yg?oc=5",
+     "published": "2026-11-29T17:25:45.000Z"
+    }
+   ],
+   "is_bubble_candidate": false
+  },
+  {
+   "id": "s-2026-11-30-c20",
+   "headline": "Magnite Benefits from Google Antitrust Ruling and CTV",
+   "tldr": "Magnite gains from the Google antitrust ruling and highlights its Connected TV platform leadership toward 2027.",
+   "bullets": [
+    {
+     "text": "Magnite is capturing gains following the Google antitrust ruling.",
      "cites": [
       1
      ]
     },
     {
-     "text": "Agencies say early budgets are coming from search and social test lines.",
+     "text": "The company's 2027 outlook emphasizes its solidifying leadership in Connected TV streaming ads.",
      "cites": [
-      2,
-      3
+      2
      ]
     }
    ],
-   "context": "Conversational AI is emerging as a new ad surface that competes with search for intent-driven budgets.",
-   "topic": "AI & search",
-   "iab": "Business and Finance",
-   "importance": 80,
+   "context": "Antitrust pressure on dominant ad-tech players like Google creates market share opportunities for independent supply-side platforms, particularly in fast-growing Connected TV markets.",
+   "topic": "Magnite CTV Growth",
+   "iab": "Advertising",
+   "importance": 75,
    "relevance": {
-    "ceo": 90,
-    "sales": 88,
+    "ceo": 80,
+    "sales": 70,
     "cfo": 60
    },
-   "novelty": 65,
-   "day": 2,
-   "new_today": "Agencies confirmed test budgets moving from search lines for the first time.",
+   "novelty": 100,
+   "day": 1,
+   "new_today": null,
    "consensus": "consistent",
-   "consensus_note": "Five outlets report the same core facts.",
+   "consensus_note": "Sources agree on Magnite's market gains driven by antitrust tailwinds and CTV positioning.",
+   "entities": [
+    "Magnite",
+    "Google"
+   ],
+   "sentiment": "positive",
+   "so_what": {
+    "ceo": "Google's antitrust remedies validate our independent ad-tech positioning and CTV growth strategies.",
+    "sales": "Position our monetization stack as a direct beneficiary of publisher diversification away from Google.",
+    "cfo": "Antitrust shifts could accelerate supply-side consolidation and revenue upside in programmatic channels."
+   },
+   "ask_team": {
+    "ceo": "How can we capitalize on publisher migration away from Google post-antitrust ruling?",
+    "sales": "Are we seeing increased publisher interest as independent SSPs like Magnite gain traction?",
+    "cfo": "Does Magnite's CTV outlook justify increased capital allocation into our video monetization features?"
+   },
+   "outlet_count": 2,
+   "article_count": 3,
+   "sources": [
+    {
+     "outlet": "Pluang",
+     "title": "Magnite gains from Google antitrust ruling, boo...",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPU3I0bWhGZ1FXbmtjZ1lza2FLV3pOcE1LWk13QWZCeXN4SVBvQXIzb0JEeVhIZlJlS0FkQU1HREZGempkWDB0U29wTmxxU1J5ZHppQV9tQVdGSTZoS0FXY2xHMkl1dktXalVmYkc0dVpyVi1zOHpBdmxyMHlYS05NSU5LREp3Wlo3eXM4ZUQyRm5qZkg0TWc?oc=5",
+     "published": "2026-11-29T08:04:16.000Z"
+    },
+    {
+     "outlet": "The Globe and Mail",
+     "title": "Magnite's 2027 Outlook: Connected TV Platform Solidifies Leadership in Streaming Ads",
+     "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOYzg2Q3pady1GUGRuOHQ4MnByNERuUURvUkFNS2xncW8yZjVUcWJmdjNsSWhmMl9pNjJRTDY2aXVoc3NMWW5NSUpqbzFnT3RRMFBxVGtLaHpZLU0yZHJLMFFIZldZMWZLcmR1cHU3SDUwRlpsTEFYSWVMY3RhaUhGRDJTMTNJTV9FRk9xMm9QQWNpYXJZY3Z3LU9qSjdZT080RHVvNVZybklIcmJ4c012YS1yS20xN2hNZEpjc212N2YxMXdyWl9VUXAwdnJBLXNpdEZfU0tHVDlCMDc0amdGX2JvSWltRjZLOGJiZ3RnVGp5eHFsNFJKWVlxN19DOTQ?oc=5",
+     "published": "2026-11-29T17:12:31.000Z"
+    }
+   ],
+   "is_bubble_candidate": false
+  },
+  {
+   "id": "s-2026-11-30-c282",
+   "headline": "OpenAI Details Ad Selection Logic for ChatGPT",
+   "tldr": "OpenAI reveals the mechanics behind how advertisements are targeted and displayed to users within ChatGPT.",
+   "bullets": [
+    {
+     "text": "AdExchanger reports on OpenAI's specific criteria and mechanisms used to determine ad delivery inside ChatGPT.",
+     "cites": [
+      1
+     ]
+    }
+   ],
+   "context": "As conversational platforms explore monetization models, understanding algorithmic ad targeting in LLMs becomes crucial for the broader ad tech ecosystem.",
+   "topic": "ChatGPT Ads Policy",
+   "iab": "Advertising",
+   "importance": 75,
+   "relevance": {
+    "ceo": 80,
+    "sales": 80,
+    "cfo": 50
+   },
+   "novelty": 100,
+   "day": 1,
+   "new_today": null,
+   "consensus": "single-source",
+   "consensus_note": "Single source reporting by AdExchanger.",
    "entities": [
     "OpenAI",
     "ChatGPT"
    ],
    "sentiment": "neutral",
    "so_what": {
-    "ceo": "Intent budgets may move from search to chat; contextual-in-chat could be a new product line.",
-    "sales": "Advertisers will ask if we can buy AI-chat inventory; have a point of view.",
-    "cfo": "Watch search syndication revenue for early leakage."
+    "ceo": "Monitor how LLM-based interfaces integrate ads; this is the future competitive frontier for contextual targeting.",
+    "sales": "Clients will soon ask about conversational ad inventory and targeting parameters in AI chat environments.",
+    "cfo": "Evaluate potential margin impacts and emerging revenue models as generative AI introduces new ad formats."
    },
    "ask_team": {
-    "ceo": "Should we build contextual ads for AI assistants and answer engines?",
-    "sales": "Which of our advertisers are testing ChatGPT ads?",
-    "cfo": "How much search revenue is exposed if 5% of queries move to chat?"
+    "ceo": "How do OpenAI's targeting criteria align with our contextual advertising capabilities?",
+    "sales": "Are advertisers asking about buying ad placements inside LLM chats yet?",
+    "cfo": "What cost structures are generative AI platforms facing to serve these ad-supported queries?"
    },
-   "outlet_count": 5,
-   "article_count": 14,
-   "sources": [
-    {
-     "outlet": "The Verge",
-     "title": "OpenAI expands ChatGPT ads test",
-     "url": "https://example.com/sample",
-     "published": "2026-11-29T22:12:11Z"
-    },
-    {
-     "outlet": "Adweek",
-     "title": "Agencies weigh ChatGPT ads",
-     "url": "https://example.com/sample",
-     "published": "2026-11-29T22:12:11Z"
-    },
-    {
-     "outlet": "Digiday",
-     "title": "ChatGPT ads pricing details emerge",
-     "url": "https://example.com/sample",
-     "published": "2026-11-29T22:12:11Z"
-    }
-   ],
-   "is_bubble_candidate": false
-  },
-  {
-   "id": "s3",
-   "headline": "AI Overviews keep cutting publishers' search clicks",
-   "tldr": "A new study finds click-through on queries with AI Overviews fell further, hitting publisher ad revenue.",
-   "bullets": [
-    {
-     "text": "Click-through on queries showing AI Overviews declined again over the quarter.",
-     "cites": [
-      1
-     ]
-    },
-    {
-     "text": "Mid-size publishers report the largest referral losses.",
-     "cites": [
-      2
-     ]
-    }
-   ],
-   "context": "Fewer clicks means fewer pageviews to monetise, which matters to any company paid on publisher traffic.",
-   "topic": "AI & search",
-   "iab": "Business and Finance",
-   "importance": 76,
-   "relevance": {
-    "ceo": 85,
-    "sales": 80,
-    "cfo": 82
-   },
-   "novelty": 65,
-   "day": 3,
-   "new_today": "A second independent study now confirms the decline.",
-   "consensus": "consistent",
-   "consensus_note": "Three outlets cite similar figures.",
-   "entities": [
-    "Google",
-    "AI Overviews"
-   ],
-   "sentiment": "negative",
-   "so_what": {
-    "ceo": "Our publisher partners' traffic is the base of our revenue; diversification is urgent.",
-    "sales": "Expect publishers to push for higher yield per page; lead with contextual CPMs.",
-    "cfo": "Stress-test revenue for a 10-15% pageview decline at partners."
-   },
-   "ask_team": {
-    "ceo": "Which partners lost the most search traffic this quarter?",
-    "sales": "Can we offer a yield guarantee pilot to top publishers?",
-    "cfo": "What is our revenue sensitivity to partner pageviews?"
-   },
-   "outlet_count": 3,
-   "article_count": 6,
-   "sources": [
-    {
-     "outlet": "Search Engine Land",
-     "title": "AI Overviews cut publisher clicks, study finds",
-     "url": "https://example.com/sample",
-     "published": "2026-11-29T22:12:11Z"
-    },
-    {
-     "outlet": "Digiday",
-     "title": "Publishers report referral drop",
-     "url": "https://example.com/sample",
-     "published": "2026-11-29T22:12:11Z"
-    }
-   ],
-   "is_bubble_candidate": false
-  },
-  {
-   "id": "s4",
-   "headline": "Trade Desk shares fall on cautious guidance",
-   "tldr": "The Trade Desk guided revenue below expectations, citing macro caution and CTV pricing; shares fell sharply after hours.",
-   "bullets": [
-    {
-     "text": "Guidance came in below analyst estimates.",
-     "cites": [
-      1,
-      2
-     ]
-    },
-    {
-     "text": "Management pointed to slower spend from some large advertisers.",
-     "cites": [
-      2
-     ]
-    },
-    {
-     "text": "Several analysts cut price targets.",
-     "cites": [
-      3
-     ]
-    }
-   ],
-   "context": "TTD is the bellwether for open-internet programmatic, so its outlook shapes sentiment across ad tech.",
-   "topic": "Markets",
-   "iab": "Business and Finance",
-   "importance": 70,
-   "relevance": {
-    "ceo": 70,
-    "sales": 60,
-    "cfo": 90
-   },
-   "novelty": 100,
-   "day": 1,
-   "new_today": null,
-   "consensus": "consistent",
-   "consensus_note": "Reuters, CNBC and Bloomberg align on the numbers.",
-   "entities": [
-    "The Trade Desk"
-   ],
-   "sentiment": "negative",
-   "so_what": {
-    "ceo": "A soft open-web outlook pressures valuations sector-wide.",
-    "sales": "Expect tougher budget negotiations in Q1.",
-    "cfo": "Revisit Q1 revenue assumptions for programmatic demand."
-   },
-   "ask_team": {
-    "ceo": "Is the slowdown TTD-specific or open-web wide?",
-    "sales": "Are any top DSP partners signalling budget cuts?",
-    "cfo": "Do we need to revise Q1 programmatic forecasts?"
-   },
-   "outlet_count": 6,
-   "article_count": 19,
-   "sources": [
-    {
-     "outlet": "Reuters",
-     "title": "Trade Desk shares slide after guidance",
-     "url": "https://example.com/sample",
-     "published": "2026-11-29T22:12:11Z"
-    },
-    {
-     "outlet": "CNBC",
-     "title": "Trade Desk guidance disappoints",
-     "url": "https://example.com/sample",
-     "published": "2026-11-29T22:12:11Z"
-    },
-    {
-     "outlet": "Bloomberg",
-     "title": "Analysts cut Trade Desk targets",
-     "url": "https://example.com/sample",
-     "published": "2026-11-29T22:12:11Z"
-    }
-   ],
-   "is_bubble_candidate": false
-  },
-  {
-   "id": "s5",
-   "headline": "India's DPDP rules raise the consent bar for ad targeting",
-   "tldr": "New rules set consent-manager norms; advertisers using personal data for targeting need clearer, revocable consent.",
-   "bullets": [
-    {
-     "text": "Rules define registered consent managers and revocation requirements.",
-     "cites": [
-      1
-     ]
-    },
-    {
-     "text": "Industry bodies seek clarity on behavioural advertising.",
-     "cites": [
-      2,
-      3
-     ]
-    }
-   ],
-   "context": "The Digital Personal Data Protection Act is India's first comprehensive privacy law; enforcement details are now landing.",
-   "topic": "Regulation",
-   "iab": "Business and Finance",
-   "importance": 68,
-   "relevance": {
-    "ceo": 78,
-    "sales": 74,
-    "cfo": 50
-   },
-   "novelty": 65,
-   "day": 2,
-   "new_today": "Industry bodies today asked for a longer compliance runway.",
-   "consensus": "consistent",
-   "consensus_note": "Economic Times, Mint and MediaPost agree.",
-   "entities": [
-    "MeitY",
-    "DPDP Act"
-   ],
-   "sentiment": "mixed",
-   "so_what": {
-    "ceo": "Consent friction favours contextual over behavioural; a positioning gift in India.",
-    "sales": "Pitch contextual as the DPDP-safe option to Indian advertisers.",
-    "cfo": "Budget for compliance work but expect demand tailwind."
-   },
-   "ask_team": {
-    "ceo": "How do we market contextual as DPDP-ready?",
-    "sales": "Which Indian clients rely most on behavioural targeting?",
-    "cfo": "What will compliance cost us in India?"
-   },
-   "outlet_count": 4,
-   "article_count": 9,
-   "sources": [
-    {
-     "outlet": "Economic Times",
-     "title": "DPDP rules set consent norms",
-     "url": "https://example.com/sample",
-     "published": "2026-11-29T22:12:11Z"
-    },
-    {
-     "outlet": "Mint",
-     "title": "Advertisers prepare for DPDP consent rules",
-     "url": "https://example.com/sample",
-     "published": "2026-11-29T22:12:11Z"
-    },
-    {
-     "outlet": "MediaPost",
-     "title": "India privacy rules and ad targeting",
-     "url": "https://example.com/sample",
-     "published": "2026-11-29T22:12:11Z"
-    }
-   ],
-   "is_bubble_candidate": false
-  },
-  {
-   "id": "s6",
-   "headline": "Chrome confirms timeline for cookie choice prompt",
-   "tldr": "Google confirmed when Chrome users will see a third-party cookie choice prompt; analysts expect lower addressable inventory.",
-   "bullets": [
-    {
-     "text": "The prompt rolls out in phases starting next year.",
-     "cites": [
-      1
-     ]
-    },
-    {
-     "text": "Analysts expect a meaningful share of users to opt out.",
-     "cites": [
-      2
-     ]
-    }
-   ],
-   "context": "Instead of removing third-party cookies, Google moved to a user-choice model, which still shrinks cookie-based targeting.",
-   "topic": "Privacy",
-   "iab": "Business and Finance",
-   "importance": 72,
-   "relevance": {
-    "ceo": 82,
-    "sales": 76,
-    "cfo": 58
-   },
-   "novelty": 100,
-   "day": 1,
-   "new_today": null,
-   "consensus": "contested",
-   "consensus_note": "AdExchanger and The Verge differ on expected opt-out rates.",
-   "entities": [
-    "Google Chrome"
-   ],
-   "sentiment": "mixed",
-   "so_what": {
-    "ceo": "Every opt-out makes contextual relatively more valuable.",
-    "sales": "Use the timeline to start cookieless test campaigns now.",
-    "cfo": "Model upside from contextual demand as cookie reach falls."
-   },
-   "ask_team": {
-    "ceo": "Are we ready to absorb buyers moving off cookies?",
-    "sales": "Which agencies want cookieless tests this quarter?",
-    "cfo": "What is the revenue upside if cookie reach drops 30%?"
-   },
-   "outlet_count": 4,
-   "article_count": 8,
+   "outlet_count": 1,
+   "article_count": 1,
    "sources": [
     {
      "outlet": "AdExchanger",
-     "title": "Chrome cookie prompt timeline",
-     "url": "https://example.com/sample",
-     "published": "2026-11-29T22:12:11Z"
-    },
-    {
-     "outlet": "The Verge",
-     "title": "Chrome's cookie choice prompt explained",
-     "url": "https://example.com/sample",
-     "published": "2026-11-29T22:12:11Z"
+     "title": "How OpenAI Decides Which ChatGPT Ads To Show You",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxORXk5UVpvVjBwcjR3ZU9uQkNjRmVvTEVQMnlaaFpsMTJ5UWFTUVBMTXEtaElScXM2RE1TUWppUEJhb2xmT0I5Z3JsamxuUDJXckNCVHBQc19XMUw5N3RjMGVFYWVHcjZ3dmgwTlM4UlVWc25xLW9jTjhSLVJ6WGpRS01EX3dFR2s?oc=5",
+     "published": "2026-11-30T07:00:01.000Z"
     }
    ],
    "is_bubble_candidate": false
   },
   {
-   "id": "s7",
-   "headline": "Microsoft ad revenue grows on Bing and Copilot",
-   "tldr": "Microsoft reported search and news advertising growth, citing Bing volume and new Copilot ad placements.",
+   "id": "s-2026-11-30-c60",
+   "headline": "OpenAI Expands Advertising Ambitions in Australia",
+   "tldr": "OpenAI increases its commercial focus on the Australian market as ChatGPT marks its fourth anniversary.",
    "bullets": [
     {
-     "text": "Search and news advertising revenue grew year on year.",
-     "cites": [
-      1
-     ]
-    },
-    {
-     "text": "Copilot ad formats were cited as a contributor.",
-     "cites": [
-      2
-     ]
-    }
-   ],
-   "context": "Microsoft's search ad network is a key demand and supply partner across the industry.",
-   "topic": "Ad tech",
-   "iab": "Business and Finance",
-   "importance": 60,
-   "relevance": {
-    "ceo": 72,
-    "sales": 70,
-    "cfo": 75
-   },
-   "novelty": 100,
-   "day": 1,
-   "new_today": null,
-   "consensus": "consistent",
-   "consensus_note": "Two outlets report the same results.",
-   "entities": [
-    "Microsoft",
-    "Bing",
-    "Copilot"
-   ],
-   "sentiment": "positive",
-   "so_what": {
-    "ceo": "Healthy Bing demand supports syndicated search revenue.",
-    "sales": "Use Copilot formats as a talking point with search advertisers.",
-    "cfo": "Positive read-through for search-linked revenue."
-   },
-   "ask_team": {
-    "ceo": "How do Copilot ad formats change our syndication deal?",
-    "sales": "Are search advertisers asking about Copilot?",
-    "cfo": "Does this change our search revenue forecast?"
-   },
-   "outlet_count": 2,
-   "article_count": 4,
-   "sources": [
-    {
-     "outlet": "CNBC",
-     "title": "Microsoft ad revenue rises",
-     "url": "https://example.com/sample",
-     "published": "2026-11-29T22:12:11Z"
-    },
-    {
-     "outlet": "Financial Times",
-     "title": "Microsoft search ads grow",
-     "url": "https://example.com/sample",
-     "published": "2026-11-29T22:12:11Z"
-    }
-   ],
-   "is_bubble_candidate": false
-  },
-  {
-   "id": "s8",
-   "headline": "Yahoo DSP adds curated publisher deals for contextual buyers",
-   "tldr": "Yahoo DSP launched curated deals packaging publisher inventory with contextual signals.",
-   "bullets": [
-    {
-     "text": "The deals bundle premium publisher supply with contextual targeting.",
+     "text": "Marketing-Interactive notes that OpenAI is ramping up advertising ambitions in Australia as ChatGPT turns four years old.",
      "cites": [
       1
      ]
     }
    ],
-   "context": "Curation is a fast-growing way for buyers to access premium supply without cookies.",
-   "topic": "Ad tech",
-   "iab": "Business and Finance",
-   "importance": 42,
+   "context": "Regional ad expansion by AI giants signals an accelerating push to monetize massive active user bases outside the US market.",
+   "topic": "OpenAI Australian Ads",
+   "iab": "Advertising",
+   "importance": 70,
    "relevance": {
-    "ceo": 74,
+    "ceo": 80,
     "sales": 80,
     "cfo": 40
    },
@@ -553,211 +342,935 @@
    "day": 1,
    "new_today": null,
    "consensus": "single-source",
-   "consensus_note": "Only one outlet has reported this so far.",
+   "consensus_note": "Single source reporting by Marketing-Interactive.",
    "entities": [
-    "Yahoo DSP"
+    "OpenAI",
+    "ChatGPT"
    ],
-   "sentiment": "neutral",
+   "sentiment": "positive",
    "so_what": {
-    "ceo": "A partner moving into contextual curation is both an opportunity and a competitive signal.",
-    "sales": "Ask Yahoo about joint curated packages with our contextual signals.",
-    "cfo": "Small now; watch for revenue-share implications."
+    "ceo": "Geographic monetization pushes by platform competitors require tracking regional publisher impact.",
+    "sales": "Watch for budget shifts toward AI platforms among Australian agencies and brands.",
+    "cfo": "Assess FX and regional macroeconomic risks in APAC as platform competition intensifies."
    },
    "ask_team": {
-    "ceo": "Partner or competitor: where does Yahoo's curation sit?",
-    "sales": "Can we co-sell curated packages with Yahoo?",
-    "cfo": "Any rev-share risk in this move?"
+    "ceo": "What is our strategic response to AI platforms pushing regional ad sales in markets like Australia?",
+    "sales": "Are Australian publisher clients expressing concern over OpenAI's local commercial push?",
+    "cfo": "Do we have revenue exposure in APAC that could be affected by new platform ad entrants?"
    },
    "outlet_count": 1,
    "article_count": 1,
    "sources": [
     {
-     "outlet": "AdExchanger",
-     "title": "Yahoo DSP adds publisher curation deals",
-     "url": "https://example.com/sample",
-     "published": "2026-11-29T22:12:11Z"
+     "outlet": "Marketing-Interactive",
+     "title": "As ChatGPT turns four, OpenAI ramps up its Australian advertising ambitions - Marketing-Interactive",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPb0tvMkFYSV80N1dERXVORnUwNmI5T2lFOUJXaEFrbmV4R1Vrd3piQk1ITzduY2pMNFBIWUtEa2FCTTFPNDM2VHZUSXdDY1VxQi1IaWFKRkxVUlVpSGp5QUplM000ejhpVmxsMG0tQVh2YzFrTHpwajZsWDJrcEtISnIzclRmdDFxb1F6ZHgtemo4YW1HZUVIeUtCQ01ZRGhBRTVDYw?oc=5",
+     "published": "2026-11-29T23:45:21.000Z"
     }
    ],
    "is_bubble_candidate": false
   },
   {
-   "id": "s9",
-   "headline": "CTV ad fraud ring spoofed streaming apps",
-   "tldr": "Researchers exposed a fraud operation that spoofed CTV inventory across streaming apps.",
+   "id": "s-2026-11-30-c518",
+   "headline": "Economists Expect RBI Rate Hikes Amid Rising Inflation",
+   "tldr": "Major financial institutions project the RBI will raise repo rates to 6%, with some calling for a 50 bps hike.",
    "bullets": [
     {
-     "text": "The scheme faked app identities to sell non-existent CTV impressions.",
+     "text": "SBI Research and Nomura project the RBI repo rate reaching 6%, with forecasts split between 25 bps and 50 bps hikes.",
      "cites": [
       1,
-      2
-     ]
-    }
-   ],
-   "context": "CTV commands premium CPMs, which makes it a target for spoofing.",
-   "topic": "Ad tech",
-   "iab": "Business and Finance",
-   "importance": 55,
-   "relevance": {
-    "ceo": 60,
-    "sales": 68,
-    "cfo": 45
-   },
-   "novelty": 100,
-   "day": 1,
-   "new_today": null,
-   "consensus": "consistent",
-   "consensus_note": "Two outlets cite the same research.",
-   "entities": [
-    "CTV"
-   ],
-   "sentiment": "negative",
-   "so_what": {
-    "ceo": "Brand safety and verification are buying criteria; a trust story to tell.",
-    "sales": "Expect advertisers to ask about our verification stack.",
-    "cfo": "Minor direct exposure."
-   },
-   "ask_team": {
-    "ceo": "Are any of our CTV supply paths exposed?",
-    "sales": "Do we have a verification one-pager for clients?",
-    "cfo": "Any refunds or clawbacks risk?"
-   },
-   "outlet_count": 2,
-   "article_count": 3,
-   "sources": [
-    {
-     "outlet": "TechCrunch",
-     "title": "CTV ad fraud operation uncovered",
-     "url": "https://example.com/sample",
-     "published": "2026-11-29T22:12:11Z"
-    },
-    {
-     "outlet": "MediaPost",
-     "title": "Researchers uncover CTV fraud",
-     "url": "https://example.com/sample",
-     "published": "2026-11-29T22:12:11Z"
-    }
-   ],
-   "is_bubble_candidate": false
-  },
-  {
-   "id": "s10",
-   "headline": "Fed holds rates and signals patience on cuts",
-   "tldr": "The Federal Reserve held rates steady and signalled no rush to cut; tech stocks dipped.",
-   "bullets": [
-    {
-     "text": "Rates unchanged; guidance pointed to patience.",
-     "cites": [
-      1
+      2,
+      5,
+      7
      ]
     },
     {
-     "text": "Nasdaq fell modestly after the decision.",
+     "text": "Other reports highlight that inflation crossing 6% and mounting risks are driving expectations for a substantial December policy move.",
      "cites": [
-      2
+      3,
+      6,
+      8
+     ]
+    },
+    {
+     "text": "Analysts warn that a 50 bps hike could trigger bond market volatility and shifts in foreign capital flows.",
+     "cites": [
+      4
      ]
     }
    ],
-   "context": "Rate expectations drive advertiser budgets and tech valuations.",
-   "topic": "Markets",
+   "context": "Rising interest rate expectations in India reflect broader central bank efforts to cool inflation, which directly influences local advertising budgets and capital costs.",
+   "topic": "RBI Rate Hike",
    "iab": "Business and Finance",
-   "importance": 74,
+   "importance": 70,
    "relevance": {
     "ceo": 50,
-    "sales": 35,
+    "sales": 30,
     "cfo": 80
    },
    "novelty": 100,
    "day": 1,
    "new_today": null,
    "consensus": "consistent",
-   "consensus_note": "Bloomberg and WSJ align.",
+   "consensus_note": "Outlets consistently report expected rate hikes to 6%, differing only on whether the December move is 25 or 50 bps.",
    "entities": [
-    "Federal Reserve"
+    "Reserve Bank of India",
+    "SBI Research",
+    "Nomura"
    ],
-   "sentiment": "neutral",
+   "sentiment": "negative",
    "so_what": {
-    "ceo": "Higher-for-longer keeps advertiser caution in place.",
-    "sales": "Expect continued scrutiny of performance budgets.",
-    "cfo": "Keep cost discipline; FX and funding costs stay elevated."
+    "ceo": "Macro tightening in key emerging markets like India may temper digital ad spend growth.",
+    "sales": "Prepare for potential caution from Indian advertisers if borrowing costs and inflation rise.",
+    "cfo": "Model the impact of higher interest rates and potential FX volatility on our Indian operations."
    },
    "ask_team": {
-    "ceo": "Does our 2027 plan assume rate cuts?",
-    "sales": "Are clients delaying Q1 commitments?",
-    "cfo": "What is our FX exposure if the dollar stays strong?"
+    "ceo": "How dependent is our projected growth on stable macroeconomic conditions in India?",
+    "sales": "Have regional clients indicated any budget tightening due to inflation and rate hikes?",
+    "cfo": "What is our hedging strategy against potential currency and bond market volatility in India?"
    },
-   "outlet_count": 8,
-   "article_count": 22,
+   "outlet_count": 21,
+   "article_count": 24,
    "sources": [
     {
-     "outlet": "Bloomberg",
-     "title": "Fed holds rates steady",
-     "url": "https://example.com/sample",
-     "published": "2026-11-29T22:12:11Z"
+     "outlet": "Zee Business",
+     "title": "RBI Rate Hike: SBI Research sees repo rate reaching 6%, warns of impact on bond yields",
+     "url": "https://news.google.com/rss/articles/CBMisgJBVV95cUxNUHU5dld5MUVBd1M4Qm1BcUpmVFlZbmFEZ3pSelVKeEViNHlPODNOS0ZKYURGS2ZHUC1ZZ0hCRF9nX3F5STZlNC13LTZtUzZPekpGRERLRk01bzgyRUc4SXZ6NExPUHRqLUROOVl1YkxUS1pHNmNCelBZakMtQTV3cFEySDhycktTTWhWQ3NYVjQ4ck8tc0ZjT0dHRnF0bnI5UWlrRUxFeHg1VXlqSWVvZlhlYXp0cXp1QXBNenhTSmtDdkpjN2lrNHNfbmU1UWRGTkxaT2NBckRoWVU3QVpITzg0LVhEdUxza3dqX0pOalVCWXNkbUZoZW1uUS0xTHdVTlJMcS05RmRBOU9sWVhkYTNIeXRBYW1EbTc4Y0dvVjUwbjd0c3JJZy1PbmNXeU1UTVE?oc=5",
+     "published": "2026-11-30T05:20:37.000Z"
     },
     {
-     "outlet": "WSJ",
-     "title": "Nasdaq dips after Fed decision",
-     "url": "https://example.com/sample",
-     "published": "2026-11-29T22:12:11Z"
+     "outlet": "TradingView",
+     "title": "Nomura now sees 50 bps RBI rate hike in December, repo rate at 6% as inflation risks mount",
+     "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNR0FzMVJFcnZTRGxUQkpXLVl1LTNyS19ad2FMUmZSVXpkWUlMOS1fSHNGcU9YSnZUaDA5VTN6Rm11VDFMRkh2OTM5Q3VDd0NYZk5SaUFPMnY2eDJzTlhkX3lxZWdZaHIwSHVvMTdFM1ZaUjRjd01nalF1WUdLalBJR0dSRnp4a2dLTnRiSHpNdVl6anhZT0l6dFkycEtBLVJHSUlWQmRUWDNlMWozUHp5NHdpVWNJYzdJUFZUbGNFZlNJMTRSWms3UG53Z2xqbWVJXzMweThWRTZiSXJaTklQMFptcEtvQQ?oc=5",
+     "published": "2026-11-30T05:11:00.000Z"
+    },
+    {
+     "outlet": "Dainik Jagran MP CG",
+     "title": "RBI Repo Rate Decision 2026: 25 BPS Hike Expected This Week",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPSl9iMTFrVURKYmVfN2ZtOXRBRXZZOF92ekkxdVhPcE9zOG4wRFVWZkVCdEhEVkxDWGNqRE42a3ViVjRlZ0EwQkFPM3lUVFVnVkdIUTh2MmthUWhlendCNkh3ODFndXdCbHRBQklZYzZyNUJkQi1EY0dkVUh2LXNyWExjeDNwdVlNUm90anNkZTM4NVU5UVo5UWE5MTJVU0xoUndBUWZ1RjhDVlk?oc=5",
+     "published": "2026-11-30T04:51:02.000Z"
+    },
+    {
+     "outlet": "The Economic Times",
+     "title": "RBI Policy Meeting: 50 bps December rate hike could trigger bond volatility, shift foreign flows, SBI Rese",
+     "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxOMThHRF9ZNGFIZUMtSW5HRTBzb1ZCNGVHT0hTTlVpQVBKdVVqVjJFMEdQQy0zMVp4dlc0Y19lcEl4VVpUTW5ycURaVm5HUFBlR1pEbGczRWxMQW9QMjNkaUpSd2lsc3FPUmxHMDJoVXlSWHVzVUs4Q0NhdFdlWXVZRlRtcFdqWXpMNUNQNUNaNUdycU50c0lXc3FxRG94aWJBLU11dmU2WUxMY2lSYWF4Z0FRSHpnSGgxSWhyd2pCd1U0YzZsNUNqUjF0aXVqazBtTXdVMnVoelByanI2cDlqZ0twcHA4OUJDQXFyQTRVMUthbTVRRWRQSHYycXhVdlYtUHlXLUl4VW5faXRFZWotSGg1NnLSAZoCQVVfeXFMUFBhdEtHc0l6VFdQb2lXTHNmQXo5R2pwZUZkSEx1S2dQWFNBVWlVVkdnSlNFeEpock9uU21NeTZlajhQRGd1NUhINkZzTV90SUNaZWVCNWc0QnkyTHlPam9ZQ1J3RGVuZENoMUV6dUE5UUktZzM1MGM3LTFScEx4M3BXSGd3TDYtVjVtaC1SMXJNdEJJUV9uZHZsMG9aQlN5Z2c4bFFuZEstMV9NQ0ZQWjMwc3hxeDNvUlZwUl93UU5kRVBpTEgyV2tlTG11UDhWQ3ZBWkpSUGRzMmQyVlMzWG42LWtTQ184NkgtMmpUaHR3NmhhTzFCUTdvWDRpcVRNenNNbkgyRGhuMGIyNm9mMG1haVl0RDJ6R2JR?oc=5",
+     "published": "2026-11-30T04:10:32.000Z"
+    },
+    {
+     "outlet": "NDTV Profit",
+     "title": "A 25 Bps Hike Now An Outlier: Why SBI Research Sees RBI MPC Lifting Repo Rate To 6%",
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQd2JFUWptalRqcEg2QVdHX2x5VnEtcExPNEdfaFVWNmcxNkZwUU9jazhRUXlFX0dpQ2JLcXRBbTdRSk1EYW8xVF9oOElKeExVUWFEcWdVeUE4VG9OWHdlUks3RkEyX0hhRHRLT000ODMzVDBiUWlHUnQ4R3hCcFFsVTZBdjdiSTAwSVUzZWJxWDlXemxFMmp2YlhkYlFHOERidE5BRGV5Si1ieFgybjZOeklacGJ5ZmxBdEZXV19iS0ExYkHSAcsBQVVfeXFMUHZ4Y2FaSENFU1FFcUEwXzR0Yk9jWE1iUXZYOHBLQnhVc1FHRkROV3o2NVhkUlRLM3R3UVRkeXM5bjBOSXhGOGs0UmNmel9CaGlDcXp5Z05pOEt0NmEyaU5Ca3F4SzBLcVRtTTd3eG91LUlScjd3cmZSRmNVZ3BQbm4wMHBnUlhyWEtrbTZ0ZXRTUDRCcjJOTjFYTW9JeDBkazQ1NGlRLVpDclpSTVJlclNQUXhJSnptQW9pZzJpZnhKMldQb0ozNlQ0R3M?oc=5",
+     "published": "2026-11-29T17:52:42.000Z"
+    },
+    {
+     "outlet": "Deccan Chronicle",
+     "title": "Economists Raise December RBI Rate Hike Call To 50 Bps",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQLVM1ejlEWGlqUGo2cnNGcXNodFFOQUlpVnNPd0xVZWhHV2dHbFVNSkhWTktZdkdvSHIzaTg4X093UUFDNlVWUWFzSUdNZUdXcElJdzB2c0g4MXFJaGVXZ29kVnVLRmdkdGNLS2NJR0pKcE1lNjBYR3UzZGI0M1JWVEJMWWRXeHU1NDYzVVpIVHA5dXhrX2RIN0xqUERjbFMyQTZV0gGoAUFVX3lxTFA4OXdsOExXUTFIdTh6ZDZ1Y2dLM0tPZC1XSGtkbXI3VDY4TFJ1cndxWURmVXh3Rnlobk03bnYtQkRzckl2aXhlRElabHZvZlZlY1AyVl83NGhxZTJoTm1mY0tfQXpqM0NKakc4c3U4N19DV0lwZFg5aE53RXNZeV9CQW9yazRZWWJCRW9xRktCOUEtTjNzWWctelBsQnBuSExxTnJCblNzbg?oc=5",
+     "published": "2026-11-29T15:09:09.000Z"
+    },
+    {
+     "outlet": "Moneycontrol.com",
+     "title": "RBI may go for 50 bps rate hike in December, says SBI Research",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNd19nbTFyb1BhaUJNeUdHeGlIVWgyejItV0N1d1dsOU9SMktyNDdpOFVuTjloeTZnZHVBRDBjWFp6YVBtOFNtLWVUSHhoU21VUGlfby11RHJpam1ETmNzVHZIbHRqRWpqZEtCb3h5b0dCZHE0MzJvdGpQSXRJQkpSQkptaEhTTzVPWXhMMEZ0SkJHanhDYnQ2NzN3NTd5NTEyZTZJbVFmRDVzVHYyZ09hOGZhQWNfR3E5ZFc3Rw?oc=5",
+     "published": "2026-11-29T13:26:41.000Z"
+    },
+    {
+     "outlet": "CNBC TV18",
+     "title": "RBI December policy: Economists see up to 50 bps rate hike as inflation crosses 6%",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOY2FhZjhVMmZXRk96ZTI1d3RBWVhxaG5pX3BvQUxUc0VZR2lEY0doVjhWZWgydHFfaEFDa0hKbHN5MnE4MUxHU1V0LW9aUFlmVF9OQ05zSTBPLXBEcnY0RG0wMHBrd19ZUXN2SGVSM3k5VWsxcmlNTFlSRnZ3R0NDRVBVdE9VeGl2c2t4Q1NDbW9NSmVSZ3kyTkNvSm1zWFVoTzhNcjhtYkJvcXNBb2lTelVrWGJHZ2VGR2lUMDRn0gG-AUFVX3lxTE5jYWFmOFUyZldGT3plMjV3dEFZWHFobmlfcG9BTFRzRVlHaURjR2hWOFZlaDJ0cV9oQUNrSEpsc3kycTgxTEdTVXQtb1pQWWZUX05DTnNJME8tcERydjREbTAwcGt3X1lRc3ZIZVIzeTlVazFyaU1MWVJGdndHQ0NFUFV0T1V4aXZza3hDU0Ntb01KZVJneTJOQ29KbXNYVWhPOE1yOG1iQm9xc0FvaVN6VWtYYkdnZUZHaVQwNGc?oc=5",
+     "published": "2026-11-29T13:20:24.000Z"
     }
    ],
    "is_bubble_candidate": false
   },
   {
-   "id": "s11",
-   "headline": "Red Sea disruption pushes freight rates up again",
-   "tldr": "Shipping disruption in the Red Sea is raising freight costs, a pressure on retail and consumer brands.",
+   "id": "s-2026-11-30-c83",
+   "headline": "YouTube Surpasses Major Streaming Competitors",
+   "tldr": "Benzinga reports that YouTube has overtaken Disney, Amazon, Peacock, and Paramount in the streaming wars.",
    "bullets": [
     {
-     "text": "Freight rates rose for a second week.",
+     "text": "Benzinga highlights that YouTube is winning the streaming wars by surpassing Disney, Amazon, Peacock, and Paramount.",
      "cites": [
-      1,
+      1
+     ]
+    }
+   ],
+   "context": "YouTube's continued dominance in video consumption cements its central position in digital video advertising and publisher monetization ecosystems.",
+   "topic": "Streaming Wars",
+   "iab": "Streaming",
+   "importance": 70,
+   "relevance": {
+    "ceo": 70,
+    "sales": 60,
+    "cfo": 40
+   },
+   "novelty": 100,
+   "day": 1,
+   "new_today": null,
+   "consensus": "single-source",
+   "consensus_note": "Single source reporting by Benzinga.",
+   "entities": [
+    "YouTube",
+    "Disney",
+    "Amazon",
+    "Peacock",
+    "Paramount"
+   ],
+   "sentiment": "positive",
+   "so_what": {
+    "ceo": "YouTube's continued scale reinforces the strength of Google's syndication ecosystem where we operate search ads.",
+    "sales": "Leverage YouTube's proven dominance to advocate for video and contextual ad investments with clients.",
+    "cfo": "Reflect strong video platform monetization trends in long-term market growth assumptions."
+   },
+   "ask_team": {
+    "ceo": "How does YouTube's streaming dominance impact our positioning within the broader Microsoft/Bing network?",
+    "sales": "Can we package our search and contextual offerings to compete effectively for budgets favoring video giants?",
+    "cfo": "Does YouTube's outperformance signal higher publisher CPMs across broader digital ad channels?"
+   },
+   "outlet_count": 1,
+   "article_count": 1,
+   "sources": [
+    {
+     "outlet": "Benzinga",
+     "title": "Google Is Having the Last Laugh In Streaming Wars as YouTube Surpasses Disney, Amazon, Peacock and Paramo",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNakZHYzBUbUpRUUpOUmlxQmdQTnlyeGdGSDFlZGpjTFFneTgyaHhsaTBFWVdBVFoxNTV0a0RJTldEWlFQV0hXTmhHdXVyZWJCWGxKSWtIMmF6Z01JLUotTkZqX0Fic1pEVjVDc3Y3VVdhV3BacmI3SHJiaHRBUGY1OTNyc2lNVS1yUnc?oc=5",
+     "published": "2026-11-30T08:42:47.000Z"
+    }
+   ],
+   "is_bubble_candidate": false
+  },
+  {
+   "id": "s-2026-11-30-c106",
+   "headline": "Ad Tech Stocks and Market Performance Updates",
+   "tldr": "Recent market data covers stock prices and business performance for major advertising technology firms including The Trade Desk and AppLovin.",
+   "bullets": [
+    {
+     "text": "Market analysis examines whether The Trade Desk's actual business shrank alongside its falling stock valuation.",
+     "cites": [
+      1
+     ]
+    },
+    {
+     "text": "Stock price and historical trading data are reported for The Trade Desk, Inc. and AppLovin Corporation.",
+     "cites": [
+      2,
+      3
+     ]
+    }
+   ],
+   "context": "Publicly traded ad tech companies face ongoing scrutiny regarding their valuations, growth rates, and market positioning amidst shifting investor sentiment in the digital advertising sector.",
+   "topic": "Ad Tech Stocks",
+   "iab": "Business and Finance",
+   "importance": 65,
+   "relevance": {
+    "ceo": 70,
+    "sales": 40,
+    "cfo": 70
+   },
+   "novelty": 100,
+   "day": 1,
+   "new_today": null,
+   "consensus": "single-source",
+   "consensus_note": "Single-source reporting on individual market tickers and analyst commentary.",
+   "entities": [
+    "The Trade Desk",
+    "AppLovin"
+   ],
+   "sentiment": "neutral",
+   "so_what": {
+    "ceo": "Public market multiples for ad tech comps impact our valuation benchmarks and potential strategic positioning.",
+    "sales": "Fluctuations in major competitor valuations do not directly alter immediate publisher or advertiser budget discussions.",
+    "cfo": "Monitor public ad tech valuation trends to gauge sentiment and cost of capital for sector players."
+   },
+   "ask_team": {
+    "ceo": "How do public market valuations of pure-play ad tech firms compare to our internal valuation metrics?",
+    "sales": "Are competitor stock pressures affecting any major agency or advertiser contract negotiations?",
+    "cfo": "What is the current cost of capital for our peer group based on recent market data?"
+   },
+   "outlet_count": 3,
+   "article_count": 3,
+   "sources": [
+    {
+     "outlet": "Trefis",
+     "title": "Did Trade Desk’s Business Shrink Like Its Stock?",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQcmREYTlDX0tNV0MxYmJIWkdaMTk1MFk1MlJMUVhHWXVBenVuaFFVeTBXV2x3Ri1iX3l4M185VVlGclVDNTRtZ09FVjhScmNYV0xMYzFwcUFNbEU1b0NjOHJSSW1Pc3NuMmROVDMtcmxGMnd2bVZyLUVwUDNzVVpyX1ByaWxHQzh5ZDVsb3RXU0lTY21MREplVlFiOFVVZE9pUHdlNHNCNzJ2b28?oc=5",
+     "published": "2026-11-30T08:19:42.000Z"
+    },
+    {
+     "outlet": "Yahoo! Finance Canada",
+     "title": "The Trade Desk, Inc. (TTD) Stock Price, News, Quote & History",
+     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1fMlRzOUdKLTNVbm8zRU5lZ3NFZ09FdGkzaFRRZVAxTUZTZWJOVm5jTFA1SnBGS2lxeFk3OXM2dVh4Ym5OR09xZ2s3UHRhUEpq?oc=5",
+     "published": "2026-11-29T00:58:44.000Z"
+    },
+    {
+     "outlet": "Yahoo Finance UK",
+     "title": "AppLovin Corporation (APP) stock price, news, quote and history",
+     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1zQy1xdnFndGRMU2dTMnhmQTJCODRxdE1ZREZybTBLTDFiaFJ1MnN3Vkl4elJXRVRNM25YRVJOSjd6M1FHVGxnV2Q5OTRsVTUx?oc=5",
+     "published": "2026-11-28T22:55:04.000Z"
+    }
+   ],
+   "is_bubble_candidate": false
+  },
+  {
+   "id": "s-2026-11-30-c84",
+   "headline": "Financial Services Emerges as New Advertising Opportunity",
+   "tldr": "Financial services media is highlighted as an emerging opportunity for advertisers seeking new engagement channels.",
+   "bullets": [
+    {
+     "text": "Financial services media presents a fresh advertising opportunity for brands targeting sector-specific audiences.",
+     "cites": [
+      1
+     ]
+    }
+   ],
+   "context": "As traditional ad inventory saturates, vertical-specific media opportunities like financial services are gaining traction among brands looking for high-intent consumer touchpoints.",
+   "topic": "Financial Services Media Ads",
+   "iab": "Advertising",
+   "importance": 55,
+   "relevance": {
+    "ceo": 50,
+    "sales": 80,
+    "cfo": 40
+   },
+   "novelty": 100,
+   "day": 1,
+   "new_today": null,
+   "consensus": "single-source",
+   "consensus_note": "Single-source industry report.",
+   "entities": [
+    "Financial Services Media"
+   ],
+   "sentiment": "positive",
+   "so_what": {
+    "ceo": "Explore high-value vertical segments like finance to diversify our contextual monetization offerings.",
+    "sales": "Pitch specialized contextual targeting packages to financial services advertisers looking for high-intent environments.",
+    "cfo": "Financial sector advertisers typically yield higher CPMs; track yield improvements if we target this vertical."
+   },
+   "ask_team": {
+    "ceo": "Should we prioritize partnerships with financial publishers to capture this new ad opportunity?",
+    "sales": "What specific financial services accounts are currently allocating budgets to contextual inventory?",
+    "cfo": "What are the expected margin profiles for publisher monetization in the financial services vertical?"
+   },
+   "outlet_count": 1,
+   "article_count": 1,
+   "sources": [
+    {
+     "outlet": "Agency Reporter",
+     "title": "Financial Services Media: The New Advertising Opportunity",
+     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9SYkJnZU5tWDR5TWlTZFBGTDYzM0tQblU2WWNHYzAycmRGMlFHSE4wTU9qNFp3eElscVVfbHJ5UUhkbkNLQl9QMGNpVk54aVNDV0EwZ3JhazllOERRb1BRdWFLUTJQVlRQaGVXTnFzbU54ZHgxX2N0MHZuRWZPUQ?oc=5",
+     "published": "2026-11-30T07:57:31.000Z"
+    }
+   ],
+   "is_bubble_candidate": false
+  },
+  {
+   "id": "s-2026-11-30-c19",
+   "headline": "AI Platform Updates and Retail Shopping Trends",
+   "tldr": "November 2026 platform updates highlight the growth of AI-powered shopping and new features from major tech players.",
+   "bullets": [
+    {
+     "text": "Campaign Middle East details essential AI platform updates introduced in November 2026.",
+     "cites": [
+      1
+     ]
+    },
+    {
+     "text": "Retail marketers must adapt to the rise of AI-powered shopping features and tools.",
+     "cites": [
+      2
+     ]
+    },
+    {
+     "text": "Google continues to roll out ecosystem changes relevant to digital marketers and publishers.",
+     "cites": [
+      3
+     ]
+    }
+   ],
+   "context": "Artificial intelligence integration is accelerating across search and retail platforms, changing how consumers discover products and how marketers optimize campaigns.",
+   "topic": "AI Platform Updates",
+   "iab": "Technology and Computing",
+   "importance": 60,
+   "relevance": {
+    "ceo": 60,
+    "sales": 70,
+    "cfo": 20
+   },
+   "novelty": 100,
+   "day": 1,
+   "new_today": null,
+   "consensus": "single-source",
+   "consensus_note": "Single-source regional and industry reporting.",
+   "entities": [
+    "Google"
+   ],
+   "sentiment": "neutral",
+   "so_what": {
+    "ceo": "Ensure our contextual and search monetization products align with emerging AI shopping interfaces.",
+    "sales": "Help retail brand clients optimize their campaigns for AI-driven shopping platforms.",
+    "cfo": "R&D investments must focus on AI-driven publisher tools to protect our monetization yield."
+   },
+   "ask_team": {
+    "ceo": "How do recent AI platform updates impact our long-term publisher syndication agreement value?",
+    "sales": "Are retail advertisers asking for AI-driven shopping campaign capabilities on our network?",
+    "cfo": "What is the projected ROI on adapting our tech stack to new AI platform requirements?"
+   },
+   "outlet_count": 3,
+   "article_count": 3,
+   "sources": [
+    {
+     "outlet": "Campaign Middle East",
+     "title": "AI platform updates you need to know from November 2026",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOdG5aYzlCZWZDTFVWMW5SWFdSVmY2M1hXNEdPY3BWOUF0a1FScldVV3VVZm5TOFByTzNXSnlfc1pkbkxRSkpPS21FYXhqSk42cVMzblg5UUNzdWdfYzkyaVFtUG5kOEFMeVZETnBVSVl2YmpGcXRXajNRZ0ViUko2MjVmcExIZw?oc=5",
+     "published": "2026-11-30T07:39:49.000Z"
+    },
+    {
+     "outlet": "MarkHub24",
+     "title": "The Rise of AI-Powered Shopping and What Retail Marketers Need to Know",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOZXAzSlNrZmRNellTaHF1RGZ1S0dJNUplSFdtQm9uZkJhX2JobDJTdmJmQkZRMlNCZlNxREgtcFRSVENmNG5KRnVLc3JVZnJxZ1c2QklCWXdQZ05iVXhZSTJVUEtkYkdxWndPTVVtV25JeWJseGtPb29PS3RfeWxsbkFERlVzbGp3YUNiTVZrSkUwd0gxUjRWdGg4cnlPa0FSck5V?oc=5",
+     "published": "2026-11-30T03:30:28.000Z"
+    },
+    {
+     "outlet": "أراجيك - Arageek",
+     "title": "Everything you need to know about Google - أراجيك",
+     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBjUUxETHM1RExDWERNMVN6VHZENWNxLWtwcW1BQUswQy1pcUNZaTlrVl9EaXh0cTd0X0RRWlJ4WlpDc2RYbjJqSmU1VjJPckpoSVdF?oc=5",
+     "published": "2026-11-30T03:08:45.000Z"
+    }
+   ],
+   "is_bubble_candidate": false
+  },
+  {
+   "id": "s-2026-11-30-c149",
+   "headline": "Digital Marketing Navigates Autumn AI Search Changes",
+   "tldr": "Recent digital marketing adjustments guide businesses on leveraging autumn AI search updates for operational benefit.",
+   "bullets": [
+    {
+     "text": "Digital marketing guides explain how businesses can utilize recent AI search updates to their advantage.",
+     "cites": [
+      1
+     ]
+    },
+    {
+     "text": "Autumn digital marketing changes require businesses to adapt strategies to maintain visibility.",
+     "cites": [
       2
      ]
     }
    ],
-   "context": "Rising supply-chain costs often lead consumer brands to trim marketing budgets.",
-   "topic": "Global trade",
+   "context": "Search engine algorithm updates incorporating generative AI features require digital marketers to continuously adjust SEO and paid acquisition strategies.",
+   "topic": "AI Search Marketing",
+   "iab": "Advertising",
+   "importance": 55,
+   "relevance": {
+    "ceo": 50,
+    "sales": 70,
+    "cfo": 20
+   },
+   "novelty": 100,
+   "day": 1,
+   "new_today": null,
+   "consensus": "single-source",
+   "consensus_note": "Single-source trade publication coverage.",
+   "entities": [],
+   "sentiment": "neutral",
+   "so_what": {
+    "ceo": "Monitor search engine AI shifts to protect search syndication revenues via Yahoo/Bing.",
+    "sales": "Advise publisher partners on mitigating traffic shifts caused by autumn AI search updates.",
+    "cfo": "Assess potential variance in search syndication payouts resulting from AI-driven search result changes."
+   },
+   "ask_team": {
+    "ceo": "What is our strategic assessment of search engine AI features on our Yahoo/Bing syndication revenue?",
+    "sales": "How are our publishing partners reacting to traffic changes from recent AI search updates?",
+    "cfo": "Do autumn search updates present any quantifiable risk to near-term search ad revenues?"
+   },
+   "outlet_count": 2,
+   "article_count": 2,
+   "sources": [
+    {
+     "outlet": "KBBFocus",
+     "title": "Digital marketing: How AI search updates can actually help your business",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPRXNtcDNvMWZBZ2pJdWhVUUpfMHAxa3NTaEVfWHd5RWNVOU50NmFOTUFrTjl2c0t4VWtYWGRieUs4X09CUVAycnFldW1jelFPeFJLOGtJakFDa3JmSE9sM0lPeUFGNkFXa1Z3aGMyZ2JxclRYZ3F2VGF3LTg3aGQ4UlpsSWJFRnU2VEF2OEFRdGIwSDRmVU8tc3Z3c09sYVhKdEJ6cA?oc=5",
+     "published": "2026-11-30T07:34:16.000Z"
+    },
+    {
+     "outlet": "Business Matters",
+     "title": "Autumn’s digital marketing changes, and what to do about them",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOS0pNLVg5YzRfcVBlR1BfTTdKOWpJNlo1WmxUYzVPWWQwa2JuXzFHbHhDOWVhZ0VNN1RQWTZFbElUU2pVanoyaGx0Z2Fpb0hPV2N0VjF6TlBHZDh1MzdvbUFTRWk5QVhMVWx6Q21OZ3hINjZTRFpFS0RFbnplbGNiX2paekRaRHVMQ3ZKQ3RUb3hVanRxalFKOTZ3?oc=5",
+     "published": "2026-11-30T06:00:13.000Z"
+    }
+   ],
+   "is_bubble_candidate": false
+  },
+  {
+   "id": "s-2026-11-30-c316",
+   "headline": "ChatGPT and Google AI Favor Agencies with Dedicated Pages",
+   "tldr": "Generative AI platforms like ChatGPT and Google AI show a preference for marketing agencies maintaining their own dedicated pages.",
+   "bullets": [
+    {
+     "text": "ChatGPT and Google AI favor agencies featuring their own pages.",
+     "cites": [
+      1
+     ]
+    }
+   ],
+   "context": "AI-driven search engines and conversational platforms increasingly rely on structured site data and branded pages to surface partner agencies in user queries.",
+   "topic": "AI Search Agency Favoritism",
+   "iab": "Advertising",
+   "importance": 55,
+   "relevance": {
+    "ceo": 60,
+    "sales": 70,
+    "cfo": 20
+   },
+   "novelty": 100,
+   "day": 1,
+   "new_today": null,
+   "consensus": "single-source",
+   "consensus_note": "Reported solely by IT Brief Asia.",
+   "entities": [
+    "ChatGPT",
+    "Google"
+   ],
+   "sentiment": "neutral",
+   "so_what": {
+    "ceo": "Ensure publisher and agency partner networks optimize direct web presence for generative AI discoverability.",
+    "sales": "Advise publisher clients to strengthen dedicated site pages to capture AI-driven referral traffic.",
+    "cfo": "Monitor potential shifts in publisher acquisition channels driven by AI search preferences."
+   },
+   "ask_team": {
+    "ceo": "How are we adapting publisher indexing strategies for generative AI search visibility?",
+    "sales": "Are agency partners asking for help optimizing their own pages for AI search platforms?",
+    "cfo": "Could AI referral shifts impact our publisher acquisition costs or traffic quality?"
+   },
+   "outlet_count": 1,
+   "article_count": 1,
+   "sources": [
+    {
+     "outlet": "IT Brief Asia",
+     "title": "ChatGPT & Google AI favour agencies with own pages",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNbHVZR1VTYUtHRXVjQUlBM0JFT0NXUVpFZjV0T1Q2b1BRSFJrWDh0Sk1uWmVxWmUwREMtMUJSQ1hUMEYwQ2RQUUVkODJIOWhRRFVTWG1yMld3WXR0a0RySFhDTGdJcUpLM0xXOUk1elk1UHVFbm11eXMwREJ4NFpXVg?oc=5",
+     "published": "2026-11-30T08:15:00.000Z"
+    }
+   ],
+   "is_bubble_candidate": false
+  },
+  {
+   "id": "s-2026-11-30-c415",
+   "headline": "Yen Stabilizes as Markets Weigh December Federal Reserve Rate Hike",
+   "tldr": "The Japanese Yen stabilized following Ueda's rate hike signals, while markets debated whether a December Fed move shows credibility or stubbornness.",
+   "bullets": [
+    {
+     "text": "Yen stabilizes as Ueda strengthens expectations of a December rate hike.",
+     "cites": [
+      1
+     ]
+    },
+    {
+     "text": "Fed's potential December rate hike is viewed by some as stubbornness rather than credibility.",
+     "cites": [
+      2
+     ]
+    },
+    {
+     "text": "November payrolls are projected near 90,000 as the Fed evaluates December policy.",
+     "cites": [
+      3
+     ]
+    }
+   ],
+   "context": "Central bank policy expectations diverge globally, with Japan leaning toward tightening while US macroeconomic data fuels debate over Fed rate decisions.",
+   "topic": "Global Rate Hikes",
    "iab": "Business and Finance",
-   "importance": 66,
+   "importance": 65,
+   "relevance": {
+    "ceo": 50,
+    "sales": 30,
+    "cfo": 80
+   },
+   "novelty": 100,
+   "day": 1,
+   "new_today": null,
+   "consensus": "single-source",
+   "consensus_note": "Each point is drawn from a distinct financial news source.",
+   "entities": [
+    "Federal Reserve",
+    "Ueda"
+   ],
+   "sentiment": "mixed",
+   "so_what": {
+    "ceo": "FX volatility and tightening cycles demand close tracking across our international operational footprints.",
+    "sales": "Expect potential budgetary caution from clients sensitive to macroeconomic interest rate shifts.",
+    "cfo": "Prepare for currency fluctuations impacting cross-border revenue conversion from Yen and dollar-pegged markets."
+   },
+   "ask_team": {
+    "ceo": "How do shifting global interest rate expectations impact our international expansion roadmap?",
+    "sales": "Have any international clients flagged budget freezes due to currency or rate volatility?",
+    "cfo": "What is our current FX hedging posture against Yen and dollar fluctuations?"
+   },
+   "outlet_count": 3,
+   "article_count": 3,
+   "sources": [
+    {
+     "outlet": "Economies.com",
+     "title": "Yen stabilizes as Ueda strengthens expectations of December rate hike",
+     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPb2JHbHZMbXR0N3VFaW9lTUN2enRRLUF0S2xxOTBySXlmeHkyRExRWlhEd3RINXJsZ2haS25oMWQ0czBiejlTeXpPMUdUYkVRZC04aXBCM0NSeHR4MWhkc1RRVnVMellUVE5mendrNWM0dm5Hb1Q4UXgteXJvYUplb29BNTJuX0x5VE9xemlPUEhBSmVFY2dZMjkyemhBRHp3eWZoemd5WEFLVUxEZzhmRDFLWUV4NjdrRWFQM29nbzRBSC1yaEE?oc=5",
+     "published": "2026-11-30T07:06:00.000Z"
+    },
+    {
+     "outlet": "KuCoin",
+     "title": "Fed's December rate hike viewed as stubbornness, not credibility",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQVkprYWhFYXVTTU9rUExwS2tvYlMwZjVSWGJUYThWLVJad3hhYl81bzAwdUFhcXVYck91bnJBZkFGeVUya0RMTmFCaGw1YVZjcTNfcGpPMktldmlBeV9pQktiUTlXZFFuVDVydHlpVTk3c0JMVENCRklGbjVUYldZbXBKZlJYTDJBd05XS1RpRjNZZ1l6MXY2blJlYw?oc=5",
+     "published": "2026-11-30T03:07:10.000Z"
+    },
+    {
+     "outlet": "BigGo Finance",
+     "title": "November Payrolls Seen Near 90,000 as Fed Weighs December Rate Hike",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB6TmRsNEtoVnJsOS03S1BLWGxIUG14RndydktMbFpKbVZ0cmtHRzRHRXI5VTMwNy1WeUV0YmFaMTV5VFZFZk1IOVB2TVBoazR0ZWRfVG9BSUc5WDBRX3JwS2lPV1pncm12NmFqNFgtRG5oNkIxdmc?oc=5",
+     "published": "2026-11-30T00:26:00.000Z"
+    }
+   ],
+   "is_bubble_candidate": false
+  },
+  {
+   "id": "s-2026-11-30-c423",
+   "headline": "Wall Street Rebounds 5.6% as Jobs Data and Fed Signals Loom",
+   "tldr": "Wall Street surged 5.6% over the week, with investors now turning their attention to upcoming US jobs data and Fed rate signals.",
+   "bullets": [
+    {
+     "text": "S&P 500 surged 5.6% as Wall Street rebounded strongly.",
+     "cites": [
+      1
+     ]
+    },
+    {
+     "text": "Upcoming US jobs report, Fed rate outlook, and Nvidia hearing will test Wall Street.",
+     "cites": [
+      2
+     ]
+    },
+    {
+     "text": "Investors are closely watching AI stock turmoil and Fed rate fears.",
+     "cites": [
+      3
+     ]
+    }
+   ],
+   "context": "US equities recovered ground despite ongoing volatility surrounding artificial intelligence valuations and upcoming macroeconomic indicators.",
+   "topic": "Wall Street Weekly",
+   "iab": "Business and Finance",
+   "importance": 60,
+   "relevance": {
+    "ceo": 50,
+    "sales": 30,
+    "cfo": 70
+   },
+   "novelty": 100,
+   "day": 1,
+   "new_today": null,
+   "consensus": "single-source",
+   "consensus_note": "Compiled from individual market reports.",
+   "entities": [
+    "Wall Street",
+    "S&P 500",
+    "Nvidia",
+    "Federal Reserve"
+   ],
+   "sentiment": "positive",
+   "so_what": {
+    "ceo": "Broader market rebounds help stabilize tech sector sentiment and advertising demand.",
+    "sales": "Use positive market momentum to secure annual advertiser commitments before year-end reviews.",
+    "cfo": "A rebounding equity market supports stronger valuation metrics if capital markets activity resumes."
+   },
+   "ask_team": {
+    "ceo": "Does the recent tech stock rebound change our posture on strategic market positioning?",
+    "sales": "Are advertisers loosening Q4 ad spend following the Wall Street rebound?",
+    "cfo": "How does market volatility affect our cost of capital assumptions for next year?"
+   },
+   "outlet_count": 3,
+   "article_count": 3,
+   "sources": [
+    {
+     "outlet": "TradingKey",
+     "title": "TradingKey Wall Street Weekly: S&P 500 Surges 5.6% as Wall Street Rebounds; Jobs Data and Fed Signals Take Center Stage",
+     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPVkdwQnZYX2RDV1BZTzNBQldKWUhjUTJMX3BMekJzNXBqU0FSQlJsajdjRXpCNURVSUotYWNVVktZNTlCQ0M0VFItRjhXYkliaU93UjVPSXRRNGxTUmJWNThENllHa2xwZVpXOEctM2RNaTZCLXl0LXQ5R05OeVFaeElFN2hRQnNsRThKRGtVTy1yQzgtdWxheXhvQjUxR0pSRE5BRzhQUFJ2eG9Kczlpb004b0p1SG9SX0VTWTI5YjBlOGxwaGFqZg?oc=5",
+     "published": "2026-11-30T01:09:45.000Z"
+    },
+    {
+     "outlet": "Hindustan Times",
+     "title": "US jobs report, Fed rate outlook and Nvidia hearing to test Wall Street after volatile week | Hindustan Times",
+     "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOa1BIOS1oMHplM3RlX21TbUtIMU5XZG0wR3YzSmJkYVA3UV9ZNGxWRVhWTFJRdUIwZ3Mtc0VKazF5cEpiSTQ3aWtkZWdBbDZfYXN4cE9BZmMtXzV2R3RLdVBvbDRsQWM2Sk1pUmFxR2laYWtUMU52eHlOQWJuanY0WUZWd3h2YVNZOC1ZY2lnMTYtaWN2czczRktqMmNHQjNUXzBNbFh4QkV5WWo1UmtwT21KekpkMzZHb3d6R1E1UENqT1JEdGpMcUNDWkJOWkt3U3ZhblVMem90aWIyVU03MXdpbDlRYU5ybndPcUItcnctRl94a2FnWtIB-AFBVV95cUxOa1BIOS1oMHplM3RlX21TbUtIMU5XZG0wR3YzSmJkYVA3UV9ZNGxWRVhWTFJRdUIwZ3Mtc0VKazF5cEpiSTQ3aWtkZWdBbDZfYXN4cE9BZmMtXzV2R3RLdVBvbDRsQWM2Sk1pUmFxR2laYWtUMU52eHlOQWJuanY0WUZWd3h2YVNZOC1ZY2lnMTYtaWN2czczRktqMmNHQjNUXzBNbFh4QkV5WWo1UmtwT21KekpkMzZHb3d6R1E1UENqT1JEdGpMcUNDWkJOWkt3U3ZhblVMem90aWIyVU03MXdpbDlRYU5ybndPcUItcnctRl94a2FnWg?oc=5",
+     "published": "2026-11-29T19:05:14.000Z"
+    },
+    {
+     "outlet": "The Times of India",
+     "title": "AI stock turmoil, Fed rate fears: What investors are watching on Wall Street next week",
+     "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOczZqc3lrV3Fhd0djajV6VGdfMXhBckhLSjBBV01WdldjN2lkSUp6dVBIbWhVTWpla0Y5MVJXV1RUd0JfcXdEUFNHbFJ1VzdHN2xnbVp5dG1EenNYaXFPOGltZkl3WXY2Rm9neTJ2b3pqZzNWNGR2YTQ5Z09mZGE2UDBlSFBZOUtpNWo4Q1FZQUpTSUUxTEViUEpET0dJUXlBczhJNV94dmdHRjNTd0FDUFVqTXE2Q2UwU1BRV1psUG5XbGlBNEZRaEJxMmhoQ1J6YTlqN3ZVa1p4ZHh6Q3JVTzdZT3c0ZXBnbU9ubHktblNWaTQ0Z0tkZzAySW16TGFHbHhCX3g1M0h1d9IBjwJBVV95cUxNSjRpUUZGY1hYUkc2eXRLcEN4VEI0S2xHRGlIU0wtbFNJanZUWk92OUhjTUFMNlZvdHh0RlVsMU01UzEzZGdvTG1oMXdJQ21kQkJxT3QwRVVtc0lOZVQ3YnpKaDF1QXZBenRMOTFCcFoweVRxTjlSUnFEMjZoVC1CbVZSZDRfZDJ1THI2ZTJrdjFnb0RoNGVRWWQ3bzVhVmtrR1VjN0Zod0VlUkZKNUNGV2JnYzlqUVQtbWFaWWl0RkV1Rk12TVpQUWREdkFPWDdrTkxMRGVhTUd1R0xfVXFndkkydUhadWRhd3BkeUZfWGRkV2c2YlhvMnFYQ1VTT1NNWmRBNkpXQlZYXzVVNGVJ?oc=5",
+     "published": "2026-11-29T14:43:00.000Z"
+    }
+   ],
+   "is_bubble_candidate": false
+  },
+  {
+   "id": "s-2026-11-30-c440",
+   "headline": "Indian Markets Focus on RBI Policy, GDP Data, and Crude Oil",
+   "tldr": "Dalal Street enters the week focused on upcoming RBI monetary policy, GDP data, crude oil prices, and foreign investor flows.",
+   "bullets": [
+    {
+     "text": "Sensex jumped over 800 points ahead of GDP data and RBI policy.",
+     "cites": [
+      1
+     ]
+    },
+    {
+     "text": "Nifty outlook and broader markets are driven by RBI policy, GDP figures, and oil prices.",
+     "cites": [
+      2,
+      3,
+      5,
+      7
+     ]
+    },
+    {
+     "text": "Markets snapped a four-week winning run as foreign investors and global triggers remain in focus.",
+     "cites": [
+      4,
+      6,
+      8
+     ]
+    }
+   ],
+   "context": "Indian indices balance domestic growth metrics and central bank policy decisions against international commodity price pressures.",
+   "topic": "Indian Market Rally",
+   "iab": "Business and Finance",
+   "importance": 60,
+   "relevance": {
+    "ceo": 50,
+    "sales": 30,
+    "cfo": 60
+   },
+   "novelty": 100,
+   "day": 1,
+   "new_today": null,
+   "consensus": "single-source",
+   "consensus_note": "Aggregated from regional financial outlets reporting on Dalal Street.",
+   "entities": [
+    "RBI",
+    "Sensex",
+    "Nifty"
+   ],
+   "sentiment": "neutral",
+   "so_what": {
+    "ceo": "India remains a key growth market; domestic monetary policy shifts directly impact local digital ad spend.",
+    "sales": "Expect domestic Indian publisher monetization trends to hinge on local macroeconomic data releases.",
+    "cfo": "Track Rupee stability and foreign institutional investor flows in the Indian market closely."
+   },
+   "ask_team": {
+    "ceo": "What impact do we anticipate from the upcoming RBI policy announcements on our Indian operations?",
+    "sales": "Are Indian publisher partners reporting stable monetization ahead of GDP and RBI updates?",
+    "cfo": "What is our exposure to currency fluctuations involving the Indian Rupee?"
+   },
+   "outlet_count": 8,
+   "article_count": 8,
+   "sources": [
+    {
+     "outlet": "Times Now",
+     "title": "Stock Market Today (November 30): Sensex Jumps Over 800 Points; GDP Data, RBI Policy And Oil In Focus",
+     "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOUVA0ekp2ZHRLQ0xYVkQzZFNfUnMxai1KRTFiVHdWbzZUOXBzMkF3VldKSzNYUlBJTzJzSHhXc1RQaTBEaXpDcHlEcWlsWUVQOS1lallTOW5ia0hGTEpqOGR1LWdhN1FaNjNwSlBwX0pGZjhDODNSV0liT2NWbDNFamtmWlNZLVJWQlBvTzM5dWdCN1N5U1RDUkt5MXpzTjN6S3BHYUhFWW90NkgyMXVfU1ZIdGRBUjJHZjl6M2JrYm55bEdmaHFEMk12Y1k4S0w5YWRKTWFiZlpjZkE1dFpDQ2hwM3MxZjRPMWNMNGEtNWQtUFBUdzVlYzJJeTPSAYICQVVfeXFMTUNjUEFJWVV0V3dqRTY1TnZNTXY0cU5kVTk2TV9WVFBlM2VBbkZzYkVqMjhxb0lwZlFjakIwdXM3b1YwZmdHUmliYWtqR1VmMy1tMXR0REdnR1BEd3lwTTZYMzdlSTRQUURmWThkUThhRUhxQklpSC1TY01Ua3AxNFVMT09ZVHJ3bHVLMy1vWTFDZUdHa08tTl9FX3J3Ym5lRWhTb2RiSGZsRWFSVExlSkhuU09zWjNkNVNpTEs4ZGpoeVRUblNqYlZHZmU1NWFCVnNNVGd0eG05ZzQzTHJlUGJKYS1YdTNRTkpmY1RORENwdEVPTFQ1VFFjQVpkOEczYUdn?oc=5",
+     "published": "2026-11-30T03:50:31.000Z"
+    },
+    {
+     "outlet": "BusinessLine",
+     "title": "Indian stock market today: Nifty outlook, GDP data and RBI policy",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPb1FYQlAtVlJPVHJ4QjNzNTg1QXltRDVsZUVTMGt1Y0FuV2o0eFppRXd5UWhXQ0Q1c1VMSHpSMmpUdE9RaVdELXVuZGYzR0JDWjBnTHA0Z0V1SXh1RjBhWmdaZlJNcVVuaWs1LTdxSTMxNEdIbUtGR05yakt1ZUt4bTRVQlA2LWN1bm4zMXpYUGx2a1JnbTNXVVRXX2hINGVlRExGck1VQkZnMXVZQ1F3M3NpU1VsWm9qM0xvSFFVRmdqQUUz0gHLAUFVX3lxTFBZQmp1NlpyTTkza2NXTFpacUNXRGhhOW9rOC02YzBJWVp4SExCUzI2aDJteGVKcWFLR0g0czdlY29QSFFaNlJqQlJIdXBoZjJQN09fM2d5TjJDTGxfZm8xS2hjT01BREZvZEZEYVJJeVd5Z2M0bDRrel9OQ3Z1Q1dMRm5oaVJZWVVqVFp2SWRnUTdYNGNxYWZhWm1ZSG8zTk1xdDM1aGpvQ2xsQWREZFY3TDQxUXpmdEZHVzJNVWRsN00tdXNhalluTGI4?oc=5",
+     "published": "2026-11-30T02:29:26.000Z"
+    },
+    {
+     "outlet": "Outlook Money",
+     "title": "Stock Market Cues: RBI Policy, GDP Data, US Jobs Report To Keep D-Street Busy This Week",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPNUlhbEVtMllxRk5zNnljSnllaHlmcDFUOEU2SFZYam1aTy02ZmFrMUYxRTFCaE43MHJQNDJUWHVtcjlzV2FZQ2I5RGV4U2U1ZWhQS1d4Znl6OUlDNlBqWm9TOVBqRTVlZ1V0SmdWRXByS0g4Qm1vMmhSeDJkM19aMGw1ZWJPYUVDQy1VTTlNb1pxcFhLa2hIclZxa2VIZUnSAawBQVVfeXFMUG90R3VQeVVWVWplc1daZGNuNWFKU042SnRHdFJxT2JyRVV0dl9pcXA3Vmw4Z3BVRjZWNGVPN3hNSURTNGNOZ1MxUVdqNk83VFB4emlPUXM1aHhHVWJna1gzMjNBS2xaSVJTYk5PbDRaMTJPcFlZSVl2T1FpWlFxeVc0em5US3E5SWpuS3JJVEp5UlVoaUhIaWEySEFXWGp5NjVxT2FoUUZaajBEdw?oc=5",
+     "published": "2026-11-30T02:27:53.000Z"
+    },
+    {
+     "outlet": "ET Now",
+     "title": "Stock Market 10 big triggers to watch this week: RBI policy, GDP data, IPOs, global events, and others",
+     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOQl94TXZtd1FFZ0d4dXRZSGN5eFJmNV9CV1dpMmtIYXFkNTdEQmhkUk5BRllPNnhVajRkbXJfUERIWVJVUUlQanR2OFFiVnJ6Sy1pNnptaGFyNlR4SzRCUkVIeEJPc0Y4X1lSOXAzeEdBOUJQTjI3V1BFcTliVkhhTkVyUjJTR2VSNFdxb0VTN29PTmRDVXhYd2FFOGxpUUtESlAxOEFFQ0ZTQ3FiUWoyUF9UMHZlN2tkZU9fRzgyWUNTYUkzNlVqNTRzVWthNFk3UWxJaWlrSdIB3AFBVV95cUxPeXdOai1fbVBhdk1PZDZlV19XaXdjekVyVzJyaTd2OXg4elNldXJhZ2tqSjFMalM2SXBLd2g5OHVxRFlKaVExVVl2YkdEclRUMFh5XzdFRmZkWjlzbUFoZl9ZMEpyMnpBelV0VU1TWlEtUjN5XzR2RGJnMmdBZE4yQnI1NzVvckFpVnUzd3VWNEJpZEVvOFhOcEVsbTY2dFp6eWdMRjZtWThlVDVnUWV1SzJsS0ducU4zdmxqdDZvZnBvMmE2VjZad1Ewd2c5MGhsem5zcVB3YXVCZXp5?oc=5",
+     "published": "2026-11-29T13:45:54.000Z"
+    },
+    {
+     "outlet": "The Times of India",
+     "title": "Stock market outlook: RBI policy, GDP data, crude oil prices to drive Dalal Street this week",
+     "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOaGNMempPaFl3Z0tERkJqX2p4dmM4eUVDV19JaGN0MWV6aWJQVnN2b3NYWXNEQVAtS2VuS1Bldms1Y3BRdWFfT2k1Yld1OHBVNGF6bnM3ejc3UVc1UDRYcnoxbWlrUU9udXVqSFFqN0dFU05pdnlWVS11V21pOG5TRFdjTmJGLXdWWXlPbHoyTWJrUXB6Y0FzQ1IwNHpYOXF5RDNjNmZDeXo4Z3ZINk9XYW1lZFNlZUpQMkZlLXNIM0ZkRldaaC1jbVphbTZOSzMxQU41OUJHZFhpWWJCMmEzcUdIYlRLVllsUEtvZTdYSHhZbk1ibmV3cV81U01YQjZPTVp1T1VB0gGLAkFVX3lxTFBUWW5pR3lTcThyN0VfZGwtSFhVRmk2c2xDaGl6bnU5NXQ5d3F3dTVfeHloWHJpdVNHME1ubnNfUGptdjJFUTg1SzlOdUpMUUZWN2FwQlNfV1Z2Z0oxdk9EUDZrRDZRVlNkcWxDbFhtRVFGel9fZUVvRHFybV9aOUhNa2FsVnZKR0ZDMGkyV284bTNFSmpZMXp5YXNwd0pkdTV5MHU2M0NYZFlzVDUtVFBXOXNObDB0ZGpmeVFlMEd6cmcySFZPN1ZYM0xocmF3QnBjNl9SejZ6VGt1S2FnaDFMbDVsUmluWHdYZUE4NDhndTNyUEMwOTRxMmF4ZU4tWEt4cDljU3pPR1F6WQ?oc=5",
+     "published": "2026-11-29T10:35:00.000Z"
+    },
+    {
+     "outlet": "Business Standard",
+     "title": "Foreign investors, crude oil, RBI policy likely to drive market this week",
+     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQRF9tRDJjNE9ZalhTcWZOaUQ1UEZrTUkwRXRsYTNnTEtNQmp4SkhhaVFPYTBqRG1GQTFiQU1UOEltcXJYSEMtdS1pakdFVkNTN2czRTlJLVpTYnItczNMSVd5VXJuVkZfUTduUDBBdDJlWjN0U1lfN3BWUUxJZFVfYnFubl84YjRoZ3ptSHRnUWtVLTZ3bTlzQ1B1Z3lIXzJ4ZHl5dmxmTjA0Wm5lSW1DMVRoNVE5bUZxZ3pVWGc0cm1sS0dJcUxEdXQ3cTdNQ2R6cXRIbdIB2gFBVV95cUxNMHNJdEQ1VXVISU5sUTkyUW1lZUNtZTFKa2hTZzRhNm9PNUdrRVdEcVh5QkpCd1dSaEk0TGs0QWllZUxuYWwtSDlTY3BQaU1sX01YTFREdjR5OHFfSi1zbk9oOXNNVUZoMFV2WXdGdjJDQ3pzYldhQTNNR2pwYnN6Zmc4M2pYaDAwY3RNaC0xbHk5cGgwR3gwd0VqYkFyeVV3bnB2Rl9YNHhwa2JrcWpCTjRSRUNlS0lUYnhRRFZuNVRwQjNDUGpaal8tOVY4bE82MDg5OGlPSVdrZw?oc=5",
+     "published": "2026-11-29T09:22:53.000Z"
+    },
+    {
+     "outlet": "Mathrubhumi English",
+     "title": "RBI policy, GDP data, crude oil: What will drive markets this week?",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxORVdWQTlCTDBhSTZZUHFCSXh5NHctX011X2piRVRjMm5vV0pycGV5T1dZdFEtQUVDaElPd2FXZ1VLNjlZSEJxcnF1b3lRUXEwc0g2eDZhMDNQdkU3TTZ1SFJKbzN3X3ZPVVJqbldSbDRRTlgtQTJwLVhIUUFRX2VUY0lWckFDUG5FM19wVktBb2s5SllJWEdxTU5GV2dKRDUzLVRYSnkydC1QTlM1Nko00gGvAUFVX3lxTE5FV1ZBOUJMMGFJNllQcUJJeHk0dy1fTXVfamJFVGMybm9XSnJwZXlPV1l0US1BRUNoSU93YVdnVUs2OVlIQnFycXVveVFRcTBzSDZ4NmEwM1B2RTdNNnVIUkpvM3dfdk9VUmpuV1JsNFFOWC1BMnAtWEhRQVFfZVRjSVZyQUNQbkUzX3BWS0FvazlKWUlYR3FNTkZXZ0pENTMtVFhKeTJ0LVBOUzU2SjQ?oc=5",
+     "published": "2026-11-29T09:11:55.000Z"
+    },
+    {
+     "outlet": "Business Today",
+     "title": "Markets Next Week: Sensex, Nifty snap four-week winning run; crude oil, RBI policy, GDP data in focus",
+     "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQbnhXek9IYzRfWkVUTDhmVzNqY2pJdW1RbXZ5eTNwakdZOXV3WFdDSGRZN3BCLURwTGw1UFpnaDZ3Zm1RU2dWMm5SeC1TU0RrSnJBeFRWUFM0bTJYa2Y0RnJ3V1JyM1NKSWpsbHM3QXlJLVc0U3NTMFhmSWNhN0hBcE5sVEpDRU5CVDhwYlk3cmZrVVNqekU4QkFFOHA2Z3RBWlpMYVROY0F3djc3LXczWHhKMTh6b0VmNG9jMURoVjl0Vjh1YVZ0RkVNdjRRa0hPc0NTZjE3UU5PVm1pWkhnZ05veEViMTdyVFprMVZKRnlvdHBFV2pF0gH8AUFVX3lxTFB5MkZTS2pqbUlmdk1tOVVSSmVUQXo4TEdhRVl3N0pYYW5KcEtUYVV4SzF4NDVtRDl5VXhRRkVJamhYVGw4TzhWdC02WW1ub0V5aVA2ZzR1U0hrWWk3cklBOXkwU3ZnRXYzeGVKMGY0NlRjQnpLRnQ4X2U1OUNyekYxUkZWY2dldzNHd3RPWWZRRWF6SFJMVy1FZVdrSUNHQWJvb3hsRnZQVmFNS21BTnJjVHZvLUloeW9KVjJVdjJhdkZWLUJBeXlESncyZ1VJbXBOaklucThtNGJxZXphNFRQaUgtaE1jcmFZNFFVZFA5dkFwR3lCWmlTamRpTQ?oc=5",
+     "published": "2026-11-29T01:12:25.000Z"
+    }
+   ],
+   "is_bubble_candidate": false
+  },
+  {
+   "id": "s-2026-11-30-c515",
+   "headline": "Indian Rupee Gains at Start of RBI Policy Week",
+   "tldr": "The Indian Rupee advanced as the RBI policy week opened, supported by returning equity inflows and ongoing rate hike focus.",
+   "bullets": [
+    {
+     "text": "The Indian Rupee posted gains at the start of the RBI policy decision week.",
+     "cites": [
+      1,
+      3
+     ]
+    },
+    {
+     "text": "MUFG highlights that a potential RBI rate hike is in focus alongside returning equity inflows.",
+     "cites": [
+      2
+     ]
+    }
+   ],
+   "context": "Central bank policy meetings heavily influence regional currencies like the Indian Rupee, with equity inflows serving as a key driver for market sentiment and foreign exchange stability.",
+   "topic": "Indian Rupee Gains",
+   "iab": "Business and Finance",
+   "importance": 50,
    "relevance": {
     "ceo": 30,
-    "sales": 38,
+    "sales": 20,
+    "cfo": 70
+   },
+   "novelty": 100,
+   "day": 1,
+   "new_today": null,
+   "consensus": "single-source",
+   "consensus_note": "FXStreet analysis reported across syndications.",
+   "entities": [
+    "RBI",
+    "MUFG",
+    "Indian Rupee"
+   ],
+   "sentiment": "positive",
+   "so_what": {
+    "ceo": "Monitor macroeconomic stability in India as currency and rate policy shifts impact regional ad spending power.",
+    "sales": "Expect stable or strengthening advertiser budgets if local currency gains reflect broader market confidence in India.",
+    "cfo": "Factor potential Rupee volatility into our local revenue repatriation and regional cost projections."
+   },
+   "ask_team": {
+    "ceo": "How does the current RBI rate trajectory impact our long-term capital allocation in the Indian market?",
+    "sales": "Are Indian publishers reporting any budget adjustments due to recent currency and interest rate movements?",
+    "cfo": "What is our current FX exposure regarding Indian Rupee earnings, and should we hedge?"
+   },
+   "outlet_count": 3,
+   "article_count": 4,
+   "sources": [
+    {
+     "outlet": "www.tmgm.com",
+     "title": "RBI policy week opens with Indian Rupee gains",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNbnlkRmFPODFxbjNOMk0tcHR0YnZzNF96My1QX2VnZ09GaHpzWVR3cm10WkNwSmJ1c29CRkJTcEItckhGVUFhaWJkN1U3M0FqOWNlZkZydTdDSDNMLWwxZFBaamxBVWFMWXhaajhVZlBKTUpwaXFCZTBEbVNySTdYOVpsbnZXZzdBdThQWGZCampHakxiaEhndkNlWjdEZjI4c1pLTkpWV3ZxeFpfQ2xqTkJ6VQ?oc=5",
+     "published": "2026-11-30T08:20:59.000Z"
+    },
+    {
+     "outlet": "FXStreet",
+     "title": "Indian Rupee: RBI rate hike in focus as equity inflows return - MUFG",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQVjBNbHVYc1p2blE3NF85d1RkV2VkTHUwVk5QYnJTZm1pN2RvREdPdkV6cUZ2ZHlQSVF3XzJFMUxoOERibFJ5ZDlSNEVOTWxpYTNIU1pQOEFQSGNFWEJxZUlBLWppa01qSEFMdWFaa3Nlcl9xb0FvMUdmbHROSER1QkFJaThPZXlVekZpWnFmMm5kdzlMbGhvUUtwRVlEVGpEdmY0bElRRThZVm5k?oc=5",
+     "published": "2026-11-30T07:21:14.000Z"
+    },
+    {
+     "outlet": "شبكة تواصل الإخبارية",
+     "title": "Indian Rupee gains at start of RBI policy week | FXStreet",
+     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1DRnJhM3NzcWduS0tQM3U2Q191bDhhTENjSUxvUnRWSTlGUE5hSXJBWmE3Mkx0OEw5dGRyLU1FVUtwcnpkNGxIeGdxcXAtX21GNElv?oc=5",
+     "published": "2026-11-30T06:10:54.000Z"
+    }
+   ],
+   "is_bubble_candidate": false
+  },
+  {
+   "id": "s-2026-11-30-c462",
+   "headline": "Indian AI Startup Rocket to Shut Down in December",
+   "tldr": "Indian AI startup Rocket is shutting down by December 31 following fundraising collapses and the CEO's serious illness.",
+   "bullets": [
+    {
+     "text": "Indian AI startup Rocket announced it will shut down by December 31.",
+     "cites": [
+      2,
+      3
+     ]
+    },
+    {
+     "text": "The closure follows funding plan collapses exacerbated by the CEO's serious illness derailing fundraising efforts.",
+     "cites": [
+      2,
+      3,
+      4
+     ]
+    }
+   ],
+   "context": "The Indian startup ecosystem continues to face a challenging funding environment, where unforeseen personal crises for leadership can critically derail early-stage capital rounds.",
+   "topic": "Startup Shutdown",
+   "iab": "Business and Finance",
+   "importance": 45,
+   "relevance": {
+    "ceo": 40,
+    "sales": 20,
     "cfo": 40
    },
    "novelty": 100,
    "day": 1,
    "new_today": null,
    "consensus": "consistent",
-   "consensus_note": "Three outlets agree.",
+   "consensus_note": "Outlets agree funding collapse and CEO illness drove the shutdown.",
    "entities": [
-    "Red Sea"
+    "Rocket"
    ],
    "sentiment": "negative",
    "so_what": {
-    "ceo": "Not core to us, but CPG and retail advertisers may cut spend.",
-    "sales": "Watch CPG and retail clients for budget pullbacks.",
-    "cfo": "A second-order risk to Q1 retail ad revenue."
+    "ceo": "Highlights venture market fragility; monitor broader Indian tech sector stability for partnership or acquisition risks.",
+    "sales": "Assess if any early-stage tech clients among Indian startups are scaling back ad spend due to funding crunches.",
+    "cfo": "Re-verify vendor and publisher solvency for smaller tech partners in the Indian market experiencing funding headwinds."
    },
    "ask_team": {
-    "ceo": "Are our retail advertisers exposed to shipping costs?",
-    "sales": "Should we pre-empt budget cuts with flexible deals?",
-    "cfo": "How much revenue comes from CPG and retail?"
+    "ceo": "Do we have any exposure to AI startups in India facing similar funding cliffs?",
+    "sales": "Have we lost any publisher or advertiser accounts due to the recent wave of startup funding failures?",
+    "cfo": "Should we tighten credit terms for early-stage tech clients in emerging markets?"
    },
-   "outlet_count": 7,
-   "article_count": 18,
+   "outlet_count": 4,
+   "article_count": 4,
    "sources": [
     {
-     "outlet": "Reuters",
-     "title": "Red Sea disruption pushes up freight rates",
-     "url": "https://example.com/sample",
-     "published": "2026-11-29T22:12:11Z"
+     "outlet": "Inc42",
+     "title": "Indian Startup IPO Tracker 2026",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBnS183TEQzMHI1QjlKSDhLSmhWSWhMLTBYanJITEFPYU9wSEJDYTZTMXhMUDAtV1hQYnZETzBCLWJGYTV4aVhUcDUyQ2xDbU5BMnBfWVNSN0YxNVhmakQ1U0tNLXgzOUxhbkJN?oc=5",
+     "published": "2026-11-30T08:21:17.000Z"
     },
     {
-     "outlet": "Financial Times",
-     "title": "Freight rates climb again",
-     "url": "https://example.com/sample",
-     "published": "2026-11-29T22:12:11Z"
+     "outlet": "CNBC TV18",
+     "title": "Indian AI startup Rocket to shut down by December 31 after funding setback",
+     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQejE1aDBjcmxfZkJnWWtiY3g2SVROa2t5Rl9NT0wxUmdYVzczX29uZzc3MDBVX2NnRHRSaXM0T3BoVHZJSWJHa3JpQ0lBdm1pQVc2b2dlbmphbnlPeFBVS3dOUWc1aHVnMTFrSm43WlN4QlNMdWRzYVpicnNsbGZFODVUSU8xY2RPME9WYnhGZDVjcDFwbDl0YVRpdm9yeHZOOExidHJfUVNxRkNKbnNVaHNuOE82UU1QbTgtVEVWWXdiMWJIODNQONIBzgFBVV95cUxPNUczQ2Z0T0FOYmNfUVh6R2pxdDg1OFY5d2x1VU1hQ0podHdEVHNJcWlsQU5YX1FTRVc5c25VbEtWZDYyLWR2dkFsME9SOEJINlVlS1ZiNDUtcldnSldUOThJcGd6cVZDcHU1U2ZkZEhodUFRbnBsbVN6ZXFHVWZwTlh0U2pMTTh5U2gwTXFpakcxbjJEdWwyenl6VXhoZGd5VkxYN2daNUFtUDc3N2RGdnVnR1lNb3NuNjZlUWNvVkRDTTZQNUFEQ2ZWa21ydw?oc=5",
+     "published": "2026-11-30T07:35:47.000Z"
+    },
+    {
+     "outlet": "Livemint",
+     "title": "Indian vibe coding startup Rocket to shut down on December 31 after funding plans collapse: What happened?",
+     "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOSndQcTVHR25DMGNkb214cjU0SWZOdTE4N2ZkYTFCLUNtemVRM2JtRzJJRmFYR0tkRGI3NXhKcF9qMmtaaEtyeFVNc1Q3TjQ4TG5nYTM1UWJSMk1xRjlqY0tUWHFOZFVxNndzRzlBQlBSTDYxcnpXQ25HY1NWekYzWkE4c2RpWmZZTmIwaktRNnhwVjFVX3VnTEk1QWVrdXZzOWgxMHBTZElXZWNQdTFWTG5XZkNQdG1JdWF3cFVyR1BGcEFxUExaMjFSajdmZnQ4OTNUNFBwVm85LUt0N2ZESm9iWmZXbTFDNEo5ZGNXWFZuVjQzbUVB0gH8AUFVX3lxTE9GbkhJREdwUWw0NWRoNnZvbTl3aTF6VFluWDZHeHdNTW9TWHJ5NUE1MTBZNG5uQ2N5SmpDeS1lMlNJdmFvZms1NXZ0Nm5aQ0RZWVA5dl9kZ0hCVmZ2QWtiN2Z2Z0o0dVNYQjJMYjRZVXR1ZjZUWEQ0Sm5RUVlfUXB0bUp3eW1yanZMUnliWEFDd2tTc3JaMDdNeFNRbkM1MkNGRXJ4c1poX2Vld1d6R2FYdjlRdUpOelU1OWxYTUNzWTBjUUw0N3d0V3ZBZ2IxX2hVaE9oT0dFM1FUSUpCbzlvdFZwZURfMWZKRzBlZW5ReXhRLUxmZTU3X1R6aA?oc=5",
+     "published": "2026-11-30T03:36:46.000Z"
+    },
+    {
+     "outlet": "BigGo Finance",
+     "title": "India AI Startup Rocket to Shut Down End of December After CEO's Serious Illness Derails Fundraising",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5TREFLekJlMzhfMHZMTjFENHdKZWYxVEhSZTRGb0VlQ2t0S0pTSGt6c3ZiZWdiRzQtU21ybEttOFhGYjYwa0R4QzlvYnk4MXdBT2puVkk0WnlyQ1dyUTlFMkd6OXZGanBZb2dTQTRadmFmTmVLRlE?oc=5",
+     "published": "2026-11-30T02:26:00.000Z"
     }
    ],
    "is_bubble_candidate": true
