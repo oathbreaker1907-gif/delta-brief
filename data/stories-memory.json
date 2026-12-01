@@ -94,20 +94,20 @@
  },
  {
   "id": "s-2026-11-30-c282",
-  "headline": "OpenAI details ad selection logic and updates agent builder",
+  "headline": "OpenAI updates ChatGPT ad auctions and replaces agent builder tools",
   "terms": [
    "chatgpt_ads",
+   "chatgpt",
+   "ads",
+   "openai",
    "openai_decides",
    "decides_chatgpt",
    "ads_show",
-   "chatgpt",
-   "openai",
-   "ads",
-   "one",
-   "decides",
-   "show",
-   "openai_retires",
-   "retires_one"
+   "ads_plans",
+   "plans_prompt-level",
+   "prompt-level_reporting",
+   "ads_auctions",
+   "auctions_lower"
   ],
   "dates": [
    "2026-11-30",
@@ -118,20 +118,20 @@
  },
  {
   "id": "s-2026-11-30-c60",
-  "headline": "OpenAI expands advertising operations in Australia",
+  "headline": "OpenAI expands advertising operations in Australia as ChatGPT turns four",
   "terms": [
-   "chatgpt_turns",
-   "turns",
-   "turns_users",
-   "users_1.2b",
-   "chatgpt",
-   "1.2b",
-   "users",
    "turns_four",
    "four_openai",
    "openai_ramps",
    "ramps_australian",
-   "australian_advertising"
+   "australian_advertising",
+   "advertising_ambitions",
+   "ambitions_marketing-interactive",
+   "chatgpt_turns",
+   "marketing-interactive",
+   "ramps",
+   "australian",
+   "four"
   ],
   "dates": [
    "2026-11-30",
@@ -350,20 +350,20 @@
  },
  {
   "id": "s-2026-11-30-c440",
-  "headline": "US stock markets open higher as technology stocks recover",
+  "headline": "US stock markets open higher led by technology sector rebound",
   "terms": [
    "stock_market",
-   "market",
    "stock",
+   "market",
+   "market_nov",
    "gdp_data",
    "rbi_policy",
-   "gdp",
-   "market_2026-11-30",
-   "market_nasdaq",
-   "data_rbi",
-   "policy",
-   "nasdaq",
-   "policy_gdp"
+   "nov",
+   "market_opens",
+   "opens_higher",
+   "higher_tech",
+   "tech_recovers",
+   "gdp"
   ],
   "dates": [
    "2026-11-30",
@@ -492,20 +492,20 @@
  },
  {
   "id": "s-2026-11-30-c330",
-  "headline": "OpenAI Countersues Apple Over Trade Secrets and Supplier Pressure",
+  "headline": "OpenAI countersues Apple over trade secrets and supplier pressure",
   "terms": [
-   "theft_supplier",
-   "openai_countersues",
-   "countersues_apple",
-   "trade_secret",
+   "apple_trade",
+   "theft",
    "trade",
+   "openai_apple",
+   "trade_accusations",
+   "accusations_theft",
+   "theft_technology",
    "apple",
    "openai",
-   "countersues",
-   "secret",
-   "theft",
-   "supplier",
-   "openai_countersuing"
+   "openai_countersuing",
+   "countersuing_apple",
+   "trade_secrets"
   ],
   "dates": [
    "2026-11-30",
@@ -516,7 +516,7 @@
  },
  {
   "id": "s-2026-11-30-c101",
-  "headline": "Bosch records 72% higher ROAS with Amazon DSP AI",
+  "headline": "Bosch achieves 72 percent higher ROAS with Amazon DSP AI",
   "terms": [
    "bosch_achieves",
    "achieves_72%",
@@ -525,11 +525,11 @@
    "roas_amazon",
    "amazon_dsp",
    "dsp_ai-powered",
-   "advertising_solutions",
    "ai-powered_advertising",
+   "advertising_solutions",
+   "achieves",
    "72%",
-   "roas",
-   "dsp"
+   "roas"
   ],
   "dates": [
    "2026-11-30",
@@ -609,7 +609,7 @@
  },
  {
   "id": "s-2026-12-01-c31",
-  "headline": "Google Plans Search Agent and AI Console Click Data for 2027",
+  "headline": "Google plans Search Console click data for AI features",
   "terms": [
    "google_search",
    "search",
@@ -632,20 +632,20 @@
  },
  {
   "id": "s-2026-12-01-c365",
-  "headline": "Apple Signs News Publishers to Power Siri AI Responses",
+  "headline": "Apple signs 21 news publishers to power Siri AI",
   "terms": [
+   "publishers",
+   "deals_publishers",
+   "publishers_make",
+   "make_siri",
    "siri",
    "apple",
-   "publishers",
-   "responses",
-   "siri_responses",
    "deals",
-   "power",
-   "publishers_power",
-   "deals_publishers",
-   "apple_signs",
-   "power_siri",
-   "publishers_make"
+   "make",
+   "apple_siri",
+   "siri_deals",
+   "publishers_source",
+   "source_links"
   ],
   "dates": [
    "2026-12-01"
@@ -655,7 +655,7 @@
  },
  {
   "id": "s-2026-12-01-c220",
-  "headline": "Trump Warns Europe Against Implementing 3% Digital Tax",
+  "headline": "Trump warns European nations against implementing 3% digital services tax",
   "terms": [
    "trump_warns",
    "warns_europe",
@@ -668,7 +668,7 @@
    "amazon_here",
    "here_lose",
    "lose",
-   "trump"
+   "tax"
   ],
   "dates": [
    "2026-12-01"
@@ -701,20 +701,20 @@
  },
  {
   "id": "s-2026-12-01-c519",
-  "headline": "EU prepares gatekeeper rules for Amazon and Microsoft cloud",
+  "headline": "EU prepares to designate Amazon and Microsoft cloud services as gatekeepers",
   "terms": [
+   "gatekeepers",
    "amazon_microsoft",
    "microsoft_cloud",
+   "set",
    "cloud",
+   "set_name",
    "microsoft",
-   "amazon",
-   "gatekeeper_rules",
-   "gatekeeper",
-   "cloud_services",
-   "rules_sources",
+   "name",
+   "name_aws",
    "cloud_units",
-   "tech_gatekeeper",
-   "gatekeepers"
+   "amazon",
+   "azure"
   ],
   "dates": [
    "2026-12-01"
@@ -724,7 +724,7 @@
  },
  {
   "id": "s-2026-12-01-c28",
-  "headline": "Wisevoter report finds less than half of programmatic ad spend reaches quality media",
+  "headline": "Wisevoter report finds under half of programmatic ad spend reaches quality media",
   "terms": [
    "half_programmatic",
    "programmatic_spend",
@@ -732,10 +732,10 @@
    "reaches_quality",
    "quality_media",
    "programmatic",
-   "quality",
-   "reaches",
-   "spend",
    "half",
+   "reaches",
+   "quality",
+   "spend",
    "media"
   ],
   "dates": [
@@ -750,16 +750,16 @@
   "terms": [
    "amazon_now",
    "now_sells",
-   "sells_ads",
    "ads_youtube",
    "youtube_agents",
    "agents_don",
    "don_look",
    "look_ads",
    "ads_nasdaq",
-   "nasdaq_amzn",
    "ads",
-   "amzn"
+   "sells_ads",
+   "nasdaq_amzn",
+   "youtube"
   ],
   "dates": [
    "2026-12-01"
@@ -792,20 +792,20 @@
  },
  {
   "id": "s-2026-12-01-c719",
-  "headline": "Economists forecast Reserve Bank of India rate hike",
+  "headline": "Economists forecast Reserve Bank of India rate hike in December",
   "terms": [
-   "bps",
+   "rate_hike",
    "rate",
+   "bps",
+   "hike",
    "rbi",
    "december",
-   "hike",
    "bps_december",
-   "rate_hike",
-   "repo_rate",
-   "repo",
    "rbi_rate",
-   "sbi",
-   "rate_bps"
+   "repo_rate",
+   "raise",
+   "rate_bps",
+   "sbi"
   ],
   "dates": [
    "2026-12-01"
@@ -815,20 +815,20 @@
  },
  {
   "id": "s-2026-12-01-c631",
-  "headline": "Deutsche Bank projects three more Federal Reserve rate hikes",
+  "headline": "Bond traders bet on Federal Reserve rate hikes beyond December",
   "terms": [
+   "fed_rate",
    "rate_hikes",
    "hikes",
-   "fed_rate",
-   "rate",
    "fed",
+   "rate",
    "hikes_impact",
    "impact_markets",
    "markets",
-   "wobbling_stock",
-   "market_means",
-   "means_fed",
-   "philippine_peso"
+   "turmoil",
+   "wall_street",
+   "traders_betting",
+   "betting_fed"
   ],
   "dates": [
    "2026-12-01"
@@ -875,6 +875,121 @@
    "desk",
    "trade",
    "best"
+  ],
+  "dates": [
+   "2026-12-01"
+  ],
+  "first_seen": "2026-12-01",
+  "last_seen": "2026-12-01"
+ },
+ {
+  "id": "s-2026-12-01-c2",
+  "headline": "Nielsen buys DoubleVerify for $2.15 billion in cash",
+  "terms": [
+   "nielsen_closes",
+   "closes",
+   "nielsen",
+   "doubleverify",
+   "deal",
+   "closes_deal",
+   "deal_buy",
+   "buy_doubleverify",
+   "closes_acquisition",
+   "acquisition_digital",
+   "advertising_firm",
+   "firm_doubleverify"
+  ],
+  "dates": [
+   "2026-12-01"
+  ],
+  "first_seen": "2026-12-01",
+  "last_seen": "2026-12-01"
+ },
+ {
+  "id": "s-2026-12-01-c5",
+  "headline": "Audio ads drive listeners to search and brand websites",
+  "terms": [
+   "audio_ads",
+   "ads_send",
+   "send_listeners",
+   "listeners_search",
+   "search_brand",
+   "brand_sites",
+   "audio",
+   "listeners",
+   "sites",
+   "send",
+   "brand",
+   "search"
+  ],
+  "dates": [
+   "2026-12-01"
+  ],
+  "first_seen": "2026-12-01",
+  "last_seen": "2026-12-01"
+ },
+ {
+  "id": "s-2026-12-01-c612",
+  "headline": "Gold prices decline toward third consecutive monthly loss",
+  "terms": [
+   "third",
+   "monthly",
+   "monthly_loss",
+   "gold",
+   "loss",
+   "third_monthly",
+   "jobs_data",
+   "faces_third",
+   "monthly_decline",
+   "jobs",
+   "decline",
+   "third_consecutive"
+  ],
+  "dates": [
+   "2026-12-01"
+  ],
+  "first_seen": "2026-12-01",
+  "last_seen": "2026-12-01"
+ },
+ {
+  "id": "s-2026-12-01-c428",
+  "headline": "Google lets users keep search history and opt out of AI training",
+  "terms": [
+   "search_history",
+   "history",
+   "training",
+   "history_opt",
+   "opt_training",
+   "search",
+   "opt",
+   "google",
+   "google_stop",
+   "stop_holding",
+   "holding_search",
+   "history_hostage"
+  ],
+  "dates": [
+   "2026-12-01"
+  ],
+  "first_seen": "2026-12-01",
+  "last_seen": "2026-12-01"
+ },
+ {
+  "id": "s-2026-12-01-c68",
+  "headline": "Pradeep Dwivedi resigns as Eros Media World Group CEO",
+  "terms": [
+   "pradeep_dwivedi",
+   "eros_media",
+   "media_world",
+   "group_ceo",
+   "pradeep",
+   "dwivedi",
+   "eros",
+   "world",
+   "ceo",
+   "group",
+   "world_group",
+   "world_nearly"
   ],
   "dates": [
    "2026-12-01"
