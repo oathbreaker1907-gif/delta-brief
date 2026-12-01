@@ -94,18 +94,18 @@
  },
  {
   "id": "s-2026-11-30-c282",
-  "headline": "OpenAI updates ChatGPT ad auctions and replaces agent builder tools",
+  "headline": "OpenAI updates ChatGPT ad auctions and retires agent builder",
   "terms": [
    "chatgpt_ads",
    "chatgpt",
    "ads",
    "openai",
-   "openai_decides",
-   "decides_chatgpt",
-   "ads_show",
    "ads_plans",
    "plans_prompt-level",
    "prompt-level_reporting",
+   "openai_decides",
+   "decides_chatgpt",
+   "ads_show",
    "ads_auctions",
    "auctions_lower"
   ],
@@ -609,20 +609,20 @@
  },
  {
   "id": "s-2026-12-01-c31",
-  "headline": "Google plans Search Console click data for AI features",
+  "headline": "Google targets 2027 launch for personal AI agent search",
   "terms": [
    "google_search",
    "search",
    "google",
    "search_console",
-   "console",
-   "click_data",
    "agent",
-   "click",
+   "console",
+   "personal_agent",
    "become",
-   "features",
-   "search_agent",
-   "agent_roadmap"
+   "personal",
+   "click_data",
+   "click",
+   "get"
   ],
   "dates": [
    "2026-12-01"
@@ -632,20 +632,20 @@
  },
  {
   "id": "s-2026-12-01-c365",
-  "headline": "Apple signs 21 news publishers to power Siri AI",
+  "headline": "Apple names 21 news partners for Siri AI responses",
   "terms": [
-   "publishers",
-   "deals_publishers",
-   "publishers_make",
-   "make_siri",
    "siri",
    "apple",
-   "deals",
-   "make",
-   "apple_siri",
-   "siri_deals",
-   "publishers_source",
-   "source_links"
+   "siri_answers",
+   "answers",
+   "responses",
+   "power",
+   "publishers_power",
+   "apple_partners",
+   "publishers",
+   "apple_signs",
+   "power_siri",
+   "siri_responses"
   ],
   "dates": [
    "2026-12-01"
@@ -655,7 +655,7 @@
  },
  {
   "id": "s-2026-12-01-c220",
-  "headline": "Trump warns European nations against implementing 3% digital services tax",
+  "headline": "Trump warns European nations against 3% digital services tax",
   "terms": [
    "trump_warns",
    "warns_europe",
@@ -668,7 +668,7 @@
    "amazon_here",
    "here_lose",
    "lose",
-   "tax"
+   "warns"
   ],
   "dates": [
    "2026-12-01"
@@ -678,20 +678,20 @@
  },
  {
   "id": "s-2026-12-01-c198",
-  "headline": "Meta avoids EU fine by introducing two-click reporting tool",
+  "headline": "Meta avoids EU fine with two-click reporting tool",
   "terms": [
-   "reporting_illegal",
+   "meta",
    "illegal_content",
-   "illegal",
+   "fine",
+   "meta_avoids",
    "reporting",
+   "illegal",
+   "avoids",
+   "fine_simplifying",
+   "avoids_fine",
    "content",
-   "meta_finally",
-   "finally_makes",
-   "makes_reporting",
-   "content_facebook",
-   "instagram_easier",
-   "facebook_instagram",
-   "meta"
+   "content_reporting",
+   "simplifying"
   ],
   "dates": [
    "2026-12-01"
@@ -703,18 +703,18 @@
   "id": "s-2026-12-01-c519",
   "headline": "EU prepares to designate Amazon and Microsoft cloud services as gatekeepers",
   "terms": [
-   "gatekeepers",
-   "amazon_microsoft",
-   "microsoft_cloud",
-   "set",
-   "cloud",
-   "set_name",
-   "microsoft",
-   "name",
+   "aws_azure",
+   "azure",
+   "aws",
+   "azure_dma",
+   "dma_gatekeepers",
    "name_aws",
-   "cloud_units",
-   "amazon",
-   "azure"
+   "gatekeepers",
+   "dma",
+   "name",
+   "azure_cloud",
+   "cloud",
+   "set_name"
   ],
   "dates": [
    "2026-12-01"
@@ -724,7 +724,7 @@
  },
  {
   "id": "s-2026-12-01-c28",
-  "headline": "Wisevoter report finds under half of programmatic ad spend reaches quality media",
+  "headline": "Wisevoter report finds programmatic spend misses quality media",
   "terms": [
    "half_programmatic",
    "programmatic_spend",
@@ -733,8 +733,8 @@
    "quality_media",
    "programmatic",
    "half",
-   "reaches",
    "quality",
+   "reaches",
    "spend",
    "media"
   ],
@@ -746,7 +746,7 @@
  },
  {
   "id": "s-2026-12-01-c200",
-  "headline": "Amazon ad sales surpass YouTube revenue",
+  "headline": "Amazon ad revenue surpasses YouTube",
   "terms": [
    "amazon_now",
    "now_sells",
@@ -756,10 +756,10 @@
    "don_look",
    "look_ads",
    "ads_nasdaq",
-   "ads",
-   "sells_ads",
    "nasdaq_amzn",
-   "youtube"
+   "sells_ads",
+   "ads",
+   "amzn"
   ],
   "dates": [
    "2026-12-01"
@@ -815,20 +815,20 @@
  },
  {
   "id": "s-2026-12-01-c631",
-  "headline": "Bond traders bet on Federal Reserve rate hikes beyond December",
+  "headline": "Bond traders bet on Federal Reserve rate hikes",
   "terms": [
-   "fed_rate",
    "rate_hikes",
+   "fed_rate",
    "hikes",
    "fed",
    "rate",
    "hikes_impact",
    "impact_markets",
-   "markets",
-   "turmoil",
-   "wall_street",
-   "traders_betting",
-   "betting_fed"
+   "stock_market",
+   "wobbling_stock",
+   "market_means",
+   "means_fed",
+   "forecast"
   ],
   "dates": [
    "2026-12-01"
@@ -884,20 +884,20 @@
  },
  {
   "id": "s-2026-12-01-c2",
-  "headline": "Nielsen buys DoubleVerify for $2.15 billion in cash",
+  "headline": "Nielsen completes acquisition of DoubleVerify for $2.15 billion",
   "terms": [
-   "nielsen_closes",
-   "closes",
    "nielsen",
    "doubleverify",
+   "nielsen_completes",
+   "acquisition",
+   "nielsen_closes",
+   "acquisition_doubleverify",
+   "completes",
+   "closes",
    "deal",
-   "closes_deal",
-   "deal_buy",
-   "buy_doubleverify",
-   "closes_acquisition",
-   "acquisition_digital",
-   "advertising_firm",
-   "firm_doubleverify"
+   "completes_acquisition",
+   "doubleverify_deal",
+   "completes_$2.15b"
   ],
   "dates": [
    "2026-12-01"
@@ -990,6 +990,190 @@
    "group",
    "world_group",
    "world_nearly"
+  ],
+  "dates": [
+   "2026-12-01"
+  ],
+  "first_seen": "2026-12-01",
+  "last_seen": "2026-12-01"
+ },
+ {
+  "id": "s-2026-12-01-c437",
+  "headline": "Publisher coalition urges AI assistants to respect blocks",
+  "terms": [
+   "blocks",
+   "urges",
+   "spur_urges",
+   "assistants_respect",
+   "respect_blocks",
+   "publisher",
+   "spur",
+   "respect",
+   "assistants",
+   "urges_five",
+   "five_tech",
+   "tech_firms"
+  ],
+  "dates": [
+   "2026-12-01"
+  ],
+  "first_seen": "2026-12-01",
+  "last_seen": "2026-12-01"
+ },
+ {
+  "id": "s-2026-12-01-c40",
+  "headline": "Pinterest partners with Microsoft for search ad spend share",
+  "terms": [
+   "lbb",
+   "lbb_lbb",
+   "creative_targeting",
+   "targeting_solving",
+   "solving_signal",
+   "signal_loss",
+   "loss_adtech",
+   "adtech_lbb",
+   "microsoft",
+   "pinterest_eyes",
+   "eyes_bigger",
+   "bigger_share"
+  ],
+  "dates": [
+   "2026-12-01"
+  ],
+  "first_seen": "2026-12-01",
+  "last_seen": "2026-12-01"
+ },
+ {
+  "id": "s-2026-12-01-c199",
+  "headline": "Retail media networks need unified systems for ad revenue",
+  "terms": [
+   "media_networks",
+   "networks_need",
+   "need_unified",
+   "unified_system",
+   "system_turn",
+   "turn_store",
+   "store_audiences",
+   "audiences_inventory",
+   "inventory_advertising",
+   "advertising_revenue",
+   "retail_media",
+   "unified"
+  ],
+  "dates": [
+   "2026-12-01"
+  ],
+  "first_seen": "2026-12-01",
+  "last_seen": "2026-12-01"
+ },
+ {
+  "id": "s-2026-12-01-c113",
+  "headline": "Google tests online ads linking to physical store purchases",
+  "terms": [
+   "testing_advertising",
+   "advertising_links",
+   "links_online",
+   "ads_purchases",
+   "purchases_physical",
+   "physical_stores",
+   "google_testing",
+   "online_ads",
+   "testing",
+   "physical",
+   "links",
+   "purchases"
+  ],
+  "dates": [
+   "2026-12-01"
+  ],
+  "first_seen": "2026-12-01",
+  "last_seen": "2026-12-01"
+ },
+ {
+  "id": "s-2026-12-01-c564",
+  "headline": "Nasdaq jumps 1.45 percent on technology stock rebound",
+  "terms": [
+   "stocks_rebound",
+   "rebound",
+   "tech_stocks",
+   "stocks",
+   "nasdaq_forecast",
+   "forecast_tech",
+   "nasdaq",
+   "tech",
+   "surges_16%",
+   "anthropic_surges",
+   "forecast",
+   "1.45%"
+  ],
+  "dates": [
+   "2026-12-01"
+  ],
+  "first_seen": "2026-12-01",
+  "last_seen": "2026-12-01"
+ },
+ {
+  "id": "s-2026-12-01-c32",
+  "headline": "The Trade Desk reports Q3 revenue fall and stock movements",
+  "terms": [
+   "trade_desk",
+   "desk",
+   "trade",
+   "desk_ttd",
+   "ttd",
+   "stock",
+   "ttd_stock",
+   "desk_stock",
+   "desk_revenue",
+   "revenue_fell",
+   "fell_0.5%",
+   "0.5%_despite"
+  ],
+  "dates": [
+   "2026-12-01"
+  ],
+  "first_seen": "2026-12-01",
+  "last_seen": "2026-12-01"
+ },
+ {
+  "id": "s-2026-12-01-c132",
+  "headline": "Google Chrome blocks heavy battery-draining ads",
+  "terms": [
+   "google_chrome",
+   "browser",
+   "chrome",
+   "chrome_browser",
+   "browser_block",
+   "block_battery-draining",
+   "battery-draining_data-guzzling",
+   "data-guzzling_ads",
+   "web_browser",
+   "browser_alternatives",
+   "alternatives_looking",
+   "looking_ditch"
+  ],
+  "dates": [
+   "2026-12-01"
+  ],
+  "first_seen": "2026-12-01",
+  "last_seen": "2026-12-01"
+ },
+ {
+  "id": "s-2026-12-01-c417",
+  "headline": "Supreme Court mandates 48-hour return of cyber fraud funds",
+  "terms": [
+   "cyber_fraud",
+   "frozen",
+   "hours",
+   "release_frozen",
+   "banks",
+   "fraud",
+   "release",
+   "banks_must",
+   "fraud_victims",
+   "cyber",
+   "funds",
+   "within_hours"
   ],
   "dates": [
    "2026-12-01"
