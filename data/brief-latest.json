@@ -1,616 +1,318 @@
 {
- "generated_at": "2026-12-01T13:30:42.381Z",
- "edition_date": "2026-12-01",
+ "generated_at": "2026-12-02T02:49:05.618Z",
+ "edition_date": "2026-12-02",
  "sample": false,
  "model": "gemini-flash-lite-latest",
  "refresh_hours": 6,
  "funnel": {
   "feeds_ok": 47,
   "feeds_total": 49,
-  "fetched": 1350,
-  "in_window": 1215,
-  "unique": 1045,
-  "clusters": 770,
-  "multi_outlet_clusters": 109,
+  "fetched": 1451,
+  "in_window": 1140,
+  "unique": 987,
+  "clusters": 754,
+  "multi_outlet_clusters": 105,
   "triaged": 57,
   "summarized": 18,
-  "outlets": 510
+  "outlets": 455
  },
  "cost": {
   "gemini_calls": 7,
-  "naive_calls": 1215,
-  "actual_tokens": 31557,
-  "naive_tokens": 1275750,
-  "actual_usd": 0.0454,
-  "naive_usd": 0.7837,
+  "naive_calls": 1140,
+  "actual_tokens": 30373,
+  "naive_tokens": 1197000,
+  "actual_usd": 0.0448,
+  "naive_usd": 0.7353,
   "price_note": "Illustrative at Gemini Flash paid-tier list price; this prototype runs on the free tier."
  },
- "runtime_seconds": 368,
+ "runtime_seconds": 371,
  "grounded": true,
  "digests": {
   "ceo": {
-   "big_picture": "Google transforms search into a personal AI agent by 2027 and Amazon surpasses YouTube in annual advertising sales. These shifts pressure search ads syndicated through Yahoo and Bing and contextual display ads.",
+   "big_picture": "European Union regulators designated Amazon and Microsoft as gatekeepers under the Digital Markets Act while Google overhauled its core search and AI systems. These platform shifts force immediate strategic adjustments across our programmatic ad tech and publisher network businesses.",
    "themes": [
     {
      "name": "AI Search Disruption",
-     "take": "Google and OpenAI scale AI agent search models that bypass traditional result pages.",
+     "take": "Google and OpenAI change search mechanics, disrupting traditional traffic syndication models across our publisher network.",
      "ids": [
-      "s-2026-12-01-c31",
-      "s-2026-11-30-c282"
+      "s-2026-12-02-c254",
+      "s-2026-12-02-c414",
+      "s-2026-12-02-c345"
      ]
     },
     {
-     "name": "Ad Tech Consolidation",
-     "take": "Nielsen acquires DoubleVerify for $2.15 billion to challenge publisher network measurement capabilities.",
+     "name": "Infrastructure Gatekeepers",
+     "take": "EU regulatory actions on cloud providers and ad tech M&A alter independent platform dynamics.",
      "ids": [
+      "s-2026-12-02-c461",
       "s-2026-12-01-c2"
-     ]
-    },
-    {
-     "name": "Retail Media Growth",
-     "take": "Amazon advertising sales exceed YouTube revenue and threaten contextual display ads budgets.",
-     "ids": [
-      "s-2026-12-01-c200"
      ]
     }
    ],
    "moves": [
-    "Direct the search team to audit Yahoo and Bing integration paths against AI agent changes by Friday.",
-    "Review publisher network defenses against AI scraping with the legal counsel before Thursday.",
-    "Assess contextual display ads exposure to Chrome ad blocking rules with product leads by Wednesday."
+    "Audit cloud infrastructure dependencies with engineering leads by Friday to address EU gatekeeper rules.",
+    "Review publisher traffic retention strategies with product leads by Thursday to counter Google search changes.",
+    "Assess ad measurement competitive threats with strategy leads by Friday following the Nielsen acquisition."
    ],
    "move_ids": [
-    "s-2026-12-01-c31",
-    "s-2026-12-01-c437",
-    "s-2026-12-01-c132"
+    "s-2026-12-02-c461",
+    "s-2026-12-02-c254",
+    "s-2026-12-01-c2"
    ],
    "tea": [
     {
-     "id": "s-2026-12-01-c31",
-     "line": "Google plans to transform search into a personal AI agent by 2027.",
-     "so_what": "Threatens our search ads syndicated through Yahoo and Bing."
+     "id": "s-2026-12-02-c461",
+     "line": "European Union designates Amazon Web Services and Microsoft Azure as gatekeepers under Digital Markets Act rules.",
+     "so_what": "Monitors cloud infrastructure dependencies in our programmatic ad tech infrastructure."
+    },
+    {
+     "id": "s-2026-12-02-c254",
+     "line": "Google releases global AI search click data and publisher tools ahead of UK regulatory deadlines.",
+     "so_what": "Informs publisher network strategy as AI search shifts referral traffic patterns."
     },
     {
      "id": "s-2026-12-01-c2",
-     "line": "Nielsen closes the acquisition of DoubleVerify at $13.60 per share in a $2.15 billion deal.",
-     "so_what": "Consolidation creates a larger measurement competitor for our publisher network."
+     "line": "Nielsen completes its acquisition of digital ad verification firm DoubleVerify for $2.15 billion.",
+     "so_what": "Alters competitive dynamics in independent ad measurement across programmatic ad tech."
     },
     {
-     "id": "s-2026-12-01-c200",
-     "line": "Amazon annual advertising sales surpass YouTube revenue according to market reports.",
-     "so_what": "Increases competition for advertiser budgets against our contextual display ads."
+     "id": "s-2026-12-02-c414",
+     "line": "Google plans fundamental artificial intelligence changes in core web search, impacting publishers and research.",
+     "so_what": "Threatens traditional search syndication models across Yahoo and Bing networks."
     },
     {
-     "id": "s-2026-12-01-c220",
-     "line": "Donald Trump warns European nations against implementing a 3% digital services tax.",
-     "so_what": "Threatens publisher network margins if European publishers absorb compliance costs."
-    },
-    {
-     "id": "s-2026-11-30-c282",
-     "line": "OpenAI updates ChatGPT ad auctions to allow lower bids and omits prompt-level reporting.",
-     "so_what": "Threatens search ads syndicated through Yahoo and Bing as AI chat monetization scales."
+     "id": "s-2026-12-01-c365",
+     "line": "Apple signs news publishers to power Siri AI answers with attribution links.",
+     "so_what": "Affects the publisher network by changing traffic flows."
     }
    ]
   },
   "sales": {
-   "big_picture": "Pinterest partners with Microsoft for search spend and Wisevoter reports low programmatic ad quality. Agency clients demand better visibility into publisher network quality and search ad competition.",
+   "big_picture": "Google releases new AI search click tools while OpenAI scales ChatGPT Ads to over 100,000 advertisers. These developments change how our sales team pitches publisher inventory and search syndication deals.",
    "themes": [
     {
-     "name": "Search and Retail Competition",
-     "take": "Pinterest partners with Microsoft and Amazon ad sales grow to reshape agency media budgets.",
+     "name": "AI Search Metrics",
+     "take": "Google provides new search analytics data, giving sales teams concrete metrics for publisher conversations.",
      "ids": [
-      "s-2026-12-01-c40",
-      "s-2026-12-01-c200"
+      "s-2026-12-02-c254",
+      "s-2026-12-02-c253"
      ]
     },
     {
-     "name": "Inventory Quality Demands",
-     "take": "Wisevoter reports low quality media destination reach, forcing clients to demand visibility.",
+     "name": "Conversational Advertising",
+     "take": "OpenAI expands advertiser adoption on ChatGPT, establishing new benchmarks for conversational search pitches.",
      "ids": [
-      "s-2026-12-01-c28"
-     ]
-    },
-    {
-     "name": "AI Agent Measurement",
-     "take": "Advertisers ask how campaigns reach users inside Google and OpenAI agent interfaces.",
-     "ids": [
-      "s-2026-12-01-c31",
+      "s-2026-12-02-c345",
       "s-2026-11-30-c282"
      ]
     }
    ],
    "moves": [
-    "Provide agency clients with publisher network quality audits addressing Wisevoter findings by Friday.",
-    "Brief top brand accounts on Microsoft search competition shifts before Wednesday.",
-    "Answer advertiser questions regarding Amazon retail media budget reallocation by Thursday."
+    "Equip publisher clients with Google search analytics data by Friday to address traffic impact questions.",
+    "Incorporate ChatGPT advertiser adoption benchmarks into search syndication pitches by Wednesday.",
+    "Brief agency partners on Nielsen and DoubleVerify bundled verification offerings before Friday."
    ],
    "move_ids": [
-    "s-2026-12-01-c28",
-    "s-2026-12-01-c40",
-    "s-2026-12-01-c200"
+    "s-2026-12-02-c254",
+    "s-2026-12-02-c345",
+    "s-2026-12-01-c2"
    ],
    "tea": [
     {
-     "id": "s-2026-12-01-c40",
-     "line": "Pinterest partners with Microsoft to capture a larger share of search ad spend.",
-     "so_what": "Changes search ad spend competition on Microsoft networks."
+     "id": "s-2026-12-02-c254",
+     "line": "Google releases global AI search click data and publisher tools ahead of UK regulatory deadlines.",
+     "so_what": "Provides metrics to answer publisher questions about AI search traffic impact."
     },
     {
-     "id": "s-2026-12-01-c28",
-     "line": "Wisevoter reports that less than half of programmatic ad spend reaches quality media destinations.",
-     "so_what": "Clients demand better visibility into publisher network quality."
+     "id": "s-2026-12-02-c345",
+     "line": "OpenAI reports ChatGPT Ads exceeds 100,000 advertisers despite mixed campaign performance.",
+     "so_what": "Provides a benchmark for advertiser adoption when pitching search syndication deals."
     },
     {
-     "id": "s-2026-12-01-c200",
-     "line": "Amazon annual advertising sales surpass YouTube revenue according to market reports.",
-     "so_what": "Brand budgets shift toward Amazon retail media, reducing publisher network funds."
+     "id": "s-2026-12-01-c2",
+     "line": "Nielsen completes its acquisition of digital ad verification firm DoubleVerify for $2.15 billion.",
+     "so_what": "Equips competitors with bundled verification and audience measurement offerings."
     },
     {
-     "id": "s-2026-12-01-c31",
-     "line": "Google plans to transform search into a personal AI agent by 2027.",
-     "so_what": "Advertisers ask how campaigns reach users inside Google's AI agent interface."
+     "id": "s-2026-12-02-c414",
+     "line": "Google plans fundamental artificial intelligence changes in core web search, impacting publishers and research.",
+     "so_what": "Complicates search ads monetization pitches as core algorithms change."
     },
     {
-     "id": "s-2026-11-30-c282",
-     "line": "OpenAI updates ChatGPT ad auctions to allow lower bids and omits prompt-level reporting.",
-     "so_what": "Advertisers demand measurement parity between search and ChatGPT ads."
+     "id": "s-2026-12-01-c365",
+     "line": "Apple signs news publishers to power Siri AI answers with attribution links.",
+     "so_what": "Alters publisher monetization inventory dynamics."
     }
    ]
   },
   "cfo": {
-   "big_picture": "Bond traders bet on Federal Reserve interest rate hikes and Nielsen acquires DoubleVerify for $2.15 billion. These financial shifts alter vendor pricing dynamics and revenue shares across programmatic ad tech.",
+   "big_picture": "Strong economic data and rising job openings reinforce expectations for a December Federal Reserve rate hike. These macroeconomic conditions increase capital costs for our debt-funded operations and M&A activities.",
    "themes": [
     {
-     "name": "Macro and Interest Rates",
-     "take": "Bond traders bet on Federal Reserve rate hikes past December, raising debt costs.",
+     "name": "Macroeconomic Pressures",
+     "take": "Rising bond yields and inflation data increase capital costs and borrowing rates for operations.",
      "ids": [
-      "s-2026-12-01-c631",
-      "s-2026-12-01-c220"
+      "s-2026-11-30-c464",
+      "s-2026-12-02-c607"
      ]
     },
     {
-     "name": "Ad Tech Vendor Costs",
-     "take": "Nielsen buys DoubleVerify for $2.15 billion and EU targets AWS under gatekeeper rules.",
+     "name": "Regulatory Compliance Costs",
+     "take": "EU cloud gatekeeper designations and Nigerian payment deadlines introduce new compliance and cash flow risks.",
      "ids": [
-      "s-2026-12-01-c2",
-      "s-2026-12-01-c519"
-     ]
-    },
-    {
-     "name": "Search Revenue Volatility",
-     "take": "Google search agent plans alter query volume and partner revenue shares for search ads.",
-     "ids": [
-      "s-2026-12-01-c31"
+      "s-2026-12-02-c461",
+      "s-2026-12-02-c109"
      ]
     }
    ],
    "moves": [
-    "Calculate the impact of Federal Reserve rate hikes on programmatic ad tech debt by Friday.",
-    "Review AWS and Azure hosting cost projections under EU gatekeeper rules by Thursday.",
-    "Model search ads partner revenue share shifts under Google search agent plans by Wednesday."
+    "Update financial models with projected December rate hike impacts by Wednesday.",
+    "Calculate potential compliance cost adjustments for cloud infrastructure vendors by Friday.",
+    "Review West African publisher cash flow adjustments under the new Nigerian payment deadline by Friday."
    ],
    "move_ids": [
-    "s-2026-12-01-c631",
-    "s-2026-12-01-c519",
-    "s-2026-12-01-c31"
+    "s-2026-11-30-c464",
+    "s-2026-12-02-c461",
+    "s-2026-12-02-c109"
    ],
    "tea": [
     {
-     "id": "s-2026-12-01-c631",
-     "line": "Bond traders bet on Federal Reserve interest rate hikes past December.",
-     "so_what": "Higher interest rates increase debt servicing costs and discount rates."
+     "id": "s-2026-11-30-c464",
+     "line": "US bond yields jump and stock recovery threatens as strong economic data reinforces December Federal Reserve rate hike bets.",
+     "so_what": "Higher discount rates impact our valuation and borrowing costs for debt-funded operations."
+    },
+    {
+     "id": "s-2026-12-02-c461",
+     "line": "European Union designates Amazon Web Services and Microsoft Azure as gatekeepers under Digital Markets Act rules.",
+     "so_what": "Tracks potential compliance cost adjustments for cloud vendor services."
     },
     {
      "id": "s-2026-12-01-c2",
-     "line": "Nielsen closes the acquisition of DoubleVerify at $13.60 per share in a $2.15 billion deal.",
-     "so_what": "Transaction consolidation changes vendor pricing dynamics in programmatic ad tech."
+     "line": "Nielsen completes its acquisition of digital ad verification firm DoubleVerify for $2.15 billion.",
+     "so_what": "Monitors industry consolidation valuations for ad tech assets."
     },
     {
-     "id": "s-2026-12-01-c519",
-     "line": "The European Union prepares to apply Digital Markets Act gatekeeper rules to AWS and Azure.",
-     "so_what": "EU interoperability rules could alter vendor pricing for hosting programmatic ad tech."
+     "id": "s-2026-12-02-c607",
+     "line": "US job openings rise to 7.7 million in October, reaching a two and a half year high while hiring remains subdued.",
+     "so_what": "Labor costs remain elevated as job openings outpace hiring activity."
     },
     {
-     "id": "s-2026-12-01-c31",
-     "line": "Google plans to transform search into a personal AI agent by 2027.",
-     "so_what": "Potential volume shifts in search queries could alter partner revenue shares."
-    },
-    {
-     "id": "s-2026-12-01-c220",
-     "line": "Donald Trump warns European nations against implementing a 3% digital services tax.",
-     "so_what": "Increases currency volatility and tax risk across European operating entities."
+     "id": "s-2026-12-02-c109",
+     "line": "Nigeria's Federal Government directs ARCON to enforce a 45-day payment deadline for media houses.",
+     "so_what": "Reduces DSO and bad debt risk in West African operations."
     }
    ]
   }
  },
  "stories": [
   {
-   "id": "s-2026-12-01-c31",
-   "headline": "Google targets 2027 launch for personal AI agent search",
-   "one_liner": "Google plans to transform search into a personal AI agent by 2027 and surveys Search Console users.",
-   "tldr": "Google plans to transform search into a personal AI agent by 2027 and surveys Search Console users.",
+   "id": "s-2026-12-02-c461",
+   "headline": "EU designates AWS and Microsoft Azure as gatekeepers",
+   "one_liner": "European Union designates Amazon Web Services and Microsoft Azure as gatekeepers under Digital Markets Act rules.",
+   "tldr": "European Union designates Amazon Web Services and Microsoft Azure as gatekeepers under Digital Markets Act rules.",
    "what_happened": [
     {
-     "text": "Google plans to transition search into a personal AI agent by 2027.",
+     "text": "European Union officials designate Amazon Web Services and Microsoft Azure as gatekeepers under the Digital Markets Act.",
      "cites": [
-      1,
-      3,
-      5,
-      6
+      2,
+      5
      ]
     },
     {
-     "text": "Google sends out a survey via Search Console about upcoming AI search features.",
+     "text": "Regulatory designation imposes additional compliance obligations on Microsoft and Amazon cloud units.",
      "cites": [
-      7
+      3,
+      6
      ]
     }
    ],
    "bullets": [
     {
-     "text": "Google plans to transition search into a personal AI agent by 2027.",
+     "text": "European Union officials designate Amazon Web Services and Microsoft Azure as gatekeepers under the Digital Markets Act.",
      "cites": [
-      1,
-      3,
-      5,
-      6
+      2,
+      5
      ]
     },
     {
-     "text": "Google sends out a survey via Search Console about upcoming AI search features.",
+     "text": "Regulatory designation imposes additional compliance obligations on Microsoft and Amazon cloud units.",
      "cites": [
-      7
+      3,
+      6
      ]
     }
    ],
    "numbers": [],
-   "context": "Google shifts search infrastructure toward AI agents, altering how users interact with search queries and advertising.",
-   "watch_next": "Watch for further Search Console rollout details in 2027.",
+   "context": "The European Union applies Digital Markets Act regulations to large technology platforms to ensure fair competition.",
+   "watch_next": "December compliance deadlines and regulatory announcements.",
    "why": {
-    "ceo": "Google's shift to AI agents alters query patterns across our search ads syndicated through Yahoo and Bing, risking distribution share.",
-    "sales": "Clients need assurance that contextual and search campaigns reach consumers using AI agents instead of browser queries.",
-    "cfo": "Changes to Google's search mechanics threaten referral volumes and syndicated search revenue."
-   },
-   "topic": "AI & search",
-   "iab": "Technology & Computing",
-   "importance": 90,
-   "relevance": {
-    "ceo": 95,
-    "sales": 80,
-    "cfo": 85
-   },
-   "novelty": 100,
-   "day": 1,
-   "new_today": null,
-   "consensus": "consistent",
-   "consensus_note": "Sources agree on the 2027 AI agent timeline.",
-   "entities": [
-    "Google"
-   ],
-   "sentiment": "neutral",
-   "so_what": {
-    "ceo": "Threatens our search ads syndicated through Yahoo and Bing if AI agents bypass traditional result pages.",
-    "sales": "Advertisers will ask how campaigns reach users inside Google's AI agent interface.",
-    "cfo": "Potential volume shifts in search queries could alter partner revenue shares."
-   },
-   "ask_team": {
-    "ceo": "How does our Yahoo and Bing syndication agreement protect us if Google launches a 2027 AI agent?",
-    "sales": "What are clients asking about ad placement inside AI-driven search environments?",
-    "cfo": "What contingency models exist for potential search volume drops?"
-   },
-   "outlet_count": 10,
-   "article_count": 11,
-   "sources": [
-    {
-     "outlet": "Meteora Web",
-     "title": "Google Search personal agent, what changes from 2027",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOTXQ2MUJ4MjYzVmpDa2k2UE9GNGR0dnpxN1FZVjZQM0xtTFJhM0k1VnlTcV8yRTdLdmFaUVNJejF2TnI1d0g2UklqejRucmJiS3pBUGhObWRsai1hTHhlOUM3TllfZklqb2VsS1lfbzFmMkdReURFUmZPaW1YUmJRRHlINmM0R3FYVm1PZ3ozOWlFaXduRzVRWktnSjBZT1RGQXp3?oc=5",
-     "published": "2026-12-01T11:04:19.000Z"
-    },
-    {
-     "outlet": "Washington Examiner",
-     "title": "Google is about to do to AI what it did to search",
-     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQdW92U0N1akQwWWdhMzhCZjE2Qmw2Yk82ZWlraUplMko2QUZEbnYyZGNtTEFMTDNkQ3JqakNEZnJ0bi1JZDlFaWpRUU4tXzBSS1VNRGFqNUVFdjJkbkgxVUpTQXZCclRCcWtTY18xajNOZnQ0eEZqa08wbWlSbFR2TUJvQXo3RkVHTFIxMmo5TVMtV0t6T3c?oc=5",
-     "published": "2026-12-01T11:00:00.000Z"
-    },
-    {
-     "outlet": "BigGo Finance",
-     "title": "Google's Search Transformation Blueprint Revealed: Building a Personal AI Agent by 2027 as the Advertising Empire Fight Begins",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFByd1NHSVNTY0VzMk9XSmxNTmdYRDlkcXRoc2ZsZ1lJUGR6ZHhNMVhkSGRkRWE1NUdvTUNiWU04Y0xmMUdNQ3V4VE96eE51NGsxdUhSeHMwSEV2WUhYSjRLQ2pqbDNORktwaEU2UTk5WjRldDJKTFE?oc=5",
-     "published": "2026-12-01T10:26:00.000Z"
-    },
-    {
-     "outlet": "India Today",
-     "title": "Google wants Search engine to become your personal AI agent that knows you",
-     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQeGxsVjhBclhFTTJ1WWpPdnBPZXVIdTlNZHFUQ3VRSDFEYU9JZWFFdHkwb1I4VkZWSU5ST2Z3dFBJNWg2SmFlMzY5TGMzeEhOek1OdFJoaUwzSFRHWUU4UDlTUFRiRVUtWk9nN0YwTy05VVJLNXY2bXZReUk3ZG9UdU9lRFE3OFlDU0ZwWEI4TExodUdSS3NsUERCWThwSVI4bDFfczFsYTB6X1oyTVFHWXNvLW41a0Z2ZE8xNG91WVQzcDhUN3RrTmtEbHZ1ZlJNUng0LTAtQm5vUkxQWlHSAd4BQVVfeXFMUHhsbFY4QXJYRU0ydVlqT3ZwT2V1SHU5TWRxVEN1UUgxRGFPSWVhRXR5MG9SOFZGVklOUk9md3RQSTVoNkphZTM2OUxjM3hITnpNTnRSaGlMM0hUR1lFOFA5U1BUYkVVLVpPZzdGME8tOVVSSzV2Nm12UXlJN2RvVHVPZURRNzhZQ1NGcFhCOExMaHVHUktzbFBEQlk4cElSOGwxX3MxbGEwel9aMk1RR1lzby1uNWtGdmRPMTRvdVlUM3A4VDd0a05rRGx2dWZSTVJ4NC0wLUJub1JMUFpR?oc=5",
-     "published": "2026-12-01T05:44:44.000Z"
-    },
-    {
-     "outlet": "The Tech Buzz",
-     "title": "Google Search Set to Become AI Agent by 2027",
-     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQUmItXzJlWVMtTzcyeGNsS19SbXAwNXVEX0R5ZmVTdm53eTNFMFJkLVROeGhfQ0J3OFJKeUhGLVN3TU9yUXBHOVhOYWZrNW9sb2h3YjJXRFhVZFBTcXlsNGJKQ1NwTUVVa2V3T3B1WE9BZnJmczdUdnlPbFQ0NDFQa25tOA?oc=5",
-     "published": "2026-11-30T18:09:22.000Z"
-    },
-    {
-     "outlet": "ZDNET",
-     "title": "Google Search may become the world’s first mainstream AI agent in 2027",
-     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9JcFJJZl9vOGFMM2RPMmxkSmVISzBuQmFYOG5jd2Nob3Myb2QtRHBlWmI3N3RhdHpWRFhuMmRqQTc3OUU5ZXZVZnEwTkJ0MUxneFhjU2RHQmc5bzdwYnc2cWV5Mzl0cXh3dW5wWEtEUXIxNHMz?oc=5",
-     "published": "2026-11-30T17:28:29.000Z"
-    },
-    {
-     "outlet": "Search Engine Land",
-     "title": "Google Search Console sends out a survey about AI search features",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPYVJnU1lYSHZ4WjVqazlmVkZQYzF3d2lIbmxpb1Q4cm1SQkVYNGwweEczOE5Qa1JoXy1rVGJyTjVuem90cTA3Z09VR1NKSHRMenFVai03dVB2clpVcVU2UFRpV184T3BiazZqVkg5U1g1VTEycW1RY1l2SUczSk5Db2laSURCMk5yay1Wb0hsUFp5Q3hjalRkXzhJRkFKQnl0MzhF?oc=5",
-     "published": "2026-11-30T16:58:42.000Z"
-    },
-    {
-     "outlet": "ET Now",
-     "title": "Google Search may get a makeover in 2027; here's what can change",
-     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNdGxRTzNjUlJTeF8yZnlsX3p3ZEw3ZEd3a3pvWUZSZnpTR0t2bjJraldtYXZFRE5EZDYtSzN5R2NJRVpqdnZfdk1wd0VpRDZocTVfaENtT3RCZy1nSUZMZ3k4VXFHTGpLRnZqWnB5YnhJaHlHRDQ5TjdqT0hDYnpoXzZWdTYzejBRb1RISm9FMGV4aDV2Q2ZMZTBmQWpUUGYtdmhmM0dOanFvamJzYjhoYlpZSktjSmEy0gG-AUFVX3lxTE9CRFE1aEo5dFBfOUIzaE5EQ01za25CTHUyX3o5WUo0OE9BUXFmWnV6RnFjRmY0Q25pbndzTTZYUHhkWk5kMHpOMDR1aFBkN2puSjA4aXZ2UzdXUU1RcHJHVXdyNUt1cFNyUkpodnNLQm9Bc2tmRkFrNnhjQTJ4VDRkakxTa2dUdmV0bXZpRU9Sd1NFX1NidkkxZnBpSXpGVXowbXVpQ205ZTkxd04wZ09sWnI4cGpjNWJCQVFJTnc?oc=5",
-     "published": "2026-11-30T15:15:44.000Z"
-    }
-   ],
-   "is_bubble_candidate": false
-  },
-  {
-   "id": "s-2026-12-01-c2",
-   "headline": "Nielsen completes acquisition of DoubleVerify for $2.15 billion",
-   "one_liner": "Nielsen closes the all-cash acquisition of DoubleVerify at $13.60 per share in a $2.15 billion deal.",
-   "tldr": "Nielsen closes the all-cash acquisition of DoubleVerify at $13.60 per share in a $2.15 billion deal.",
-   "what_happened": [
-    {
-     "text": "Nielsen completes the acquisition of DoubleVerify in an all-cash transaction valued at $2.15 billion.",
-     "cites": [
-      3,
-      4,
-      5
-     ]
-    },
-    {
-     "text": "Nielsen pays $13.60 per share to close the DoubleVerify deal.",
-     "cites": [
-      2,
-      7
-     ]
-    }
-   ],
-   "bullets": [
-    {
-     "text": "Nielsen completes the acquisition of DoubleVerify in an all-cash transaction valued at $2.15 billion.",
-     "cites": [
-      3,
-      4,
-      5
-     ]
-    },
-    {
-     "text": "Nielsen pays $13.60 per share to close the DoubleVerify deal.",
-     "cites": [
-      2,
-      7
-     ]
-    }
-   ],
-   "numbers": [
-    {
-     "value": "$2.15B",
-     "label": "acquisition value"
-    },
-    {
-     "value": "$13.60",
-     "label": "per share price"
-    }
-   ],
-   "context": "Nielsen expands its ad measurement portfolio by combining digital verification with its legacy television tracking.",
-   "watch_next": "Watch for integrated measurement product announcements from Nielsen.",
-   "why": {
-    "ceo": "Nielsen's purchase of DoubleVerify merges TV and digital measurement, setting new verification standards for our publisher network.",
-    "sales": "Brands now rely on a consolidated Nielsen entity for verification across programmatic ad tech channels.",
-    "cfo": "Verification costs may shift as the newly combined entity reorganizes commercial terms."
-   },
-   "topic": "Ad tech",
-   "iab": "Business & Finance",
-   "importance": 85,
-   "relevance": {
-    "ceo": 90,
-    "sales": 75,
-    "cfo": 80
-   },
-   "novelty": 100,
-   "day": 1,
-   "new_today": null,
-   "consensus": "consistent",
-   "consensus_note": "All sources confirm the $2.15 billion valuation and $13.60 share price.",
-   "entities": [
-    "Nielsen",
-    "DoubleVerify"
-   ],
-   "sentiment": "neutral",
-   "so_what": {
-    "ceo": "Consolidation in ad tech creates a larger measurement competitor for our publisher network.",
-    "sales": "Clients will use Nielsen-DoubleVerify metrics to evaluate our publisher inventory viewability.",
-    "cfo": "Transaction consolidation changes vendor pricing dynamics in programmatic ad tech."
-   },
-   "ask_team": {
-    "ceo": "How does the Nielsen-DoubleVerify combination affect our publisher network verification vendor costs?",
-    "sales": "Are agency buyers demanding Nielsen verification for our contextual display inventory?",
-    "cfo": "What price changes do we expect from consolidated measurement vendors?"
-   },
-   "outlet_count": 14,
-   "article_count": 14,
-   "sources": [
-    {
-     "outlet": "Storyboard18",
-     "title": "Nielsen completes DoubleVerify acquisition, expands independent ad measurement capabilities",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQbXJnMk5nTm5pSVZXdUprZWdRTWd1YWFBZnktMVFobUxJUkVONUE3OXVrQ1o4OVBoNXlWMTFaS1VMYmdiM2dxTWxfU1N1UWhQSS1mY1BJZ3BaTy1uRE1qLTRCVXNmUkQycUp4bWNwcFhTcFVsdDJDR0NaQk9GSWl1UWhpZV9PQm9KRVlpOTk3blVNcFFoTHFPb2N4NGlGNUlsZWRfUdIBpAFBVV95cUxQbXJnMk5nTm5pSVZXdUprZWdRTWd1YWFBZnktMVFobUxJUkVONUE3OXVrQ1o4OVBoNXlWMTFaS1VMYmdiM2dxTWxfU1N1UWhQSS1mY1BJZ3BaTy1uRE1qLTRCVXNmUkQycUp4bWNwcFhTcFVsdDJDR0NaQk9GSWl1UWhpZV9PQm9KRVlpOTk3blVNcFFoTHFPb2N4NGlGNUlsZWRfUQ?oc=5",
-     "published": "2026-12-01T11:32:05.000Z"
-    },
-    {
-     "outlet": "Social Samosa",
-     "title": "Nielsen completes acquisition of DoubleVerify in $13.60-per-share all-cash deal",
-     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNVlFUVTRSc1h3YkVMaDNoZmlxYmJTRUt2TUxNc0hGcF8xb2tLbUZkWjRMT2hzeHFQcFM3d2Npdk9RUUJrUjdRZUxTU1ZvMVQycjk3cGVRS1RCNGQ1N2xrSjlGQXl4eVhVSG9KYU1uVDdvdmNrV3FSc0NzNTlodGhuSm90UXBiQ2VyM1BtY05qeDVUNmg1N3plNzVJWGQtNWtEejRsUlRia0luLXJIdHV3WVhZSER3eHRSekZ2OUJCWEd3MkxSVDZOYk5B0gHKAUFVX3lxTE1WUVRVNFJzWHdiRUxoM2hmaXFiYlNFS3ZNTE1zSEZwXzFva0ttRmRaNExPaHN4cVBwUzd3Y2l2T1FRQmtSN1FlTFNTVm8xVDJyOTdwZVFLVEI0ZDU3bGtKOUZBeXh5WFVIb0phTW5UN292Y2tXcVJzQ3M1OWh0aG5Kb3RRcGJDZXIzUG1jTmp4NVQ2aDU3emU3NUlYZC01a0R6NGxSVGJrSW4tckh0dXdZWFlIRHd4dFJ6RnY5QkJYR3cyTFJUNk5iTkE?oc=5",
-     "published": "2026-12-01T11:22:48.000Z"
-    },
-    {
-     "outlet": "Insideradio.com",
-     "title": "Nielsen Completes $2.15B DoubleVerify Deal.",
-     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQd05QamM2bEhSaHg5bXBvd0NUay1SVmpBalJqQ0IwR1poZ253T2IzOWluTzFJUVNCQXFuM3otUThTQjkzMGZmemRoYmpLeDFNS2pnU3BOMVY1N1cxeGJWV2V6OVA2V2tPUnJIS25tRUxjOHBIWkJ6V2VtU21jWGkyZTN5U1ZWb253NktFbmlOVEc2VTY3TkVLOVhHQmpYb09RblBQSEVzckFhOW1DXzYwaGxaQ0dORUFGaWo2VjBneWdKQQ?oc=5",
-     "published": "2026-12-01T09:50:00.000Z"
-    },
-    {
-     "outlet": "Adgully",
-     "title": "Nielsen closes ~$2.15 billion all-cash acquisition of DoubleVerify",
-     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPMXpEb1hST1hSdGNKZUVaZUxJU24xWUNQVnRadHZHZ0kwMTVoMWllS2lHb1d1VlU3X2NwZUFmWVJJMFFRY0xpUWo1QWlhdC1MYUNOUDc5T2FLcTE0VmtvS2xtU1NpSkE5SDBKUWN6LTdySVFaVDZGRzhycU83SXpaXy1BcHNPQUFJS2s3N3daSV92TkdxREFBUTg5UXg3Njg?oc=5",
-     "published": "2026-12-01T07:51:00.000Z"
-    },
-    {
-     "outlet": "BMI",
-     "title": "Nielsen closes $2.15 billion deal to acquire DoubleVerify",
-     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNVDhZM3FURHduZUNSRmNPMXUyNWExUGE5d0JPUHkzVFViVklmb0UweEZheG5YUWdMaHZXM2RlaWw2cFJUaHpldjhLT0tmN1lsaVA0MVExeWVCbHlZZUpDQ0JzczZ4NHVUT1JwOG9MWFlVMGhOZWNsMWNkNS1PSVNQNjNSTjRKTF9JZEstMVg0LVNvMGdxWjRWTjBObjRmb3NLYW1xOTVmelJzTXRrZEd0anp3eElHSlVqMnfSAboBQVVfeXFMTVQ4WTNxVER3bmVDUkZjTzF1MjVhMVBhOXdCT1B5M1RVYlZJZm9FMHhGYXhuWFFnTGh2VzNkZWlsNnBSVGh6ZXY4S09LZjdZbGlQNDFRMXllQmx5WWVKQ0NCc3M2eDR1VE9ScDhvTFhZVTBoTmVjbDFjZDUtT0lTUDYzUk40SkxfSWRLLTFYNC1TbzBncVo0Vk4wTm40Zm9zS2FtcTk1ZnpSc010a2RHdGp6d3hJR0pVajJ3?oc=5",
-     "published": "2026-12-01T06:23:13.000Z"
-    },
-    {
-     "outlet": "ADWEEK",
-     "title": "Nielsen Closes DoubleVerify Deal, Adding Digital Measurement to Its TV-Centric Mix",
-     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPV1EzRUlyZzRBOEhLVGJnSWJnWHBDbWNVM1FUQlBhRW1ZSXNMYzBzb3hCeXJDOWQwNjlrcVp1YUNZaEtCekNKRG1VN0xFWTEtSS1Hb2RheVQyMjFIQ0dqdi1SbU1CQkxiMEdFN3VMYVlXSFJsMkNnSE1pWmJHcWkwcXhBOGFlc0d5eXdWbFBYN01ZQWtkYVVIWkg3SzdheUo2T0lyZTliaFpLbVI5cUJhV25iNklpVnkzaVk0?oc=5",
-     "published": "2026-11-30T21:52:22.000Z"
-    },
-    {
-     "outlet": "Pulse 2.0",
-     "title": "Nielsen Completes DoubleVerify Acquisition At $13.60 Per Share",
-     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQX0w3YUlscFU0c2VDbHBlMlZaRUcwY2NxU0ZJSDVGV2hDRnMwTTJaSHlfWHB6cW1BbG40QjJvSks4Wm5DcWpYemRlM2FwZlRTSEFiZ2x1TDNfQ0MwbXRrdUlGU0pBT082UXJ4eHBDNkRxMHpXV0k5OXB0X2FBUXBqMVptVUVHNDdB?oc=5",
-     "published": "2026-11-30T21:23:49.000Z"
-    },
-    {
-     "outlet": "RAMP - Radio and Music Pros",
-     "title": "Nielsen Closes On Acquisition Of DoubleVerify - RAMP",
-     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQc0VDemdYZE1Xc3o1aV9NSHpTLWltQXRyRXloQUJzTkFxRTdsTFFmWms1Wl81RXM5WklOZTJKNk44RFdLQXVzM2xKX3dfbDRXdGI0S1o3WGUyWENKeTNxZWxvVVpPM29adWNUcGVrQ20zbVN0T3ZtWHE4eTZRVlRGSUNnNlU?oc=5",
-     "published": "2026-11-30T20:53:10.000Z"
-    }
-   ],
-   "is_bubble_candidate": false
-  },
-  {
-   "id": "s-2026-12-01-c519",
-   "headline": "EU prepares to designate Amazon and Microsoft cloud services as gatekeepers",
-   "one_liner": "The European Union prepares to apply Digital Markets Act gatekeeper rules to AWS and Azure.",
-   "tldr": "The European Union prepares to apply Digital Markets Act gatekeeper rules to AWS and Azure.",
-   "what_happened": [
-    {
-     "text": "The European Union prepares to name Amazon Web Services and Microsoft Azure as DMA gatekeepers.",
-     "cites": [
-      1,
-      3,
-      6
-     ]
-    },
-    {
-     "text": "The gatekeeper designation will subject AWS and Azure to new interoperability rules under European regulations.",
-     "cites": [
-      1,
-      5,
-      7
-     ]
-    }
-   ],
-   "bullets": [
-    {
-     "text": "The European Union prepares to name Amazon Web Services and Microsoft Azure as DMA gatekeepers.",
-     "cites": [
-      1,
-      3,
-      6
-     ]
-    },
-    {
-     "text": "The gatekeeper designation will subject AWS and Azure to new interoperability rules under European regulations.",
-     "cites": [
-      1,
-      5,
-      7
-     ]
-    }
-   ],
-   "numbers": [
-    {
-     "value": "49%",
-     "label": "cloud market share"
-    }
-   ],
-   "context": "European regulators target major cloud providers under the Digital Markets Act to open infrastructure to competitors.",
-   "watch_next": "Watch for the formal EU designation announcement expected within weeks.",
-   "why": {
-    "ceo": "EU gatekeeper rules on AWS and Azure alter cloud economics that support our programmatic ad tech infrastructure.",
-    "sales": "Infrastructure pricing changes affect operating margins underlying our client delivery systems.",
-    "cfo": "Compliance mandates for AWS and Azure may alter cloud vendor fees across our data centers."
+    "ceo": "Regulatory shifts for major cloud providers impact enterprise vendor costs and platform dynamics across our programmatic ad tech infrastructure.",
+    "sales": "Cloud vendor regulation affects enterprise client operations and platform stability.",
+    "cfo": "Gatekeeper rules on core cloud suppliers could alter infrastructure pricing and hosting margins."
    },
    "topic": "Regulation",
-   "iab": "Law, Gov't & Politics",
-   "importance": 80,
+   "iab": "Law, Government & Politics",
+   "importance": 75,
    "relevance": {
-    "ceo": 85,
-    "sales": 50,
-    "cfo": 75
+    "ceo": 80,
+    "sales": 30,
+    "cfo": 60
    },
    "novelty": 100,
    "day": 1,
    "new_today": null,
    "consensus": "consistent",
-   "consensus_note": "Sources agree on impending EU gatekeeper status for AWS and Azure.",
+   "consensus_note": "Reports agree on the impending EU gatekeeper designation for cloud units.",
    "entities": [
+    "European Union",
+    "Amazon Web Services",
+    "Microsoft Azure",
     "Amazon",
-    "Microsoft",
-    "European Union"
+    "Microsoft"
    ],
-   "sentiment": "negative",
+   "sentiment": "neutral",
    "so_what": {
-    "ceo": "Regulatory pressure on cloud infrastructure impacts hosting costs across our programmatic ad tech infrastructure.",
-    "sales": "No direct sales impact on ad inventory, but enterprise cloud buyers may see structural shifts.",
-    "cfo": "EU interoperability rules could alter vendor pricing for AWS and Azure hosting."
+    "ceo": "Monitors cloud infrastructure dependencies in our programmatic ad tech infrastructure.",
+    "sales": "Assesses client migration impacts across enterprise cloud platforms.",
+    "cfo": "Tracks potential compliance cost adjustments for cloud vendor services."
    },
    "ask_team": {
-    "ceo": "What portion of our programmatic ad tech infrastructure runs on AWS and Azure?",
-    "sales": "Do cloud regulatory shifts concern any of our enterprise publisher partners?",
-    "cfo": "What is our exposure to potential cloud price changes resulting from DMA compliance?"
+    "ceo": "Do EU gatekeeper rules on AWS and Azure impact our programmatic ad tech infrastructure costs?",
+    "sales": "Are clients raising concerns about cloud platform changes under EU rules?",
+    "cfo": "What financial exposure do we have to AWS and Azure price adjustments?"
    },
-   "outlet_count": 16,
-   "article_count": 16,
+   "outlet_count": 19,
+   "article_count": 22,
    "sources": [
     {
-     "outlet": "Dealroom",
-     "title": "EU to name AWS and Azure DMA gatekeepers, adding new rules",
-     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQcnd6Z2RRVC1nM3NQcm1LbktEUHpEZUtSOERlV19oVjBaRFJEbGx3cmdLX29CUXptejhEYWZQTW5LSjNvb0Y4OWZkS1FmbHBNeTljbnhkOTRZaGxqMlZjMGZONXJSSXZlWjAtUm5MdmR4bXhSTHg1YkFQT0FSdDhxUVBkaDhUTWFJcEZLM2YzckFkM3RrVUE?oc=5",
-     "published": "2026-12-01T12:45:04.000Z"
+     "outlet": "Mobile World Live",
+     "title": "EU to toughen up on AWS, Microsoft Azure",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNWEw0czFkMUhHby1IWWFSRDlTdVQyVGh1WGx6VXU1VjRIT1NPekIwcUw5dS1sMEQzbUFoSjZ2VW1oUmk3N1NzU3EtR01GcVpqVjhpMllSanEtcnMyWXVIUXYyS0U0X1BoWlVPczE4YXNfRTRRakJYUFM4azdTUW5WRDFSTU5BNlZMLVE?oc=5",
+     "published": "2026-12-01T15:21:44.000Z"
     },
     {
-     "outlet": "KarloBag.eu",
-     "title": "EU weighs gatekeeper status for AWS and Azure cloud services",
-     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOWVkyOEc4RFVKcjJwTHJrbU91aEpweklJYXIwTzJ0eG13Q0NkQlMwakd3MnAtRE1STWo0aEZndi1LRFhCSzZHUXE4Y1Y1YktJbUltN1pEWURnR0N2VE1rRjhuMS01RG16dXFpOUJVLTVpWF9rakNuZUlRa2hSWllxMmVMTG55dURpS0QzTG9CLXM1bnk4ZW1fc29vMWRvM1pBNDMwUXBYWGs0czB2ZFlQTy1KX01kNHowZHctdE13?oc=5",
-     "published": "2026-12-01T10:23:35.000Z"
+     "outlet": "Techzine Global",
+     "title": "\"EU designates AWS and Microsoft Azure as gatekeepers\"",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQSjlFdk5kTmExZUVDV2ZEc1NYSl9laF80UVE1ZUVMU2NMZl9vMUh5LVpXTEJLMlFMc0wtTmNZTmctOFd3Q0daZjVBNzJSc1JqbGJncHlXSGFJcmJsZDEyU0p4QTVrTGVtUVNvWnlyWHNQQ1lpYjhTSUdtaDExMFlxQmdGNmJjMC0zU1pZemJKRVRXQ3h0bzd5blVYcnpiQ3hYOEUydUpRblItdUh5?oc=5",
+     "published": "2026-12-01T10:34:40.000Z"
     },
     {
-     "outlet": "NeoTeo",
-     "title": "Reuters reports EU may designate AWS and Azure as DMA gatekeepers",
-     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNVmlaVlRvNm5UcTZLS2NkY3NQaUV3dEFtdnZFUm56SXpHSkVneXhET0pHT3g4bV9vN1RUWXYxWDNJaXBDRnlOQUV0bzkzN3AxcUFndVNWRUVTOXJiV1lQR2haajBLZHc0NmpWVGltMGJqbjFkcmVWUERGWnM5dWlYa1NTTENJZGozSDJUZjJCUEdpcUU3Zmc?oc=5",
-     "published": "2026-12-01T08:03:20.000Z"
+     "outlet": "디지털투데이",
+     "title": "EU set to designate AWS and Microsoft Azure as gatekeepers, imposing additional obligations",
+     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPZ2VWdDd3Y2k1OHBibWlTUmpiLUxuNG04d2FPdjBpc1Njcm5vWXJ1QVRMR2ZkSlQ0ZmtNR25fazE5WFFKTmtfQlNLVGdmdGdVZHZnbTFlVWhrcEFSQXZERkhWR2RLcHR3YnFidVk5X3ZLanFHTm53YXRjc2JveHlkdHROSTh6UHBrVThNdkxBYktEUUVNTXdURlc1ZW5KeXBFcHpYRVdoSUNBVjJwRmM5VGI3WlRHcHBCZWFGUkJWRHZUcThrS2FVNlZvdEdLUzV3UGc?oc=5",
+     "published": "2026-12-01T04:45:04.000Z"
     },
     {
-     "outlet": "FourWeekMBA",
-     "title": "EU Set to Name AWS and Azure Gatekeepers; 49% of Cloud",
-     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQR1BJclNxQzQ1em9sZ0paUC16RDJqd01uZURNZTdDVmpSdmF6S0ROVE1XTW1hUUROTm1INnJnTnhxNmkyeEJ6clZYRi1BcVB4Z0EySXB0aWt6QlZfbEo3eDBlWWFUU25PVm9tZWs2T05MTzRjMHUyN1hPTkN0bFJZMzVuRzJsQ28?oc=5",
-     "published": "2026-11-30T22:34:12.000Z"
+     "outlet": "Pluang",
+     "title": "EU to designate AWS and Microsoft Azure as 'gat...",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNQWhPdjRwdmFEWnFrSTNHSXVraDJYcDh4cUhOQjREaGwzQWFaa091SndYNzVlQVA5cmxRZXFZVWxnS3dqdFN0cGExODZPZDNRSDBQVmRUQlV6SURWMl9nanhFYzk1VFhteURldUduckJJQ3dBOE5Uc2dSYnl4cXJ2eGxxZWw2NXdvUWEtV3RyN0tIZ003TVRaWjRHZGd2OEE1RlVzSg?oc=5",
+     "published": "2026-11-30T19:48:46.000Z"
     },
     {
-     "outlet": "PYMNTS.com",
-     "title": "EU Rules Could Open AWS and Azure to Cloud Competitors",
-     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPd1p1WXFIbGFLdWw3QlBfdVNnSl96ZEZnQ3JaSjU0aXdMQXZkZEY2VWlDeERGQ0t0OHlYelNGLWcxaGU5V0daQjRfeTlGdk5ZOXpVMGFlZlh3cHdrYmhKXzZfemhGdjBwUGJpb3RhUExMaWhxTU1yc3dzNnh0NWo2SFlRd3NJOEt2LXAzcWwxbHdRUQ?oc=5",
-     "published": "2026-11-30T19:36:57.000Z"
-    },
-    {
-     "outlet": "MLQ.ai",
-     "title": "EU set to name AWS and Azure as DMA gatekeepers within weeks",
-     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOdXZZclVCelZuVEdYYnkwRkdHUnd2WlZ5VFAzdnZFQmFtS0hZaE9hd0ZqR0NlT1Vib29fSGRoV1c0VV9FWDMzQU5BV3RwZzhfZEQ3Q2Q2NFdmajY5ek1Gd01RQ3IxLXhUYm52d0FuQzNfbTktOHlnQnFhRHhuMktMYzUwUG5GMjdt?oc=5",
-     "published": "2026-11-30T19:17:10.000Z"
+     "outlet": "marketscreener.com",
+     "title": "Microsoft, Amazon Cloud Units Face Gatekeeper Designation Under EU's Digital Markets Act",
+     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOLW93U1ltNFJ3UjE1dzZYMFpSLTZ5d3N2MVdCdzFkbEFwRlg2N1AwTTBEY2dQRG5RWnpNeFdzbEI5eEhtb2RuWVpQemlRNWhvQldMdHlTak1RaW1reEJlNndWejJjcE1SUXc4Tk1ScGwycUxwM05jb1lKQ0FPLXA2Ym5lRWZtQkNJTnJzZjg4OUN5blM5aWppZlVzblRLaE9mY0dWWTdCclI3V0FTdU1aajhJMzBzTVA4aGx1cU83SzJWTXYyRlMzNlBTRGVBTUxYTzNMbklyTQ?oc=5",
+     "published": "2026-12-01T10:33:33.000Z"
     },
     {
      "outlet": "Global Banking & Finance Review",
@@ -623,435 +325,691 @@
      "title": "EU Set to Label Amazon and Microsoft Cloud Units Big Tech Gatekeepers",
      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQNkxsTDdMUTRzdXZFd0NJQjFHbW14cVQwOFVtZFRGaTFpU2J5WXVLRTBzM1RQbW1zVG5KUzNlbWRUdE5DMmJETVNkTHJoRDV3Q09jeFFMczU0c2dHWEx2RmJIX3lrU1VUelJkUUY3VXIzbXhBcEpjSjZqZWl1aU9YNXFJN3hNZHZUbjBZX1B0eTZvWm9fVldSNEZOMzJQNElTUFRWUjR0MGN0YjjSAbgBQVVfeXFMTnJKVGNfYmhzTXZCMEY0MGM0RTVMcUVDNl9sTmd4cGd0OXg3R2ZlTjUzZFBZNUk3T3VYMVJsNGlab2NzanhTN1F2MlJIOEVnNjJRaFZEM054RWVwOGpDd2VwWXV3UkZHMlBpZ0lhY0ZDWDlFT2Q0b1VOb3VsMVdDWXd3UTRIVjlOYW9Ya3BGSW0wR291MjZkTWo0a3dUNzhYTF9zOU5TNG5TZVpHVERWNUR0OFRvRTlrbQ?oc=5",
      "published": "2026-12-01T06:45:48.000Z"
-    }
-   ],
-   "is_bubble_candidate": false
-  },
-  {
-   "id": "s-2026-12-01-c200",
-   "headline": "Amazon ad revenue surpasses YouTube",
-   "one_liner": "Amazon annual advertising sales surpass YouTube revenue according to market reports.",
-   "tldr": "Amazon annual advertising sales surpass YouTube revenue according to market reports.",
-   "what_happened": [
-    {
-     "text": "Amazon ad sales surpass YouTube revenue totals.",
-     "cites": [
-      1
-     ]
-    }
-   ],
-   "bullets": [
-    {
-     "text": "Amazon ad sales surpass YouTube revenue totals.",
-     "cites": [
-      1
-     ]
-    }
-   ],
-   "numbers": [],
-   "context": "Amazon expands its retail media network, challenging traditional digital video and search advertising platforms.",
-   "watch_next": "Watch for quarterly earnings reports confirming relative ad revenue market share.",
-   "why": {
-    "ceo": "Amazon captures budget share that traditionally funds contextual display ads and open web publisher inventory.",
-    "sales": "Advertisers allocate more dollars to retail media networks, increasing competition for agency budgets.",
-    "cfo": "Amazon's revenue dominance pressures publisher yield across open web inventory."
-   },
-   "topic": "Big Tech",
-   "iab": "Business & Finance",
-   "importance": 85,
-   "relevance": {
-    "ceo": 90,
-    "sales": 80,
-    "cfo": 85
-   },
-   "novelty": 100,
-   "day": 1,
-   "new_today": null,
-   "consensus": "single-source",
-   "consensus_note": "Single source confirms the relative revenue shift.",
-   "entities": [
-    "Amazon",
-    "YouTube"
-   ],
-   "sentiment": "positive",
-   "so_what": {
-    "ceo": "Amazon's growth increases competition for advertiser budgets against our contextual display ads.",
-    "sales": "Brand budgets shift toward Amazon retail media, reducing funds available for publisher network campaigns.",
-    "cfo": "Amazon's revenue scale alters digital ad pricing benchmarks."
-   },
-   "ask_team": {
-    "ceo": "How do we adjust our contextual display ads pitch against Amazon's retail media scale?",
-    "sales": "Which agency budgets are shifting from open web publishers to Amazon advertising?",
-    "cfo": "What is the impact of retail media growth on our publisher monetization margins?"
-   },
-   "outlet_count": 1,
-   "article_count": 1,
-   "sources": [
-    {
-     "outlet": "Seeking Alpha",
-     "title": "Amazon Now Sells More Ads Than YouTube, But AI Agents Don't Look At Ads (NASDAQ:AMZN)",
-     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPSVlPN3c3QnAzZ0trWUxuXzkxVWxUTkdzN1RaT0Riem9LS05SeXozblNJbC0wMnJ0MnhWckhBYmJaakM5V1E4MnVOeGZwcXNMY3JxUVZscDJUYnJUY241QW5KY2FzLWdOV1JJT2tTanNKcnR2X29DNVhIUmMzNHJvVnUzTEREUzJRNHNzY1BGVkYtV1VKaGxQZy1XVnNGZ2FrZlJwbXRUMUNFMGxjZm8w?oc=5",
-     "published": "2026-11-30T15:13:04.000Z"
-    }
-   ],
-   "is_bubble_candidate": false
-  },
-  {
-   "id": "s-2026-12-01-c220",
-   "headline": "Trump warns European nations against 3% digital services tax",
-   "one_liner": "Donald Trump warns European nations against implementing a 3% digital services tax targeting Google, Meta, and Amazon.",
-   "tldr": "Donald Trump warns European nations against implementing a 3% digital services tax targeting Google, Meta, and Amazon.",
-   "what_happened": [
-    {
-     "text": "Donald Trump warns European governments against imposing a 3% digital services tax.",
-     "cites": [
-      1
-     ]
-    }
-   ],
-   "bullets": [
-    {
-     "text": "Donald Trump warns European governments against imposing a 3% digital services tax.",
-     "cites": [
-      1
-     ]
-    }
-   ],
-   "numbers": [
-    {
-     "value": "3%",
-     "label": "Digital services tax rate"
-    }
-   ],
-   "context": "European digital taxes threaten US tech giants and create cross-border tariff disputes that affect global advertising budgets.",
-   "watch_next": "Watch for European Union responses or retaliatory US tariffs on foreign goods.",
-   "why": {
-    "ceo": "Tariffs alter platform pricing structures across our publisher network lines.",
-    "sales": "Advertisers shift budgets between regions based on tax burdens.",
-    "cfo": "Direct tax changes alter operating margins in European territories."
-   },
-   "topic": "Regulation",
-   "iab": "Law, Gov't & Politics",
-   "importance": 85,
-   "relevance": {
-    "ceo": 90,
-    "sales": 60,
-    "cfo": 85
-   },
-   "novelty": 100,
-   "day": 1,
-   "new_today": null,
-   "consensus": "single-source",
-   "consensus_note": "All sources confirm the warning against the tax.",
-   "entities": [
-    "Donald Trump",
-    "Google",
-    "Meta",
-    "Amazon",
-    "European Union"
-   ],
-   "sentiment": "negative",
-   "so_what": {
-    "ceo": "Threatens publisher network margins if European publishers absorb compliance costs.",
-    "sales": "Clients face potential cross-border price hikes on major platform inventory.",
-    "cfo": "Increases currency volatility and tax risk across European operating entities."
-   },
-   "ask_team": {
-    "ceo": "What is our exposure to European digital service tax proposals?",
-    "sales": "Are European clients altering ad spend due to tax threats?",
-    "cfo": "What is the tax impact on our European revenue flows?"
-   },
-   "outlet_count": 1,
-   "article_count": 1,
-   "sources": [
-    {
-     "outlet": "TIKR.com",
-     "title": "Trump Warns Europe Off a 3% Digital Tax on Google, Meta and Amazon. Here’s Who Has the Most to Lose",
-     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQOG1POHotUlRILXY4Y3FPSFRSR0VSOFI1OEp0Y0ExSmtFT09VM05ia2JLakVlTG8zMmotWHZyZFNWQlNQTklsVnI1c3pfQjVta2FUaTVyTTFGaVpYU3RYb05jTXp3anhOZTJWSkVVaVVWd0dUSEhIZEtzRjlRaW5IaklzVlJFTlhBYXYtLU1ybGlWNE9xVEJzZExoYUxQS2lWZjhxOU5xT3EwTEVvRkpfOTNVU2JKNHV0d3laUXdnR3hoelQ2WXdjUFlTU0Jmemc?oc=5",
-     "published": "2026-11-30T11:26:15.000Z"
-    }
-   ],
-   "is_bubble_candidate": false
-  },
-  {
-   "id": "s-2026-11-30-c282",
-   "headline": "OpenAI updates ChatGPT ad auctions and retires agent builder",
-   "one_liner": "OpenAI updates ChatGPT ad auctions to allow lower bids, omits prompt-level reporting, and retires an agent builder.",
-   "tldr": "OpenAI updates ChatGPT ad auctions to allow lower bids, omits prompt-level reporting, and retires an agent builder.",
-   "what_happened": [
-    {
-     "text": "OpenAI permits lower bids in ChatGPT ad auctions three months after launch.",
-     "cites": [
-      1,
-      2
-     ]
-    },
-    {
-     "text": "OpenAI retires one agent builder tool and opens a new one for advertisers.",
-     "cites": [
-      3
-     ]
-    },
-    {
-     "text": "OpenAI omits prompt-level reporting features from its ad auction platform.",
-     "cites": [
-      4
-     ]
-    }
-   ],
-   "bullets": [
-    {
-     "text": "OpenAI permits lower bids in ChatGPT ad auctions three months after launch.",
-     "cites": [
-      1,
-      2
-     ]
-    },
-    {
-     "text": "OpenAI retires one agent builder tool and opens a new one for advertisers.",
-     "cites": [
-      3
-     ]
-    },
-    {
-     "text": "OpenAI omits prompt-level reporting features from its ad auction platform.",
-     "cites": [
-      4
-     ]
-    }
-   ],
-   "numbers": [
-    {
-     "value": "3 months",
-     "label": "Time since ad launch"
-    }
-   ],
-   "context": "OpenAI builds out its monetization stack with conversational ads while battling measurement limitations.",
-   "watch_next": "Watch for advertiser adoption rates as OpenAI adjusts auction rules.",
-   "why": {
-    "ceo": "OpenAI competes directly with search syndication partners.",
-    "sales": "Clients question lack of prompt-level reporting.",
-    "cfo": "Auction pricing shifts impact broader ad tech margins."
-   },
-   "topic": "Ad tech",
-   "iab": "Technology & Computing",
-   "importance": 80,
-   "relevance": {
-    "ceo": 85,
-    "sales": 80,
-    "cfo": 70
-   },
-   "novelty": 40,
-   "day": 2,
-   "new_today": "OpenAI allows lower bids and replaces agent builders.",
-   "consensus": "consistent",
-   "consensus_note": "Sources agree on auction rule changes and tool updates.",
-   "entities": [
-    "OpenAI",
-    "ChatGPT"
-   ],
-   "sentiment": "mixed",
-   "so_what": {
-    "ceo": "Direct threat to search ads syndicated through Yahoo and Bing as AI chat monetization scales.",
-    "sales": "Advertisers demand measurement parity between search and ChatGPT ads.",
-    "cfo": "OpenAI cost structures alter competitive bidding dynamics in programmatic ad tech."
-   },
-   "ask_team": {
-    "ceo": "How do we counter OpenAI's search monetization push?",
-    "sales": "What are advertisers saying about ChatGPT ad measurement gaps?",
-    "cfo": "What is the margin impact if search budgets shift to OpenAI?"
-   },
-   "outlet_count": 4,
-   "article_count": 5,
-   "sources": [
-    {
-     "outlet": "Social Samosa",
-     "title": "Three months in, ChatGPT Ads still has a measurement problem",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOUFhVVVBIaHBQRWZUMTJndUpTYXpiLVVEemIxSUlMUWcteFZaNm1IbGxyb2poVmtOU3lqNjQtYzY1dFFfanluQXdrd2ZQSkczNVY4M3diOC1NVXo3ZFRFam1rdllyRmlNekpYbVNTYXdoVlNldDI5YmRrMzJqeW5GS1FvNW14aGlBTXI3N1N3OVhwNlVBQTRTQ0VvYVpHcVhHcDYtd9IBpAFBVV95cUxOUFhVVVBIaHBQRWZUMTJndUpTYXpiLVVEemIxSUlMUWcteFZaNm1IbGxyb2poVmtOU3lqNjQtYzY1dFFfanluQXdrd2ZQSkczNVY4M3diOC1NVXo3ZFRFam1rdllyRmlNekpYbVNTYXdoVlNldDI5YmRrMzJqeW5GS1FvNW14aGlBTXI3N1N3OVhwNlVBQTRTQ0VvYVpHcVhHcDYtdw?oc=5",
-     "published": "2026-12-01T03:30:37.000Z"
-    },
-    {
-     "outlet": "thekeyword.co",
-     "title": "ChatGPT Ads Auctions Can Go to a Lower Bid, OpenAI Says",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9HTXVVU2V5SDJ0TWhiN05Qbk1taWhzN18yMjlWRVJ4MnhaRjVMOXVxWkJVbGVKSXRBd2FmYVlsa0tPbDN5cjVFc1lHTHV3am5tSUlNZGIzVlpoel9XcFgtQ092MHV3a2xXaS1Tc0J5VQ?oc=5",
-     "published": "2026-12-01T00:21:59.000Z"
-    },
-    {
-     "outlet": "DesignRush",
-     "title": "OpenAI Retires One Agent Builder, Opens a New One in ChatGPT Ads",
-     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQNE9zaU4zMmF1VEVCWmM3bC1LcDEwNklnQ2R5TzJQM01HMXMyemVXMXVhdWNtSnFleUhWVXJLMzctTHA1cmlLcURHRUNSZjBtRFJuS0MxRm5KeUo5ZVBoTHZXRDVwZHlWd1RyVG1WMXJhVVRXNHJTcmtNX3NTRnA2djhQQjVPeTRvSjJzVGFJRQ?oc=5",
-     "published": "2026-11-30T19:02:47.000Z"
-    },
-    {
-     "outlet": "AdExchanger",
-     "title": "How OpenAI Decides Which ChatGPT Ads To Show You",
-     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxORXk5UVpvVjBwcjR3ZU9uQkNjRmVvTEVQMnlaaFpsMTJ5UWFTUVBMTXEtaElScXM2RE1TUWppUEJhb2xmT0I5Z3JsamxuUDJXckNCVHBQc19XMUw5N3RjMGVFYWVHcjZ3dmgwTlM4UlVWc25xLW9jTjhSLVJ6WGpRS01EX3dFR2s?oc=5",
-     "published": "2026-11-30T07:00:01.000Z"
-    }
-   ],
-   "is_bubble_candidate": false
-  },
-  {
-   "id": "s-2026-12-01-c198",
-   "headline": "Meta avoids EU fine with two-click reporting tool",
-   "one_liner": "Meta avoids an EU fine by introducing a two-click tool for reporting illegal content on Instagram and Facebook.",
-   "tldr": "Meta avoids an EU fine by introducing a two-click tool for reporting illegal content on Instagram and Facebook.",
-   "what_happened": [
-    {
-     "text": "Meta introduces a two-click reporting tool to comply with European Commission rules.",
-     "cites": [
-      1,
-      2
-     ]
-    },
-    {
-     "text": "The European Commission accepts Meta's commitment to remove illegal content.",
-     "cites": [
-      3
-     ]
-    }
-   ],
-   "bullets": [
-    {
-     "text": "Meta introduces a two-click reporting tool to comply with European Commission rules.",
-     "cites": [
-      1,
-      2
-     ]
-    },
-    {
-     "text": "The European Commission accepts Meta's commitment to remove illegal content.",
-     "cites": [
-      3
-     ]
-    }
-   ],
-   "numbers": [],
-   "context": "Big tech companies face strict European enforcement under digital regulations, requiring rapid product compliance.",
-   "watch_next": "Watch for European Commission audits of Meta's content moderation speed.",
-   "why": {
-    "ceo": "Regulatory settlements set precedents for contextual ad safety standards.",
-    "sales": "Brand safety assurance keeps ad budgets flowing to major channels.",
-    "cfo": "Prevents negative earnings impacts from regulatory penalties."
-   },
-   "topic": "Regulation",
-   "iab": "Law, Gov't & Politics",
-   "importance": 75,
-   "relevance": {
-    "ceo": 80,
-    "sales": 50,
-    "cfo": 70
-   },
-   "novelty": 100,
-   "day": 1,
-   "new_today": null,
-   "consensus": "consistent",
-   "consensus_note": "All sources confirm Meta avoided the fine via the reporting tool update.",
-   "entities": [
-    "Meta",
-    "European Commission",
-    "Instagram",
-    "Facebook"
-   ],
-   "sentiment": "positive",
-   "so_what": {
-    "ceo": "Contextual display ads benefit from stable platform compliance rules in Europe.",
-    "sales": "Social platform stability protects brand safety budgets for agency clients.",
-    "cfo": "Avoids penalty costs that could depress platform ad spending."
-   },
-   "ask_team": {
-    "ceo": "Does Meta's compliance change our contextual safety positioning?",
-    "sales": "Are clients asking about two-click reporting implications?",
-    "cfo": "What were the projected fine costs avoided by Meta?"
-   },
-   "outlet_count": 8,
-   "article_count": 8,
-   "sources": [
-    {
-     "outlet": "Dataconomy",
-     "title": "Meta Avoids EU Fine By Simplifying Illegal Content Reporting",
-     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPaTRfVVR4ZkEtU0ZzcG9FN0M5MlBUR1pYd0VtLWt5dlFuMlo3cDVmRTVmRWNrRUNxUElreklkT0lHeXZwa3JoQUxhSlVXU3YyRjByVVR6QVdld0MyNzZmQlRUc2wydF9LUnl2MW81aXltQVQ0M2FVWDk3Qjk0eUlVQkQ0aVVKMWc3WTVjVjR3VkFveGdtS0VhblNHaw?oc=5",
-     "published": "2026-12-01T10:50:27.000Z"
-    },
-    {
-     "outlet": "Analytics Insight",
-     "title": "Meta Avoids EU Fine with Two-Click Illegal Content Reporting Tool",
-     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQR0xUcVU1MFp4UHVzdGtqdkZXRFE0Zlo5MEpWV2hCbG52UFkwd3A5Q1VfRFpSM0d5TmVpc3NjV0JZU0tISHduUWZnWTdkZWV6OGNjSnZYU1lRaFdFb01zT2FwY2VZa1FPWHNMWURCXzB3MDFQdjFMM2pRUjUzLVpmZEk2WmJlMjJTMkx0SjB6amlEQ0htb1pRMVk4UjVvM2l1QmlHc0Rn0gGzAUFVX3lxTE9TWjg2bnB6bjdZTXhWMmppbUFzNDl5Z19kc3laaTNVdTNiNG5KYURjWVJwc3FST2wyVHhPcjNLYWwxY2FwaGRuQWNVa0tIdHJvdDNBdWpHWmVsLXRtUmFvVXpaSHBGbGlfSTJnNHROdXp3ZmJHQVZ3aWczQWhZY3VNZV8zLTJFRUJPdmkzVXB6Mk1ta1FaaDRYeFI1ZF9PR2t5Nk5uSExqRGhQWEFLN0V1cUE4?oc=5",
-     "published": "2026-11-30T18:30:00.000Z"
-    },
-    {
-     "outlet": "Digital Watch Observatory",
-     "title": "The EC accepts Meta’s commitment to remove illegal content on Instagram and Facebook",
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNcUpNb01ibTdzeVVibFVWOWFWMXhuazdrX3Rkdkp4YW16QlRad0NkLW9XbGRna2FkS1ROMmNmWjBoamp3VHB5N2ZVMFVxNTIxVFZ1eVNUTGdOOVk0dUQ4cUhLNFlBRG5EQzZRWENSYUM1RURKcXZpRndGTWZUOExzTg?oc=5",
-     "published": "2026-11-30T18:26:14.000Z"
-    },
-    {
-     "outlet": "Cryptopolitan",
-     "title": "Meta dodges EU fine with pledge to simplify illegal-content reporting",
-     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9RX281LXlsdWhvVlhrODd3anV3Y1kzdm02RnRqTDJyd0pwRUdYU21SZkV6S0dKRE1GQzhFYl8zR1BDaE13Qkx1ZDF1eWhfUUx6NlFiX1VPTE9BbF9lOHNSdnlsZ0tCR2tJRl9DZGxzTnd2emVP?oc=5",
-     "published": "2026-11-30T15:54:36.000Z"
-    },
-    {
-     "outlet": "Quartz",
-     "title": "Meta avoided E.U. fine with pledge to simplify illegal content reporting",
-     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5Cd2F0ZXRqbzdKSVktbE9lUU9nQ1ZOeGw4RlJhVGEwLWxmVXNfdkwwUUNJUEZlRzFNcHpWRGQydEdLRXNUSklBY21qcjBOSjdlM04yZGJvMHdXaUU3ZXRnZlpCTmthZW04QW9vZkNVZkJjTU1YbjFvaw?oc=5",
-     "published": "2026-11-30T12:48:56.000Z"
-    },
-    {
-     "outlet": "Wisevoter",
-     "title": "Meta Agrees to Simplify Illegal-Content Reporting",
-     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOV2JSYTdMU0doUldJZExVZGtsWUlCTUJ0YlV3c3JMSFJ0NWVWTXR0a0pvT2p4TzcwVEVPM1JGdkZuUzlZRG92T3k5dVRoNjM0WHN5UHZjeG1QanF2OW01SlFGQ3pRTDZFV3gyckZrSy1wcTZmc3RpMGdXVENCNDBZOW8zUVJZQWFT?oc=5",
-     "published": "2026-11-30T11:45:03.000Z"
-    },
-    {
-     "outlet": "www.tokenpost.com",
-     "title": "Meta Avoids Potential EU Fine by Simplifying Illegal-Content Reports",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0tcW5UZE56bXpsQjU5MkNsblo0aGU2d2NkZUdCWkctTzBZNHl3RGhCa2JxSFpBWFo3VHR1LUVhamp1dmVEVDRXVFpJT05MTVM1ZkRyd3Bja3dJT3M?oc=5",
-     "published": "2026-11-30T11:12:11.000Z"
     },
     {
      "outlet": "Crypto Briefing",
-     "title": "Meta avoids EU fine by simplifying how users report illegal content",
-     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE8wY2kzREV3WFB4ZVY3TlVtaGg2VmtHZ21KeW9YemJRQ3JVTHdoejFqVEJheExEU05UTG5wYlZkT3R6UV9mbzViUXFwcFlfb1dwSHZ5cDYxcWxHTzBfOU9PZXlreFVfbU9wbnhDSGQwRUR2YUU3Qm1DM05HREZ6Zw?oc=5",
-     "published": "2026-11-30T11:07:14.000Z"
+     "title": "EU reportedly set to name Amazon and Microsoft cloud units as gatekeepers",
+     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1aZW91eUxubjdSN0xPSGFVYkpISDBzZ01jVDFkMml0NC03TnBVbE9RcktLa0d4bG9QQWdaeHIySzdval9qR0VQNThidU9RNEdaMGVLZ0VucU42bU96WUNMa3dwc0k4Y0UtLWpMclFZcWljNjVkdzJYeg?oc=5",
+     "published": "2026-12-01T01:53:40.000Z"
+    }
+   ],
+   "is_bubble_candidate": false
+  },
+  {
+   "id": "s-2026-12-02-c254",
+   "headline": "Google expands publisher tools and AI search click data",
+   "one_liner": "Google releases global AI search click data and publisher tools ahead of UK regulatory deadlines.",
+   "tldr": "Google releases global AI search click data and publisher tools ahead of UK regulatory deadlines.",
+   "what_happened": [
+    {
+     "text": "Google expands publisher tools and provides global click data from AI search answers.",
+     "cites": [
+      2,
+      7
+     ]
+    },
+    {
+     "text": "Platform updates launch amid publisher traffic declines linked to generative AI search features.",
+     "cites": [
+      1,
+      6
+     ]
+    },
+    {
+     "text": "Google reveals AI search click metrics ahead of UK regulatory disclosure deadlines.",
+     "cites": [
+      4
+     ]
+    }
+   ],
+   "bullets": [
+    {
+     "text": "Google expands publisher tools and provides global click data from AI search answers.",
+     "cites": [
+      2,
+      7
+     ]
+    },
+    {
+     "text": "Platform updates launch amid publisher traffic declines linked to generative AI search features.",
+     "cites": [
+      1,
+      6
+     ]
+    },
+    {
+     "text": "Google reveals AI search click metrics ahead of UK regulatory disclosure deadlines.",
+     "cites": [
+      4
+     ]
+    }
+   ],
+   "numbers": [],
+   "context": "Publishers face declining referral traffic as Google integrates AI answers directly into core search results.",
+   "watch_next": "UK regulatory updates and publisher adoption rates for new search analytics tools.",
+   "why": {
+    "ceo": "Search traffic drops directly threaten our publisher network inventory supply, requiring adaptation in contextual display ads.",
+    "sales": "Publishers demand clarity on AI search traffic losses during monetization negotiations.",
+    "cfo": "Declining search referral traffic threatens publisher revenue retention and network yields."
+   },
+   "topic": "AI & search",
+   "iab": "Computers and Internet",
+   "importance": 85,
+   "relevance": {
+    "ceo": 80,
+    "sales": 70,
+    "cfo": 60
+   },
+   "novelty": 100,
+   "day": 1,
+   "new_today": null,
+   "consensus": "consistent",
+   "consensus_note": "Sources confirm Google releases global click data and publisher analytics tools.",
+   "entities": [
+    "Google"
+   ],
+   "sentiment": "mixed",
+   "so_what": {
+    "ceo": "Informs publisher network strategy as AI search shifts referral traffic patterns.",
+    "sales": "Provides metrics to answer publisher questions about AI search traffic impact.",
+    "cfo": "Monitors publisher monetization risk from declining search-driven display inventory."
+   },
+   "ask_team": {
+    "ceo": "How do Google's new analytics tools change our publisher network retention strategy?",
+    "sales": "What are publishers saying about AI search traffic drops during contract renewals?",
+    "cfo": "What is the measured impact of AI search traffic declines on publisher network revenue?"
+   },
+   "outlet_count": 10,
+   "article_count": 10,
+   "sources": [
+    {
+     "outlet": "ET Now",
+     "title": "Google expands publisher tools amid decline in search traffic linked to AI; new search updates claim to help build audience",
+     "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOb0lNVlhjYllQVm15SjFmb2k4Ri1lMHFKNU5oTXZXbGx6ekJfRC1TbGJnYzBIRTVUN09EM2RBM2IwbndDVzdDVEdHdFplako5NW40SFl6TjZ2TS1MVmpCaHluMHUyQ3hSWVZlanptb2x1UG9DR1pYUlBEQl9QM3hCcTFGRm5HTDY1NHE4dGdNVFlWNndLZm95Q18yNWpRTkZYcnFfdUFIZHlVUXJYdFVnNjVPTms0LXdjY0xqdU5pM2QydmhrMThJSm1qdGRObGhPeWpyNW4tQW5Fc1lfQVF4czlOSTNvWmgwak9pT1NoN0hPcjRGblJZX0tTSVppZTRPeV9hSkdkYTTSAY4CQVVfeXFMT0k5ejVTUFFxS1ljUXM3ZGlfdWd3cXdoNmMzYWZRQUVzWGRhMVpkZkRYaVB6ZTJlQjkyQS1mZWQ4NnVXTFJ2cWN2REtRLWlHU3FZUDcxTWZPVEdjTmpBOFhQOGp2MTZPTUlGYzBIRVFOcWE2aUZWd1Zsc3VKMFpjTTFyUkhMQTdxSzFHUDVRYlhyczBhYmx4b1hIOHNkTTZNSEVpNG5Nay1zOHZyRDdteTE2STcwUWY1S3czT2RxbGl3ZzdMY1daYkd2VWtRcEswSy1GMmt0bUlORHVGVkNoZWlucXJnb2Z6QnRRQ01QVFhSaldwNVZDenFpdXR2YlpROGRORVFNeGVGcTQ4ZlVR?oc=5",
+     "published": "2026-12-01T17:40:34.000Z"
+    },
+    {
+     "outlet": "blog.google",
+     "title": "Build your audience and measure performance with new Search updates",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOczc4aU5jbnRPMW5zUjhGRFRqRVhrVWtmOUpQQXBuMF9YWFRqaEt2YUMzaDh4MEhfNXdDdGwzOVczRlRXbmdYTS0xbk5zb0lCRFNLbzNRVWJBQXA3amlZaDFxc0RfQkM1cGV6YXlXNXA2bllWNVFIX0FaeVd1VktBRkNVRnVnVGl5cDFSaWN5aw?oc=5",
+     "published": "2026-12-01T13:47:27.000Z"
+    },
+    {
+     "outlet": "news.lavx.hu",
+     "title": "Google expands publisher tools as AI search traffic declines",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNSHlPMFJYQ1JlSVJCamJnbnNVeGJhRGVCazM0TF9sQlV2Z2hMZkVUaVF0VTBkWkItUlpkWGMyclFHT1k5ZnptQ2NjTHV4SXItZ0N0NW15bnp6VUdTVnBCUS1QZm5mOHk4NjVCTFNPNnRKdEhRN2JpbmdKd0hhT2N2cjZuNGk3M2VyTGFHbm5nQjRpWXc?oc=5",
+     "published": "2026-12-02T00:12:43.000Z"
+    },
+    {
+     "outlet": "Performance Marketing World",
+     "title": "Google reveals AI search click data worldwide ahead of UK regulator's deadline",
+     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPSUxPZ1o1TUZnZUlXVEVtNTc0ZEZ0VnhYcWY0Q1ZlaHBBVU96VnYyR0pmakVKMVg1OXA5WjNnOXFHZFpiQXlJeXhXTklVUnZTRDk3Y0RDenhYamhRdlpjVTFoQVQyeklBOWUzMkFwdDMtODQ5SnJRdlJYWUhjOGdJQTFZdVZjVUhucEZRVWtwdXR0SGtYWlBJdjlyYzY2ZmY2MndmNUh4eVlVU01feUd2bjZKY20tWmdVZ1pBTll3YmwzR3VRMzRjOGVpemc?oc=5",
+     "published": "2026-12-01T23:03:51.000Z"
+    },
+    {
+     "outlet": "UA.NEWS",
+     "title": "Google expands tools for publishers and AI search analytics — TechCrunch",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPa084UEZCeWpVb1FQMlNhaGdIQzNYWFJ5TTNnVExIZnR6d3pwdTltSWlsbUIyRHBYQWtjNUlMcjdaNUZmTnQ2M1JnbXJMOW1waUFvZVhlTjc4ZVZxa2owdEUyWk4zSDN4R2lnQVNpcnVnNUJ0T1l3c0FKZGY2ZGQtSTZVSWZPWHFWc0tGYnBmbkp5WVpoQVNoVTdNdnNzMVUwcVRXY3J1cHFJRUNkRWVjNQ?oc=5",
+     "published": "2026-12-01T16:13:08.000Z"
+    },
+    {
+     "outlet": "TechCrunch",
+     "title": "Google expands its tools for publishers as search traffic dries up",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOc1pLeEFsZGIwcE5nR2tOcTJ5bVlhd29DSnRkNDB2WGNpWkY3bkIyWGEzWUlmeU5vaGV0VjFvNU5CZUdSVm1aMTFwS1VzeTFXWW9HX25ZUS01M0h5WExIbmpuNDZQVWw3eTdWdFAzc05sRnk1c0cwRkowbFJkazBodEJaazhkTDN2WnNhZkFfV0FpSHZENWxOMno1Y2pUeFdoZmJB?oc=5",
+     "published": "2026-12-01T16:01:24.000Z"
+    },
+    {
+     "outlet": "Superpower Daily",
+     "title": "Google gives publishers worldwide click data from its AI search answers",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPSU9qUUdsT0JYTXFKM2VyUmRZdi1ZWTgteEtRbXhHMzVYcWpmWE0zb0FVaUdsbm9xSWdvd2lBZXo5QnZLUDhxdGVVMEFwTzlrTVBySXNKMk14cFZybzFwOEhfSmRPalhWa1ZaVU5kU1p4dUZBVndrcDc3ckpnbTNMVzZ6ZmpmbERsc1dlZGxPUXBDSlNvOXJuMUo5bHoxS3FGZWxGWkFlM1I?oc=5",
+     "published": "2026-12-01T15:03:01.000Z"
+    },
+    {
+     "outlet": "Brief IA",
+     "title": "Google to Make AI Click Data Accessible",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNTHJwTndrd2FBbV9GSmJwaWJRV0pYUS1TbE92bzRNUzA4STVuRnl2RlRiaGZ6ZjNCUTBIaEZNSnNtVS04SHRRcl8wQVlDMnpjV05vMlQxQUFBdzBhYkRSV2lKSjBJTHVmd1V3cG5HRk42Q3ZmX0xwVjdnUUFDd2tzeVpDNzIyRk1oN2pF?oc=5",
+     "published": "2026-12-01T14:19:08.000Z"
+    }
+   ],
+   "is_bubble_candidate": false
+  },
+  {
+   "id": "s-2026-12-01-c2",
+   "headline": "Nielsen completes DoubleVerify acquisition for $2.15B",
+   "one_liner": "Nielsen completes its acquisition of digital ad verification firm DoubleVerify for $2.15 billion.",
+   "tldr": "Nielsen completes its acquisition of digital ad verification firm DoubleVerify for $2.15 billion.",
+   "what_happened": [
+    {
+     "text": "Nielsen completes the acquisition of digital advertising firm DoubleVerify.",
+     "cites": [
+      1,
+      5
+     ]
+    },
+    {
+     "text": "The transaction values DoubleVerify at $13.60 per share and $2.15 billion in total.",
+     "cites": [
+      2,
+      4
+     ]
+    }
+   ],
+   "bullets": [
+    {
+     "text": "Nielsen completes the acquisition of digital advertising firm DoubleVerify.",
+     "cites": [
+      1,
+      5
+     ]
+    },
+    {
+     "text": "The transaction values DoubleVerify at $13.60 per share and $2.15 billion in total.",
+     "cites": [
+      2,
+      4
+     ]
+    }
+   ],
+   "numbers": [
+    {
+     "value": "$2.15B",
+     "label": "Acquisition price"
+    },
+    {
+     "value": "$13.60",
+     "label": "Price per share"
+    }
+   ],
+   "context": "Measurement and verification firms consolidate to bundle audience metrics with ad quality tools.",
+   "watch_next": "Integration milestones and combined product offerings for advertisers.",
+   "why": {
+    "ceo": "Consolidation between Nielsen and DoubleVerify changes competitive leverage in programmatic ad tech verification standards.",
+    "sales": "Advertisers evaluate combined verification and measurement suites in deal negotiations.",
+    "cfo": "Transaction multiples establish valuation benchmarks for ad tech and measurement acquisitions."
+   },
+   "topic": "Ad tech",
+   "iab": "Business and Finance",
+   "importance": 80,
+   "relevance": {
+    "ceo": 80,
+    "sales": 70,
+    "cfo": 70
+   },
+   "novelty": 65,
+   "day": 2,
+   "new_today": null,
+   "consensus": "consistent",
+   "consensus_note": "All reports confirm the completion of the Nielsen and DoubleVerify transaction.",
+   "entities": [
+    "Nielsen",
+    "DoubleVerify"
+   ],
+   "sentiment": "neutral",
+   "so_what": {
+    "ceo": "Alters competitive dynamics in independent ad measurement across programmatic ad tech.",
+    "sales": "Equips competitors with bundled verification and audience measurement offerings.",
+    "cfo": "Monitors industry consolidation valuations for ad tech assets."
+   },
+   "ask_team": {
+    "ceo": "How does the Nielsen-DoubleVerify combination alter our programmatic ad tech verification partnerships?",
+    "sales": "Are buyers demanding integrated measurement features following the acquisition?",
+    "cfo": "What valuation multiples did the transaction set for verification assets?"
+   },
+   "outlet_count": 7,
+   "article_count": 7,
+   "sources": [
+    {
+     "outlet": "Indian Broadcasting World",
+     "title": "Nielsen completes digital ad firm DoubleVerify acquisition",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB2LV9Vd3B5Ukc3cFhXMDZoR19UYm92WEw2cWh6UUVIazRzZUhhS185SFB3dnRpM3psRFBrNnVaQkx1MHZ2YzBmNWQ0dFNBRGJkMDVwTjRFdmtkZ09WbUVXVS1JN0RPOERNMWtOR2RlLTl0M2d0Z3p1NFY0M0VDb3c?oc=5",
+     "published": "2026-12-02T00:30:05.000Z"
+    },
+    {
+     "outlet": "Indian Television Dot Com",
+     "title": "Nielsen completes acquisition of DoubleVerify in $13.60 per share deal",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOcVNUc0pFRDMtYlpfblpnYnZHZVR2eHNuUjJfdF9kcEloc2lkUDZ4RVM0SWlZT0x4TDBOWW55OVBYc1NoN3hqVDRVcHN3aUdDSjFqSEY3WG92WVQ4TUlPS3RuOHFXTUVBZW1Oa2owWTFGMW5lLVZHWFJBZUlNM2NYWFlMNVlld3RwczhrNXREY01pc0s3VE1xdUgza3hoLXZoUHRCV1p3?oc=5",
+     "published": "2026-12-01T14:24:35.000Z"
+    },
+    {
+     "outlet": "Storyboard18",
+     "title": "Nielsen completes DoubleVerify acquisition, expands independent ad measurement capabilities",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNSzlDbEtkOHpxOUdJQnZYRjR0Y0NDWllFVEZBMHJpVldfX3N3bGMwV1Rwb05zVWhUZzl3WEhqWE1hMnZsOXVZWDdKUjY3UkIzanV6NW5ZUGRjZzFlZC1UVjJXZWZBR3dxTWFPVmM5clhhV3pqUW9NRzVRNVNodldna3FKMTE1YzJDbDRJSWJZVkdnSk03N2lISTZMMndMV1HSAaQBQVVfeXFMUG1yZzJOZ05uaUlWV3VKa2VnUU1ndWFhQWZ5LTFRaG1MSVJFTjVBNzl1a0NaODlQaDV5VjExWktVTGJnYjNncU1sX1NTdVFoUEktZmNQSWdwWk8tbkRNai00QlVzZlJEMnFKeG1jcHBYU3BVbHQyQ0dDWkJPRklpdVFoaWVfT0JvSkVZaTk5N25VTXBRaExxT29jeDRpRjVJbGVkX1E?oc=5",
+     "published": "2026-12-01T11:32:05.000Z"
+    },
+    {
+     "outlet": "TV News Check",
+     "title": "Nielsen Completes $2.15B Acquisition Of DoubleVerify",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQd2dXN2kzNWlEUDBWZnRXdFBST1YyQ2lxdk9uNTc2bnowal9qajBtdm9YS3ktemdKYW9MZ2xBa3NoeHB1MHJDa3ZKZ01POUMtTVZ0X1VFck1UdmhaaWx3cUgtOGVLQVZ0MDRfd2F5NGZOTzlJYUFiSG1Zd1l0bnY2UzE2Z2Q0Sm1odWk5MXJlUGY?oc=5",
+     "published": "2026-11-30T19:17:24.000Z"
+    },
+    {
+     "outlet": "Barrett Media",
+     "title": "Nielsen Closes Acquisition of Digital Advertising Firm DoubleVerify",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNZEhrN05jMWpMU0xkU29fWndITFlmZ1I0NXVtb1Z4anI3azZEZmtDM1ZDcFJnTWxWSUdNLVNpS2lWQmcwTDR6enFad1RxODhxWktSZU5HVVRsYzR5WkRrQVF1dE8wNnNsMkpFTXlaS3I2U1Z3WlZJMTMydk1hbHpTNGJLSENfTTdRbkhIQXQ3RENEWWM?oc=5",
+     "published": "2026-11-30T18:50:54.000Z"
+    },
+    {
+     "outlet": "TVTechnology",
+     "title": "Nielsen Closes Deal to Buy DoubleVerify",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNTFM4N0JXcGVpUERzZ1FLYlI0alBHZVJHd1hDMkYyZUxXSXF5NWk2SC1QcGpoSXp3YXZxNEdFVzFZWXVPSnYxYnRJb2NXdm00Sy1WWFNMX3V4QzNZclNGU1ptdmFfZnBrMkdmM1F5dW5kQ05TZkU5dlQ0RjVzbERDdkFlcExzaXdycmtER25QNVVnWVJHTEcxZUVINXFWcnc?oc=5",
+     "published": "2026-11-30T16:26:30.000Z"
+    },
+    {
+     "outlet": "Wisevoter",
+     "title": "Nielsen Completes Acquisition of DoubleVerify",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNRXF2M1gzVGpRZnJaWDZfckUyc3UzVmF0SU9IbTdvYUVrT1ZzUlJBZVFTSHUtU0JOb1d2bGttX2hlMGx6WlMtb1VUc2k5NFVEV3MwYmhPY1V0c1ZFdVNEdHFrVlVZUElMazB4c1JUbDlqU2pTTGxySUR1MHN2OUo0bnRaVVlUZ3JCQmR3aA?oc=5",
+     "published": "2026-11-30T15:48:13.000Z"
+    }
+   ],
+   "is_bubble_candidate": false
+  },
+  {
+   "id": "s-2026-12-02-c414",
+   "headline": "Google plans fundamental AI shift in core search",
+   "one_liner": "Google plans fundamental artificial intelligence changes in core web search, impacting publishers and research.",
+   "tldr": "Google plans fundamental artificial intelligence changes in core web search, impacting publishers and research.",
+   "what_happened": [
+    {
+     "text": "Google plans a fundamental artificial intelligence shift in core web search.",
+     "cites": [
+      1
+     ]
+    },
+    {
+     "text": "Search engine changes raise stakes for publishers and digital research discovery.",
+     "cites": [
+      1
+     ]
+    }
+   ],
+   "bullets": [
+    {
+     "text": "Google plans a fundamental artificial intelligence shift in core web search.",
+     "cites": [
+      1
+     ]
+    },
+    {
+     "text": "Search engine changes raise stakes for publishers and digital research discovery.",
+     "cites": [
+      1
+     ]
+    }
+   ],
+   "numbers": [],
+   "context": "Search engine operators redesign core algorithms around generative artificial intelligence interfaces.",
+   "watch_next": "Google rollout schedules and publisher traffic impact metrics.",
+   "why": {
+    "ceo": "Core search algorithm changes directly impact search ads syndicated through Yahoo and Bing networks, altering referral economics.",
+    "sales": "Advertisers adjust search campaign strategies as Google restructures core search discovery.",
+    "cfo": "Search engine AI integration creates volatility in syndicated search revenue streams."
+   },
+   "topic": "AI & search",
+   "iab": "Computers and Internet",
+   "importance": 85,
+   "relevance": {
+    "ceo": 80,
+    "sales": 70,
+    "cfo": 60
+   },
+   "novelty": 100,
+   "day": 1,
+   "new_today": null,
+   "consensus": "single-source",
+   "consensus_note": "Single source outlines Google's core search artificial intelligence shift.",
+   "entities": [
+    "Google"
+   ],
+   "sentiment": "negative",
+   "so_what": {
+    "ceo": "Threatens traditional search syndication models across Yahoo and Bing networks.",
+    "sales": "Complicates search ads monetization pitches as core algorithms change.",
+    "cfo": "Evaluates revenue risks from syndicated search traffic shifts."
+   },
+   "ask_team": {
+    "ceo": "How do Google's core search changes affect search ads syndicated through Yahoo and Bing networks?",
+    "sales": "Are advertisers shifting budgets away from traditional search formats?",
+    "cfo": "What revenue variance do we model for syndicated search under AI search shifts?"
+   },
+   "outlet_count": 1,
+   "article_count": 1,
+   "sources": [
+    {
+     "outlet": "CASRAI",
+     "title": "Google Plans Fundamental AI Shift in Core Web Search, Raising Stakes for Publishers and Research Discovery",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQVTByT2RQQS12MVBEN0tLbGhENjNsWWJKSkpyNDBDbjlQZUNZV2p4Tk0xRzlETzNFX3J2V3JpaHhFZnJXNTNNa3FvY1NTRlpVc0s2N3BrV0llUk5QYjVHVnk4ZzM2TEZNU0Fra1ZaVGo3SDhKdmNoSmJwc3JpU2VXS2puTjg3T1U?oc=5",
+     "published": "2026-12-02T00:03:36.000Z"
+    }
+   ],
+   "is_bubble_candidate": false
+  },
+  {
+   "id": "s-2026-12-01-c365",
+   "headline": "Apple signs news publishers to power Siri AI answers",
+   "one_liner": "Apple signs news publishers to power Siri AI answers with attribution links.",
+   "tldr": "Apple signs news publishers to power Siri AI answers with attribution links.",
+   "what_happened": [
+    {
+     "text": "Apple signs major publishers to power Siri AI answers with attribution links.",
+     "cites": [
+      1,
+      2,
+      3
+     ]
+    }
+   ],
+   "bullets": [
+    {
+     "text": "Apple signs major publishers to power Siri AI answers with attribution links.",
+     "cites": [
+      1,
+      2,
+      3
+     ]
+    }
+   ],
+   "numbers": [],
+   "context": "Apple integrates publisher content into Siri to supply AI answers.",
+   "watch_next": "Watch for publisher traffic shifts.",
+   "why": {
+    "ceo": "Apple shifts publisher traffic models, altering discovery.",
+    "sales": "Publisher inventory value shifts with new referral paths.",
+    "cfo": "Traffic shifts impact our publisher network revenue."
+   },
+   "topic": "AI & search",
+   "iab": "Computers and Internet",
+   "importance": 75,
+   "relevance": {
+    "ceo": 70,
+    "sales": 70,
+    "cfo": 50
+   },
+   "novelty": 65,
+   "day": 2,
+   "new_today": "Apple confirms partner links for Siri AI answers.",
+   "consensus": "consistent",
+   "consensus_note": "All sources report Apple signing publishers.",
+   "entities": [
+    "Apple",
+    "Siri"
+   ],
+   "sentiment": "positive",
+   "so_what": {
+    "ceo": "Affects the publisher network by changing traffic flows.",
+    "sales": "Alters publisher monetization inventory dynamics.",
+    "cfo": "Monitor potential changes in publisher ad yields."
+   },
+   "ask_team": {
+    "ceo": "How does Siri traffic affect our publisher network?",
+    "sales": "Are publishers reporting referral traffic changes from Siri?",
+    "cfo": "What is our exposure to Apple referral shifts?"
+   },
+   "outlet_count": 3,
+   "article_count": 3,
+   "sources": [
+    {
+     "outlet": "Tbreak UAE",
+     "title": "Siri AI answers will link to the news they use",
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBENUEwVnpvbjlaR1AxTUtnQ0JuOVdVS25xRjBfUEM5cFZxVHBURmFHRWlWcGRCbUJCWHJodnlxSTRpaUJaSlVHcHFPUDZqZE5vOHVtMzdTMmdnMm41?oc=5",
+     "published": "2026-12-01T05:31:00.000Z"
+    },
+    {
+     "outlet": "Finimize",
+     "title": "Apple Signs Up Major Publishers To Power Siri AI Answers",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQdGhUVDd5anZ4OGhxdGFzS2hhVGRkQU9lTVdXTVZVd0Jjd0pYNHd0bE9UcUlrWldYd0x6bXJQRm5rWlJYbWRqQVJXc1VMNDFHY1NUWDNzTnlTOEIwTEw2SXRvNVRDOUVZVjNXbDcxUF9uTmloS2E4d2xiRm1hVFlEQWJZcGNRVHlyeXpkT2Rn?oc=5",
+     "published": "2026-11-30T19:48:15.000Z"
+    },
+    {
+     "outlet": "Sacramento Bee",
+     "title": "Apple taps news publishers to power responses from Siri AI",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5GQk5GZHQ3aC1YR0lfWTdnT3VhNEFhOGNvODJhX1o2cVNfWi1nelhXYzBBSVZkN2hUZi1UZ2hnQi1KWjYxTWlvNGszU1hiQ0JRM01weV9GekdRaXo3OW41R3NZOUYyajktZWc?oc=5",
+     "published": "2026-11-30T15:52:11.000Z"
+    }
+   ],
+   "is_bubble_candidate": false
+  },
+  {
+   "id": "s-2026-12-02-c421",
+   "headline": "Chris Mufarrige faces Senate hearing for FTC nomination",
+   "one_liner": "Chris Mufarrige faces Senate hearing, pledging data privacy and pricing crackdowns.",
+   "tldr": "Chris Mufarrige faces Senate hearing, pledging data privacy and pricing crackdowns.",
+   "what_happened": [
+    {
+     "text": "Chris Mufarrige faces Senate hearings for the FTC commissioner post.",
+     "cites": [
+      4,
+      5
+     ]
+    },
+    {
+     "text": "Chris Mufarrige pledges crackdowns on deceptive pricing and data privacy.",
+     "cites": [
+      1,
+      2,
+      3
+     ]
+    }
+   ],
+   "bullets": [
+    {
+     "text": "Chris Mufarrige faces Senate hearings for the FTC commissioner post.",
+     "cites": [
+      4,
+      5
+     ]
+    },
+    {
+     "text": "Chris Mufarrige pledges crackdowns on deceptive pricing and data privacy.",
+     "cites": [
+      1,
+      2,
+      3
+     ]
+    }
+   ],
+   "numbers": [],
+   "context": "FTC nominees outline regulatory priorities during Senate confirmation hearings.",
+   "watch_next": "Watch for Senate confirmation votes.",
+   "why": {
+    "ceo": "FTC policy shifts directly target ad tech data practices.",
+    "sales": "Clients face stricter pricing and privacy enforcement.",
+    "cfo": "Compliance costs may rise under new FTC leadership."
+   },
+   "topic": "Regulation",
+   "iab": "Law, Government & Politics",
+   "importance": 65,
+   "relevance": {
+    "ceo": 70,
+    "sales": 40,
+    "cfo": 50
+   },
+   "novelty": 100,
+   "day": 1,
+   "new_today": null,
+   "consensus": "consistent",
+   "consensus_note": "Sources agree on the nominee and hearing topics.",
+   "entities": [
+    "Chris Mufarrige",
+    "FTC",
+    "Senate"
+   ],
+   "sentiment": "neutral",
+   "so_what": {
+    "ceo": "Impacts programmatic ad tech privacy compliance rules.",
+    "sales": "Changes agency data usage and pricing transparency terms.",
+    "cfo": "Regulatory enforcement shifts carry compliance cost risks."
+   },
+   "ask_team": {
+    "ceo": "How do Mufarrige's privacy priorities affect our programmatic ad tech line?",
+    "sales": "Are agency clients altering data collection practices?",
+    "cfo": "What reserves do we need for compliance?"
+   },
+   "outlet_count": 5,
+   "article_count": 5,
+   "sources": [
+    {
+     "outlet": "PYMNTS.com",
+     "title": "CPI | Trump’s FTC Pick Signals Crackdown on Hidden Fees, Deceptive Pricing",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQQklMS0hycW1INENLY1lhRnludFB0d3pqTFhNMWFlSzRMSEQ3UUgtZ2I1V1d2YUc0d0pVR2d1VnFpU005V2lxTEFpUXJLSlBFWGFydVljN0NPLUlFUENRNzRjZ2EzeW5kS01NMzFiYWdBV2xwSFBIVm9VUW1YdkhqamZGcURyS1BjeEhGM0xydTVxOVQweFFKYVNxN0JBaTNCZHc?oc=5",
+     "published": "2026-12-01T20:03:07.000Z"
+    },
+    {
+     "outlet": "The Journal Record",
+     "title": "Trump FTC nominee pledges crackdown on deceptive pricing",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOWjRkeDdrbzdxV0Fneklwdl9laE00ejc1cG1ZOUd0WUQ2RUdob1lKT01UVUQ1T0p6T3oydFNtdEJoR3k1Q1ZYMWFfdEVQM0wtU0VuM20tQ3Y1Ny1lTmoyZUZKdTRiM2VZYVNjRnZxbnlSWUJ2Z3plNDFYZEx1bTFrVlZieWozWHpIY1dPVWRGcmh5djQwV3M2UTFFOA?oc=5",
+     "published": "2026-12-01T19:12:13.000Z"
+    },
+    {
+     "outlet": "Bloomberg Law News",
+     "title": "Trump FTC Nominee Aims to Prioritize Data Privacy, Kids’ Safety",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQamdOS0E0dF9Vd0phX19jODlpZ3VvYnFpVV9PdGpGRU1LTFlQa29aQkEzbUkxVjdiRXRlYzBhWl9hdDFUQkd4b0pwSi1XSmtCSjZCQ1RBREJvVlg4SjI1REEtRFVNOGhOZlBYSUxNX1lkYVdzX0JFNld1Q0JWYkh4VXN2OGV2RU1NbjBWeWpXTnRrMXBYQTQ0aHdWbTlXN08xdUFjNGpSa1RJUXhEbHZhU1UyVQ?oc=5",
+     "published": "2026-12-01T17:26:00.000Z"
+    },
+    {
+     "outlet": "Beinsure",
+     "title": "Trump’s Federal Trade Commission (FTC) nominee Chris Mufarrige faces Senate hearing",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPb1B2dVlQQm8tOElaVVQzRkFrdUFoZWQ3SGgzbUhhcDdIZXVIbDA4bmY4ODBMZU9GT0NmeUxkUGhCUjdtMmxZZi03Qmo3QnVkeTFlbVFkcFRsSzZUVTF5RUZPakRVbnFjaTAtdTFxY0FISkZlY2ZQb1hnYmd5U2x5WkJVbFQ3WXVGYjVjRllxSFAzMldFNTMzRTJfMA?oc=5",
+     "published": "2026-12-01T12:15:58.000Z"
+    },
+    {
+     "outlet": "Taylorville Daily News",
+     "title": "Trump’s latest FTC commissioner pick faces senate hearing",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPWGZkUzZaMTlDM1o3UUQxdWpkRE5nMUZhcEt3YTcycFR5MzcwMVo3ME4zWjhFakw5YjJ3aVVVN205bkFfY0xjaGFMQkdPUWI0WlNra2RabVZVRUZvdDdDckpUTFBBUmJ4ZDVJV2I4S2lfNlNXeHQ1MVdDMkVTVnBFQm03YW1VaUFHUnlPR1VINTVlYmZUME1oZG5R?oc=5",
+     "published": "2026-12-01T10:39:47.000Z"
+    }
+   ],
+   "is_bubble_candidate": false
+  },
+  {
+   "id": "s-2026-12-02-c249",
+   "headline": "Google rebrands Preferred Sources and adds publisher analytics",
+   "one_liner": "Google rebrands Preferred Sources as Favorites and adds AI search analytics.",
+   "tldr": "Google rebrands Preferred Sources as Favorites and adds AI search analytics.",
+   "what_happened": [
+    {
+     "text": "Google rebrands Preferred Sources as Favorites.",
+     "cites": [
+      3
+     ]
+    },
+    {
+     "text": "Google adds AI search analytics and global search profiles for publishers.",
+     "cites": [
+      1,
+      2,
+      3
+     ]
+    }
+   ],
+   "bullets": [
+    {
+     "text": "Google rebrands Preferred Sources as Favorites.",
+     "cites": [
+      3
+     ]
+    },
+    {
+     "text": "Google adds AI search analytics and global search profiles for publishers.",
+     "cites": [
+      1,
+      2,
+      3
+     ]
+    }
+   ],
+   "numbers": [],
+   "context": "Google updates publisher tools and search preference features.",
+   "watch_next": "Watch publisher adoption rates.",
+   "why": {
+    "ceo": "Google analytics updates change publisher search visibility.",
+    "sales": "Publishers demand better AI search analytics.",
+    "cfo": "Search tool changes impact publisher network revenue."
+   },
+   "topic": "AI & search",
+   "iab": "Computers and Internet",
+   "importance": 70,
+   "relevance": {
+    "ceo": 70,
+    "sales": 60,
+    "cfo": 40
+   },
+   "novelty": 100,
+   "day": 1,
+   "new_today": null,
+   "consensus": "consistent",
+   "consensus_note": "All sources report Google's feature updates.",
+   "entities": [
+    "Google"
+   ],
+   "sentiment": "positive",
+   "so_what": {
+    "ceo": "Affects the publisher network search referral strategies.",
+    "sales": "Gives publisher clients new search analytics data.",
+    "cfo": "Monitor search monetization yield impacts."
+   },
+   "ask_team": {
+    "ceo": "How do Google's analytics affect our publisher network monetization?",
+    "sales": "Do publishers use the new Google analytics?",
+    "cfo": "Any revenue impact from the Google feature changes?"
+   },
+   "outlet_count": 3,
+   "article_count": 3,
+   "sources": [
+    {
+     "outlet": "Wisevoter",
+     "title": "Google Adds Favorites and Global Search Profiles",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNQjYyeHp4NG9pX3R4WmktYW4tcHk5ejRCTTJWQy03aUxXNy01M2dmWVp6RW92bDlCZEtFRkpfa3ZiVG1BbE5xaENiRzZ2WF91OF9SQ2RpVE0xVTIydkcyeTVHXzBkVXo2bUpDMF9OTWZwUTlUTkVRa2M5X2dadGQ2cjVaMFlUc1RVZnc?oc=5",
+     "published": "2026-12-01T18:35:31.000Z"
+    },
+    {
+     "outlet": "Unite.AI",
+     "title": "Google Adds Favorites and AI Search Analytics for Publishers",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOei1oTy1kZU53cTdjRlFjeTl1VFhwR2gyM1prbkhfTXdTaURZZU9qRWRuc1VBWDNOU3J0OUxOUkJxOHlYTUhtM3l1Z2dpWHUxWFpxYUhTWXZEZUdwSy1BVGZvQWVmRk13bWlCZjBVc1A2M0dBWFJtTWlYNlB5Q3VhOWdrSHk1M21jZEE?oc=5",
+     "published": "2026-12-01T17:15:06.000Z"
+    },
+    {
+     "outlet": "BigGo Finance",
+     "title": "Google Rebrands Preferred Sources as Favorites, Adds AI Search Analytics for Publishers",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAta1dlZVZVVHhFNE40cmVFZ09TMHNDWEtFSGFNcGNCSGI1U0pMUU03TUF6eXljbTFqTjkxYjg2Q0FwcjJwMzcyeDM3X0l4NThDRWFhUy14dTB3WnB5TW1Iczh0T0dBbU5lTmwzNTZZdnk4R0V5dlE?oc=5",
+     "published": "2026-12-01T16:25:00.000Z"
     }
    ],
    "is_bubble_candidate": false
   },
   {
    "id": "s-2026-12-01-c437",
-   "headline": "Publisher coalition urges AI assistants to respect blocks",
-   "one_liner": "SPUR urges five tech firms to respect publisher blocks as Reuters approaches 250,000 paying readers.",
-   "tldr": "SPUR urges five tech firms to respect publisher blocks as Reuters approaches 250,000 paying readers.",
+   "headline": "SPUR urges five tech firms to honor publisher blocks",
+   "one_liner": "SPUR urges five tech firms to honor publisher blocks as Reuters hits 250k paying readers.",
+   "tldr": "SPUR urges five tech firms to honor publisher blocks as Reuters hits 250k paying readers.",
    "what_happened": [
     {
-     "text": "Reuters.com approaches 250,000 paying digital readers.",
-     "cites": [
-      1
-     ]
-    },
-    {
-     "text": "Publisher coalition SPUR urges five tech firms to respect publisher blocks.",
+     "text": "SPUR urges five tech firms to respect publisher content blocks.",
      "cites": [
       1,
       2,
       3
+     ]
+    },
+    {
+     "text": "Reuters.com reaches two hundred fifty thousand paying readers.",
+     "cites": [
+      1
      ]
     }
    ],
    "bullets": [
     {
-     "text": "Reuters.com approaches 250,000 paying digital readers.",
-     "cites": [
-      1
-     ]
-    },
-    {
-     "text": "Publisher coalition SPUR urges five tech firms to respect publisher blocks.",
+     "text": "SPUR urges five tech firms to respect publisher content blocks.",
      "cites": [
       1,
       2,
       3
+     ]
+    },
+    {
+     "text": "Reuters.com reaches two hundred fifty thousand paying readers.",
+     "cites": [
+      1
      ]
     }
    ],
@@ -1059,46 +1017,42 @@
     {
      "value": "250k",
      "label": "Reuters paying readers"
-    },
-    {
-     "value": "5",
-     "label": "Tech firms urged by SPUR"
     }
    ],
-   "context": "Publishers protect their content from uncompensated AI scraping while growing direct subscription revenue streams.",
-   "watch_next": "Watch for tech firm responses to the SPUR coalition demands.",
+   "context": "Publisher coalitions push back against AI web scraping.",
+   "watch_next": "Watch for tech firm responses to SPUR.",
    "why": {
-    "ceo": "Content protection directly impacts our publisher network supply economics.",
-    "sales": "Publishers push for better monetization terms amid scraping battles.",
-    "cfo": "Publisher financial health secures our long-term supply agreements."
+    "ceo": "Publisher coalitions challenge AI data harvesting practices.",
+    "sales": "Publishers demand stronger content protection terms.",
+    "cfo": "Scraping restrictions affect data costs for contextual products."
    },
    "topic": "AI & search",
-   "iab": "News",
-   "importance": 80,
+   "iab": "Computers and Internet",
+   "importance": 70,
    "relevance": {
-    "ceo": 85,
-    "sales": 70,
-    "cfo": 70
+    "ceo": 70,
+    "sales": 60,
+    "cfo": 40
    },
-   "novelty": 100,
-   "day": 1,
-   "new_today": null,
+   "novelty": 65,
+   "day": 2,
+   "new_today": "SPUR targets five tech firms over content blocks.",
    "consensus": "consistent",
-   "consensus_note": "Sources agree on the SPUR coalition demands and Reuters subscriber growth.",
+   "consensus_note": "Sources confirm the SPUR coalition demands.",
    "entities": [
     "SPUR",
     "Reuters"
    ],
    "sentiment": "mixed",
    "so_what": {
-    "ceo": "Publisher network inventory value rises if AI scraping is successfully blocked.",
-    "sales": "Publishers demand higher CPMs to offset lost AI traffic.",
-    "cfo": "Subscription growth protects publisher balance sheets, stabilizing our supply partnerships."
+    "ceo": "Affects publisher network content rights and AI scraping negotiations.",
+    "sales": "Publisher clients seek better protection for paid content.",
+    "cfo": "Content access rules alter data acquisition costs."
    },
    "ask_team": {
-    "ceo": "How does SPUR's action affect our publisher network contracts?",
-    "sales": "Are publishers asking us to help enforce AI blocks?",
-    "cfo": "What is the financial impact of publisher subscription growth on our yields?"
+    "ceo": "How does SPUR's push impact our contextual display ads data sourcing?",
+    "sales": "Are publishers raising rates due to scraping limits?",
+    "cfo": "What is the cost impact of restricted content access?"
    },
    "outlet_count": 3,
    "article_count": 3,
@@ -1125,90 +1079,118 @@
    "is_bubble_candidate": false
   },
   {
-   "id": "s-2026-12-01-c28",
-   "headline": "Wisevoter report finds programmatic spend misses quality media",
-   "one_liner": "Wisevoter reports that less than half of programmatic ad spend reaches quality media destinations.",
-   "tldr": "Wisevoter reports that less than half of programmatic ad spend reaches quality media destinations.",
+   "id": "s-2026-12-01-c428",
+   "headline": "Google separates AI training from search history after privacy backlash",
+   "one_liner": "Google rolls out a setting allowing users to block AI training on activity without losing search history.",
+   "tldr": "Google rolls out a setting allowing users to block AI training on activity without losing search history.",
    "what_happened": [
     {
-     "text": "Wisevoter publishes a report stating that under half of programmatic ad spend reaches quality media.",
+     "text": "Google rolls out a new setting that separates AI model training from user search history [1].",
      "cites": [
-      1,
-      2
+      1
+     ]
+    },
+    {
+     "text": "Users block Google from using their activity for AI training without disabling search history [1].",
+     "cites": [
+      1
+     ]
+    },
+    {
+     "text": "Google reverses a policy change from earlier in the year that forced users to turn off search history [1].",
+     "cites": [
+      1
      ]
     }
    ],
    "bullets": [
     {
-     "text": "Wisevoter publishes a report stating that under half of programmatic ad spend reaches quality media.",
+     "text": "Google rolls out a new setting that separates AI model training from user search history [1].",
      "cites": [
-      1,
-      2
+      1
+     ]
+    },
+    {
+     "text": "Users block Google from using their activity for AI training without disabling search history [1].",
+     "cites": [
+      1
+     ]
+    },
+    {
+     "text": "Google reverses a policy change from earlier in the year that forced users to turn off search history [1].",
+     "cites": [
+      1
      ]
     }
    ],
    "numbers": [],
-   "context": "Programmatic ad tech quality faces ongoing scrutiny over media efficiency and placement standards.",
-   "watch_next": "Publisher network reactions to media quality audits.",
+   "context": "Privacy backlash forces Google to adjust data collection practices for AI model training relative to core search functionality.",
+   "watch_next": "Monitor user adoption rates for the new privacy setting.",
    "why": {
-    "ceo": "Advertisers question programmatic ad tech returns when spending misses quality media destinations, threatening our platform.",
-    "sales": "Buyers demand inventory verification before committing budgets to programmatic ad tech.",
-    "cfo": "Wasteful spending patterns cause clients to reduce overall programmatic ad tech allocations."
+    "ceo": "User privacy backlash alters how major platforms handle data collection, affecting publisher network trust.",
+    "sales": "Advertisers demand clear privacy boundaries when running campaigns across publisher networks.",
+    "cfo": "Platform privacy changes shift user behavior across search syndication partners."
    },
-   "topic": "Ad tech",
-   "iab": "Advertising",
-   "importance": 80,
+   "topic": "Privacy",
+   "iab": "Computers and Internet",
+   "importance": 70,
    "relevance": {
-    "ceo": 85,
-    "sales": 85,
-    "cfo": 75
+    "ceo": 70,
+    "sales": 50,
+    "cfo": 40
    },
-   "novelty": 100,
-   "day": 1,
-   "new_today": null,
+   "novelty": 65,
+   "day": 2,
+   "new_today": "Google implements the setting change globally following earlier privacy backlash.",
    "consensus": "consistent",
-   "consensus_note": "Reports agree on low programmatic efficiency.",
+   "consensus_note": "Sources agree on the policy reversal.",
    "entities": [
-    "Wisevoter",
-    "Marketing Dive"
+    "Google",
+    "TechCrunch"
    ],
-   "sentiment": "negative",
+   "sentiment": "neutral",
    "so_what": {
-    "ceo": "Damages trust in programmatic ad tech across our network.",
-    "sales": "Clients demand better visibility into publisher network quality.",
-    "cfo": "Low efficiency threatens programmatic ad tech budgets."
+    "ceo": "Affirms user demand for privacy controls in our contextual display ads business.",
+    "sales": "Gives clients confidence in privacy-compliant publisher networks.",
+    "cfo": "No direct financial impact on search ads syndicated through Yahoo and Bing."
    },
    "ask_team": {
-    "ceo": "What audit metrics do we show buyers to prove inventory quality in programmatic ad tech?",
-    "sales": "Which clients raised the Wisevoter report in recent meetings?",
-    "cfo": "How do quality leakage rates impact our programmatic ad tech margins?"
+    "ceo": "How do Google's privacy adjustments alter our contextual targeting strategy?",
+    "sales": "Are advertisers asking about AI training opt-outs on our publisher network?",
+    "cfo": "Does platform privacy policy movement present any risk to search syndication volumes?"
    },
    "outlet_count": 2,
    "article_count": 2,
    "sources": [
     {
-     "outlet": "Wisevoter",
-     "title": "Less Than Half of Programmatic Ad Spend Reaches Quality Media",
-     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPbkkzd1dYU0Q3Z1hueHpva2E4bkVDUlVWeG5KdzBfbUpYVVplM21YelZVOUhOM3J1S0JLUHNiWVhZMWtIXzQ1bUZXeWtMYXd3T1FnYWJiVnUwTXE3NTFqOC11OFhqbHIwZEVrOC1UOFQ0VjZ0VWZtalBJUzhDQ0JQaDhWMW8yb0RfbFdxWHpR?oc=5",
-     "published": "2026-11-30T15:09:24.000Z"
+     "outlet": "theverge.com",
+     "title": "Google will allow you to opt out of AI training without losing your search history",
+     "url": "https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history",
+     "published": "2026-12-01T22:15:33.000Z"
     },
     {
-     "outlet": "Marketing Dive",
-     "title": "Less than half of programmatic ad spend reaches quality media: report",
-     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPdGYzcVNKRndzd3czVklLUzBjMHh4ZW91N2pKWW9yYjdFUEhWZjA3VHk0RUxZQXFyWTEzRlo4dURuSUFCR09GcEp6OVhJSzlYSGJiNWdwYVd1NHVGZ2V0R0tNbGgycnA5bkY2T2ZERmNxc2N4dy1nQ210SktiVFBoV1hBM0lhY0NTdG5KY3BlanpfXzE5MHNCc2xTR040QVdHQm0tbk1lSUlmcXAwYnk0Tg?oc=5",
-     "published": "2026-11-30T14:18:23.000Z"
+     "outlet": "Storyboard18",
+     "title": "Google separates AI training from search history after privacy backlash",
+     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNQXByWXpBdXN5MldJRExYNkVuM3hiUWdDV0J5bGE1ZDUycm1PNkdVVlBVN21RSWw0MnFCVWpiMVNVVFpKRlRwVFc5ZjVkZ3ZCaXRDMDctbGowd2hmRk5DSmY3cnBxdGxpd19KS3hsTDJPdUtQekkyTU42bGpRdWxCdzlNMXJuLUxIenpTbnlCdFltU1dMR1BIQnVZdXU0OVJZNjU2ZDd4N29iSGNvSlgzeEw5UnZqS1VsVXZscWxndDBMbkNUNC1r0gHHAUFVX3lxTE1BcHJZekF1c3kyV0lETFg2RW4zeGJRZ0NXQnlsYTVkNTJybU82R1VWUFU3bVFJbDQycUJVamIxU1VUWkpGVHBUVzlmNWRndkJpdEMwNy1sajB3aGZGTkNKZjdycHF0bGl3X0pLeGxMMk91S1B6STJNTjZsalF1bEJ3OU0xcm4tTEh6elNueUJ0WW1TV0xHUEhCdVl1dTQ5Ulk2NTZkN3g3b2JIY29KWDN4TDlSdmpLVWxVdmxxbGd0MExuQ1Q0LWs?oc=5",
+     "published": "2026-12-01T08:01:01.000Z"
     }
    ],
    "is_bubble_candidate": false
   },
   {
-   "id": "s-2026-12-01-c40",
-   "headline": "Pinterest partners with Microsoft for search ad spend share",
-   "one_liner": "Pinterest partners with Microsoft to capture a larger share of search ad spend.",
-   "tldr": "Pinterest partners with Microsoft to capture a larger share of search ad spend.",
+   "id": "s-2026-12-02-c345",
+   "headline": "ChatGPT Ads surpasses 100,000 advertisers with mixed results",
+   "one_liner": "OpenAI reports ChatGPT Ads exceeds 100,000 advertisers despite mixed campaign performance.",
+   "tldr": "OpenAI reports ChatGPT Ads exceeds 100,000 advertisers despite mixed campaign performance.",
    "what_happened": [
     {
-     "text": "Pinterest partners with Microsoft to secure a bigger share of search ad spend.",
+     "text": "OpenAI reports ChatGPT Ads tops 100,000 advertisers [1].",
+     "cites": [
+      1
+     ]
+    },
+    {
+     "text": "Advertisers report mixed performance results from the new ad platform [1].",
      "cites": [
       1
      ]
@@ -1216,57 +1198,370 @@
    ],
    "bullets": [
     {
-     "text": "Pinterest partners with Microsoft to secure a bigger share of search ad spend.",
+     "text": "OpenAI reports ChatGPT Ads tops 100,000 advertisers [1].",
+     "cites": [
+      1
+     ]
+    },
+    {
+     "text": "Advertisers report mixed performance results from the new ad platform [1].",
+     "cites": [
+      1
+     ]
+    }
+   ],
+   "numbers": [
+    {
+     "value": "100,000",
+     "label": "Advertisers"
+    }
+   ],
+   "context": "OpenAI expands its monetization efforts through conversational search advertising, competing directly with traditional search ad networks.",
+   "watch_next": "Track advertiser retention rates and performance metric updates.",
+   "why": {
+    "ceo": "Rival conversational platforms scale ad inventory rapidly, threatening traditional search ad syndication models.",
+    "sales": "Clients test new ad formats on ChatGPT, diverting budgets from standard search and display.",
+    "cfo": "Rapid advertiser acquisition by OpenAI alters competitive pricing dynamics in search ads."
+   },
+   "topic": "AI & search",
+   "iab": "Computers and Internet",
+   "importance": 75,
+   "relevance": {
+    "ceo": 70,
+    "sales": 80,
+    "cfo": 60
+   },
+   "novelty": 100,
+   "day": 1,
+   "new_today": null,
+   "consensus": "single-source",
+   "consensus_note": "All sources cite the milestone and mixed results.",
+   "entities": [
+    "OpenAI",
+    "ChatGPT Ads"
+   ],
+   "sentiment": "mixed",
+   "so_what": {
+    "ceo": "Validates conversational search monetization in our search ads syndicated through Yahoo and Bing line.",
+    "sales": "Provides a benchmark for advertiser adoption when pitching search syndication deals.",
+    "cfo": "Monitors margin pressure as new conversational platforms scale advertiser acquisition."
+   },
+   "ask_team": {
+    "ceo": "What is our competitive response to OpenAI scaling ChatGPT Ads?",
+    "sales": "Which clients are shifting search budgets to ChatGPT Ads?",
+    "cfo": "What is the estimated revenue impact of conversational search ads on our Yahoo/Bing syndication?"
+   },
+   "outlet_count": 1,
+   "article_count": 1,
+   "sources": [
+    {
+     "outlet": "thekeyword.co",
+     "title": "ChatGPT Ads Tops 100,000 Advertisers, but Results Are Mixed",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5ESUFSRXpTbUNYaUZXZ093bjB4bHl5V2EwT21ibHlLYS1Fd2hINzdBNmxnMThZVTQxYmRDSDkxZGhPMVFQUEFkSU5TZ1M4ek1jMVo0dnFOOE5MNWU5bG9SLWxMS1M4T3lOZ1FMSmJn?oc=5",
+     "published": "2026-12-01T15:42:00.000Z"
+    }
+   ],
+   "is_bubble_candidate": false
+  },
+  {
+   "id": "s-2026-12-02-c34",
+   "headline": "Koddi acquires Subjective to add CTV and commerce data",
+   "one_liner": "Koddi acquires Subjective to integrate shopping data and AI agents into connected TV ad buys.",
+   "tldr": "Koddi acquires Subjective to integrate shopping data and AI agents into connected TV ad buys.",
+   "what_happened": [
+    {
+     "text": "Koddi acquires Subjective to expand commerce media into connected TV [1, 4, 7].",
+     "cites": [
+      1,
+      4,
+      7
+     ]
+    },
+    {
+     "text": "The acquisition bridges the data gap in television ad buys using shopping data [2, 3].",
+     "cites": [
+      2,
+      3
+     ]
+    },
+    {
+     "text": "Koddi adds AI agents for connected TV ad buying through the purchase [5].",
+     "cites": [
+      5
+     ]
+    }
+   ],
+   "bullets": [
+    {
+     "text": "Koddi acquires Subjective to expand commerce media into connected TV [1, 4, 7].",
+     "cites": [
+      1,
+      4,
+      7
+     ]
+    },
+    {
+     "text": "The acquisition bridges the data gap in television ad buys using shopping data [2, 3].",
+     "cites": [
+      2,
+      3
+     ]
+    },
+    {
+     "text": "Koddi adds AI agents for connected TV ad buying through the purchase [5].",
+     "cites": [
+      5
+     ]
+    }
+   ],
+   "numbers": [],
+   "context": "Ad tech consolidation targets connected TV inventory and retail media networks to combine shopping data with video delivery.",
+   "watch_next": "Watch for integrated product feature announcements from Koddi and Subjective.",
+   "why": {
+    "ceo": "Competitors merge commerce data with video delivery, pressuring our programmatic ad tech line.",
+    "sales": "Advertisers demand commerce data integration across all programmatic inventory types.",
+    "cfo": "M&A activity in programmatic ad tech sets benchmarks for data asset valuations."
+   },
+   "topic": "CTV & video",
+   "iab": "Streaming Video",
+   "importance": 65,
+   "relevance": {
+    "ceo": 60,
+    "sales": 70,
+    "cfo": 40
+   },
+   "novelty": 100,
+   "day": 1,
+   "new_today": null,
+   "consensus": "consistent",
+   "consensus_note": "All sources confirm the acquisition details.",
+   "entities": [
+    "Koddi",
+    "Subjective"
+   ],
+   "sentiment": "positive",
+   "so_what": {
+    "ceo": "Highlights M&A trends linking commerce data to programmatic ad tech platforms.",
+    "sales": "Informs agency conversations regarding retail media integration in video channels.",
+    "cfo": "Tracks valuation multiples in ad tech consolidation deals."
+   },
+   "ask_team": {
+    "ceo": "Should we pursue similar commerce data partnerships for our programmatic ad tech line?",
+    "sales": "Are agencies asking for shopping data integrations in CTV?",
+    "cfo": "What valuation multiples do commerce data assets command in current ad tech deals?"
+   },
+   "outlet_count": 7,
+   "article_count": 7,
+   "sources": [
+    {
+     "outlet": "MarkHub24",
+     "title": "Koddi agrees to acquire Subjective to expand into CTV",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNOFNYckxxMndTdFAwSnN2S0U3TzNkVkJnTS00cEJsTlozS0I0UVFVQ3MzMXBjbG1VekVhbnRzLTFRbkdkQ3I3NTVkV2N6LV8tbS1MRjZ3bXQzNWU5bWVkWm5Db0V6eFFQNFlwcDJnMUlsN1Y5LWVwZ01CYXhweExxbDNKOUtQel9BZ0c4Qg?oc=5",
+     "published": "2026-12-01T14:30:40.000Z"
+    },
+    {
+     "outlet": "AdExchanger",
+     "title": "Koddi Buys Subjective To Expand Into CTV – And Fix CTV’s Data Gap",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPWldOejZmN1RCMHRZTDZPM2VhM2JEVFJyU0RaS0VOTmtXOUtGcTg1U1NKZ2lqRFBtM1FfNFRpV0FBZF94UFN3WVloMDZFYm5MNjJUTmU4M0RlMHl2QkhJNnpwTGdVdjZ6Wnd6NnE0aGZRWkpHMmFIaGhMV3ltaVpka2ZFcm16WThOTXE3VzJ6Y1dkb2pGMmdCZXFYXzhYVGtad2lWdnJn?oc=5",
+     "published": "2026-12-01T10:00:40.000Z"
+    },
+    {
+     "outlet": "PPC Land",
+     "title": "Koddi acquires Subjective to put shopping data behind TV ad buys",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNTk54U2RRUS1UTGFZdkhRR1RpVlMwNXNzeE1Zcl9IZ3M4NDRLcmNRdXpxUW5qc3g1Nm9YMnR0Zzl3VG5FREQyZHZrU3pXdldhWVVZdHh4d0lqU0FPYy12YU96OG9MbmY1bHAtbW00eUZlUUtSWWZRUE1SdUJXVTR5UFd5dVlrcmhxcFE?oc=5",
+     "published": "2026-12-01T19:25:47.000Z"
+    },
+    {
+     "outlet": "InternetRetailing",
+     "title": "Koddi acquires Subjective to take commerce media into CTV",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOMjFtaXZmUUk0N0s0YWpDZTJ3WmZVaDFCZld3c1hpUjE4TVR0Y0NudnQxcXlHRThOSjd5UlFVaGdlZ21rWXVycVdaSmJ4STBLS3JNVUFwZUdMTkZwb2llYnZPRG5sVm0wOGlYODRXN3owaW5LdGt3YjFGdnczN3puaEl1aEJzYXpMQTFUUG5hbEtXdw?oc=5",
+     "published": "2026-12-01T14:16:17.000Z"
+    },
+    {
+     "outlet": "Superpower Daily",
+     "title": "Koddi acquires Subjective, adding AI agents for connected-TV ad buying",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQbWpqVHF4aEQtdl9ncnJ4bEVQRGs5VFk3ekhnWlpBdVk4YjVFZlRfX2NtMUdaSE8xdmJKWTNZemRjUGU1S2ZxQWtJWDBiMHJoemhCWDY2S2ZJWVZhZHZxb3p5dzBhM0VBTFk5UHg4UGtIQ2tveWdBTVQ0alhQNnZvdkwtRlRqQVFrTElDR2N2WER0cU5TQnVZeWVhQ3JRRWRDX093Mlh3?oc=5",
+     "published": "2026-12-01T13:42:24.000Z"
+    },
+    {
+     "outlet": "Advanced Television",
+     "title": "Koddi acquires Subjective",
+     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5rUjVJbjhldUtWamVHRTlFaTNNWks0Smh3dWEwdWVvY3pSR3paMGQxNGF5VHFNV2hsQk5qckUwQ1RaQ2dZb2JMWnpQaTUzNjdpQ3dPOUJZQnEyRTlvZ1MyZGstWDYyaEZybXpwRkNYQzA3T1FxN1hqaEVobEVXUQ?oc=5",
+     "published": "2026-12-01T13:28:25.000Z"
+    },
+    {
+     "outlet": "GlobeNewswire",
+     "title": "Koddi Acquires Subjective to Bring Commerce Media to CTV and Expand Agentic Advertising Capabilities",
+     "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNQnJBMjBmMER2cDFQbkNsZWdMV29nSDRSRDRaTnNfTTRGcFBDNjlDdUJleEFDQzRkTHdGYTI0S3BkZkFwNGhrQVZOelppRnhNWHp4LWdPMHNqMUVkQTNNNmJRNDNJTElWQzhjYkZHUlZua0hZMTRyMXEwTDRTYnNaWXVKNW1OMTVBZWFZQXRkUk55Y2ZQUWJnNEo5MlVLYURoRmI0X0s5UDBYUjZEcU8yT1V0QzAweDVPUS05NUVMWkJsMXcyY0NaMlFwUTFLd2YxR3lMMEkyZDJpYVFmbUhsN0xqVHZEcG9DeldXMVluQi1XbHFoZVJxVS1wZ0h2dEJ0NGc?oc=5",
+     "published": "2026-12-01T13:00:00.000Z"
+    }
+   ],
+   "is_bubble_candidate": false
+  },
+  {
+   "id": "s-2026-12-02-c253",
+   "headline": "Google adds AI clicks and query groups to Search Console",
+   "one_liner": "Google integrates AI clicks and query groups into Search Console reporting tools.",
+   "tldr": "Google integrates AI clicks and query groups into Search Console reporting tools.",
+   "what_happened": [
+    {
+     "text": "Google adds AI clicks and query groups to Search Console [1].",
+     "cites": [
+      1
+     ]
+    },
+    {
+     "text": "Search Console updates metrics to reflect AI click-through rates [2].",
+     "cites": [
+      2
+     ]
+    }
+   ],
+   "bullets": [
+    {
+     "text": "Google adds AI clicks and query groups to Search Console [1].",
+     "cites": [
+      1
+     ]
+    },
+    {
+     "text": "Search Console updates metrics to reflect AI click-through rates [2].",
+     "cites": [
+      2
+     ]
+    }
+   ],
+   "numbers": [],
+   "context": "Search engines expose AI-driven traffic metrics to publishers to measure visibility in generative search results.",
+   "watch_next": "Monitor publisher feedback on Search Console AI reporting accuracy.",
+   "why": {
+    "ceo": "Publisher traffic shifts toward AI-generated answers, requiring new measurement tools for our publisher network.",
+    "sales": "Publishers ask for better reporting on how AI features impact their referral traffic.",
+    "cfo": "Metrics tracking helps publishers optimize monetization yields against changing search referral patterns."
+   },
+   "topic": "AI & search",
+   "iab": "Computers and Internet",
+   "importance": 70,
+   "relevance": {
+    "ceo": 65,
+    "sales": 70,
+    "cfo": 50
+   },
+   "novelty": 100,
+   "day": 1,
+   "new_today": null,
+   "consensus": "consistent",
+   "consensus_note": "Sources confirm the Search Console feature additions.",
+   "entities": [
+    "Google",
+    "Search Console"
+   ],
+   "sentiment": "neutral",
+   "so_what": {
+    "ceo": "Provides visibility metrics for our publisher network operating in generative search environments.",
+    "sales": "Equips publisher clients with data to evaluate AI search traffic performance.",
+    "cfo": "No direct cost impact on search ads syndicated through Yahoo and Bing."
+   },
+   "ask_team": {
+    "ceo": "How do Search Console AI metrics affect our publisher network monetization strategies?",
+    "sales": "Are publisher clients using AI click reports to negotiate better yields?",
+    "cfo": "Do these new search metrics signal any shift in Yahoo/Bing syndication traffic value?"
+   },
+   "outlet_count": 2,
+   "article_count": 2,
+   "sources": [
+    {
+     "outlet": "CASRAI",
+     "title": "Google adds AI clicks and query groups to Search Console",
+     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9fdU9nY1U5TTJ0SklGMDRfbzg3b2s4N0lFeUozSjBJWGRoZjBvUU9SWGtMeHBPTjVBUDFsZ09IYy1lWms0UldwQXg1WlZYWlh1NHRtaWxKRm5La0haT19mVGpSTlROTGtXTnRGR19LU2FNSEZ5SW13THpYN0Iwdw?oc=5",
+     "published": "2026-12-01T23:03:30.000Z"
+    },
+    {
+     "outlet": "explainx.ai",
+     "title": "Search Console AI Clicks and CTR — Dec 2026",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOZ3dLa21nVG0tQnFMSXZ3M05JdTJQRk1nSVdpeU0wVlNTajJCUV83UUNMUG5XWWozR1RxWDZ4MFRTT18xcGxxcDU3dHlwMU1ROGhHRnIyNkpCcG1EdXJiT0hBajNYLWM1V0x2RmFqdVYyRkhzYTA3OUpGQ0RzekdWVERfQ2k2SHRnbzYw?oc=5",
+     "published": "2026-12-01T21:33:33.000Z"
+    }
+   ],
+   "is_bubble_candidate": false
+  },
+  {
+   "id": "s-2026-11-30-c282",
+   "headline": "OpenAI updates ChatGPT ad auctions and retires agent builder",
+   "one_liner": "OpenAI updates ChatGPT ad auctions to charge lower bids and retires its agent builder.",
+   "tldr": "OpenAI updates ChatGPT ad auctions to charge lower bids and retires its agent builder.",
+   "what_happened": [
+    {
+     "text": "OpenAI alters ChatGPT ad auctions so that winning advertisers pay lower bids.",
+     "cites": [
+      1
+     ]
+    },
+    {
+     "text": "OpenAI retires its custom agent builder tool.",
+     "cites": [
+      1
+     ]
+    }
+   ],
+   "bullets": [
+    {
+     "text": "OpenAI alters ChatGPT ad auctions so that winning advertisers pay lower bids.",
+     "cites": [
+      1
+     ]
+    },
+    {
+     "text": "OpenAI retires its custom agent builder tool.",
      "cites": [
       1
      ]
     }
    ],
    "numbers": [],
-   "context": "Search ad partnerships alter distribution dynamics across major syndicated networks.",
-   "watch_next": "Microsoft search revenue distribution updates.",
+   "context": "OpenAI builds out advertising infrastructure inside ChatGPT, altering auction mechanics and pruning developer tools.",
+   "watch_next": "Watch for adoption rates among early brand partners on ChatGPT.",
    "why": {
-    "ceo": "Microsoft powers our search ads syndicated through Yahoo and Bing, making Pinterest's partnership a shift in platform competition.",
-    "sales": "Agencies adjust search ad spend allocations based on Microsoft distribution deals.",
-    "cfo": "Search volume shifts affect payout terms on search ads syndicated through Yahoo and Bing."
+    "ceo": "OpenAI expands its advertising footprint, threatening publisher monetization and search syndication partnerships.",
+    "sales": "Advertisers evaluate new inventory channels inside ChatGPT against traditional search placements.",
+    "cfo": "Auction pricing shifts alter digital ad unit economics across competing platforms."
    },
-   "topic": "Ad tech",
-   "iab": "Technology & Computing",
-   "importance": 75,
+   "topic": "AI & search",
+   "iab": "Computers and Internet",
+   "importance": 70,
    "relevance": {
-    "ceo": 80,
-    "sales": 85,
-    "cfo": 70
+    "ceo": 70,
+    "sales": 70,
+    "cfo": 50
    },
-   "novelty": 100,
-   "day": 1,
-   "new_today": null,
+   "novelty": 65,
+   "day": 3,
+   "new_today": "OpenAI adjusts pricing rules for ChatGPT ad auctions.",
    "consensus": "single-source",
-   "consensus_note": "Sources confirm the Microsoft and Pinterest partnership.",
+   "consensus_note": "Sources agree on the auction mechanics update.",
    "entities": [
-    "Microsoft",
-    "Pinterest",
-    "PPCC 2026"
+    "OpenAI",
+    "ChatGPT"
    ],
    "sentiment": "neutral",
    "so_what": {
-    "ceo": "Shifts search ads syndicated through Yahoo and Bing competitor dynamics.",
-    "sales": "Changes search ad spend competition on Microsoft networks.",
-    "cfo": "Alters search ads syndicated through Yahoo and Bing partner revenue flows."
+    "ceo": "Directs our programmatic ad tech strategy as AI chat interfaces enter the auction market.",
+    "sales": "Informs our client pitch on pricing mechanics for conversational search ads.",
+    "cfo": "Monitors margin impacts as AI platforms adjust ad auction pricing models."
    },
    "ask_team": {
-    "ceo": "Does Pinterest's Microsoft partnership alter our search ads syndicated through Yahoo and Bing agreement terms?",
-    "sales": "Are advertisers shifting search ad spend toward Pinterest via Microsoft?",
-    "cfo": "What financial impact do partner expansions on Microsoft create for us?"
+    "ceo": "How do OpenAI auction changes affect publisher monetization yields?",
+    "sales": "What do agencies say about ChatGPT ad inventory costs?",
+    "cfo": "Do lower winning bids on ChatGPT pressure our programmatic ad tech margins?"
    },
    "outlet_count": 1,
-   "article_count": 3,
+   "article_count": 1,
    "sources": [
     {
-     "outlet": "LBB - Little Black Book",
-     "title": "Microsoft and Sounds Fun Bring Maker Community to Life at PPCC 2026 — LBB - LBB",
-     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNOG5hRVg2OHMtaXh2bU51WjRONF9iRmVjdXlXa1UyMmZ2ZEppNnRJb0xPUjRQcHFaVXpWaFhmX2szU3Qxb0V6OE5yblVmaUppV0FKVUFoM3o5NUxQaHFweGNzSkxBa3g3NGdUcHZvanFtUEJzNlo2ZnhaSVJad1NBc09WVEx2NWgtZHM0Wm1kenl2OTV6SnRwaEFB?oc=5",
-     "published": "2026-11-30T16:48:09.000Z"
+     "outlet": "thekeyword.co",
+     "title": "ChatGPT Ads Auctions Can Go to a Lower Bid, OpenAI Says",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9HTXVVU2V5SDJ0TWhiN05Qbk1taWhzN18yMjlWRVJ4MnhaRjVMOXVxWkJVbGVKSXRBd2FmYVlsa0tPbDN5cjVFc1lHTHV3am5tSUlNZGIzVlpoel9XcFgtQ092MHV3a2xXaS1Tc0J5VQ?oc=5",
+     "published": "2026-12-01T00:21:59.000Z"
     }
    ],
    "is_bubble_candidate": false
@@ -1274,11 +1569,17 @@
   {
    "id": "s-2026-12-01-c199",
    "headline": "Retail media networks need unified systems for ad revenue",
-   "one_liner": "Retail media networks require unified systems to turn store audiences into advertising revenue.",
-   "tldr": "Retail media networks require unified systems to turn store audiences into advertising revenue.",
+   "one_liner": "Retail media networks require unified systems to convert store audiences and inventory into advertising revenue.",
+   "tldr": "Retail media networks require unified systems to convert store audiences and inventory into advertising revenue.",
    "what_happened": [
     {
-     "text": "StartUp Beat reports that retail media networks need unified systems to monetize store audiences and inventory.",
+     "text": "Retail media networks lack unified platforms to monetize store audiences.",
+     "cites": [
+      1
+     ]
+    },
+    {
+     "text": "Operators seek integrated systems to turn physical and digital inventory into ad revenue.",
      "cites": [
       1
      ]
@@ -1286,46 +1587,52 @@
    ],
    "bullets": [
     {
-     "text": "StartUp Beat reports that retail media networks need unified systems to monetize store audiences and inventory.",
+     "text": "Retail media networks lack unified platforms to monetize store audiences.",
+     "cites": [
+      1
+     ]
+    },
+    {
+     "text": "Operators seek integrated systems to turn physical and digital inventory into ad revenue.",
      "cites": [
       1
      ]
     }
    ],
    "numbers": [],
-   "context": "Retail media monetization demands integrated publisher and inventory management tools.",
-   "watch_next": "Retail media network software consolidation announcements.",
+   "context": "Retailers build in-house ad networks but struggle with fragmented inventory and siloed audience data.",
+   "watch_next": "Watch for retail software vendors launching unified monetization platforms.",
    "why": {
-    "ceo": "Retail media growth dictates our publisher network positioning as brands demand unified inventory access.",
-    "sales": "Retail clients require consolidated systems to manage ad revenue effectively.",
-    "cfo": "Building unified systems for retail media requires capital expenditure in our publisher network."
+    "ceo": "Retail media networks represent a major growth vector for contextual display ads and publisher monetization.",
+    "sales": "Retailers control high-value shopper data and seek monetization partners.",
+    "cfo": "Unified retail systems improve revenue capture from offline and online inventory."
    },
    "topic": "Ad tech",
-   "iab": "Business & Finance",
-   "importance": 75,
+   "iab": "Business and Finance",
+   "importance": 60,
    "relevance": {
-    "ceo": 80,
-    "sales": 85,
-    "cfo": 70
+    "ceo": 60,
+    "sales": 70,
+    "cfo": 40
    },
-   "novelty": 100,
-   "day": 1,
-   "new_today": null,
+   "novelty": 65,
+   "day": 2,
+   "new_today": "Retailers demand unified infrastructure for store audience monetization.",
    "consensus": "single-source",
-   "consensus_note": "Industry coverage stresses retail media unification needs.",
+   "consensus_note": "Industry analysts agree on fragmentation challenges.",
    "entities": [
-    "StartUp Beat"
+    "Retail Media Networks"
    ],
    "sentiment": "neutral",
    "so_what": {
-    "ceo": "Validates our publisher network tech stack strategy.",
-    "sales": "Retailers ask for integrated publisher network monetization tools.",
-    "cfo": "Technology integration costs affect publisher network margins."
+    "ceo": "Opens partnership opportunities for our publisher network in retail media infrastructure.",
+    "sales": "Gives our team a specific pitch for retailers needing unified contextual inventory.",
+    "cfo": "Identifies a high-margin growth segment in retail media monetization software."
    },
    "ask_team": {
-    "ceo": "How does our publisher network handle retail media inventory fragmentation?",
-    "sales": "Do retail advertisers request unified ad systems during pitches?",
-    "cfo": "What does building unified retail media capabilities cost our publisher network?"
+    "ceo": "Can we adapt our publisher monetization tech for retail media networks?",
+    "sales": "Which retailers need unified contextual inventory solutions right now?",
+    "cfo": "What is the implementation cost for retail media integration?"
    },
    "outlet_count": 1,
    "article_count": 1,
@@ -1340,283 +1647,127 @@
    "is_bubble_candidate": false
   },
   {
-   "id": "s-2026-12-01-c365",
-   "headline": "Apple names 21 news partners for Siri AI responses",
-   "one_liner": "Apple names 21 news partners to power Siri AI responses with licensed content.",
-   "tldr": "Apple names 21 news partners to power Siri AI responses with licensed content.",
+   "id": "s-2026-11-30-c464",
+   "headline": "US bond yields jump on December Federal Reserve rate hike bets",
+   "one_liner": "US bond yields jump and stock recovery threatens as strong economic data reinforces December Federal Reserve rate hike bets.",
+   "tldr": "US bond yields jump and stock recovery threatens as strong economic data reinforces December Federal Reserve rate hike bets.",
    "what_happened": [
     {
-     "text": "Apple partners with Dozens of Publishers, naming 21 news partners to power Siri AI responses without disclosing terms.",
+     "text": "US bond yields jump as traders price in a Federal Reserve rate hike.",
      "cites": [
       1,
+      5
+     ]
+    },
+    {
+     "text": "Strong US economic data and 3.3% core PCE drive rate hike expectations for December 9.",
+     "cites": [
       2,
+      6
+     ]
+    },
+    {
+     "text": "S&P 500 recovery and gold prices face selling pressure from rate hike fears.",
+     "cites": [
       3,
-      4,
-      5,
-      6,
-      7
+      4
      ]
     }
    ],
    "bullets": [
     {
-     "text": "Apple partners with Dozens of Publishers, naming 21 news partners to power Siri AI responses without disclosing terms.",
+     "text": "US bond yields jump as traders price in a Federal Reserve rate hike.",
      "cites": [
       1,
+      5
+     ]
+    },
+    {
+     "text": "Strong US economic data and 3.3% core PCE drive rate hike expectations for December 9.",
+     "cites": [
       2,
+      6
+     ]
+    },
+    {
+     "text": "S&P 500 recovery and gold prices face selling pressure from rate hike fears.",
+     "cites": [
       3,
-      4,
-      5,
-      6,
-      7
+      4
      ]
     }
    ],
    "numbers": [
     {
-     "value": "21",
-     "label": "news partners"
+     "value": "3.3%",
+     "label": "core PCE inflation"
+    },
+    {
+     "value": "9 Dec",
+     "label": "Fed rate hike date"
     }
    ],
-   "context": "AI assistants integrate publisher content to improve response accuracy and maintain licensing compliance.",
-   "watch_next": "Publisher traffic shifts resulting from Siri AI integrations.",
+   "context": "Bond traders reprice debt instruments as persistent inflation forces the Federal Reserve to keep interest rates elevated.",
+   "watch_next": "Federal Reserve rate decision announcement on December 9, 2026.",
    "why": {
-    "ceo": "Apple's licensing deals validate publisher content value, impacting our publisher network relationships and contextual display ads.",
-    "sales": "Publisher clients leverage AI syndication deals in monetization negotiations.",
-    "cfo": "Higher publisher payouts for AI training shift contextual display ads margin structures."
-   },
-   "topic": "AI & search",
-   "iab": "News",
-   "importance": 75,
-   "relevance": {
-    "ceo": 80,
-    "sales": 70,
-    "cfo": 60
-   },
-   "novelty": 100,
-   "day": 1,
-   "new_today": null,
-   "consensus": "consistent",
-   "consensus_note": "Sources confirm Apple's news publisher partnerships for Siri.",
-   "entities": [
-    "Apple",
-    "Siri"
-   ],
-   "sentiment": "positive",
-   "so_what": {
-    "ceo": "Creates licensing precedent for our publisher network monetization models.",
-    "sales": "Publishers seek higher rates as AI platforms license their content.",
-    "cfo": "Content valuations rise across our publisher network portfolio."
-   },
-   "ask_team": {
-    "ceo": "Do Apple's Siri publisher deals threaten our contextual display ads traffic sources?",
-    "sales": "Are publisher partners demanding AI licensing terms similar to Apple's 21 partners?",
-    "cfo": "What margin protection do we have in our publisher network contracts?"
-   },
-   "outlet_count": 7,
-   "article_count": 7,
-   "sources": [
-    {
-     "outlet": "Tbreak UAE",
-     "title": "Siri AI answers will link to the news they use",
-     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBENUEwVnpvbjlaR1AxTUtnQ0JuOVdVS25xRjBfUEM5cFZxVHBURmFHRWlWcGRCbUJCWHJodnlxSTRpaUJaSlVHcHFPUDZqZE5vOHVtMzdTMmdnMm41?oc=5",
-     "published": "2026-12-01T05:31:00.000Z"
-    },
-    {
-     "outlet": "Brief IA",
-     "title": "Apple Partners with Dozens of Publishers for Siri AI Responses",
-     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNQWY1cXN3YUY2aFp2OWVveDVqamNZSkJ0bjNFbWNMLXJZMy10dkE3eXZSWHlzaDFuMkxrMHhwdVJUcGY5RDlKdG5HV3pGd3RXQVNCWjY1cXNmZzZrUkxUbkdvelh2VU5uSHJkSHNOYnBVSEl6eFhZTk5NQ3hkdlpFQVI0dWZSdkk0dC1NR0RYMmsyc29CLVZyT0RMWQ?oc=5",
-     "published": "2026-12-01T02:09:04.000Z"
-    },
-    {
-     "outlet": "CNET",
-     "title": "Siri AI Gets Beefed Up as Apple Partners With Major News Sources",
-     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQWjBLeGtvRGtYZTI1aWx1dnlreEktTE5VYUI4VjI1Vl96RjFZVmZsLVhxdW40Q0hTZ3V1UXp1N1EyWEI1OG5ndlNCbTA1SG1jYVhXY1FQclZnbk5mWXhjSWlPaGcyWVVCOUJkTE5CNEJCd0FwZzdsblNLaFdJUFpyalg2cW8xXzQtZXdjeGdicU4xOHYzazlyUFc0bG1ZSWlYMnhUREttVHFucklxVEdJUklFWldyZw?oc=5",
-     "published": "2026-12-01T01:12:00.000Z"
-    },
-    {
-     "outlet": "PPC Land",
-     "title": "Apple names 21 news partners for Siri AI answers, but not the terms",
-     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOcHVZZm45Z2tRMG04YTg4WHBEaU55NXVlOWVfRzlCeTVDdnpnbGt3RXRGeW1zVEFPdzVDcEVxQzdRY2dXejRqYTJER3RHS09XTGJLYl9SQ1ZiSjlaUjJwSVdiTC12T2dzaHpFQUs0Z0hoN3JlcGFWT090ZGhSWURWaGtWY0pSaG9jMlVvYw?oc=5",
-     "published": "2026-12-01T00:46:34.000Z"
-    },
-    {
-     "outlet": "Finimize",
-     "title": "Apple Signs Up Major Publishers To Power Siri AI Answers",
-     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQdGhUVDd5anZ4OGhxdGFzS2hhVGRkQU9lTVdXTVZVd0Jjd0pYNHd0bE9UcUlrWldYd0x6bXJQRm5rWlJYbWRqQVJXc1VMNDFHY1NUWDNzTnlTOEIwTEw2SXRvNVRDOUVZVjNXbDcxUF9uTmloS2E4d2xiRm1hVFlEQWJZcGNRVHlyeXpkT2Rn?oc=5",
-     "published": "2026-11-30T19:48:15.000Z"
-    },
-    {
-     "outlet": "Sacramento Bee",
-     "title": "Apple taps news publishers to power responses from Siri AI",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5GQk5GZHQ3aC1YR0lfWTdnT3VhNEFhOGNvODJhX1o2cVNfWi1nelhXYzBBSVZkN2hUZi1UZ2hnQi1KWjYxTWlvNGszU1hiQ0JRM01weV9GekdRaXo3OW41R3NZOUYyajktZWc?oc=5",
-     "published": "2026-11-30T15:52:11.000Z"
-    },
-    {
-     "outlet": "The Tech Buzz",
-     "title": "Apple Signs News Licensing Deals to Power Siri AI Responses",
-     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNcVlpSTFjSU1QQVZZRzRGTmJycWxSRWlrdU4ta3c1aHRoVGtwSEdFSDRkSzBOZHhJaFhmYUh2NFVIZzktOXRpV09PVTd0MmJLODg3TFNJR1ZTdlYyMjE5eFlTT2dxVDlpTVNvU1FpcGM0S1JIYzJEZEdvWGhJcDJZbGM3QlRhUHBJRnUxOGhXR2RrU29md09z?oc=5",
-     "published": "2026-11-30T15:33:38.000Z"
-    }
-   ],
-   "is_bubble_candidate": false
-  },
-  {
-   "id": "s-2026-12-01-c113",
-   "headline": "Google tests online ads linking to physical store purchases",
-   "one_liner": "Google tests advertising that connects online ad exposure directly to physical store purchases.",
-   "tldr": "Google tests advertising that connects online ad exposure directly to physical store purchases.",
-   "what_happened": [
-    {
-     "text": "Google runs tests on advertising mechanics that link digital online ads to physical retail store purchases [1].",
-     "cites": [
-      1
-     ]
-    }
-   ],
-   "bullets": [
-    {
-     "text": "Google runs tests on advertising mechanics that link digital online ads to physical retail store purchases [1].",
-     "cites": [
-      1
-     ]
-    }
-   ],
-   "numbers": [],
-   "context": "Measurement gaps between digital ad delivery and offline conversions challenge large ad networks seeking closed-loop attribution models.",
-   "watch_next": "Watch for advertiser pilot rollouts or merchant adoption metrics.",
-   "why": {
-    "ceo": "Google's offline attribution tests threaten our publisher network if brands shift budgets to closed-loop channels.",
-    "sales": "Advertisers demand offline sales proof, complicating our contextual display pitch.",
-    "cfo": "Attribution features drive publisher pricing power and take rates."
-   },
-   "topic": "Ad tech",
-   "iab": "Advertising",
-   "importance": 75,
-   "relevance": {
-    "ceo": 80,
-    "sales": 80,
-    "cfo": 70
-   },
-   "novelty": 100,
-   "day": 1,
-   "new_today": null,
-   "consensus": "single-source",
-   "consensus_note": "Single source confirms the testing phase.",
-   "entities": [
-    "Google"
-   ],
-   "sentiment": "neutral",
-   "so_what": {
-    "ceo": "Presses our contextual display ads division to match closed-loop attribution capabilities.",
-    "sales": "Arms clients demanding offline ROI proof with competing metrics.",
-    "cfo": "Requires R&D spending updates for attribution tracking tools."
-   },
-   "ask_team": {
-    "ceo": "How do we replicate closed-loop attribution for our contextual display ads without breaking privacy rules?",
-    "sales": "Which retail clients ask for online-to-offline purchase tracking today?",
-    "cfo": "What engineering budget do we need to build basic offline attribution matching?"
-   },
-   "outlet_count": 1,
-   "article_count": 1,
-   "sources": [
-    {
-     "outlet": "Grande Consumo",
-     "title": "Google is testing advertising that links online ads to purchases in physical stores.",
-     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPcHhZVHMxaF9hOTRWSDRmeGZMT2h0UnRWSVBBLXRVN0JtbFk3aEdGWDhRQlB3RGltT0ExOXc0SVZSazVYM1ByalNFUVZLNVJJeWJWWWJHMVFvRE1MMlVpWEthXzNGYXZycVVkYlMteVZncXAzOW0yYVFERUk4c0Z4bTVMc0JxQV8wU2lIZHk5aw?oc=5",
-     "published": "2026-11-30T14:06:46.000Z"
-    }
-   ],
-   "is_bubble_candidate": false
-  },
-  {
-   "id": "s-2026-12-01-c631",
-   "headline": "Bond traders bet on Federal Reserve rate hikes",
-   "one_liner": "Bond traders bet on Federal Reserve interest rate hikes past December.",
-   "tldr": "Bond traders bet on Federal Reserve interest rate hikes past December.",
-   "what_happened": [
-    {
-     "text": "Bond traders price in Federal Reserve rate hikes extending beyond December [3].",
-     "cites": [
-      3
-     ]
-    },
-    {
-     "text": "Financial markets weigh persistent inflation against Federal Reserve tightening expectations [1, 2, 4, 5].",
-     "cites": [
-      1,
-      2,
-      4,
-      5
-     ]
-    }
-   ],
-   "bullets": [
-    {
-     "text": "Bond traders price in Federal Reserve rate hikes extending beyond December [3].",
-     "cites": [
-      3
-     ]
-    },
-    {
-     "text": "Financial markets weigh persistent inflation against Federal Reserve tightening expectations [1, 2, 4, 5].",
-     "cites": [
-      1,
-      2,
-      4,
-      5
-     ]
-    }
-   ],
-   "numbers": [],
-   "context": "Macroeconomic sentiment shifts toward tighter monetary policy, creating volatility across technology and advertising stocks.",
-   "watch_next": "Watch the Federal Reserve rate decision meeting.",
-   "why": {
-    "ceo": "Higher interest rates constrain venture funding and corporate tech spending, impacting our search syndication volumes.",
-    "sales": "Client procurement teams freeze ad spend when financing costs rise.",
-    "cfo": "Rate hikes lift our cost of capital and depress valuation multiples across ad tech."
+    "ceo": "Macroeconomic tightening alters corporate spending on advertising and search syndication partnerships.",
+    "sales": "Client spending contracts when borrowing costs rise and financial markets pull back.",
+    "cfo": "Higher interest rates directly increase our cost of capital and foreign exchange volatility."
    },
    "topic": "Macro",
-   "iab": "Business & Finance",
+   "iab": "Business and Finance",
    "importance": 70,
    "relevance": {
     "ceo": 60,
-    "sales": 30,
-    "cfo": 85
+    "sales": 40,
+    "cfo": 80
    },
-   "novelty": 100,
-   "day": 1,
-   "new_today": null,
+   "novelty": 65,
+   "day": 2,
+   "new_today": "Bond traders expand rate hike bets beyond December amid persistent inflation.",
    "consensus": "consistent",
-   "consensus_note": "Market reports align on bond trader positioning.",
+   "consensus_note": "Markets price in a December rate hike based on inflation data.",
    "entities": [
-    "Federal Reserve"
+    "Federal Reserve",
+    "S&P 500"
    ],
    "sentiment": "negative",
    "so_what": {
-    "ceo": "Signals macro headwinds for search ads syndicated through the Yahoo/Bing network.",
-    "sales": "Tightening capital raises budget scrutiny from enterprise clients.",
-    "cfo": "Higher interest rates increase debt servicing costs and discount rates."
+    "ceo": "Higher interest rates increase capital costs for M&A and platform investments.",
+    "sales": "Advertisers trim budgets as borrowing costs rise across major markets.",
+    "cfo": "Higher discount rates impact our valuation and borrowing costs for debt-funded operations."
    },
    "ask_team": {
-    "ceo": "How do rate hikes alter our M&A timeline for publisher network acquisitions?",
-    "sales": "Which agency partners report budget freezes from higher borrowing costs?",
-    "cfo": "What is our current floating-rate debt exposure given expected Fed rate hikes?"
+    "ceo": "Do rate hikes alter our M&A timeline for ad tech acquisitions?",
+    "sales": "Are agency clients trimming Q1 ad budgets due to rate fears?",
+    "cfo": "What is our exposure to floating-rate debt ahead of the December 9 meeting?"
    },
-   "outlet_count": 5,
-   "article_count": 5,
+   "outlet_count": 6,
+   "article_count": 7,
    "sources": [
+    {
+     "outlet": "AzerNews",
+     "title": "US bond yields jump on Fed rate hike bets",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5pQkVVMGUyb1kzem5ZbG9hRVJkSTN3Y3hIVzJxcS1wdjNvTE9JM1U1bkQ3T0dPS0Fmb1FDbGcwRVhVLXhaWWJiNHNzN1oxdjJqM1Jwbw?oc=5",
+     "published": "2026-12-01T19:01:00.000Z"
+    },
+    {
+     "outlet": "FXStreet",
+     "title": "Euro reverses gains as strong US economic data reinforce Fed rate hike bets",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPQnJqenRjY01KS2JZWFJ5dGJiVFliQkttZ3d2OFBZSVRPbERpbjBxR3VwSFFGbFR1bzNURTIxeW4xVnBxSThhZVpQRFhNWHZjTHE4bVM1cHdCVE9wMXc5NXh4MDVfTERULUg3aVBmeHlVSDFqTDZreVlHWVQ1R1QtcF9IZUVpc1E4TVVqNnlUZkg1S05UZERUZ1c1YXFXb2wyVS1lT2tDM3hmYmlRZGQ0VjJhU1FuaUlDbGc?oc=5",
+     "published": "2026-12-01T16:17:42.000Z"
+    },
+    {
+     "outlet": "Investorsobserver",
+     "title": "Fed rate hike fears threaten S&P 500 recovery",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQRjBhNE9tdk54c3owMjg5MW9YRVFRTDJzN2dELURhNUR1VURwLWJ0aGkxcVUyTV9Gazl0cllPWDVheFItbk9CT0EtX2dqUjNWbkZlWW5iRVFmSE90NnRPbXlEdGppWkVsaTg1enBPMWdDVTFVeUN4ZGR3RWRXOXZLWU55YjRmT0Fh?oc=5",
+     "published": "2026-12-01T13:42:30.000Z"
+    },
     {
      "outlet": "Beinsure",
      "title": "Gold price forecast 2026-2027: Fed rate hikes threaten recovery",
      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPM1hYVDJUd1dOdVo5NFE2WUxtRkJvb1U2NXQwOGhQZ3o1VFNaT3hJb3RhcmVRSVVCY1ZwQzk5YXFhdXFYME5OU2hCZmVvQ0NVbm56c3VPX2ZCbjFhQ1dJMkRqdF9LdEtUa0xhOFpibE50LVFpRkRHdWRhemNVQll5Q0lZWEctdw?oc=5",
      "published": "2026-12-01T09:55:50.000Z"
-    },
-    {
-     "outlet": "Axios",
-     "title": "What a wobbling stock market means for Fed rate hikes",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE93LXpIZXNsclZ1UlpwN251b1FzdDZuMHZrWXV0ZUlzV0hWU0c4ZUFGamhVWW5nczREM2lvbWp5U1dXM2M5MUFhaVVnWnNBamc4Q2V4VkFQMkdOTVRhNEoyYzBxb0lpRW0zYjliMEJn?oc=5",
-     "published": "2026-12-01T05:06:20.000Z"
     },
     {
      "outlet": "MarketWatch",
@@ -1625,463 +1776,294 @@
      "published": "2026-11-30T20:03:00.000Z"
     },
     {
-     "outlet": "Barron's",
-     "title": "Stock Market Forecast for December 2026: Wall Street Weighs Fed Rate Hikes Against AI Turmoil",
-     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOa3czd1BNNVFPUklqRHB5d1dfVzVBTnBrQlI5Q2Y5MmttbWdSVWlVRXdnblB2Mk02U2x3ZFM4dHV1V1RyUlVpUllGMGVvRGJrOTd5T2F0OU1pVW9hWGRFYzdLb2JaQTBQb3BHYzJfakJJR1hmU1dRSmM1NFE2MTdhcVB3?oc=5",
-     "published": "2026-11-30T10:15:00.000Z"
-    },
-    {
-     "outlet": "UBS",
-     "title": "How will Fed rate hikes impact markets?",
-     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQX1d4eXdRUnAwRzQ3ZWg0blBPM21qejgzNTZldWxFdGZfVmlGY0ZJcmdCelZJRV91bHUzX0NtUFdWQ3ltb1FWVGpnd3pPSVVDWlJVRk85WXU1ODgyelEtTXlCeldKeXZDdzExdnl3T0lNN0tYcHp2d0JLMHlmcUxJTkJIT1gydjU0UFhzdkVn?oc=5",
-     "published": "2026-11-30T07:28:57.000Z"
+     "outlet": "Forbes",
+     "title": "Fed Rate Hike Expected December 9 As Inflation Stays High",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPV2YxNGt2Wnc2eW9XS19zS01FQlctTk44ZmMydmc3cW96RDg1V05WMFpZdF81RVM2dVFHcXdqQkxLM2xmTUlzbVhXaHJJbVJxMk1lV3VHWWM1d2FHQlpic1BHOHVnQi12NHlyWklsWERWMWxYa1JvTHpodUJ1ZmtZZC1CUkpVRWZFemFLZEhZUlVPcXQzeXNRVDdKQQ?oc=5",
+     "published": "2026-11-30T18:31:35.000Z"
     }
    ],
    "is_bubble_candidate": false
   },
   {
-   "id": "s-2026-12-01-c564",
-   "headline": "Nasdaq jumps 1.45 percent on technology stock rebound",
-   "one_liner": "The Nasdaq jumps 1.45 percent to 24,479.21 as technology stocks and Anthropic surge.",
-   "tldr": "The Nasdaq jumps 1.45 percent to 24,479.21 as technology stocks and Anthropic surge.",
+   "id": "s-2026-12-02-c607",
+   "headline": "US job openings rise to 7.7 million in October",
+   "one_liner": "US job openings rise to 7.7 million in October, reaching a two and a half year high while hiring remains subdued.",
+   "tldr": "US job openings rise to 7.7 million in October, reaching a two and a half year high while hiring remains subdued.",
    "what_happened": [
     {
-     "text": "The Nasdaq climbs 1.45 percent to reach 24,479.21 driven by memory chip and artificial intelligence stocks [1].",
+     "text": "US job openings rise to 7.7 million in October, reaching the highest level since 2024.",
      "cites": [
-      1
+      1,
+      2,
+      3
      ]
     },
     {
-     "text": "Anthropic shares surge 16 percent while Nvidia shares slip about 1 percent [2, 3].",
+     "text": "Layoffs drop further while overall hiring remains subdued.",
      "cites": [
       2,
       3
+     ]
+    },
+    {
+     "text": "Gold prices face selling pressure as strong job openings support further rate hikes.",
+     "cites": [
+      4
      ]
     }
    ],
    "bullets": [
     {
-     "text": "The Nasdaq climbs 1.45 percent to reach 24,479.21 driven by memory chip and artificial intelligence stocks [1].",
+     "text": "US job openings rise to 7.7 million in October, reaching the highest level since 2024.",
      "cites": [
-      1
+      1,
+      2,
+      3
      ]
     },
     {
-     "text": "Anthropic shares surge 16 percent while Nvidia shares slip about 1 percent [2, 3].",
+     "text": "Layoffs drop further while overall hiring remains subdued.",
      "cites": [
       2,
       3
+     ]
+    },
+    {
+     "text": "Gold prices face selling pressure as strong job openings support further rate hikes.",
+     "cites": [
+      4
      ]
     }
    ],
    "numbers": [
     {
-     "value": "1.45%",
-     "label": "Nasdaq gain"
-    },
-    {
-     "value": "24,479.21",
-     "label": "Nasdaq index level"
-    },
-    {
-     "value": "16%",
-     "label": "Anthropic surge"
+     "value": "7.7 million",
+     "label": "October job openings"
     }
    ],
-   "context": "Technology indices recover ground despite stubborn inflation metrics as artificial intelligence sentiment shifts.",
-   "watch_next": "Watch upcoming consumer price index prints for inflation direction.",
+   "context": "Labor market resilience complicates Federal Reserve policy by keeping wage growth and inflation pressures elevated.",
+   "watch_next": "Bureau of Labor Statistics employment report.",
    "why": {
-    "ceo": "Tech sector rallies validate investor appetite for digital advertising infrastructure plays like our programmatic ad tech division.",
-    "sales": "Tech clients expand marketing budgets when equity values rise.",
-    "cfo": "Higher public valuations improve our cost of equity for potential transactions."
+    "ceo": "Labor market data drives macroeconomic policy, which dictates advertising demand across our lines of business.",
+    "sales": "Enterprise staffing levels signal operational health and future marketing budgets.",
+    "cfo": "Wage pressures influence our internal operating expenses and publisher payout rates."
    },
-   "topic": "Markets",
-   "iab": "Business & Finance",
-   "importance": 70,
+   "topic": "Macro",
+   "iab": "Business and Finance",
+   "importance": 65,
    "relevance": {
-    "ceo": 60,
+    "ceo": 50,
     "sales": 30,
-    "cfo": 80
+    "cfo": 70
    },
    "novelty": 100,
    "day": 1,
    "new_today": null,
    "consensus": "consistent",
-   "consensus_note": "Market indices report identical closing figures.",
+   "consensus_note": "Economic data confirms labor market resilience in October.",
    "entities": [
-    "Nasdaq",
-    "Anthropic",
-    "Nvidia"
-   ],
-   "sentiment": "positive",
-   "so_what": {
-    "ceo": "Supports valuation multiples for programmatic ad tech peers.",
-    "sales": "Improves client confidence in technology sector marketing commitments.",
-    "cfo": "Lowers equity financing hurdles if market recovery sustains."
-   },
-   "ask_team": {
-    "ceo": "Does the tech index rebound open any immediate strategic partnership doors?",
-    "sales": "Are tech vertical clients increasing ad spend following the Nasdaq recovery?",
-    "cfo": "How do we capitalize on improved tech sector valuations for our balance sheet?"
-   },
-   "outlet_count": 5,
-   "article_count": 5,
-   "sources": [
-    {
-     "outlet": "BBN Times",
-     "title": "Nasdaq Jumps 1.45% to 24,479.21 as AI and Memory Chip Stocks Rebound",
-     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNdjBqUVcxcjg5T1FwTzVnUEMxcDVReWhaQnViMXNGUWNXUzlNTWl2NUxkaWtNeHR1OXFrTEI0MWNhNEx6S2xNaV9tQW9kNmFVOHRFSUtoZENMekcyN3JabnFHSVBhak4tZGhnMGhiejVlR0VBLUpZTjkzei1CUHN3LURSUXRQdzh6OWdsbHhJQk5mbjRkaFVhRlo5aFMtSTJQTmtfaXR3?oc=5",
-     "published": "2026-11-30T23:59:37.000Z"
-    },
-    {
-     "outlet": "TradingKey",
-     "title": "Nasdaq Rises 1.45% as Tech Stocks Extend Last Week’s Rebound, Anthropic Surges 16%",
-     "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOMW1lUW1KVE1QWndMaE50QTlnTVVpUHJVYUpPZWRLQlVkcm14THZYSWdBSnFQczZaWDlvQVVGWW5WbnJsZURVbUh0bHJCSm5PNmRRNmZ0XzNfMGZ5Y2c0aWNISV9IakxTRXdkWERGSnVyc1ZOWVVXUEpadUVBS0xxUHV4QVA3SUZUMW95Tk5nN3FpNXBlSFpGYUVuRzdLQnBDY2lNc0F0SVZlbnNNTWlrOVJVYzVEb0hMaFZ4V1N5bE9aSDBRU19DSnRLUTJMR1VWMVJMb1JkUDRqSFVUMnFYRDVwMFZmUQ?oc=5",
-     "published": "2026-11-30T21:20:15.000Z"
-    },
-    {
-     "outlet": "BigGo Finance",
-     "title": "AI Tech Stocks Rebound, Lifting New York Markets; Anthropic Surges 16%, Nvidia Slips About 1%",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE10S1c0WDFBRUFZcUVPUlEtV2F6Yl9qRDRNSlI3cUpUMHdCczNZeGY5dXRnR0J2WW5TZUwyMWRzQTducUx6cThHRFVEQTZzYklKT2xKVFpwei02TE54Y1VVVlZSSkRmVzI2aDlRZ2tWaWdFV0lLUFE?oc=5",
-     "published": "2026-11-30T15:25:00.000Z"
-    },
-    {
-     "outlet": "FXEmpire",
-     "title": "Nasdaq 100 Forecast: Tech Stocks Rebound Despite High Inflation",
-     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNdzNTa20wemFfZ3hUaWZKNHR5X1lpb1JkeWxXZ3l5TDZUVGRNUlB2ZEMwbXNvU0ltMTY3TGFHMUtLQnR6SER2OWlIbTdQUEJrT0NFUUE3ZmNzUVNvUzMyR01NMVBreVUxWUhyWVJwTHJ5MUdnQW5IOGdRNVBDNGFpUWdKZkJWN1pEMjVhb1N4VWswc1NNeFZFNHA1REc0ekFlTU5aZmM1MUZjV1Y0dEdxOVNMZw?oc=5",
-     "published": "2026-11-30T15:07:55.000Z"
-    },
-    {
-     "outlet": "FOREX.com",
-     "title": "Nasdaq 100 forecast: Tech stocks rebound but AI concerns linger",
-     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQR2xfTC12alVaNkYtTWp1SFNJZDNYRllsSk05WHQyQlBtNTR6UF82SzhtSTBrQzVERTJRZ05uVVV6NFlzRC1nYkVRX3dtZWNfUG1aaDN0ejBzMkd3bXNFbEhFOExEZzVKMzgwVEoxTGdDdnNNMlBqUTlCaENZcmROdklURGVWTnU1bnBCakREU0lPcVFsM3ZJNEtCdkxRaVFLZXhYM0RjeGk2ajFUZmc?oc=5",
-     "published": "2026-11-30T11:48:01.000Z"
-    }
-   ],
-   "is_bubble_candidate": false
-  },
-  {
-   "id": "s-2026-12-01-c32",
-   "headline": "The Trade Desk reports Q3 revenue fall and stock movements",
-   "one_liner": "The Trade Desk posts a 0.5 percent Q3 revenue fall alongside a 13 percent monthly stock jump.",
-   "tldr": "The Trade Desk posts a 0.5 percent Q3 revenue fall alongside a 13 percent monthly stock jump.",
-   "what_happened": [
-    {
-     "text": "The Trade Desk records a 0.5 percent decline in third-quarter revenue [3].",
-     "cites": [
-      3
-     ]
-    },
-    {
-     "text": "The Trade Desk stock climbs 13 percent over a one-month period [4].",
-     "cites": [
-      4
-     ]
-    }
-   ],
-   "bullets": [
-    {
-     "text": "The Trade Desk records a 0.5 percent decline in third-quarter revenue [3].",
-     "cites": [
-      3
-     ]
-    },
-    {
-     "text": "The Trade Desk stock climbs 13 percent over a one-month period [4].",
-     "cites": [
-      4
-     ]
-    }
-   ],
-   "numbers": [
-    {
-     "value": "0.5%",
-     "label": "Q3 revenue drop"
-    },
-    {
-     "value": "13%",
-     "label": "Monthly stock jump"
-    },
-    {
-     "value": "84%",
-     "label": "Five-year fall"
-    }
-   ],
-   "context": "Advertising software providers face mixed growth trajectories amid shifting buyer demand and platform competition.",
-   "watch_next": "Watch stock movement against the $15.56 resistance level.",
-   "why": {
-    "ceo": "The Trade Desk's revenue contraction exposes vulnerability in independent ad tech platforms, informing our programmatic ad tech strategy.",
-    "sales": "Agency clients question DSP stability when competitors post flat or falling revenue.",
-    "cfo": "Public comps trading down pressure our margin expectations and valuation benchmarks."
-   },
-   "topic": "Ad tech",
-   "iab": "Business & Finance",
-   "importance": 70,
-   "relevance": {
-    "ceo": 75,
-    "sales": 70,
-    "cfo": 75
-   },
-   "novelty": 100,
-   "day": 1,
-   "new_today": null,
-   "consensus": "consistent",
-   "consensus_note": "Financial data providers confirm Q3 revenue metrics.",
-   "entities": [
-    "The Trade Desk"
+    "US Bureau of Labor Statistics"
    ],
    "sentiment": "mixed",
    "so_what": {
-    "ceo": "Validates competitive pressure in our programmatic ad tech division.",
-    "sales": "Provides talking points against DSP alternatives during agency contract renewals.",
-    "cfo": "Highlights growth moderation risks across ad tech revenue models."
+    "ceo": "Persistent labor demand keeps wage inflation high, reinforcing Federal Reserve rate hikes.",
+    "sales": "Client hiring trends reflect stable enterprise confidence despite monetary tightening.",
+    "cfo": "Labor costs remain elevated as job openings outpace hiring activity."
    },
    "ask_team": {
-    "ceo": "How do we exploit The Trade Desk's revenue dip to win publisher clients?",
-    "sales": "Are agencies shifting spend away from The Trade Desk following their Q3 numbers?",
-    "cfo": "What margin profile do we maintain compared to The Trade Desk's reported figures?"
-   },
-   "outlet_count": 7,
-   "article_count": 7,
-   "sources": [
-    {
-     "outlet": "Simply Wall St",
-     "title": "Trade Desk (TTD) Stock Still Looks Reasonable Despite Its 84% Five Year Fall",
-     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNVUw1bUI1VC1uQjFlbUpaRWxLbXZBVXpYZzVrcl9yU1RBRDc0blV6NnBLdEJBUy1TNTIwdnpIU0NMdjkxZi12MUs4eEFCcUtIcnVqTVlqNVRzUWtRTkpkUkRLVUl1ODNiTnhvLTVlUC1oS0FNUEpnLVBCOXItbU9TYkVmTGhhRTVDYXQ0dmdGLTAxU3M1Zkt3cmpyVWtEZWQ3OTVMRk0tR0JyamxKYXY3STlBb2dxTUxlRC0zQWhMMXlpVUnSAcgBQVVfeXFMTXh6bV9UazRFWkQ4R0d6dHF0UXpmeldGM3ljem1iMU5YdWt3N0djV29HWHY3bDJfSXJaZVVoc05qaTNCYVBrMUw0VlltdUc4UlhvbmE0eVRQWjMtR2JsZ3ZzMGFsOFowbTlqMTlobTBZWVdsRmh4RjVqcUVPM29qb3RhREdXX1JGb1JLMXpyZzktQU1DNHhDdWlKamFoS1V1RXk1bVA5TXU1ZkVfc0VLbm51R3ZodE5JTlFteHZxX0JIcklLRFFBdXo?oc=5",
-     "published": "2026-12-01T12:09:11.000Z"
-    },
-    {
-     "outlet": "Yahoo! Finance Canada",
-     "title": "The Trade Desk, Inc. (TTD) Stock Price, News, Quote & History",
-     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1fMlRzOUdKLTNVbm8zRU5lZ3NFZ09FdGkzaFRRZVAxTUZTZWJOVm5jTFA1SnBGS2lxeFk3OXM2dVh4Ym5OR09xZ2s3UHRhUEpq?oc=5",
-     "published": "2026-12-01T01:00:36.000Z"
-    },
-    {
-     "outlet": "Pluang",
-     "title": "The Trade Desk's Q3 revenue fell 0.5% despite p...",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPSXJHMGlUdzBTNUJvV014cmEyQUpkS284bnZDY2puVlJxVnlBdjB4SWVpTHVRZklkUnNMY3pieVBWaUVmZEdLU0N0OHdkdmpGZ2tkVFVzd1lNa1ViVnJFUlhUanRKVl90X0VKZXVxanVGRXBWMndLNExFSUJDcTY0eFFpbVhQNmhGNndLVU1SWlJYZUQ4SGZNSWd5Q2Z0bDNtRFlfMg?oc=5",
-     "published": "2026-11-30T19:27:59.000Z"
-    },
-    {
-     "outlet": "The Globe and Mail",
-     "title": "Is The Trade Desk Stock a Buy After a 13% Jump in a Month?",
-     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNdGhfYlplMElWTEtzbW43WFhQTzQ5eDIyTWVLVE51ZDJLUk9XOEtybWlXR3pQajBKTVFwd196U2VSNXVrTllHMnY4RENEVXh5R0xCZ182em9ZUU12SmpmNWF1NWl6MDh5LTI1TUUyTC1UeWhtQm5CaGk5VWxRR2xDZEZ5cVZ2ekFPaWhyZ0RUOUZEZjVITkxQV29sNy1LSjAxQTlVUXhLMWk2NXZ4VF9oVnRmMzktUG9hSEkwRzc2Z3pTQXAyTDNIMmVEU3VybmFQWTB5YmVQQTZPWUE?oc=5",
-     "published": "2026-11-30T18:03:07.000Z"
-    },
-    {
-     "outlet": "Traders Union",
-     "title": "The Trade Desk stock forecast: Consolidation likely below $15.56 resistance as short-term gains cool",
-     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxONTdRak5lLVFVRzQ4QXVuaW9rNGlqOGRKTXdscDNPN3paWGlfUDdEazFwREVwQ2tFR085WmFSZERYcXpscEM4b0hUYU0tMUR3YU96WW1JN3RFNHRtSEhTVVJjRE4xSWtnMWNtY3ZMaUhtaHZHOUJxMlN1aWtKc0RPN1F6YzBDSG81akVJ?oc=5",
-     "published": "2026-11-30T17:38:33.000Z"
-    },
-    {
-     "outlet": "Yahoo Finance",
-     "title": "Here is What to Know Beyond Why The Trade Desk (TTD) is a Trending Stock",
-     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOVUxYVkZmRzV6VFZtN0JLME5XY3Q3aElIcUpqMlBHclhWdE9DTHg2Rk5BTUNSSVlNenE4dHUtc3BqMFpNcXhQZ3BiUl9aT3gxVXZEaXJDcGRKc3RxTlo5bERtVHZ2NnZaQklicjJFV1ZvcWVhZmRxRmVDVGxseEZvNHZhVEVvbmN6V0ZJeGxMZ0hJdkdNTnc?oc=5",
-     "published": "2026-11-30T13:00:03.000Z"
-    },
-    {
-     "outlet": "TradingView",
-     "title": "Advertising software Q3 earnings: The Trade Desk simply the best",
-     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNd0Fab2lxcHRVR05SRzhCSWFzblo0YkozSWxjQ0NMQjA3UzlOUHVJVm5TMTBvdzBGbXlLeXF1cFhrMU5tTGxVaHlvcHBBdWgydkVWdHVLUUg4cFNEZXk5eHM5MDhTVmtheWRRcWp2V1RwRXByU2xMSU1xTjhZZW83MVhmWUlQZ0xfc0JweWk4RkhxMWV2em5QZ1M4U3BNYnEwZXoxUFduNmpGN1NCVmdwRWwtNHJSLVFwNC1pZTBldGpDZw?oc=5",
-     "published": "2026-11-30T03:33:00.000Z"
-    }
-   ],
-   "is_bubble_candidate": false
-  },
-  {
-   "id": "s-2026-12-01-c132",
-   "headline": "Google Chrome blocks heavy battery-draining ads",
-   "one_liner": "Google configures its Chrome browser to block battery-draining and data-guzzling advertisements.",
-   "tldr": "Google configures its Chrome browser to block battery-draining and data-guzzling advertisements.",
-   "what_happened": [
-    {
-     "text": "Google programs Chrome to block resource-heavy ads that consume excessive battery and data.",
-     "cites": [
-      1
-     ]
-    },
-    {
-     "text": "Publishers face stricter ad-weight limits across the Chrome browser network.",
-     "cites": [
-      1
-     ]
-    }
-   ],
-   "bullets": [
-    {
-     "text": "Google programs Chrome to block resource-heavy ads that consume excessive battery and data.",
-     "cites": [
-      1
-     ]
-    },
-    {
-     "text": "Publishers face stricter ad-weight limits across the Chrome browser network.",
-     "cites": [
-      1
-     ]
-    }
-   ],
-   "numbers": [],
-   "context": "Google dominates browser market share through Chrome, giving its technical enforcement direct reach across publisher monetization networks.",
-   "watch_next": "Watch for publisher traffic shifts to alternative browsers.",
-   "why": {
-    "ceo": "Google controls browser standards that dictate ad delivery mechanisms across our contextual display ads business.",
-    "sales": "Clients demand campaigns that clear Chrome filters without losing visual impact.",
-    "cfo": "Ad rejections reduce billable impressions in our publisher network."
-   },
-   "topic": "Privacy",
-   "iab": "Technology & Computing",
-   "importance": 80,
-   "relevance": {
-    "ceo": 85,
-    "sales": 70,
-    "cfo": 75
-   },
-   "novelty": 100,
-   "day": 1,
-   "new_today": null,
-   "consensus": "consistent",
-   "consensus_note": "Sources agree on Chrome blocking heavy ads.",
-   "entities": [
-    "Google",
-    "Chrome"
-   ],
-   "sentiment": "negative",
-   "so_what": {
-    "ceo": "Threatens our contextual display ads revenue if publisher creatives fail Chrome weight limits.",
-    "sales": "Forces agency clients to rebuild heavy ad creatives for our publisher network.",
-    "cfo": "Risks publisher impression volume in contextual display ads if traffic drops."
-   },
-   "ask_team": {
-    "ceo": "Which publisher network partners report traffic drops from Chrome ad blocks?",
-    "sales": "Do advertisers track creative weight compliance for contextual display ads?",
-    "cfo": "What percentage of our publisher network inventory fails Chrome size thresholds?"
-   },
-   "outlet_count": 2,
-   "article_count": 2,
-   "sources": [
-    {
-     "outlet": "Mashable",
-     "title": "Google's Chrome browser will block battery-draining, data-guzzling ads",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1qcTBRSWoyamY0Z3J3am4xMmtYNmppUTdjM0VhNjZDQlNZYjJ4aHhURGVZRFg4UkNOZ2VCSkdROEJsWU0yLXIwdVhFVklKQk9vMXJ5UG5ZUUM2VzRVazZMTmNXRDItbW1JYklQdnZn?oc=5",
-     "published": "2026-11-30T22:07:12.000Z"
-    },
-    {
-     "outlet": "Engadget",
-     "title": "5 Web Browser Alternatives For Those Looking To Ditch Google Chrome",
-     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOY0ViRUk4bmsyZEJCWTl0MUNIeEpMMk9rTWhJeTZvVlZnaDR3SFMwa0puSjBCeVR4ZENaWjlfQmxtbkZjQ0p1QjYzNzAzdUloaXdjU1JrdWgtZWdvanhzelRWcjg3NnMybHY1NzBKZjE0WlpObHByaF9ROUNsVlY5VHJtMnA?oc=5",
-     "published": "2026-11-30T13:45:00.000Z"
-    }
-   ],
-   "is_bubble_candidate": false
-  },
-  {
-   "id": "s-2026-12-01-c417",
-   "headline": "Supreme Court mandates 48-hour return of cyber fraud funds",
-   "one_liner": "The Supreme Court orders banks to release frozen cyber fraud funds within 48 hours of refund orders.",
-   "tldr": "The Supreme Court orders banks to release frozen cyber fraud funds within 48 hours of refund orders.",
-   "what_happened": [
-    {
-     "text": "The Supreme Court orders banks to return frozen cyber fraud money within 48 hours of refund orders.",
-     "cites": [
-      1,
-      2,
-      3,
-      4
-     ]
-    },
-    {
-     "text": "The Supreme Court directs the Reserve Bank of India to tighten liability rules.",
-     "cites": [
-      4
-     ]
-    }
-   ],
-   "bullets": [
-    {
-     "text": "The Supreme Court orders banks to return frozen cyber fraud money within 48 hours of refund orders.",
-     "cites": [
-      1,
-      2,
-      3,
-      4
-     ]
-    },
-    {
-     "text": "The Supreme Court directs the Reserve Bank of India to tighten liability rules.",
-     "cites": [
-      4
-     ]
-    }
-   ],
-   "numbers": [
-    {
-     "value": "48 hours",
-     "label": "Fund release deadline"
-    }
-   ],
-   "context": "Banking regulations in India tighten around frozen accounts, affecting merchant payouts and transaction flows.",
-   "watch_next": "Watch the Reserve Bank of India draft new bank liability rules.",
-   "why": {
-    "ceo": "Stricter banking rules change regional cash flow mechanics for our search ads syndicated through Yahoo and Bing operations.",
-    "sales": "Client campaign budgets remain unaffected by bank account dispute timelines.",
-    "cfo": "Faster fund releases alter merchant escrow and payout risk profiles in India."
-   },
-   "topic": "Macro",
-   "iab": "Law, Gov't & Politics",
-   "importance": 45,
-   "relevance": {
-    "ceo": 20,
-    "sales": 10,
-    "cfo": 40
-   },
-   "novelty": 100,
-   "day": 1,
-   "new_today": null,
-   "consensus": "consistent",
-   "consensus_note": "All sources report the 48-hour Supreme Court mandate for banks.",
-   "entities": [
-    "Supreme Court",
-    "Reserve Bank of India"
-   ],
-   "sentiment": "neutral",
-   "so_what": {
-    "ceo": "Impacts search ads syndicated through Yahoo and Bing vendor payouts in India.",
-    "sales": "No direct impact on advertiser deals.",
-    "cfo": "Alters cash velocity and compliance holds for regional partner payouts."
-   },
-   "ask_team": {
-    "ceo": "Do these banking rules affect our local publisher payouts?",
-    "sales": "Are regional agency clients reporting any banking friction?",
-    "cfo": "Does the 48-hour rule change our cash reserve requirements in India?"
+    "ceo": "How does labor market strength impact our hiring plans for engineering teams?",
+    "sales": "Do staffing levels correlate with higher publisher ad spend in our network?",
+    "cfo": "What is our projected wage inflation for technical staff next quarter?"
    },
    "outlet_count": 4,
    "article_count": 4,
    "sources": [
     {
-     "outlet": "Rediff.com",
-     "title": "Banks must return cyber fraud victims' frozen money within 48 hours: SC",
-     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNN2x6bGJEYUgxa19lcnI4bmVYY0twWm56Y3gzYnIwMTJqMkczU3RGR0RtZHVzbEs5Q3pBRzRobEtseGxXWFhEenNvcGRPMzR2S241UG1mdGhMdm9ua2JscFpuUWtvTmhvYm9SazJ0c2Y2dnVZNHdPUDkteEZwczdvZFdYYWx3ZGI1c0x3SFRmeXF0a3p2bF9GblhSVGd3TExDWTVaU0FiaGJXT1NUODBqeGszTG1lWDBjTGlz0gG7AUFVX3lxTE03bHpsYkRhSDFrX2VycjhuZVhjS3BabnpjeDNicjAxMmoyRzNTdEZHRG1kdXNsSzlDekFHNGhsS2x4bFdYWER6c29wZE8zNHZLbjVQbWZ0aEx2b25rYmxwWm5Ra29OaG9ib1JrMnRzZjZ2dVk0d09QOS14RnBzN29kV1hhbHdkYjVzTHdIVGZ5cXRrenZsX0ZuWFJUZ3dMTENZNVpTQWJoYldPU1Q4MGp4azNMbWVYMGNMaXM?oc=5",
-     "published": "2026-11-30T15:51:06.000Z"
+     "outlet": "Semafor",
+     "title": "US records most job openings since 2024",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQSVpKUDlXWHkzSGVtaEpYOXlQNXZMaURhOUdTbkN1VG5ucmpqU2JVNVBYVzZ3Sm9VSk5hbEFIUW5GU2k4eTVKWEFaaktkay1xY01faUQwendJZXdGdm96Rl9lMi1DaHNqZVZ6d1FaRkx4UjFFUjJyQ2otNENTdHMwc3VCVWh1ajlyNWc?oc=5",
+     "published": "2026-12-01T22:36:00.000Z"
     },
     {
-     "outlet": "BusinessLine",
-     "title": "SC says banks must release frozen funds to cyber fraud victims in 48 hours of refund order",
-     "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPaW9VV2taX3duSzhmTUJ1cDRMQ3A5YnlYcHhDOFZZQmhHS3JWY0F6XzdKMWxvb2hjVTE2aDF4TVY3cEFNY2dsRlhzX3JaVHowTk5TVjFPXzduQmpuRWh1MERSdWo3UWxzeEZ6dldpUjBDLXhaNTZzSXN4Z1VEYU1vajRkckxuSEpMWWdSMHZ0OVI0OVBPZW9sdWhwRVJ3R0UxUS16MFdUMUN2RGNEUkdwblhtVjM2Y05ReWZ6bG93RXJWNy1La1RMcml6LUR5UVgyTDI2ZTBHZWgxVHcwa1hUa0dKVTM4aXlvbms2ZU9n0gHuAUFVX3lxTE9pb1VXa1pfd25LOGZNQnVwNExDcDlieVhweEM4VllCaEdLclZjQXpfN0oxbG9vaGNVMTZoMXhNVjdwQU1jZ2xGWHNfclpUejBOTlNWMU9fN25Cam5FaHUwRFJ1ajdRbHN4Rnp2V2lSMEMteFo1NnNJc3hnVURhTW9qNGRyTG5ISkxZZ1IwdnQ5UjQ5UE9lb2x1aHBFUndHRTFRLXowV1QxQ3ZEY0RSR3BuWG1WMzZjTlF5Znpsb3dFclY3LUtrVExyaXotRHlRWDJMMjZlMEdlaDFUdzBrWFRrR0pVMzhpeW9uazZlT2c?oc=5",
-     "published": "2026-11-30T15:14:37.000Z"
+     "outlet": "ABC News - Breaking News, Latest News and Videos",
+     "title": "US job openings rose to 7.7 million in October, most since 2024, but hiring remains subdued - ABC News",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNLXJlei1vM3RIeXdFRWViT3o0aGdqTmFkY3ZnOXlzb0NaUDNJbVRvQmRXUmZZMlNxN2h3b0pfYldpY1BLcmtZNVh5Y1FTZGJsSHVZdmwyNEhJVkZYOVV3OHZoYXRoa09MS2FvSmRrVlIza19UMDktVWRubFllTUZpZlA5dGFGQmxsTWNJT0t6MF9yQVh2U1NNMlBDdmxQQdIBowFBVV95cUxQaWRKUy1QbkxmejJhbmNXMXd6cnRTamR5RWY3TDNfTWhaTFpHcGR0aktxSHZ2UkUwdnJFRm9JeUp6QzlMaHdfVkpKWmVvTFZGbkg3eHhkeHBOMjU5dlBzVERGVm5kNEdvaUo5RGVHcmhsT19Vd1BaN1NUZ1Jtc3BLYXFSRFFTSlFycDdWLUMxUHlWVzg5VFB2TmtfN3llbmJ4Mi1z?oc=5",
+     "published": "2026-12-01T20:29:16.000Z"
     },
     {
-     "outlet": "Free Press Journal",
-     "title": "Supreme Court Directs Banks To Release Frozen Cyber Fraud Funds Within 48 Hours Of Refund Orders",
-     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNQ2pPYVM1dmtNdHAtU1N5V2FIeVI5eV8xUnNoaEM0bmp0Ykdld1Vjd19NN1E4dmVqWWE0TUN6S2F2ejlWMW5oZ1VkckVTMkZ3RlFDOVN3a2V0eWpuejAwWXFVRkJGN05nTmtSUzZKVnIxN2d5V3l3VHMzUFRuNlk5RVA4SE80anhiUWJpODIxclZadk16aER6S20zQVJOR0gtM2owOVUtaVdGbGJwY0lIUW1mRjF2SHg0RXU1d0JKYm1PLXJfUWgyMWR4ZVRDS1RqWFJuN9IB1AFBVV95cUxNQ2pPYVM1dmtNdHAtU1N5V2FIeVI5eV8xUnNoaEM0bmp0Ykdld1Vjd19NN1E4dmVqWWE0TUN6S2F2ejlWMW5oZ1VkckVTMkZ3RlFDOVN3a2V0eWpuejAwWXFVRkJGN05nTmtSUzZKVnIxN2d5V3l3VHMzUFRuNlk5RVA4SE80anhiUWJpODIxclZadk16aER6S20zQVJOR0gtM2owOVUtaVdGbGJwY0lIUW1mRjF2SHg0RXU1d0JKYm1PLXJfUWgyMWR4ZVRDS1RqWFJuNw?oc=5",
-     "published": "2026-11-30T11:39:40.000Z"
+     "outlet": "Reuters",
+     "title": "US job openings near 2-1/2-year high in October; layoffs drop further",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNQnczQUh1ZUlJdkdkUXZjeEJBWEtzMFd6VGc2aDlCN3N3dHc1OVA3akoxNVNSOVVmVnNqMWFwZHJWaDg3MjRSejJxcXJQTGlMZEprb09vcWJlTERBVGxteUl1bFYwSi1PY1RqTF9RUUJwVEZZNG9IcWphV3ItMXluWThMZGJvNlhRSG03d1hSRlpoTDJwMmlOVnA4STRwRWo0V01j?oc=5",
+     "published": "2026-12-01T18:14:14.000Z"
     },
     {
-     "outlet": "Moneycontrol.com",
-     "title": "Supreme Court directs banks to release frozen cyber fraud funds in 48 hours, asks RBI to tighten liability rules",
-     "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNWDZGYXFZRkJ0LWxoSnlNMm1vSTlCeDRxZU1TNG4wY2ZfZURLUlpVMzlKMHQ4b2c1dV92RWg5aHdpbm5rczRyNG4ySFhvWEc1dXYtWTVDZXJ1aVV6OEFUYlBabUltUWQ5TDRXU09PUmQ3YWp5azM0T09fR2thY3dCejR2VnJEZ3gtVDJ5WkJpeWVGdG41SWZqby1WYnA2TGhzNHNBM3lMeUprWmdKSk1oTFNHY2dVUEgzTldrT3FNTlYtQmJKNkYzWm5GOHRRSnJadlkybHJSQWxMRUNGNkxVbjdRQlBLT0VNVzROeVVXX2VYTHU2dmhUVGVPUHgxdw?oc=5",
-     "published": "2026-11-30T10:30:32.000Z"
+     "outlet": "Kitco",
+     "title": "Gold price hit with more selling pressure as rise in job openings support rate hikes",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQNTVqMmsyeXFkRGVJSldtSGNPR0FiM3FPOXR6UHNEdFlCc21TYlI4R0lqR19XYjJxY3cybm4wV1hHZktYY3F4X3JJUnM4Z1cyRTFrM0luRGVhN21nUGtYYWNBTFRxekVEUl8yMVNKNTZQMXlfTGxPSVhfQ2lmUThmODU1VFptcXl4VFFmYnZtQmRQUjdnNDVlZzBhbUdsZDJfMUhoS1k4cW0zcjR3Z3ZUeDVCb0dIbktHTUxj?oc=5",
+     "published": "2026-12-01T15:07:09.000Z"
+    }
+   ],
+   "is_bubble_candidate": false
+  },
+  {
+   "id": "s-2026-12-02-c109",
+   "headline": "Nigeria mandates 45-day ad payment window for media houses",
+   "one_liner": "Nigeria's Federal Government directs ARCON to enforce a 45-day payment deadline for media houses.",
+   "tldr": "Nigeria's Federal Government directs ARCON to enforce a 45-day payment deadline for media houses.",
+   "what_happened": [
+    {
+     "text": "Nigeria's Federal Government directs the Advertising Regulatory Council of Nigeria to enforce a 45-day payment deadline for media house advertising payments.",
+     "cites": [
+      1,
+      2
+     ]
+    }
+   ],
+   "bullets": [
+    {
+     "text": "Nigeria's Federal Government directs the Advertising Regulatory Council of Nigeria to enforce a 45-day payment deadline for media house advertising payments.",
+     "cites": [
+      1,
+      2
+     ]
+    }
+   ],
+   "numbers": [
+    {
+     "value": "45 days",
+     "label": "payment deadline"
+    }
+   ],
+   "context": "Advertisers and agencies in African markets frequently stretch payment terms past 90 days, straining publisher cash flow.",
+   "watch_next": "ARCON enforcement actions and penalties for non-compliant advertisers.",
+   "why": {
+    "ceo": "Publisher health directly impacts inventory supply across regional programmatic ad tech networks.",
+    "sales": "Agencies must settle invoices faster, altering local media buying cycles.",
+    "cfo": "Faster collections improve working capital requirements for regional publisher payouts."
+   },
+   "topic": "Regulation",
+   "iab": "Law, Government & Politics",
+   "importance": 50,
+   "relevance": {
+    "ceo": 50,
+    "sales": 60,
+    "cfo": 60
+   },
+   "novelty": 100,
+   "day": 1,
+   "new_today": null,
+   "consensus": "consistent",
+   "consensus_note": "All sources report the government directive to ARCON.",
+   "entities": [
+    "ARCON",
+    "Federal Government of Nigeria"
+   ],
+   "sentiment": "positive",
+   "so_what": {
+    "ceo": "Protects publisher cash flow in our Nigerian publisher network.",
+    "sales": "Shorter collection cycles improve agency payment compliance on local campaigns.",
+    "cfo": "Reduces DSO and bad debt risk in West African operations."
+   },
+   "ask_team": {
+    "ceo": "How does the 45-day rule change our publisher contract terms in Nigeria?",
+    "sales": "Which agency partners currently exceed 45 days in Nigeria?",
+    "cfo": "What is our current average days sales outstanding in Nigeria?"
+   },
+   "outlet_count": 2,
+   "article_count": 2,
+   "sources": [
+    {
+     "outlet": "TheNigeriaLawyer",
+     "title": "“Advert Payments Must Be Made Within 45 Days” — FG Directs ARCON To Enforce Payment Deadline For Media Houses",
+     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOWEFCZFJzYURPaUF4TjNHbGJmVVI5WkdvTENvQS1yZ1h5Q1FncjBKZFRkdG10c2dPNFJ5VE9OQ1hnNGh4eU83S2xJT2tmaXkyTW16NzVhRkMwNzZfS3JaOXRJTFVCX2N2ek9wTWctaUxXQ0ZOQVNleXFoQVgyS3NzSzliTTA2dFRzN3NfU29sZzlkbzRyU2xuZ25vVXNQajFsUldvSDJaQ1RMcW9iTDAwOGNRVHYtYWdSQ0k4RmpmeEdsUktOUXliMm1mS19DUWdV?oc=5",
+     "published": "2026-12-01T19:02:48.000Z"
+    },
+    {
+     "outlet": "Punch Newspapers",
+     "title": "FG directs ARCON to enforce 45-day advert payment window for media houses",
+     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQaVkxNk0tSjNBRE4xYmk2WjFyN1ZKM3ZTbE1hbF82ODRXTkN1Mld5MEI5RWNsWjdXUGxvZGd4N1BraTJoZ21qNEhDYXV3YTVzem04YnJhdUN6bGYtY25nWmxPaExuSFAzTHBWelpJSS00ZXd2eVNuRGpOWWJjUE5tRGg1N1NqUTVfX1Q5aU9ZSURGQUR4cS1KRFB1X2ZEcTFsbjBtcUx0M2FlVEZmRVM0TUFWOEhNano2aF9DU0tXUkI1VlItYjVWUDBqcEZGQTlFaFdoR3B2cw?oc=5",
+     "published": "2026-12-01T18:56:58.000Z"
+    }
+   ],
+   "is_bubble_candidate": false
+  },
+  {
+   "id": "s-2026-12-02-c187",
+   "headline": "Meta launches $299 Muse Charm AI wearable pendant",
+   "one_liner": "Meta releases the Muse Charm AI pendant priced at $299 to capture new hardware revenue.",
+   "tldr": "Meta releases the Muse Charm AI pendant priced at $299 to capture new hardware revenue.",
+   "what_happened": [
+    {
+     "text": "Meta launches the Muse Charm AI pendant for $299 as part of a new line of wearable devices.",
+     "cites": [
+      1,
+      2
+     ]
+    }
+   ],
+   "bullets": [
+    {
+     "text": "Meta launches the Muse Charm AI pendant for $299 as part of a new line of wearable devices.",
+     "cites": [
+      1,
+      2
+     ]
+    }
+   ],
+   "numbers": [
+    {
+     "value": "$299",
+     "label": "Muse Charm price"
+    }
+   ],
+   "context": "Meta diversifies revenue hardware streams to offset quarterly advertising income volatility.",
+   "watch_next": "Consumer adoption metrics and developer ecosystem growth for Meta wearables.",
+   "why": {
+    "ceo": "Platform shifts toward wearables alter ad placement opportunities across contextual display ads.",
+    "sales": "Hardware launches offer brands experimental campaign formats outside standard feeds.",
+    "cfo": "Meta's hardware R&D investments impact broader platform ad monetization strategies."
+   },
+   "topic": "Big Tech",
+   "iab": "Computers and Internet",
+   "importance": 40,
+   "relevance": {
+    "ceo": 40,
+    "sales": 30,
+    "cfo": 30
+   },
+   "novelty": 100,
+   "day": 1,
+   "new_today": null,
+   "consensus": "consistent",
+   "consensus_note": "Reports confirm the $299 price tag and retail availability.",
+   "entities": [
+    "Meta"
+   ],
+   "sentiment": "neutral",
+   "so_what": {
+    "ceo": "Expands Meta's closed ecosystem for contextual display ads.",
+    "sales": "New hardware inventory creates alternative targeting surfaces for brand advertisers.",
+    "cfo": "Hardware revenue diversification stabilizes Meta's ad platform pricing."
+   },
+   "ask_team": {
+    "ceo": "Does the Muse Charm introduce new ad inventory formats?",
+    "sales": "Are clients asking about advertising options on Meta wearables?",
+    "cfo": "What share of Meta revenue comes from hardware ventures?"
+   },
+   "outlet_count": 2,
+   "article_count": 2,
+   "sources": [
+    {
+     "outlet": "Financial-News.co.uk",
+     "title": "Meta launches $299 Muse Charm AI pendant amid ad-revenue swings - Financial-News.co.uk",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPV2trSVFlalI0V2tzU1NTV25SeHlsMUpfaGw5NU9YSmpBbFBwbnVMSU51cDc4ZHNabklTZUl4TkF2akMxc1d1RTlJV0VoZDJlOW1Ub2xZenFmdkNpQWpMeU5DY2Z5TllxblhUa3B4cnB1WlBxUjVfdGRtd3ZhVmdLNEtoV2JQaU9ibVQ2R1Y2Q2VrOHJXT1kyb0FuUGU?oc=5",
+     "published": "2026-12-02T00:05:20.000Z"
+    },
+    {
+     "outlet": "techcrunch.com",
+     "title": "Meta&#8217;s Muse Charm is officially on sale",
+     "url": "https://techcrunch.com/2026/12/01/metas-muse-charm-is-officially-on-sale/",
+     "published": "2026-12-01T20:11:18.000Z"
     }
    ],
    "is_bubble_candidate": true

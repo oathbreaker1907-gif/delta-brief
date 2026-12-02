@@ -96,25 +96,25 @@
   "id": "s-2026-11-30-c282",
   "headline": "OpenAI updates ChatGPT ad auctions and retires agent builder",
   "terms": [
-   "chatgpt_ads",
-   "chatgpt",
-   "ads",
-   "openai",
-   "ads_plans",
-   "plans_prompt-level",
-   "prompt-level_reporting",
-   "openai_decides",
-   "decides_chatgpt",
-   "ads_show",
    "ads_auctions",
-   "auctions_lower"
+   "auctions_lower",
+   "lower_bid",
+   "bid_openai",
+   "chatgpt_ads",
+   "auctions",
+   "bid",
+   "lower",
+   "openai",
+   "chatgpt",
+   "ads"
   ],
   "dates": [
    "2026-11-30",
-   "2026-12-01"
+   "2026-12-01",
+   "2026-12-02"
   ],
   "first_seen": "2026-11-30",
-  "last_seen": "2026-12-01"
+  "last_seen": "2026-12-02"
  },
  {
   "id": "s-2026-11-30-c60",
@@ -540,26 +540,27 @@
  },
  {
   "id": "s-2026-11-30-c464",
-  "headline": "Markets Weigh December Fed Rate Hike Amid 3.3% Core PCE",
+  "headline": "US bond yields jump on December Federal Reserve rate hike bets",
   "terms": [
-   "december_fed",
    "fed_rate",
-   "rate_hike",
-   "december",
-   "hike",
    "fed",
+   "rate_hike",
    "rate",
-   "polymarket_prices",
-   "prices_95%",
-   "95%_chance",
-   "chance_december",
-   "pce_3.3%"
+   "hike",
+   "hike_bets",
+   "threaten_recovery",
+   "bets",
+   "threaten",
+   "bond",
+   "rate_hikes",
+   "recovery"
   ],
   "dates": [
-   "2026-11-30"
+   "2026-11-30",
+   "2026-12-02"
   ],
   "first_seen": "2026-11-30",
-  "last_seen": "2026-11-30"
+  "last_seen": "2026-12-02"
  },
  {
   "id": "s-2026-11-30-c434",
@@ -632,26 +633,27 @@
  },
  {
   "id": "s-2026-12-01-c365",
-  "headline": "Apple names 21 news partners for Siri AI responses",
+  "headline": "Apple signs news publishers to power Siri AI answers",
   "terms": [
    "siri",
-   "apple",
    "siri_answers",
-   "answers",
-   "responses",
-   "power",
    "publishers_power",
-   "apple_partners",
+   "answers",
+   "power",
+   "answers_link",
+   "link_use",
+   "apple",
    "publishers",
-   "apple_signs",
-   "power_siri",
-   "siri_responses"
+   "link",
+   "apple_taps",
+   "taps_publishers"
   ],
   "dates": [
-   "2026-12-01"
+   "2026-12-01",
+   "2026-12-02"
   ],
   "first_seen": "2026-12-01",
-  "last_seen": "2026-12-01"
+  "last_seen": "2026-12-02"
  },
  {
   "id": "s-2026-12-01-c220",
@@ -884,26 +886,27 @@
  },
  {
   "id": "s-2026-12-01-c2",
-  "headline": "Nielsen completes acquisition of DoubleVerify for $2.15 billion",
+  "headline": "Nielsen completes DoubleVerify acquisition for $2.15B",
   "terms": [
    "nielsen",
    "doubleverify",
    "nielsen_completes",
    "acquisition",
-   "nielsen_closes",
-   "acquisition_doubleverify",
    "completes",
-   "closes",
-   "deal",
+   "acquisition_doubleverify",
    "completes_acquisition",
-   "doubleverify_deal",
-   "completes_$2.15b"
+   "nielsen_closes",
+   "firm_doubleverify",
+   "doubleverify_acquisition",
+   "closes",
+   "firm"
   ],
   "dates": [
-   "2026-12-01"
+   "2026-12-01",
+   "2026-12-02"
   ],
   "first_seen": "2026-12-01",
-  "last_seen": "2026-12-01"
+  "last_seen": "2026-12-02"
  },
  {
   "id": "s-2026-12-01-c5",
@@ -953,26 +956,27 @@
  },
  {
   "id": "s-2026-12-01-c428",
-  "headline": "Google lets users keep search history and opt out of AI training",
+  "headline": "Google separates AI training from search history after privacy backlash",
   "terms": [
    "search_history",
    "history",
    "training",
-   "history_opt",
-   "opt_training",
    "search",
-   "opt",
+   "google_separates",
+   "separates_training",
+   "training_search",
+   "history_privacy",
+   "privacy_backlash",
    "google",
-   "google_stop",
-   "stop_holding",
-   "holding_search",
-   "history_hostage"
+   "google_allow",
+   "allow_opt"
   ],
   "dates": [
-   "2026-12-01"
+   "2026-12-01",
+   "2026-12-02"
   ],
   "first_seen": "2026-12-01",
-  "last_seen": "2026-12-01"
+  "last_seen": "2026-12-02"
  },
  {
   "id": "s-2026-12-01-c68",
@@ -999,26 +1003,27 @@
  },
  {
   "id": "s-2026-12-01-c437",
-  "headline": "Publisher coalition urges AI assistants to respect blocks",
+  "headline": "SPUR urges five tech firms to honor publisher blocks",
   "terms": [
    "blocks",
    "urges",
    "spur_urges",
    "assistants_respect",
    "respect_blocks",
-   "publisher",
    "spur",
    "respect",
+   "publisher",
    "assistants",
    "urges_five",
    "five_tech",
    "tech_firms"
   ],
   "dates": [
-   "2026-12-01"
+   "2026-12-01",
+   "2026-12-02"
   ],
   "first_seen": "2026-12-01",
-  "last_seen": "2026-12-01"
+  "last_seen": "2026-12-02"
  },
  {
   "id": "s-2026-12-01-c40",
@@ -1061,10 +1066,11 @@
    "unified"
   ],
   "dates": [
-   "2026-12-01"
+   "2026-12-01",
+   "2026-12-02"
   ],
   "first_seen": "2026-12-01",
-  "last_seen": "2026-12-01"
+  "last_seen": "2026-12-02"
  },
  {
   "id": "s-2026-12-01-c113",
@@ -1180,5 +1186,257 @@
   ],
   "first_seen": "2026-12-01",
   "last_seen": "2026-12-01"
+ },
+ {
+  "id": "s-2026-12-02-c461",
+  "headline": "EU designates AWS and Microsoft Azure as gatekeepers",
+  "terms": [
+   "aws_microsoft",
+   "microsoft_azure",
+   "azure",
+   "aws",
+   "microsoft",
+   "azure_gatekeepers",
+   "designate_aws",
+   "designate",
+   "toughen_aws",
+   "gatekeepers",
+   "designates_aws",
+   "azure_gat"
+  ],
+  "dates": [
+   "2026-12-02"
+  ],
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02"
+ },
+ {
+  "id": "s-2026-12-02-c254",
+  "headline": "Google expands publisher tools and AI search click data",
+  "terms": [
+   "build_audience",
+   "search_updates",
+   "updates",
+   "build",
+   "audience",
+   "search",
+   "audience_measure",
+   "measure_performance",
+   "performance_search",
+   "measure",
+   "performance",
+   "tools_decline"
+  ],
+  "dates": [
+   "2026-12-02"
+  ],
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02"
+ },
+ {
+  "id": "s-2026-12-02-c414",
+  "headline": "Google plans fundamental AI shift in core search",
+  "terms": [
+   "google_plans",
+   "plans_fundamental",
+   "fundamental_shift",
+   "shift_core",
+   "core_web",
+   "web_search",
+   "search_raising",
+   "raising_stakes",
+   "stakes_publishers",
+   "publishers_research",
+   "research_discovery",
+   "fundamental"
+  ],
+  "dates": [
+   "2026-12-02"
+  ],
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02"
+ },
+ {
+  "id": "s-2026-12-02-c421",
+  "headline": "Chris Mufarrige faces Senate hearing for FTC nomination",
+  "terms": [
+   "trump_ftc",
+   "ftc_nominee",
+   "deceptive_pricing",
+   "trump",
+   "ftc",
+   "nominee",
+   "crackdown",
+   "deceptive",
+   "pricing",
+   "nominee_pledges",
+   "pledges_crackdown",
+   "crackdown_deceptive"
+  ],
+  "dates": [
+   "2026-12-02"
+  ],
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02"
+ },
+ {
+  "id": "s-2026-12-02-c249",
+  "headline": "Google rebrands Preferred Sources and adds publisher analytics",
+  "terms": [
+   "adds_favorites",
+   "google_adds",
+   "favorites",
+   "adds",
+   "analytics_publishers",
+   "search_analytics",
+   "search",
+   "google",
+   "analytics",
+   "publishers",
+   "favorites_global",
+   "global_search"
+  ],
+  "dates": [
+   "2026-12-02"
+  ],
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02"
+ },
+ {
+  "id": "s-2026-12-02-c345",
+  "headline": "ChatGPT Ads surpasses 100,000 advertisers with mixed results",
+  "terms": [
+   "ads_tops",
+   "tops_advertisers",
+   "advertisers_results",
+   "results_mixed",
+   "chatgpt_ads",
+   "tops",
+   "mixed",
+   "results",
+   "advertisers",
+   "chatgpt",
+   "ads"
+  ],
+  "dates": [
+   "2026-12-02"
+  ],
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02"
+ },
+ {
+  "id": "s-2026-12-02-c34",
+  "headline": "Koddi acquires Subjective to add CTV and commerce data",
+  "terms": [
+   "subjective_expand",
+   "expand_ctv",
+   "ctv",
+   "koddi",
+   "subjective",
+   "expand",
+   "koddi_agrees",
+   "agrees_acquire",
+   "acquire_subjective",
+   "acquire",
+   "koddi_buys",
+   "buys_subjective"
+  ],
+  "dates": [
+   "2026-12-02"
+  ],
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02"
+ },
+ {
+  "id": "s-2026-12-02-c253",
+  "headline": "Google adds AI clicks and query groups to Search Console",
+  "terms": [
+   "search_console",
+   "console",
+   "clicks",
+   "console_clicks",
+   "clicks_ctr",
+   "ctr_dec",
+   "search",
+   "adds_clicks",
+   "clicks_query",
+   "query_groups",
+   "groups_search",
+   "ctr"
+  ],
+  "dates": [
+   "2026-12-02"
+  ],
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02"
+ },
+ {
+  "id": "s-2026-12-02-c607",
+  "headline": "US job openings rise to 7.7 million in October",
+  "terms": [
+   "job_openings",
+   "openings",
+   "job",
+   "records_job",
+   "openings_since",
+   "since",
+   "october",
+   "records",
+   "price_hit",
+   "hit_selling",
+   "selling_pressure",
+   "pressure_rise"
+  ],
+  "dates": [
+   "2026-12-02"
+  ],
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02"
+ },
+ {
+  "id": "s-2026-12-02-c109",
+  "headline": "Nigeria mandates 45-day ad payment window for media houses",
+  "terms": [
+   "directs_arcon",
+   "arcon_enforce",
+   "media_houses",
+   "directs",
+   "arcon",
+   "enforce",
+   "advert",
+   "houses",
+   "payment",
+   "enforce_45-day",
+   "45-day_advert",
+   "advert_payment"
+  ],
+  "dates": [
+   "2026-12-02"
+  ],
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02"
+ },
+ {
+  "id": "s-2026-12-02-c187",
+  "headline": "Meta launches $299 Muse Charm AI wearable pendant",
+  "terms": [
+   "muse_charm",
+   "charm",
+   "muse",
+   "charm_officially",
+   "officially_sale",
+   "officially",
+   "meta_muse",
+   "meta",
+   "meta_launches",
+   "launches_$299",
+   "$299_muse",
+   "charm_pendant"
+  ],
+  "dates": [
+   "2026-12-02"
+  ],
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02"
  }
 ]
