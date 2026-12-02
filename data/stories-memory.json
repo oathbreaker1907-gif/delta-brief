@@ -94,7 +94,7 @@
  },
  {
   "id": "s-2026-11-30-c282",
-  "headline": "OpenAI updates ChatGPT ad auctions and retires agent builder",
+  "headline": "OpenAI updates ad auctions for ChatGPT",
   "terms": [
    "ads_auctions",
    "auctions_lower",
@@ -540,14 +540,14 @@
  },
  {
   "id": "s-2026-11-30-c464",
-  "headline": "US bond yields jump on December Federal Reserve rate hike bets",
+  "headline": "US bond yields rise on December Federal Reserve rate hike bets",
   "terms": [
    "fed_rate",
    "fed",
    "rate_hike",
    "rate",
-   "hike",
    "hike_bets",
+   "hike",
    "threaten_recovery",
    "bets",
    "threaten",
@@ -886,20 +886,20 @@
  },
  {
   "id": "s-2026-12-01-c2",
-  "headline": "Nielsen completes DoubleVerify acquisition for $2.15B",
+  "headline": "Nielsen completes acquisition of DoubleVerify for $2.15B",
   "terms": [
+   "nielsen_completes",
    "nielsen",
    "doubleverify",
-   "nielsen_completes",
-   "acquisition",
    "completes",
-   "acquisition_doubleverify",
-   "completes_acquisition",
-   "nielsen_closes",
-   "firm_doubleverify",
+   "acquisition",
+   "completes_doubleverify",
    "doubleverify_acquisition",
-   "closes",
-   "firm"
+   "$13.60_share",
+   "$13.60",
+   "acquisition_doubleverify",
+   "share",
+   "doubleverify_takeover"
   ],
   "dates": [
    "2026-12-01",
@@ -956,11 +956,11 @@
  },
  {
   "id": "s-2026-12-01-c428",
-  "headline": "Google separates AI training from search history after privacy backlash",
+  "headline": "Google separates AI training from search history settings",
   "terms": [
    "search_history",
-   "history",
    "training",
+   "history",
    "search",
    "google_separates",
    "separates_training",
@@ -1003,7 +1003,7 @@
  },
  {
   "id": "s-2026-12-01-c437",
-  "headline": "SPUR urges five tech firms to honor publisher blocks",
+  "headline": "SPUR urges five tech firms to honor publisher content blocks",
   "terms": [
    "blocks",
    "urges",
@@ -1012,11 +1012,11 @@
    "respect_blocks",
    "spur",
    "respect",
-   "publisher",
    "assistants",
+   "publisher",
    "urges_five",
    "five_tech",
-   "tech_firms"
+   "firms_honor"
   ],
   "dates": [
    "2026-12-01",
@@ -1120,26 +1120,27 @@
  },
  {
   "id": "s-2026-12-01-c32",
-  "headline": "The Trade Desk reports Q3 revenue fall and stock movements",
+  "headline": "The Trade Desk launches free Open Measurement for impressions",
   "terms": [
    "trade_desk",
    "desk",
    "trade",
    "desk_ttd",
-   "ttd",
-   "stock",
    "ttd_stock",
+   "ttd",
+   "measurement",
+   "stock",
+   "open_measurement",
+   "open",
    "desk_stock",
-   "desk_revenue",
-   "revenue_fell",
-   "fell_0.5%",
-   "0.5%_despite"
+   "price_quote"
   ],
   "dates": [
-   "2026-12-01"
+   "2026-12-01",
+   "2026-12-02"
   ],
   "first_seen": "2026-12-01",
-  "last_seen": "2026-12-01"
+  "last_seen": "2026-12-02"
  },
  {
   "id": "s-2026-12-01-c132",
@@ -1189,7 +1190,7 @@
  },
  {
   "id": "s-2026-12-02-c461",
-  "headline": "EU designates AWS and Microsoft Azure as gatekeepers",
+  "headline": "EU designates AWS and Microsoft Azure as Digital Markets Act gatekeepers",
   "terms": [
    "aws_microsoft",
    "microsoft_azure",
@@ -1281,17 +1282,17 @@
  },
  {
   "id": "s-2026-12-02-c249",
-  "headline": "Google rebrands Preferred Sources and adds publisher analytics",
+  "headline": "Google releases AI search click data and rebrands Preferred Sources",
   "terms": [
-   "adds_favorites",
    "google_adds",
+   "adds_favorites",
    "favorites",
    "adds",
    "analytics_publishers",
    "search_analytics",
    "search",
-   "google",
    "analytics",
+   "google",
    "publishers",
    "favorites_global",
    "global_search"
@@ -1326,20 +1327,20 @@
  },
  {
   "id": "s-2026-12-02-c34",
-  "headline": "Koddi acquires Subjective to add CTV and commerce data",
+  "headline": "Koddi acquires Subjective to add commerce data to CTV",
   "terms": [
+   "koddi",
+   "subjective",
    "subjective_expand",
    "expand_ctv",
    "ctv",
-   "koddi",
-   "subjective",
+   "koddi_buys",
+   "buys_subjective",
+   "buys",
    "expand",
    "koddi_agrees",
    "agrees_acquire",
-   "acquire_subjective",
-   "acquire",
-   "koddi_buys",
-   "buys_subjective"
+   "acquire_subjective"
   ],
   "dates": [
    "2026-12-02"
@@ -1377,9 +1378,9 @@
    "job_openings",
    "openings",
    "job",
+   "since",
    "records_job",
    "openings_since",
-   "since",
    "october",
    "records",
    "price_hit",
@@ -1418,20 +1419,158 @@
  },
  {
   "id": "s-2026-12-02-c187",
-  "headline": "Meta launches $299 Muse Charm AI wearable pendant",
+  "headline": "Meta prices Muse Charm AI pendant at 299 dollars",
   "terms": [
    "muse_charm",
    "charm",
    "muse",
+   "meta_prices",
+   "prices_muse",
+   "dollars",
+   "meta",
+   "prices",
    "charm_officially",
    "officially_sale",
-   "officially",
-   "meta_muse",
-   "meta",
-   "meta_launches",
-   "launches_$299",
-   "$299_muse",
-   "charm_pendant"
+   "charm_pendant",
+   "pendant_dollars"
+  ],
+  "dates": [
+   "2026-12-02"
+  ],
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02"
+ },
+ {
+  "id": "s-2026-12-02-c1",
+  "headline": "Google updates Search Console with AI Overview and AI Mode traffic tracking",
+  "terms": [
+   "google_search",
+   "google",
+   "search",
+   "agent",
+   "search_set",
+   "set_become",
+   "become_agent",
+   "console_sends",
+   "sends_google",
+   "google_publisher",
+   "publisher_pulse",
+   "pulse_survey"
+  ],
+  "dates": [
+   "2026-12-02"
+  ],
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02"
+ },
+ {
+  "id": "s-2026-12-02-c179",
+  "headline": "The Trade Desk challenges tech giants as EU proposes digital tax",
+  "terms": [
+   "google_meta",
+   "meta_amazon",
+   "desk_takes",
+   "takes_google",
+   "amazon_gets",
+   "gets_credit",
+   "credit_sale",
+   "proposes_digital",
+   "digital_services",
+   "services_tax",
+   "tax_targeting",
+   "targeting_google"
+  ],
+  "dates": [
+   "2026-12-02"
+  ],
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02"
+ },
+ {
+  "id": "s-2026-12-02-c473",
+  "headline": "Indian companies prepare for data privacy under the DPDP Act",
+  "terms": [
+   "dpdp_act",
+   "dpdp",
+   "act",
+   "indian",
+   "indian_preparing",
+   "preparing_era",
+   "era_data",
+   "privacy_under",
+   "under_dpdp",
+   "indian_firms",
+   "firms_lag",
+   "lag_data"
+  ],
+  "dates": [
+   "2026-12-02"
+  ],
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02"
+ },
+ {
+  "id": "s-2026-12-02-c579",
+  "headline": "Gold declines as US jobs data bolsters rate hike bets",
+  "terms": [
+   "jobs_data",
+   "jobs",
+   "data_focus",
+   "dollar",
+   "u.s_jobs",
+   "gold",
+   "data",
+   "gold_declines",
+   "declines_firm",
+   "firm_dollar",
+   "dollar_weighs",
+   "focus"
+  ],
+  "dates": [
+   "2026-12-02"
+  ],
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02"
+ },
+ {
+  "id": "s-2026-12-02-c517",
+  "headline": "S&P 500 and Nasdaq rally as Nvidia gains 3%",
+  "terms": [
+   "stock_market",
+   "market",
+   "stock",
+   "dec_huge",
+   "huge_stock",
+   "dec",
+   "huge",
+   "market_nasdaq",
+   "nasdaq_rally",
+   "rally_nvidia",
+   "nvidia_gains",
+   "market_stock"
+  ],
+  "dates": [
+   "2026-12-02"
+  ],
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02"
+ },
+ {
+  "id": "s-2026-12-02-c246",
+  "headline": "Scotiabank upgrades Meta Platforms to buy with $885 target",
+  "terms": [
+   "meta_platforms",
+   "platforms_stock",
+   "platforms",
+   "stock_citizens",
+   "citizens_jmp",
+   "jmp_reiterates",
+   "reiterates_885-dollar",
+   "885-dollar_target",
+   "stock_rises",
+   "rises_scotiabank",
+   "scotiabank_upgrades",
+   "upgrades_buy"
   ],
   "dates": [
    "2026-12-02"
