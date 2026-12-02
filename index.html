@@ -86,7 +86,12 @@
       <div class="nav__item"><a class="nav__link" href="about.html">About</a></div>
     </nav>
     <div class="nav__actions">
-      <a class="nav__link" href="#start" id="navRole">Reading as CEO</a>
+      <a class="nav-timer" id="navTimer" href="#how" title="The brief rebuilds itself every six hours">
+        <svg class="nav-timer__ring" viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="18" r="15"/><circle class="fill" id="navTimerFill" cx="18" cy="18" r="15"/></svg>
+        <span class="nav-timer__txt"><b id="navTimerNext">Next brief soon</b><span id="navTimerAgo">Loading</span></span>
+      </a>
+      <button class="nav-act" type="button" id="listenBtn" aria-pressed="false" title="Read the brief aloud"><svg class="act-ic ic-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M11 5 6 9H2v6h4l5 4V5z"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/></svg><span class="eq" aria-hidden="true"><i></i><i></i><i></i></span><span class="lbl">Listen</span></button>
+      <button class="nav-act" type="button" id="refreshBtn" title="Fetch today's news again"><svg class="act-ic ic-spin" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12a9 9 0 0 0-9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/><path d="M3 12a9 9 0 0 0 9 9 9.75 9.75 0 0 0 6.74-2.74L21 16"/><path d="M16 16h5v5"/></svg><span class="lbl">Refresh</span></button>
       <a class="btn btn--primary" href="#brief" data-set-mode="tea">Read the tea</a>
     </div>
     <button class="nav__toggle" type="button" aria-expanded="false" aria-label="Menu">
@@ -194,10 +199,6 @@
           <button class="tab" role="radio" aria-checked="false" data-role="sales">Head of Sales</button>
           <button class="tab" role="radio" aria-checked="false" data-role="cfo">CFO</button>
         </div>
-        <div class="tools">
-          <button class="btn btn--primary act-btn" type="button" id="listenBtn" aria-pressed="false"><svg class="act-ic ic-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M11 5 6 9H2v6h4l5 4V5z"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/></svg><span class="eq" aria-hidden="true"><i></i><i></i><i></i></span><span class="lbl">Listen to the brief</span></button>
-          <button class="btn btn--primary act-btn" type="button" id="refreshBtn"><svg class="act-ic ic-spin" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12a9 9 0 0 0-9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/><path d="M3 12a9 9 0 0 0 9 9 9.75 9.75 0 0 0 6.74-2.74L21 16"/><path d="M16 16h5v5"/></svg><span class="lbl">Refresh now</span></button>
-        </div>
       </div>
       <p class="status t-small" id="status" aria-live="polite"></p>
       <dl class="legend">
@@ -209,7 +210,7 @@
 
       <div role="tabpanel" id="panel-tea" aria-labelledby="tab-tea">
         <div class="grid tea">
-          <ol class="tea-list span-7" id="teaList"></ol>
+          <div class="tea-cards span-7" id="teaList"></div>
           <div class="span-5 stack-4">
             <article class="card moves">
               <h3>Your three moves this week</h3>

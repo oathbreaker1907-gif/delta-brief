@@ -123,12 +123,58 @@ async function renderStatement() {
 }
 
 // ---------------------------------------------------------------- render: reader
+// The GitHub timer runs at :17 past 00, 06, 12 and 18 UTC. Works out when the next brief lands.
+const SLOTS_UTC = [0, 6, 12, 18], SLOT_MIN = 17;
+function schedule() {
+  const now = Date.now(), gen = new Date(state.brief.generated_at).getTime();
+  const d0 = new Date(); d0.setUTCHours(0, SLOT_MIN, 0, 0);
+  const slots = [];
+  for (let day = -1; day <= 1; day++) for (const h of SLOTS_UTC) slots.push(d0.getTime() + day * 864e5 + h * 3600e3);
+  const next = slots.find((t) => t > now);
+  const prev = [...slots].reverse().find((t) => t <= now);
+  // a run takes ~6 minutes and GitHub can start it late, so treat the first 45 minutes after a slot as "on its way"
+  const due = gen < prev - 60e3 && now - prev < 45 * 60e3;
+  return { now, gen, next, prev, due, span: 6 * 3600e3 };
+}
+const dur = (ms) => {
+  const m = Math.max(0, Math.round(ms / 60000)), h = Math.floor(m / 60);
+  return h ? `${h}h ${String(m % 60).padStart(2, "0")}m` : `${m}m`;
+};
 function renderStatus() {
   if (refreshing) return;
-  const b = state.brief;
-  const next = new Date(new Date(b.generated_at).getTime() + (b.refresh_hours || 6) * 3600e3);
-  const mins = Math.max(0, Math.round((next - Date.now()) / 60000));
-  $("#status").textContent = `Updated ${timeAgo(b.generated_at)}. ${mins > 0 ? `Next automatic refresh in ${mins >= 60 ? Math.round(mins / 60) + " h" : mins + " min"}.` : "Automatic refresh due."}${b.grounded ? " Facts checked against live Google Search results." : ""}`;
+  const b = state.brief, k = schedule();
+  const at = new Date(k.next).toLocaleTimeString([], { hour: "numeric", minute: "2-digit" });
+  $("#status").textContent = `Updated ${timeAgo(b.generated_at)}. ${k.due ? "The next brief is being written now." : `Next brief in ${dur(k.next - k.now)}, around ${at}.`}${b.grounded ? " Facts checked against live Google Search results." : ""}`;
+}
+function tickNavTimer() {
+  if (!state.brief) return;
+  const k = schedule();
+  const left = k.next - k.now;
+  $("#navTimerNext").textContent = refreshing ? "Refreshing now" : k.due ? "New brief on its way" : `Next brief in ${left < 3600e3 ? `${Math.floor(left / 60e3)}m ${String(Math.floor((left % 60e3) / 1000)).padStart(2, "0")}s` : dur(left)}`;
+  $("#navTimerAgo").textContent = `Updated ${timeAgo(state.brief.generated_at)}`;
+  const C = 2 * Math.PI * 15;
+  $("#navTimerFill").style.strokeDasharray = String(C);
+  $("#navTimerFill").style.strokeDashoffset = String(C * Math.min(1, left / k.span));
+  $("#navTimer").classList.toggle("is-due", k.due || refreshing);
+  $("#navTimer").title = k.due ? "A new brief is being written" : `Next brief around ${new Date(k.next).toLocaleTimeString([], { hour: "numeric", minute: "2-digit" })}. Updated ${timeAgo(state.brief.generated_at)}.`;
+}
+
+// small pieces shared by the cards and the full story
+const TREND = { rising: ["▲", "Rising"], steady: ["●", "Steady"], fading: ["▼", "Fading"], new: ["✦", "New"] };
+function trendChip(s) {
+  const t = s.trend || (s.day > 1 ? "steady" : "new");
+  const [ic, label] = TREND[t] || TREND.steady;
+  return `<span class="trend trend--${t}"><i aria-hidden="true">${ic}</i>${label}</span>`;
+}
+function readMins(s) {
+  const txt = [s.dek, s.before, s.new_today, s.context, s.watch_next, ...facts(s).map((x) => x.text), ...(s.timeline || []).map((x) => x.text), why(s, state.role)].filter(Boolean).join(" ");
+  return Math.max(1, Math.round(txt.split(/\s+/).length / 200));
+}
+function citeLinks(s, arr) {
+  return (arr || []).filter((n) => s.sources?.[n - 1]).map((n) => `<a class="cite" href="${esc(s.sources[n - 1].url)}" target="_blank" rel="noopener" title="${esc(outletName(s.sources[n - 1].outlet))}">${n}</a>`).join("");
+}
+function storyMeta(s) {
+  return `<div class="st-meta"><span>${plural(s.outlet_count || (s.sources || []).length || 1, "source")}</span><span>${readMins(s)} min read</span>${trendChip(s)}${s.consensus === "contested" ? `<span class="st-flag">Contested</span>` : ""}${s.day > 1 ? `<span class="st-day">Day ${s.day}</span>` : ""}</div>`;
 }
 
 function renderTea(animate) {
@@ -137,14 +183,26 @@ function renderTea(animate) {
   list.innerHTML = dg.tea
     .map((t, i) => {
       const s = S(t.id);
-      return `<li style="--i:${i}">
-        <span class="n" aria-hidden="true">${i + 1}</span>
-        <div class="tea-body">
-          <p class="line"><span class="sr-only">${i + 1}. </span>${esc(t.line)}</p>
-          ${t.so_what ? `<p class="tea-sw"><span>For Media.net</span>${esc(t.so_what)}</p>` : ""}
-          <div class="tea-meta"><span class="tea-tag">${s.day > 1 ? `Day ${s.day} of this story` : "New today"}</span><span class="tea-tag">${esc(s.topic)}</span>${consensus(s)}<a class="link" href="#st-${esc(s.id)}" data-open="${esc(s.id)}">See the receipts</a></div>
-        </div>
-      </li>`;
+      if (!s) return "";
+      const open = `<a class="st-open" href="#st-${esc(s.id)}" data-open="${esc(s.id)}">Read the full story<svg viewBox="0 0 12 12" aria-hidden="true"><path d="M1 6h8"/><path d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a>`;
+      const sw = t.so_what || s.so_what?.[r];
+      if (i === 0) {
+        const pts = facts(s).slice(0, 3);
+        return `<article class="tcard tcard--lead" style="--i:${i}">
+          <p class="tcard__kick"><span class="tcard__n">The one thing</span><span>${esc(s.topic)}</span></p>
+          <h3>${esc(s.headline || t.line)}</h3>
+          <p class="tcard__dek">${esc(s.dek || t.line)}</p>
+          ${pts.length ? `<ul class="tcard__pts">${pts.map((x) => `<li>${esc(x.text)}${citeLinks(s, x.cites)}</li>`).join("")}</ul>` : ""}
+          ${sw ? `<div class="tcard__why"><b>Why it matters to the ${esc(ROLES[r].name)}</b><p>${esc(sw)}</p></div>` : ""}
+          <div class="tcard__foot">${storyMeta(s)}${open}</div>
+        </article>`;
+      }
+      return `<article class="tcard" style="--i:${i}">
+        <p class="tcard__kick"><span class="tcard__n">${i + 1}</span><span>${esc(s.topic)}</span>${trendChip(s)}</p>
+        <h4>${esc(t.line)}</h4>
+        ${sw ? `<p class="tcard__sw"><b>For Media.net</b>${esc(sw)}</p>` : ""}
+        <div class="tcard__foot">${consensus(s)}${open}</div>
+      </article>`;
     })
     .join("");
   $("#moves").innerHTML = dg.moves
@@ -159,26 +217,40 @@ function renderTea(animate) {
 
 function dossierHtml(s, i) {
   const r = state.role;
-  const cites = (arr) =>
-    (arr || []).filter((n) => s.sources?.[n - 1]).map((n) => `<a class="cite" href="${esc(s.sources[n - 1].url)}" target="_blank" rel="noopener" title="${esc(outletName(s.sources[n - 1].outlet))}">${n}</a>`).join("");
   const nums = (s.numbers || []).filter((n) => n.value);
+  const tl = (s.timeline || []).filter((e) => e.date && e.text);
+  const sides = (s.sides || []).filter((x) => x.claim);
+  const persp = (s.perspectives || []).filter((x) => x.text);
+  const terms = (s.terms || []).filter((x) => x.term);
+  const opin = new Set(s.opinion_cites || []);
+  const src = (n) => s.sources?.[n - 1];
+  const STANCE = { for: "For", against: "Against", nuanced: "Nuanced" };
   return `<article class="card dossier" id="st-${esc(s.id)}" data-id="${esc(s.id)}" style="--i:${i}">
-    <div class="dossier__head">
-      <div class="chips">${s.day > 1 ? `<span class="chip chip--day">Day ${s.day} of this story</span>` : `<span class="chip">New today</span>`}<span class="chip">${esc(s.topic)}</span>${consensus(s)}</div>
+    <header class="dossier__head">
+      <p class="tcard__kick"><span>${esc(s.topic)}</span>${trendChip(s)}${s.day > 1 ? `<span class="st-day">Day ${s.day} of this story</span>` : `<span class="st-day">New today</span>`}</p>
       <h4>${esc(s.headline)}</h4>
-      <p class="one">${esc(one(s))}</p>
-      ${nums.length ? `<dl class="facts">${nums.map((n) => `<div><dt>${esc(n.label)}</dt><dd>${esc(n.value)}</dd></div>`).join("")}</dl>` : ""}
-    </div>
-    <div class="dcol">
-      ${s.new_today ? `<p class="newtoday"><b>New today:</b> ${esc(s.new_today)}</p>` : ""}
-      <div><h5>What happened</h5><ul>${facts(s).map((b) => `<li>${esc(b.text)}${cites(b.cites)}</li>`).join("")}</ul></div>
-      ${s.context ? `<div><h5>Background</h5><p>${esc(s.context)}</p></div>` : ""}
-      ${s.watch_next ? `<div><h5>Watch next</h5><p>${esc(s.watch_next)}</p></div>` : ""}
-    </div>
-    <div class="dcol">
-      <div><h5>Why it matters to Media.net's ${esc(ROLES[r].name)}</h5><p>${esc(why(s, r))}</p></div>
-      ${s.ask_team?.[r] ? `<div class="ask"><p><b>Ask your team:</b> ${esc(s.ask_team[r])}</p></div>` : ""}
-      <div><h5>Receipts</h5><ol class="receipts">${(s.sources || []).map((a, k) => `<li><span class="k">${k + 1}</span><a href="${esc(a.url)}" target="_blank" rel="noopener">${esc(a.title)} <span>${esc(outletName(a.outlet))}</span></a></li>`).join("")}</ol></div>
+      ${s.dek ? `<p class="dek">${esc(s.dek)}</p>` : `<p class="dek">${esc(one(s))}</p>`}
+      ${storyMeta(s)}
+    </header>
+    <div class="dossier__grid">
+      <div class="dossier__main">
+        ${s.before || s.new_today ? `<div class="knew">
+          <div><h5>What you knew before</h5><p>${esc(s.before || s.context || "This is a new story today.")}</p></div>
+          <div class="knew__new"><h5>What's new today</h5><p>${esc(s.new_today || one(s))}</p></div>
+        </div>` : ""}
+        <div><h5>The facts</h5><ul class="facts-list">${facts(s).map((b) => `<li>${esc(b.text)}${citeLinks(s, b.cites)}</li>`).join("")}</ul></div>
+        ${tl.length >= 2 ? `<div><h5>How the story developed</h5><ol class="tline">${tl.map((e) => `<li><time>${esc(e.date)}</time><span>${esc(e.text)}${citeLinks(s, e.cites)}</span></li>`).join("")}</ol></div>` : ""}
+        ${sides.length === 2 ? `<div><h5>Sources disagree</h5><div class="sides">${sides.map((x, k) => `<div><b>Version ${"AB"[k]}${src(x.cite) ? ` · ${esc(outletName(src(x.cite).outlet))}` : ""}</b><p>${esc(x.claim)}</p></div>`).join("")}</div></div>` : s.consensus === "contested" && s.consensus_note ? `<div><h5>Sources disagree</h5><p>${esc(s.consensus_note)}</p></div>` : ""}
+        ${persp.length ? `<div><h5>Perspectives</h5><ul class="persp">${persp.map((x) => `<li><span class="stance stance--${esc(x.stance)}">${STANCE[x.stance] || "View"}</span><p><b>${esc(x.who || "")}</b> ${esc(x.text)}${citeLinks(s, [x.cite])}</p></li>`).join("")}</ul></div>` : ""}
+        ${s.context && s.before ? `<div><h5>Background</h5><p>${esc(s.context)}</p></div>` : !s.before && !s.new_today && s.context ? `<div><h5>Background</h5><p>${esc(s.context)}</p></div>` : ""}
+      </div>
+      <aside class="dossier__side">
+        <div class="why-box"><h5>Why it matters to Media.net's ${esc(ROLES[r].name)}</h5><p>${esc(why(s, r))}</p>${s.ask_team?.[r] ? `<p class="ask"><b>Ask your team:</b> ${esc(s.ask_team[r])}</p>` : ""}</div>
+        ${nums.length ? `<dl class="facts">${nums.map((n) => `<div><dt>${esc(n.label)}</dt><dd>${esc(n.value)}</dd></div>`).join("")}</dl>` : ""}
+        ${s.watch_next ? `<div class="watch"><h5>Watch next</h5><p>${esc(s.watch_next)}</p></div>` : ""}
+        ${terms.length ? `<div><h5>Key terms</h5><dl class="terms">${terms.map((x) => `<div><dt>${esc(x.term)}</dt><dd>${esc(x.meaning)}</dd></div>`).join("")}</dl></div>` : ""}
+        <div><h5>Sources (${(s.sources || []).length})</h5><ol class="receipts">${(s.sources || []).map((a, k) => `<li><span class="k">${k + 1}</span><a href="${esc(a.url)}" target="_blank" rel="noopener">${esc(a.title)}<span>${esc(outletName(a.outlet))}${a.published ? ` · ${esc(new Date(a.published).toLocaleDateString("en-GB", { day: "numeric", month: "short" }))}` : ""}${opin.has(k + 1) ? ` · <em>opinion</em>` : ""}</span></a></li>`).join("")}</ol></div>
+      </aside>
     </div>
     <div class="dossier__acts">
       <button class="btn btn--secondary btn--sm" type="button" data-act="more">More like this</button>
@@ -217,7 +289,6 @@ function renderReader(animate) {
   $("#briefSub").textContent = state.mode === "tea" ? `${n} lines, three moves, two minutes.` : "Every story in full, with its sources.";
   $$("#roles [data-role], #roleCards [data-role]").forEach((b) => b.setAttribute("aria-checked", String(b.dataset.role === r)));
   $("#asRole").textContent = `the ${ROLES[r].name} of Media.net`;
-  $("#navRole").textContent = `Reading as ${ROLES[r].name}`;
   $("#dockRole span").textContent = ROLES[r].name;
   renderTea(animate);
   renderFull(animate);
@@ -373,7 +444,7 @@ function stopListening() {
   synth?.cancel();
   const b = $("#listenBtn");
   b.setAttribute("aria-pressed", "false");
-  $(".lbl", b).textContent = "Listen to the brief";
+  $(".lbl", b).textContent = "Listen";
   $$(".is-reading").forEach((x) => x.classList.remove("is-reading"));
 }
 $("#listenBtn").addEventListener("click", () => {
@@ -382,7 +453,7 @@ $("#listenBtn").addEventListener("click", () => {
   const r = state.role, dg = digest(r);
   speaking = true;
   $("#listenBtn").setAttribute("aria-pressed", "true");
-  $("#listenBtn .lbl").textContent = "Stop listening";
+  $("#listenBtn .lbl").textContent = "Stop";
   const voice = synth.getVoices().find((v) => /en-(IN|GB|US)/.test(v.lang));
   const say = (t, end) => { const u = new SpeechSynthesisUtterance(t); if (voice) u.voice = voice; u.rate = 1.05; if (end) u.onend = end; synth.speak(u); };
   say(`The tea for Media.net's ${ROLES[r].name}. ${dg.picture}`);
@@ -440,7 +511,7 @@ async function refreshNow(auto = false) {
   } finally {
     refreshing = false;
     btn.classList.remove("is-busy");
-    $(".lbl", btn).textContent = "Refresh now";
+    $(".lbl", btn).textContent = "Refresh";
     renderStatus();
   }
 }
@@ -742,7 +813,7 @@ new MutationObserver(() => {
   $("#dockListen span").textContent = $("#listenBtn").getAttribute("aria-pressed") === "true" ? "Stop" : "Listen";
   $("#dockRefresh").classList.toggle("is-busy", $("#refreshBtn").classList.contains("is-busy"));
   $("#dockRefresh span").textContent = $("#refreshBtn").classList.contains("is-busy") ? "Refreshing" : "Refresh";
-}).observe($("#brief .tools"), { subtree: true, attributes: true, childList: true, characterData: true });
+}).observe($(".nav__actions"), { subtree: true, attributes: true, childList: true, characterData: true });
 $("#dockPause").addEventListener("click", (e) => {
   const on = !document.documentElement.classList.contains("calm");
   document.documentElement.classList.toggle("calm", on);
@@ -753,11 +824,11 @@ $("#dockPause").addEventListener("click", (e) => {
 // ---------------------------------------------------------------- refresh countdown (beside the pipeline heading)
 function tickClock() {
   if (!state.brief) return;
-  const span = (state.brief.refresh_hours || 6) * 3600e3;
-  const next = new Date(state.brief.generated_at).getTime() + span;
-  const left = Math.max(0, next - Date.now());
+  tickNavTimer();
+  const k = schedule(), span = k.span;
+  const left = Math.max(0, k.next - k.now);
   const h = Math.floor(left / 3600e3), m = Math.floor((left % 3600e3) / 60e3), sec = Math.floor((left % 60e3) / 1000);
-  $("#clockT").textContent = left ? `${h} h ${String(m).padStart(2, "0")} m ${String(sec).padStart(2, "0")} s` : "due now";
+  $("#clockT").textContent = k.due ? "being written" : `${h} h ${String(m).padStart(2, "0")} m ${String(sec).padStart(2, "0")} s`;
   $("#clockFill").style.strokeDashoffset = String(326.7 * (left / span));
   const ticks = $("#clockTicks");
   if (!ticks.childElementCount) {

@@ -152,45 +152,88 @@ ${lines}`;
 
 const USE_SEARCH = process.env.GEMINI_SEARCH !== "0";
 
+// "2 Dec" style dates in IST, for timelines
+function shortDate(d) {
+  return new Date(d).toLocaleDateString("en-GB", { day: "numeric", month: "short", timeZone: "Asia/Kolkata" });
+}
+// Merge remembered events with the model's dated events; one line per date, oldest first.
+function mergeTimeline(prev = [], next = []) {
+  const MONTHS = ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
+  const key = (d) => { const m = String(d || "").match(/(\d{1,2})\s*([A-Za-z]{3})/); return m ? MONTHS.indexOf(m[2][0].toUpperCase() + m[2].slice(1, 3).toLowerCase()) * 40 + +m[1] : 999; };
+  const byDate = new Map();
+  for (const e of [...(prev || []), ...(next || [])]) {
+    if (!e?.date || !e?.text) continue;
+    byDate.set(e.date, { date: e.date, text: e.text, cites: e.cites || [] });
+  }
+  // a timeline that runs over New Year sorts Dec before Jan
+  const nowM = new Date().getMonth();
+  const k = (e) => { const v = key(e.date); return v > (nowM + 1) * 40 + 31 ? v - 12 * 40 : v; };
+  return [...byDate.values()].sort((a, b) => k(a) - k(b)).slice(-6);
+}
+// Rising if more outlets carry it than on its last day, fading if fewer, otherwise steady.
+function trendOf(c) {
+  const hist = (c.memory?.outlets || []).filter((o) => o.date !== istDate(new Date()));
+  const last = hist[hist.length - 1];
+  if (!c.memory || !last) return c.outlets >= 3 ? "rising" : "new";
+  if (c.outlets > last.n) return "rising";
+  if (c.outlets < last.n) return "fading";
+  return "steady";
+}
+
 async function deepSummaries(batch) {
   const blocks = batch
     .map((s) => {
+      const hist = (s.memory?.events || []).slice(-4).map((e) => `  ${e.date}: ${e.text}`).join("\n");
       const prev = s.memory
-        ? `PREVIOUSLY (day ${s.memory.day}, last seen ${s.memory.last_seen}): ${s.memory.headline}. ${s.memory.tldr}`
+        ? `PREVIOUSLY (tracked ${s.memory.day} day(s), last seen ${s.memory.last_seen}): ${s.memory.headline}. ${s.memory.tldr || ""}${hist ? `\nEARLIER EVENTS:\n${hist}` : ""}`
         : "PREVIOUSLY: none (new story)";
       const src = s.sources
-        .map((a, i) => `[${i + 1}] ${a.outlet}: ${a.title}${a.snippet ? " | " + a.snippet.slice(0, 280) : ""}`)
+        .map((a, i) => `[${i + 1}] ${a.outlet}${a.published ? ` (${String(a.published).slice(0, 10)})` : ""}: ${a.title}${a.snippet ? " | " + a.snippet.slice(0, 420) : ""}`)
         .join("\n");
-      const more = s.arts.slice(0, 14).map((a) => `- ${a.title}`).join("\n");
+      const more = s.arts.slice(0, 16).map((a) => `- ${a.title}`).join("\n");
       return `### id=${s.cid}\n${prev}\nNUMBERED SOURCES:\n${src}\nOTHER HEADLINES IN THIS CLUSTER:\n${more}`;
     })
     .join("\n\n");
-  const prompt = `You are writing dossier entries for Media.net's leaders. For each story:
-1. Work out what actually happened. ${USE_SEARCH ? "Use Google Search to read the latest reporting on it, so you have the facts, not just headlines." : "Use the sources and headlines given."}
-2. Write tight, specific copy: names, numbers, dates, in the house style.
-3. Every "what_happened" bullet cites the numbered sources that support it. Never invent a figure.
+  const prompt = `You are the editor of a morning brief for Media.net's leaders. For each story below, write the full story page a busy executive reads instead of opening eight tabs.
+1. Work out what actually happened. ${USE_SEARCH ? "Use Google Search to read the latest reporting on it, so you have the facts, numbers and dates, not just headlines." : "Use the sources and headlines given."}
+2. Write tight, specific copy in the house style. Every fact bullet cites the numbered sources that support it. Never invent a figure, a date or a quote.
+3. Fill every field you can support from the sources. Leave a field empty ([] or null) only if the sources truly have nothing for it.
+
+Example of the depth wanted (a different topic):
+ headline: "RBI set for a second rate hike on 4 Dec; the fight is over how big"
+ dek: "The RBI is widely expected to raise rates again on 4 Dec. The live debate is now 25 or 50 basis points, and that choice sets borrowing costs into 2027."
+ facts: "SBI Research says 25 bp is enough and warns that a 50 bp 'jumbo' hike could trigger capital outflows." / "A Reuters poll shows 56 of 61 economists expect 25 bp now."
+ why: "Borrowing costs rise again. Revisit capex timing and working-capital lines now; a 50 bp surprise would hit rate-sensitive demand first."
+
 Return ONLY JSON: {"stories":[{
  "id":"<id>",
- "headline":"plain and factual, <=11 words, no clickbait",
- "one_liner":"<=18 words: who did what, with the key number or date if the sources give one. Facts only, no opinion",
- "what_happened":[{"text":"<=28 words, concrete","cites":[numbers]}],   // 2-3 bullets
- "numbers":[{"value":"e.g. $2.1B, 18%, 3 Dec","label":"<=5 words"}],   // 0-3, only figures you actually found
- "context":"<=40 words of background a busy reader needs",
- "watch_next":"<=20 words: the next date, decision or signal to watch",
+ "headline":"<=14 words. The news plus what is at stake or open, with a name and a number or date. Not a label.",
+ "dek":"2 sentences, <=45 words: what is happening, and what it changes",
+ "one_liner":"<=18 words: who did what, with the key number or date. Facts only",
+ "what_happened":[{"text":"<=32 words, one concrete fact with names and numbers","cites":[numbers]}],   // 3-5 bullets, each a different fact
+ "before":"<=30 words: what a reader knew before today (from PREVIOUSLY, or the background if new)",
+ "new_today":"<=26 words: what is new in this edition versus PREVIOUSLY, or null if the story is new",
+ "timeline":[{"date":"e.g. 7 Oct","text":"<=16 words","cites":[numbers]}],   // 2-5 dated events, oldest first, only dates you found
+ "numbers":[{"value":"e.g. $2.15B, 18%, 3 Dec","label":"<=5 words"}],   // 0-4
+ "sides":[{"cite":number,"claim":"<=22 words"}],   // exactly 2 if sources disagree on a fact or forecast, else []
+ "perspectives":[{"stance":"for"|"against"|"nuanced","who":"person, firm or outlet","text":"<=24 words","cite":number}],   // 0-3 views or opinions in the sources
+ "context":"<=50 words of background a busy reader needs",
+ "watch_next":"<=22 words: the next dated event, decision or filing. Name it; don't write 'monitor' or 'watch for'",
+ "terms":[{"term":"jargon word from this story","meaning":"<=18 words, plain English"}],   // 0-3
+ "opinion_cites":[numbers],   // which numbered sources are opinion or analysis, not reporting
  "consensus":"consistent" | "contested",
  "consensus_note":"<=18 words; if contested, who disagrees about what",
- "new_today":"<=22 words on what changed vs PREVIOUSLY, or null",
  "entities":["up to 5"],
  "sentiment":"positive" | "negative" | "neutral" | "mixed",
- "so_what":{"ceo":"<=16 words: the consequence for Media.net in this role's terms, naming the affected line of business. e.g. 'Gives our contextual pitch a ready answer for privacy-first advertisers'","sales":"... in client and revenue terms","cfo":"... in revenue, margin or cash terms"},
- "why":{"ceo":"<=45 words: why this matters to Media.net's CEO, with the mechanism (revenue, partners, regulation, competition)","sales":"... for the Head of Sales","cfo":"... for the CFO"},
+ "so_what":{"ceo":"<=16 words: the consequence for Media.net in this role's terms, naming the affected line of business","sales":"... in client and revenue terms","cfo":"... in revenue, margin or cash terms"},
+ "why":{"ceo":"2-3 sentences, <=60 words: the mechanism (how this reaches Media.net's revenue, partners, costs or rules), then one concrete thing to do","sales":"... for the Head of Sales","cfo":"... for the CFO"},
  "ask_team":{"ceo":"one meeting-ready question, <=18 words","sales":"...","cfo":"..."}
 }]}
 
 ${blocks}`;
   if (USE_SEARCH) {
     try {
-      return await geminiJson(prompt, { system: SYSTEM, temperature: 0.3, search: true, timeoutMs: 90000 });
+      return await geminiJson(prompt, { system: SYSTEM, temperature: 0.3, search: true, timeoutMs: 120000 });
     } catch (e) {
       log("search-grounded call failed, falling back to sources only:", e.message.slice(0, 160));
     }
@@ -291,7 +334,10 @@ function polishDigest(d, p, stories) {
     .map((m) => ({ text: m.text.trim(), id: byId.has(m.id) ? m.id : null }));
   return {
     big_picture: d?.big_picture || "",
-    themes: (d?.themes || []).map((t) => ({ name: t.name, take: t.take, ids: (t.ids || []).filter((x) => byId.has(x)) })).filter((t) => t.ids.length).slice(0, 3),
+    themes: (d?.themes || [])
+      .filter((t) => t?.name && t?.take)
+      .map((t) => ({ name: t.name, take: t.take, ids: (t.ids || t.story_ids || []).map((x) => (byId.has(x) ? x : stories.find((s) => x && (s.id.endsWith(String(x)) || s.headline === x))?.id)).filter(Boolean) }))
+      .slice(0, 3),
     moves: moves.map((m) => m.text),
     move_ids: moves.map((m) => m.id),
     tea: tea.slice(0, 5),
@@ -526,11 +572,19 @@ async function main() {
         headline: d.headline,
         one_liner: d.one_liner || d.tldr,
         tldr: d.one_liner || d.tldr,
-        what_happened: (d.what_happened || d.bullets || []).slice(0, 3),
-        bullets: (d.what_happened || d.bullets || []).slice(0, 3),
-        numbers: (d.numbers || []).filter((n) => n && n.value).slice(0, 3),
+        dek: d.dek || null,
+        what_happened: (d.what_happened || d.bullets || []).filter((x) => x?.text).slice(0, 5),
+        bullets: (d.what_happened || d.bullets || []).filter((x) => x?.text).slice(0, 5),
+        numbers: (d.numbers || []).filter((n) => n && n.value).slice(0, 4),
         context: d.context,
-        watch_next: d.watch_next || null,
+        before: d.before || c.memory?.tldr || null,
+        watch_next: /^(monitor|watch for)/i.test(d.watch_next || "") ? null : d.watch_next || null,
+        timeline: mergeTimeline(c.memory?.events, d.timeline),
+        sides: Array.isArray(d.sides) && d.sides.length === 2 && d.sides.every((x) => x?.claim) ? d.sides : [],
+        perspectives: (d.perspectives || []).filter((x) => x?.text).slice(0, 3),
+        terms: (d.terms || []).filter((x) => x?.term && x?.meaning).slice(0, 3),
+        opinion_cites: d.opinion_cites || [],
+        trend: trendOf(c),
         why: d.why || null,
         topic: TOPICS.includes(c.ai.topic) ? c.ai.topic : "Other",
         iab: c.ai.iab,
@@ -627,8 +681,10 @@ async function main() {
     memMap.set(c.storyId, {
       id: c.storyId,
       headline: d.headline,
-      tldr: d.tldr,
+      tldr: d.one_liner || d.tldr,
       terms: c.terms,
+      events: mergeTimeline(prev?.events, [{ date: shortDate(new Date()), text: (c.day > 1 && d.new_today) || d.one_liner || d.headline }]).slice(-8),
+      outlets: [...(prev?.outlets || []).filter((o) => o.date !== today), { date: today, n: c.outlets }].slice(-7),
       dates: [...new Set([...(prev?.dates || []), today])],
       first_seen: prev?.first_seen || today,
       last_seen: today,
