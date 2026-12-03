@@ -794,26 +794,41 @@
  },
  {
   "id": "s-2026-12-01-c719",
-  "headline": "Economists forecast Reserve Bank of India rate hike in December",
+  "headline": "Reserve Bank of India starts three-day policy review as 90% of economists forecast 25 bps rate hike",
+  "tldr": "CNBC TV18 reports 90% of economists expect a 25 bps rate hike from the Reserve Bank of India on 4 Dec.",
   "terms": [
-   "rate_hike",
-   "rate",
-   "bps",
-   "hike",
-   "rbi",
-   "december",
-   "bps_december",
-   "rbi_rate",
    "repo_rate",
-   "raise",
-   "rate_bps",
-   "sbi"
+   "rate",
+   "rbi",
+   "rate_hike",
+   "hike",
+   "repo",
+   "rbi_monetary",
+   "rbi_mpc",
+   "policy",
+   "begins",
+   "monetary_policy",
+   "mpc"
+  ],
+  "events": [
+   {
+    "date": "3 Dec",
+    "text": "Ninety percent of economists forecast a 25 basis point hike, while some analysts debate a 50 basis point increase.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-03",
+    "n": 18
+   }
   ],
   "dates": [
-   "2026-12-01"
+   "2026-12-01",
+   "2026-12-03"
   ],
   "first_seen": "2026-12-01",
-  "last_seen": "2026-12-01"
+  "last_seen": "2026-12-03"
  },
  {
   "id": "s-2026-12-01-c631",
@@ -1120,27 +1135,42 @@
  },
  {
   "id": "s-2026-12-01-c32",
-  "headline": "The Trade Desk launches free Open Measurement for impressions",
+  "headline": "The Trade Desk unveils free ad measurement platform as outcome push deepens",
+  "tldr": "Simply Wall St reports The Trade Desk unveiled a free ad measurement platform on 3 December 2026.",
   "terms": [
+   "desk_ttd",
    "trade_desk",
+   "ttd",
    "desk",
    "trade",
-   "desk_ttd",
    "ttd_stock",
-   "ttd",
-   "measurement",
    "stock",
-   "open_measurement",
-   "open",
-   "desk_stock",
-   "price_quote"
+   "stock_forecasts",
+   "unveils",
+   "measurement",
+   "forecasts",
+   "ttd_interactive"
+  ],
+  "events": [
+   {
+    "date": "3 Dec",
+    "text": "The Trade Desk introduces its free ad measurement platform amid stock price adjustments on 3 December 2026.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-03",
+    "n": 8
+   }
   ],
   "dates": [
    "2026-12-01",
-   "2026-12-02"
+   "2026-12-02",
+   "2026-12-03"
   ],
   "first_seen": "2026-12-01",
-  "last_seen": "2026-12-02"
+  "last_seen": "2026-12-03"
  },
  {
   "id": "s-2026-12-01-c132",
@@ -1350,26 +1380,41 @@
  },
  {
   "id": "s-2026-12-02-c253",
-  "headline": "Google adds AI clicks and query groups to Search Console",
+  "headline": "Google adds AI search click data and query groups to Search Console on 3 Dec",
+  "tldr": "Google added AI search click data and query groups to Search Console on 3 Dec.",
   "terms": [
+   "clicks",
    "search_console",
    "console",
-   "clicks",
-   "console_clicks",
    "clicks_ctr",
-   "ctr_dec",
    "search",
    "adds_clicks",
-   "clicks_query",
-   "query_groups",
-   "groups_search",
-   "ctr"
+   "google_adds",
+   "ctr",
+   "adds",
+   "google",
+   "console_clicks",
+   "ctr_dec"
+  ],
+  "events": [
+   {
+    "date": "3 Dec",
+    "text": "Google added specific AI click data, CTR metrics, and query groups to Search Console.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-03",
+    "n": 13
+   }
   ],
   "dates": [
-   "2026-12-02"
+   "2026-12-02",
+   "2026-12-03"
   ],
   "first_seen": "2026-12-02",
-  "last_seen": "2026-12-02"
+  "last_seen": "2026-12-03"
  },
  {
   "id": "s-2026-12-02-c607",
@@ -1465,26 +1510,41 @@
  },
  {
   "id": "s-2026-12-02-c179",
-  "headline": "The Trade Desk challenges tech giants as EU proposes digital tax",
+  "headline": "The Trade Desk challenges Google, Meta and Amazon over sales attribution on 2 Dec",
+  "tldr": "The Trade Desk challenged Google, Meta and Amazon on 2 Dec over attribution credits for sales.",
   "terms": [
-   "google_meta",
-   "meta_amazon",
    "desk_takes",
    "takes_google",
+   "google_meta",
+   "meta_amazon",
    "amazon_gets",
    "gets_credit",
    "credit_sale",
-   "proposes_digital",
-   "digital_services",
-   "services_tax",
-   "tax_targeting",
-   "targeting_google"
+   "trade_desk",
+   "credit",
+   "gets",
+   "takes",
+   "sale"
+  ],
+  "events": [
+   {
+    "date": "3 Dec",
+    "text": "The Trade Desk directly challenged tech giants over sales attribution.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-03",
+    "n": 1
+   }
   ],
   "dates": [
-   "2026-12-02"
+   "2026-12-02",
+   "2026-12-03"
   ],
   "first_seen": "2026-12-02",
-  "last_seen": "2026-12-02"
+  "last_seen": "2026-12-03"
  },
  {
   "id": "s-2026-12-02-c473",
@@ -1534,26 +1594,41 @@
  },
  {
   "id": "s-2026-12-02-c517",
-  "headline": "S&P 500 and Nasdaq rally as Nvidia gains 3%",
+  "headline": "Dow jumps more than 300 points as tech stocks slide and investors rotate",
+  "tldr": "The Dow jumped more than 300 points on 2 December 2026 as tech stocks slid.",
   "terms": [
    "stock_market",
    "market",
    "stock",
+   "dec",
+   "market_dec",
+   "wall_street",
+   "wall",
+   "street",
+   "dow",
    "dec_huge",
    "huge_stock",
-   "dec",
-   "huge",
-   "market_nasdaq",
-   "nasdaq_rally",
-   "rally_nvidia",
-   "nvidia_gains",
-   "market_stock"
+   "dec_dow"
+  ],
+  "events": [
+   {
+    "date": "3 Dec",
+    "text": "The Dow surged while Nasdaq and tech shares fell due to profit-taking.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-03",
+    "n": 7
+   }
   ],
   "dates": [
-   "2026-12-02"
+   "2026-12-02",
+   "2026-12-03"
   ],
   "first_seen": "2026-12-02",
-  "last_seen": "2026-12-02"
+  "last_seen": "2026-12-03"
  },
  {
   "id": "s-2026-12-02-c246",
@@ -1577,5 +1652,412 @@
   ],
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-02"
+ },
+ {
+  "id": "s-2026-12-03-c332",
+  "headline": "Salesforce and OpenAI launch ChatGPTforce integration with voice CRM workflows on 2 Dec",
+  "tldr": "Salesforce and OpenAI launched ChatGPTforce for voice-enabled CRM workflows on 2 Dec 2026.",
+  "terms": [
+   "salesforce",
+   "salesforce_openai",
+   "launch_chatgptforce",
+   "openai",
+   "workflows",
+   "openai_launch",
+   "chatgptforce",
+   "launch",
+   "crm",
+   "chatgpt",
+   "crm_workflows",
+   "chatgpt_salesforce"
+  ],
+  "events": [
+   {
+    "date": "3 Dec",
+    "text": "Salesforce and OpenAI launched ChatGPTforce for voice-enabled CRM workflows on 2 Dec 2026.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-03",
+    "n": 9
+   }
+  ],
+  "dates": [
+   "2026-12-03"
+  ],
+  "first_seen": "2026-12-03",
+  "last_seen": "2026-12-03"
+ },
+ {
+  "id": "s-2026-12-03-c318",
+  "headline": "Business Insider cuts 25% of workforce on 2 Dec as AI search reduces traffic",
+  "tldr": "Business Insider cut 25% of its workforce on 2 Dec 2026 due to AI search traffic declines.",
+  "terms": [
+   "business_insider",
+   "25%_staff",
+   "insider_cut",
+   "insider",
+   "25%",
+   "staff",
+   "business",
+   "cut",
+   "web_traffic",
+   "cut_25%",
+   "traffic",
+   "web"
+  ],
+  "events": [
+   {
+    "date": "3 Dec",
+    "text": "Business Insider cut 25% of its workforce on 2 Dec 2026 due to AI search traffic declines.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-03",
+    "n": 6
+   }
+  ],
+  "dates": [
+   "2026-12-03"
+  ],
+  "first_seen": "2026-12-03",
+  "last_seen": "2026-12-03"
+ },
+ {
+  "id": "s-2026-12-03-c335",
+  "headline": "OpenAI expands Dots agents to ChatGPT Plus users worldwide with new subscription tiers",
+  "tldr": "OpenAI expands Dots agents to ChatGPT Plus users worldwide on 2 December 2026.",
+  "terms": [
+   "chatgpt_plus",
+   "plus",
+   "dots",
+   "openai",
+   "dots_agent",
+   "chatgpt",
+   "openai_expands",
+   "expands",
+   "plus_subscribers",
+   "agent",
+   "expands_dots",
+   "subscribers"
+  ],
+  "events": [
+   {
+    "date": "3 Dec",
+    "text": "OpenAI expands Dots agents to ChatGPT Plus users worldwide on 2 December 2026.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-03",
+    "n": 5
+   }
+  ],
+  "dates": [
+   "2026-12-03"
+  ],
+  "first_seen": "2026-12-03",
+  "last_seen": "2026-12-03"
+ },
+ {
+  "id": "s-2026-12-03-c643",
+  "headline": "Dentsu reports India ad market will grow 6% to $14.5 billion in 2027",
+  "tldr": "Dentsu reports India's ad market will grow 6% to $14.5 billion in 2027.",
+  "terms": [
+   "india_market",
+   "market_grow",
+   "grow",
+   "grow_$14.5",
+   "$14.5_billion",
+   "$14.5",
+   "india",
+   "dentsu",
+   "billion_dentsu",
+   "billion",
+   "market",
+   "grow_asia-pacific"
+  ],
+  "events": [
+   {
+    "date": "3 Dec",
+    "text": "Dentsu reports India's ad market will grow 6% to $14.5 billion in 2027.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-03",
+    "n": 3
+   }
+  ],
+  "dates": [
+   "2026-12-03"
+  ],
+  "first_seen": "2026-12-03",
+  "last_seen": "2026-12-03"
+ },
+ {
+  "id": "s-2026-12-03-c333",
+  "headline": "OpenAI leaves room for ads in dots, its always-on AI assistant on 2 Dec",
+  "tldr": "OpenAI declined to rule out ads in dots, its always-on AI assistant, on 2 Dec.",
+  "terms": [
+   "openai_hasn",
+   "hasn_ruled",
+   "ruled_ads",
+   "ads_dots",
+   "dots_always-on",
+   "always-on_assistant",
+   "hasn",
+   "ruled",
+   "assistant",
+   "always-on",
+   "dots",
+   "openai"
+  ],
+  "events": [
+   {
+    "date": "3 Dec",
+    "text": "OpenAI declined to rule out ads in dots, its always-on AI assistant, on 2 Dec.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-03",
+    "n": 2
+   }
+  ],
+  "dates": [
+   "2026-12-03"
+  ],
+  "first_seen": "2026-12-03",
+  "last_seen": "2026-12-03"
+ },
+ {
+  "id": "s-2026-12-03-c47",
+  "headline": "IAB Tech Lab urges CTV buyers to enforce anti-fraud standards on 3 Dec",
+  "tldr": "The IAB Tech Lab urged CTV buyers on 3 Dec to enforce fraud standards.",
+  "terms": [
+   "iab_tech",
+   "tech_lab",
+   "ctv",
+   "lab",
+   "iab",
+   "check_twice",
+   "twice_iab",
+   "lab_wants",
+   "wants_ctv",
+   "ctv_buyers",
+   "buyers_enforce",
+   "enforce_fraud"
+  ],
+  "events": [
+   {
+    "date": "3 Dec",
+    "text": "The IAB Tech Lab urged CTV buyers on 3 Dec to enforce fraud standards.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-03",
+    "n": 2
+   }
+  ],
+  "dates": [
+   "2026-12-03"
+  ],
+  "first_seen": "2026-12-03",
+  "last_seen": "2026-12-03"
+ },
+ {
+  "id": "s-2026-12-03-c26",
+  "headline": "Basis connects Salesforce and HubSpot CRM data to programmatic campaigns on 3 Dec",
+  "tldr": "Basis connected Salesforce and HubSpot customer lists into programmatic campaigns on 3 Dec.",
+  "terms": [
+   "salesforce_hubspot",
+   "basis",
+   "hubspot",
+   "salesforce",
+   "basis_puts",
+   "puts_salesforce",
+   "hubspot_customer",
+   "customer_lists",
+   "lists_campaigns",
+   "basis_connects",
+   "connects_crm",
+   "crm_data"
+  ],
+  "events": [
+   {
+    "date": "3 Dec",
+    "text": "Basis connected Salesforce and HubSpot customer lists into programmatic campaigns on 3 Dec.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-03",
+    "n": 2
+   }
+  ],
+  "dates": [
+   "2026-12-03"
+  ],
+  "first_seen": "2026-12-03",
+  "last_seen": "2026-12-03"
+ },
+ {
+  "id": "s-2026-12-03-c410",
+  "headline": "Federal Reserve plans to raise interest rates this month and early next year",
+  "tldr": "Reuters reports the Federal Reserve will raise interest rates this month and early next year.",
+  "terms": [
+   "raise_interest",
+   "interest_rates",
+   "fed_raise",
+   "raise",
+   "interest",
+   "rates",
+   "rates_month",
+   "month_again",
+   "again_early",
+   "early_next",
+   "again",
+   "month"
+  ],
+  "events": [
+   {
+    "date": "3 Dec",
+    "text": "Reuters reports the Federal Reserve will raise interest rates this month and early next year.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-03",
+    "n": 4
+   }
+  ],
+  "dates": [
+   "2026-12-03"
+  ],
+  "first_seen": "2026-12-03",
+  "last_seen": "2026-12-03"
+ },
+ {
+  "id": "s-2026-12-03-c419",
+  "headline": "Gold prices edge higher and 10-year Treasury yield climbs above 5 percent",
+  "tldr": "The 10-year U.S. Treasury yield climbed back above 5 percent amid rate hike expectations.",
+  "terms": [
+   "reserve_rate",
+   "federal_reserve",
+   "federal",
+   "reserve",
+   "rate",
+   "rate_hike",
+   "hike",
+   "hikes_set",
+   "set_bitcoin",
+   "bitcoin_crash",
+   "price",
+   "expectations"
+  ],
+  "events": [
+   {
+    "date": "3 Dec",
+    "text": "The 10-year U.S. Treasury yield climbed back above 5 percent amid rate hike expectations.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-03",
+    "n": 6
+   }
+  ],
+  "dates": [
+   "2026-12-03"
+  ],
+  "first_seen": "2026-12-03",
+  "last_seen": "2026-12-03"
+ },
+ {
+  "id": "s-2026-12-03-c694",
+  "headline": "Indian shares open higher after two sessions of losses ahead of RBI policy",
+  "tldr": "Sensex surged 685 points ahead of the Reserve Bank of India policy outcome.",
+  "terms": [
+   "open_higher",
+   "rbi_policy",
+   "open",
+   "higher",
+   "policy",
+   "rbi",
+   "nifty",
+   "sensex_nifty",
+   "sensex",
+   "nifty_open",
+   "ahead_rbi",
+   "indian"
+  ],
+  "events": [
+   {
+    "date": "3 Dec",
+    "text": "Sensex surged 685 points ahead of the Reserve Bank of India policy outcome.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-03",
+    "n": 7
+   }
+  ],
+  "dates": [
+   "2026-12-03"
+  ],
+  "first_seen": "2026-12-03",
+  "last_seen": "2026-12-03"
+ },
+ {
+  "id": "s-2026-12-03-c473",
+  "headline": "FTC and New York sue to block Cintas from buying UniFirst for $5.5 billion",
+  "tldr": "The FTC and states sued on 2 December 2026 to block Cintas from buying UniFirst for $5.5 billion.",
+  "terms": [
+   "cintas",
+   "unifirst",
+   "block_cintas",
+   "$5.5_billion",
+   "billion",
+   "$5.5",
+   "block",
+   "york_joins",
+   "joins_lawsuit",
+   "lawsuit_block",
+   "cintas_billion",
+   "billion_purchase"
+  ],
+  "events": [
+   {
+    "date": "3 Dec",
+    "text": "The FTC and states sued on 2 December 2026 to block Cintas from buying UniFirst for $5.5 billion.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-03",
+    "n": 3
+   }
+  ],
+  "dates": [
+   "2026-12-03"
+  ],
+  "first_seen": "2026-12-03",
+  "last_seen": "2026-12-03"
  }
 ]
