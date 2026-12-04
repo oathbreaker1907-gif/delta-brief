@@ -795,20 +795,20 @@
  {
   "id": "s-2026-12-01-c719",
   "headline": "Reserve Bank of India raises repo rate by 50 basis points to 6% on 4 December",
-  "tldr": "The Reserve Bank of India hiked its repo rate by 50 basis points to 6 percent on 4 December 2026.",
+  "tldr": "The Reserve Bank of India raised the repo rate by 50 basis points to 6 percent on 4 December 2026.",
   "terms": [
    "repo_rate",
    "repo",
-   "rate",
-   "rate_bps",
-   "bps",
    "rbi",
+   "rate",
+   "hikes_repo",
+   "rate_basis",
+   "basis_points",
    "raises_repo",
-   "raises",
    "rbi_raises",
+   "raises",
    "rbi_mpc",
-   "mpc",
-   "inflation"
+   "bps"
   ],
   "events": [
    {
@@ -818,7 +818,7 @@
    },
    {
     "date": "4 Dec",
-    "text": "The RBI raised the repo rate to 6 percent and lifted the FY27 GDP growth forecast to 7.5 percent.",
+    "text": "The Reserve Bank of India executed a larger 50 basis point hike to 6 percent on 4 December 2026.",
     "cites": []
    }
   ],
@@ -829,7 +829,7 @@
    },
    {
     "date": "2026-12-04",
-    "n": 20
+    "n": 16
    }
   ],
   "dates": [
@@ -1390,26 +1390,31 @@
  },
  {
   "id": "s-2026-12-02-c253",
-  "headline": "Google adds AI search click data and query groups to Search Console on 3 Dec",
-  "tldr": "Google added AI search click data and query groups to Search Console on 3 Dec.",
+  "headline": "Google adds AI search click data and query groups to Search Console",
+  "tldr": "Google adds AI search click data and query groups to Search Console on 3 Dec.",
   "terms": [
    "clicks",
+   "overviews_mode",
    "search_console",
    "console",
-   "clicks_ctr",
-   "search",
-   "adds_clicks",
-   "google_adds",
-   "ctr",
-   "adds",
    "google",
-   "console_clicks",
-   "ctr_dec"
+   "overviews",
+   "mode",
+   "now",
+   "search",
+   "google_now",
+   "now_shows",
+   "shows_clicks"
   ],
   "events": [
    {
     "date": "3 Dec",
     "text": "Google added specific AI click data, CTR metrics, and query groups to Search Console.",
+    "cites": []
+   },
+   {
+    "date": "4 Dec",
+    "text": "Google expands Search Console reporting to isolate click data from AI Overviews and AI Mode.",
     "cites": []
    }
   ],
@@ -1417,14 +1422,19 @@
    {
     "date": "2026-12-03",
     "n": 13
+   },
+   {
+    "date": "2026-12-04",
+    "n": 3
    }
   ],
   "dates": [
    "2026-12-02",
-   "2026-12-03"
+   "2026-12-03",
+   "2026-12-04"
   ],
   "first_seen": "2026-12-02",
-  "last_seen": "2026-12-03"
+  "last_seen": "2026-12-04"
  },
  {
   "id": "s-2026-12-02-c607",
@@ -1712,25 +1722,30 @@
  },
  {
   "id": "s-2026-12-03-c318",
-  "headline": "Business Insider cuts 25% of workforce on 2 Dec as AI search reduces traffic",
+  "headline": "Business Insider cuts 25% of workforce on 2 Dec as AI search traffic declines",
   "tldr": "Business Insider cut 25% of its workforce on 2 Dec 2026 due to AI search traffic declines.",
   "terms": [
    "business_insider",
-   "25%_staff",
    "insider_cut",
    "insider",
    "25%",
-   "staff",
    "business",
-   "cut",
-   "web_traffic",
    "cut_25%",
+   "cut",
+   "25%_staff",
+   "staff",
    "traffic",
-   "web"
+   "disrupts_digital",
+   "digital_publishing"
   ],
   "events": [
    {
     "date": "3 Dec",
+    "text": "Business Insider cut 25% of its workforce on 2 Dec 2026 due to AI search traffic declines.",
+    "cites": []
+   },
+   {
+    "date": "4 Dec",
     "text": "Business Insider cut 25% of its workforce on 2 Dec 2026 due to AI search traffic declines.",
     "cites": []
    }
@@ -1739,13 +1754,18 @@
    {
     "date": "2026-12-03",
     "n": 6
+   },
+   {
+    "date": "2026-12-04",
+    "n": 7
    }
   ],
   "dates": [
-   "2026-12-03"
+   "2026-12-03",
+   "2026-12-04"
   ],
   "first_seen": "2026-12-03",
-  "last_seen": "2026-12-03"
+  "last_seen": "2026-12-04"
  },
  {
   "id": "s-2026-12-03-c335",
@@ -2018,26 +2038,31 @@
  },
  {
   "id": "s-2026-12-03-c694",
-  "headline": "Indian shares open higher after two sessions of losses ahead of RBI policy",
-  "tldr": "Sensex surged 685 points ahead of the Reserve Bank of India policy outcome.",
+  "headline": "RBI maintains repo rate as Sensex gains 800 points on 4 Dec",
+  "tldr": "The Sensex gained 800 points and the Nifty rose 150 points on 4 Dec following the RBI decision.",
   "terms": [
-   "open_higher",
-   "rbi_policy",
-   "open",
-   "higher",
    "policy",
    "rbi",
-   "nifty",
-   "sensex_nifty",
-   "sensex",
-   "nifty_open",
+   "policy_decision",
+   "rbi_monetary",
+   "monetary_policy",
+   "decision",
+   "rbi_policy",
    "ahead_rbi",
-   "indian"
+   "monetary",
+   "ahead",
+   "sensex_nifty",
+   "nifty"
   ],
   "events": [
    {
     "date": "3 Dec",
     "text": "Sensex surged 685 points ahead of the Reserve Bank of India policy outcome.",
+    "cites": []
+   },
+   {
+    "date": "4 Dec",
+    "text": "The RBI policy decision is now public, triggering an 800-point gain in the Sensex.",
     "cites": []
    }
   ],
@@ -2045,13 +2070,18 @@
    {
     "date": "2026-12-03",
     "n": 7
+   },
+   {
+    "date": "2026-12-04",
+    "n": 20
    }
   ],
   "dates": [
-   "2026-12-03"
+   "2026-12-03",
+   "2026-12-04"
   ],
   "first_seen": "2026-12-03",
-  "last_seen": "2026-12-03"
+  "last_seen": "2026-12-04"
  },
  {
   "id": "s-2026-12-03-c473",
@@ -2130,25 +2160,25 @@
  {
   "id": "s-2026-12-04-c350",
   "headline": "Google renames Preferred Sources to Favourites and adds AI search traffic insights for publishers",
-  "tldr": "Google renames Preferred Sources to Favourites and adds AI search traffic analytics for publishers on 3 Dec 2026.",
+  "tldr": "Google renamed Preferred Sources to Favourites and added AI search traffic analytics for publishers on 3 Dec 2026.",
   "terms": [
    "sources",
-   "preferred_sources",
-   "preferred",
-   "adds_search",
-   "search_traffic",
    "google_renames",
    "renames_preferred",
+   "preferred_sources",
    "sources_favourites",
    "renames",
+   "preferred",
    "favourites",
-   "google",
-   "traffic"
+   "favourites_adds",
+   "adds_search",
+   "search_traffic",
+   "traffic_insights"
   ],
   "events": [
    {
     "date": "4 Dec",
-    "text": "Google renames Preferred Sources to Favourites and adds AI search traffic analytics for publishers on 3 Dec 2026.",
+    "text": "Google renamed Preferred Sources to Favourites and added AI search traffic analytics for publishers on 3 Dec 2026.",
     "cites": []
    }
   ],
@@ -2203,8 +2233,8 @@
  },
  {
   "id": "s-2026-12-04-c539",
-  "headline": "European Union targets Amazon and Microsoft cloud units for Digital Markets Act gatekeeper status",
-  "tldr": "The European Union targets Amazon and Microsoft cloud services for DMA gatekeeper status on 3 Dec 2026.",
+  "headline": "European Union designates Amazon and Microsoft cloud units under Digital Markets Act rules",
+  "tldr": "The European Union targeted Amazon and Microsoft cloud services for DMA gatekeeper status on 3 Dec 2026.",
   "terms": [
    "amazon_microsoft",
    "microsoft_cloud",
@@ -2215,14 +2245,14 @@
    "services_reportedly",
    "reportedly_headed",
    "headed_dma",
+   "dma_gatekeeper",
    "gatekeeper_status",
-   "cpi_set",
-   "set_target"
+   "cpi_set"
   ],
   "events": [
    {
     "date": "4 Dec",
-    "text": "The European Union targets Amazon and Microsoft cloud services for DMA gatekeeper status on 3 Dec 2026.",
+    "text": "The European Union targeted Amazon and Microsoft cloud services for DMA gatekeeper status on 3 Dec 2026.",
     "cites": []
    }
   ],
@@ -2251,10 +2281,10 @@
    "salesforce_data",
    "data_connects",
    "connects_chatgpt",
+   "fix",
    "ads_move",
    "move_target-cost",
-   "target-cost_bidding",
-   "bidding_adoutreach"
+   "target-cost_bidding"
   ],
   "events": [
    {
@@ -2266,7 +2296,7 @@
   "outlets": [
    {
     "date": "2026-12-04",
-    "n": 3
+    "n": 5
    }
   ],
   "dates": [
@@ -2425,26 +2455,26 @@
  },
  {
   "id": "s-2026-12-04-c57",
-  "headline": "AppLovin posts $1.4 billion in Q3 free cash flow as The Trade Desk revenue falls",
-  "tldr": "AppLovin reported $1.4 billion in Q3 free cash flow while The Trade Desk revenue fell 0.5%.",
+  "headline": "AppLovin generates $1.4 billion in Q3 free cash flow as The Trade Desk revenue falls",
+  "tldr": "AppLovin reported $1.4 billion in Q3 free cash flow while The Trade Desk revenue fell 0.5 percent.",
   "terms": [
    "free_cash",
    "flow_trade",
    "cash_flow",
    "flow",
-   "trade_desk",
    "cash",
+   "trade_desk",
    "free",
    "desk",
-   "trade",
-   "applovin",
    "reported_$1.4",
-   "$1.4_billion"
+   "$1.4_billion",
+   "billion_free",
+   "desk_revenue"
   ],
   "events": [
    {
     "date": "4 Dec",
-    "text": "AppLovin reported $1.4 billion in Q3 free cash flow while The Trade Desk revenue fell 0.5%.",
+    "text": "AppLovin reported $1.4 billion in Q3 free cash flow while The Trade Desk revenue fell 0.5 percent.",
     "cites": []
    }
   ],
@@ -2600,6 +2630,375 @@
    {
     "date": "2026-12-04",
     "n": 2
+   }
+  ],
+  "dates": [
+   "2026-12-04"
+  ],
+  "first_seen": "2026-12-04",
+  "last_seen": "2026-12-04"
+ },
+ {
+  "id": "s-2026-12-04-c88",
+  "headline": "EU targets Meta with potential 6% fine over scam ads on Facebook and Instagram",
+  "tldr": "The European Commission warns Meta on 4 Dec that it fails to curb scam ads on Facebook and Instagram.",
+  "terms": [
+   "scam_ads",
+   "ads",
+   "facebook_instagram",
+   "meta",
+   "scam",
+   "instagram",
+   "facebook",
+   "ads_facebook",
+   "meta_faces",
+   "meta_failed",
+   "faces",
+   "failed"
+  ],
+  "events": [
+   {
+    "date": "4 Dec",
+    "text": "The European Commission warns Meta on 4 Dec that it fails to curb scam ads on Facebook and Instagram.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-04",
+    "n": 42
+   }
+  ],
+  "dates": [
+   "2026-12-04"
+  ],
+  "first_seen": "2026-12-04",
+  "last_seen": "2026-12-04"
+ },
+ {
+  "id": "s-2026-12-04-c48",
+  "headline": "YouTube considers opening ad inventory to Yahoo and Trade Desk, lifting shares 7%",
+  "tldr": "YouTube considers opening its ad inventory to third-party platforms like Yahoo and Trade Desk on 4 Dec.",
+  "terms": [
+   "youtube",
+   "weighs_opening",
+   "trade_desk",
+   "opening_inventory",
+   "youtube_weighs",
+   "youtube_considers",
+   "inventory",
+   "opening",
+   "desk",
+   "trade",
+   "considers",
+   "weighs"
+  ],
+  "events": [
+   {
+    "date": "4 Dec",
+    "text": "YouTube considers opening its ad inventory to third-party platforms like Yahoo and Trade Desk on 4 Dec.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-04",
+    "n": 21
+   }
+  ],
+  "dates": [
+   "2026-12-04"
+  ],
+  "first_seen": "2026-12-04",
+  "last_seen": "2026-12-04"
+ },
+ {
+  "id": "s-2026-12-04-c398",
+  "headline": "OpenAI misses year-end revenue target as GPT-6.2 demand disappoints investors",
+  "tldr": "OpenAI falls 20 percent short of its year-end revenue target as demand for GPT-6.2 cools.",
+  "terms": [
+   "short",
+   "falls",
+   "revenue",
+   "openai",
+   "revenue_target",
+   "year-end_revenue",
+   "falls_20%",
+   "20%_short",
+   "target",
+   "openai_falls",
+   "short_revenue",
+   "falls_short"
+  ],
+  "events": [
+   {
+    "date": "4 Dec",
+    "text": "OpenAI falls 20 percent short of its year-end revenue target as demand for GPT-6.2 cools.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-04",
+    "n": 13
+   }
+  ],
+  "dates": [
+   "2026-12-04"
+  ],
+  "first_seen": "2026-12-04",
+  "last_seen": "2026-12-04"
+ },
+ {
+  "id": "s-2026-12-04-c252",
+  "headline": "Microsoft plans fixes for Bing AI mode ad targeting issues on 4 Dec 2026",
+  "tldr": "Microsoft announced fixes for Bing AI mode ad targeting issues on 4 Dec 2026.",
+  "terms": [
+   "bing",
+   "microsoft_fix",
+   "fix_bing",
+   "bing_mode",
+   "mode_targeting",
+   "targeting_issues",
+   "issues",
+   "mode",
+   "fix",
+   "targeting",
+   "microsoft"
+  ],
+  "events": [
+   {
+    "date": "4 Dec",
+    "text": "Microsoft announced fixes for Bing AI mode ad targeting issues on 4 Dec 2026.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-04",
+    "n": 2
+   }
+  ],
+  "dates": [
+   "2026-12-04"
+  ],
+  "first_seen": "2026-12-04",
+  "last_seen": "2026-12-04"
+ },
+ {
+  "id": "s-2026-12-04-c27",
+  "headline": "Türkiye imposes interim measures against Google's AI-powered search features",
+  "tldr": "Legal 500 reported Türkiye's interim measures against Google's AI search on 3 Dec 2026.",
+  "terms": [
+   "search",
+   "search_becomes",
+   "becomes_answer",
+   "answer_rkiye",
+   "rkiye_interim",
+   "interim_measures",
+   "measures_against",
+   "google_ai-powered",
+   "ai-powered_search",
+   "against_google",
+   "rkiye",
+   "interim"
+  ],
+  "events": [
+   {
+    "date": "4 Dec",
+    "text": "Legal 500 reported Türkiye's interim measures against Google's AI search on 3 Dec 2026.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-04",
+    "n": 1
+   }
+  ],
+  "dates": [
+   "2026-12-04"
+  ],
+  "first_seen": "2026-12-04",
+  "last_seen": "2026-12-04"
+ },
+ {
+  "id": "s-2026-12-04-c395",
+  "headline": "OpenAI hits a $3B ChatGPT Ads run rate while overall revenue stalls",
+  "tldr": "OpenAI reached a $3B ChatGPT Ads run rate on 4 Dec 2026.",
+  "terms": [
+   "ads_hit",
+   "hit_$3b",
+   "$3b_run",
+   "run_rate",
+   "rate_openai",
+   "openai_growth",
+   "growth_stalls",
+   "chatgpt_ads",
+   "$3b",
+   "run",
+   "stalls",
+   "hit"
+  ],
+  "events": [
+   {
+    "date": "4 Dec",
+    "text": "OpenAI reached a $3B ChatGPT Ads run rate on 4 Dec 2026.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-04",
+    "n": 2
+   }
+  ],
+  "dates": [
+   "2026-12-04"
+  ],
+  "first_seen": "2026-12-04",
+  "last_seen": "2026-12-04"
+ },
+ {
+  "id": "s-2026-12-04-c83",
+  "headline": "Emergent partners with Google to launch an AI agent for automated ad campaigns",
+  "tldr": "Emergent partnered with Google on 3 Dec 2026 to launch an AI campaign agent.",
+  "terms": [
+   "emergent",
+   "agent",
+   "campaigns",
+   "emergent_agent",
+   "agent_automates",
+   "automates_google",
+   "ads_campaigns",
+   "google_ads",
+   "google",
+   "emergent_partners",
+   "partners_google",
+   "google_launch"
+  ],
+  "events": [
+   {
+    "date": "4 Dec",
+    "text": "Emergent partnered with Google on 3 Dec 2026 to launch an AI campaign agent.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-04",
+    "n": 2
+   }
+  ],
+  "dates": [
+   "2026-12-04"
+  ],
+  "first_seen": "2026-12-04",
+  "last_seen": "2026-12-04"
+ },
+ {
+  "id": "s-2026-12-04-c412",
+  "headline": "Nasdaq falls 1 percent as OpenAI revenue concerns hit artificial intelligence stocks on 4 December",
+  "tldr": "Nasdaq fell 1 percent on 4 December 2026 after reports revealed OpenAI missed internal revenue targets.",
+  "terms": [
+   "openai_revenue",
+   "revenue",
+   "nasdaq_futures",
+   "slide",
+   "openai",
+   "nasdaq",
+   "stocks",
+   "revenue_concerns",
+   "concerns_hit",
+   "futures_fall",
+   "futures",
+   "2.6%_openai"
+  ],
+  "events": [
+   {
+    "date": "4 Dec",
+    "text": "Nasdaq fell 1 percent on 4 December 2026 after reports revealed OpenAI missed internal revenue targets.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-04",
+    "n": 7
+   }
+  ],
+  "dates": [
+   "2026-12-04"
+  ],
+  "first_seen": "2026-12-04",
+  "last_seen": "2026-12-04"
+ },
+ {
+  "id": "s-2026-12-04-c559",
+  "headline": "Nasdaq drops 2.48% on 4 Dec as chip stocks decline",
+  "tldr": "The Nasdaq fell 2.48% and the S&P 500 dropped 1.25% on 4 Dec.",
+  "terms": [
+   "nasdaq_slides",
+   "slides",
+   "openai_worries",
+   "nasdaq",
+   "stocks",
+   "worries",
+   "stocks_open",
+   "open_mixed",
+   "mixed_nasdaq",
+   "slides_tech",
+   "tech_selling",
+   "tech"
+  ],
+  "events": [
+   {
+    "date": "4 Dec",
+    "text": "The Nasdaq fell 2.48% and the S&P 500 dropped 1.25% on 4 Dec.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-04",
+    "n": 3
+   }
+  ],
+  "dates": [
+   "2026-12-04"
+  ],
+  "first_seen": "2026-12-04",
+  "last_seen": "2026-12-04"
+ },
+ {
+  "id": "s-2026-12-04-c375",
+  "headline": "Google releases Pillowfort AI game builder for users 18 and older",
+  "tldr": "Google launched Pillowfort, an AI-powered collaborative game builder, on 3 Dec.",
+  "terms": [
+   "game_builder",
+   "pillowfort",
+   "builder",
+   "game",
+   "google_newest",
+   "newest_app",
+   "app_collaborative",
+   "collaborative_game",
+   "builder_pillowfort",
+   "newest",
+   "collaborative",
+   "google"
+  ],
+  "events": [
+   {
+    "date": "4 Dec",
+    "text": "Google launched Pillowfort, an AI-powered collaborative game builder, on 3 Dec.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-04",
+    "n": 3
    }
   ],
   "dates": [
