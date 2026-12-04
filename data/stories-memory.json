@@ -794,26 +794,31 @@
  },
  {
   "id": "s-2026-12-01-c719",
-  "headline": "Reserve Bank of India starts three-day policy review as 90% of economists forecast 25 bps rate hike",
-  "tldr": "CNBC TV18 reports 90% of economists expect a 25 bps rate hike from the Reserve Bank of India on 4 Dec.",
+  "headline": "Reserve Bank of India raises repo rate by 50 basis points to 6% on 4 December",
+  "tldr": "The Reserve Bank of India hiked its repo rate by 50 basis points to 6 percent on 4 December 2026.",
   "terms": [
    "repo_rate",
-   "rate",
-   "rbi",
-   "rate_hike",
-   "hike",
    "repo",
-   "rbi_monetary",
+   "rate",
+   "rate_bps",
+   "bps",
+   "rbi",
+   "raises_repo",
+   "raises",
+   "rbi_raises",
    "rbi_mpc",
-   "policy",
-   "begins",
-   "monetary_policy",
-   "mpc"
+   "mpc",
+   "inflation"
   ],
   "events": [
    {
     "date": "3 Dec",
     "text": "Ninety percent of economists forecast a 25 basis point hike, while some analysts debate a 50 basis point increase.",
+    "cites": []
+   },
+   {
+    "date": "4 Dec",
+    "text": "The RBI raised the repo rate to 6 percent and lifted the FY27 GDP growth forecast to 7.5 percent.",
     "cites": []
    }
   ],
@@ -821,14 +826,19 @@
    {
     "date": "2026-12-03",
     "n": 18
+   },
+   {
+    "date": "2026-12-04",
+    "n": 20
    }
   ],
   "dates": [
    "2026-12-01",
-   "2026-12-03"
+   "2026-12-03",
+   "2026-12-04"
   ],
   "first_seen": "2026-12-01",
-  "last_seen": "2026-12-03"
+  "last_seen": "2026-12-04"
  },
  {
   "id": "s-2026-12-01-c631",
@@ -1655,25 +1665,30 @@
  },
  {
   "id": "s-2026-12-03-c332",
-  "headline": "Salesforce and OpenAI launch ChatGPTforce integration with voice CRM workflows on 2 Dec",
+  "headline": "Salesforce and OpenAI launch ChatGPTforce to bring voice CRM workflows into ChatGPT",
   "tldr": "Salesforce and OpenAI launched ChatGPTforce for voice-enabled CRM workflows on 2 Dec 2026.",
   "terms": [
-   "salesforce",
    "salesforce_openai",
-   "launch_chatgptforce",
-   "openai",
-   "workflows",
-   "openai_launch",
+   "salesforce",
    "chatgptforce",
-   "launch",
+   "openai",
    "crm",
-   "chatgpt",
+   "launch_chatgptforce",
    "crm_workflows",
-   "chatgpt_salesforce"
+   "openai_introduce",
+   "introduce_chatgptforce",
+   "chatgpt",
+   "introduce",
+   "launch"
   ],
   "events": [
    {
     "date": "3 Dec",
+    "text": "Salesforce and OpenAI launched ChatGPTforce for voice-enabled CRM workflows on 2 Dec 2026.",
+    "cites": []
+   },
+   {
+    "date": "4 Dec",
     "text": "Salesforce and OpenAI launched ChatGPTforce for voice-enabled CRM workflows on 2 Dec 2026.",
     "cites": []
    }
@@ -1682,13 +1697,18 @@
    {
     "date": "2026-12-03",
     "n": 9
+   },
+   {
+    "date": "2026-12-04",
+    "n": 6
    }
   ],
   "dates": [
-   "2026-12-03"
+   "2026-12-03",
+   "2026-12-04"
   ],
   "first_seen": "2026-12-03",
-  "last_seen": "2026-12-03"
+  "last_seen": "2026-12-04"
  },
  {
   "id": "s-2026-12-03-c318",
@@ -1766,19 +1786,19 @@
  },
  {
   "id": "s-2026-12-03-c643",
-  "headline": "Dentsu reports India ad market will grow 6% to $14.5 billion in 2027",
-  "tldr": "Dentsu reports India's ad market will grow 6% to $14.5 billion in 2027.",
+  "headline": "Dentsu reports India's ad market will grow 6% to $14.5 billion in 2027",
+  "tldr": "Dentsu reported India's ad market will grow 6 percent to $14.5 billion in 2027.",
   "terms": [
    "india_market",
    "market_grow",
    "grow",
    "grow_$14.5",
    "$14.5_billion",
-   "$14.5",
    "india",
+   "$14.5",
    "dentsu",
-   "billion_dentsu",
    "billion",
+   "billion_dentsu",
    "market",
    "grow_asia-pacific"
   ],
@@ -1787,19 +1807,29 @@
     "date": "3 Dec",
     "text": "Dentsu reports India's ad market will grow 6% to $14.5 billion in 2027.",
     "cites": []
+   },
+   {
+    "date": "4 Dec",
+    "text": "Dentsu released 2027 forecasts showing 6 percent growth to $14.5 billion driven by digital and retail media.",
+    "cites": []
    }
   ],
   "outlets": [
    {
     "date": "2026-12-03",
     "n": 3
+   },
+   {
+    "date": "2026-12-04",
+    "n": 3
    }
   ],
   "dates": [
-   "2026-12-03"
+   "2026-12-03",
+   "2026-12-04"
   ],
   "first_seen": "2026-12-03",
-  "last_seen": "2026-12-03"
+  "last_seen": "2026-12-04"
  },
  {
   "id": "s-2026-12-03-c333",
@@ -2059,5 +2089,523 @@
   ],
   "first_seen": "2026-12-03",
   "last_seen": "2026-12-03"
+ },
+ {
+  "id": "s-2026-12-04-c116",
+  "headline": "European Union finds Meta breached Digital Services Act rules on scam ads, faces 6 percent fine",
+  "tldr": "The European Commission charges Meta with violating the Digital Services Act over scam ads on 3 Dec 2026.",
+  "terms": [
+   "digital_services",
+   "services_act",
+   "act",
+   "services",
+   "meta_breached",
+   "breached_digital",
+   "breached",
+   "digital",
+   "meta",
+   "act_scam",
+   "scam_risks",
+   "meta_breaching"
+  ],
+  "events": [
+   {
+    "date": "4 Dec",
+    "text": "The European Commission charges Meta with violating the Digital Services Act over scam ads on 3 Dec 2026.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-04",
+    "n": 34
+   }
+  ],
+  "dates": [
+   "2026-12-04"
+  ],
+  "first_seen": "2026-12-04",
+  "last_seen": "2026-12-04"
+ },
+ {
+  "id": "s-2026-12-04-c350",
+  "headline": "Google renames Preferred Sources to Favourites and adds AI search traffic insights for publishers",
+  "tldr": "Google renames Preferred Sources to Favourites and adds AI search traffic analytics for publishers on 3 Dec 2026.",
+  "terms": [
+   "sources",
+   "preferred_sources",
+   "preferred",
+   "adds_search",
+   "search_traffic",
+   "google_renames",
+   "renames_preferred",
+   "sources_favourites",
+   "renames",
+   "favourites",
+   "google",
+   "traffic"
+  ],
+  "events": [
+   {
+    "date": "4 Dec",
+    "text": "Google renames Preferred Sources to Favourites and adds AI search traffic analytics for publishers on 3 Dec 2026.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-04",
+    "n": 3
+   }
+  ],
+  "dates": [
+   "2026-12-04"
+  ],
+  "first_seen": "2026-12-04",
+  "last_seen": "2026-12-04"
+ },
+ {
+  "id": "s-2026-12-04-c343",
+  "headline": "Google Search Console tracks clicks from AI Overviews and AI Mode for businesses",
+  "tldr": "Google updates Search Console to track clicks from AI Overviews and AI Mode on 3 Dec 2026.",
+  "terms": [
+   "overviews_mode",
+   "overviews",
+   "mode",
+   "clicks",
+   "google_reveals",
+   "reveals_overviews",
+   "mode_clicks",
+   "clicks_means",
+   "means_businesses",
+   "console_now",
+   "now_tracks",
+   "tracks_clicks"
+  ],
+  "events": [
+   {
+    "date": "4 Dec",
+    "text": "Google updates Search Console to track clicks from AI Overviews and AI Mode on 3 Dec 2026.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-04",
+    "n": 2
+   }
+  ],
+  "dates": [
+   "2026-12-04"
+  ],
+  "first_seen": "2026-12-04",
+  "last_seen": "2026-12-04"
+ },
+ {
+  "id": "s-2026-12-04-c539",
+  "headline": "European Union targets Amazon and Microsoft cloud units for Digital Markets Act gatekeeper status",
+  "tldr": "The European Union targets Amazon and Microsoft cloud services for DMA gatekeeper status on 3 Dec 2026.",
+  "terms": [
+   "amazon_microsoft",
+   "microsoft_cloud",
+   "cloud",
+   "amazon",
+   "microsoft",
+   "cloud_services",
+   "services_reportedly",
+   "reportedly_headed",
+   "headed_dma",
+   "gatekeeper_status",
+   "cpi_set",
+   "set_target"
+  ],
+  "events": [
+   {
+    "date": "4 Dec",
+    "text": "The European Union targets Amazon and Microsoft cloud services for DMA gatekeeper status on 3 Dec 2026.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-04",
+    "n": 2
+   }
+  ],
+  "dates": [
+   "2026-12-04"
+  ],
+  "first_seen": "2026-12-04",
+  "last_seen": "2026-12-04"
+ },
+ {
+  "id": "s-2026-12-04-c330",
+  "headline": "Salesforce Data 360 connects to ChatGPT Ads as target-cost bidding launches",
+  "tldr": "Salesforce Data 360 connected to ChatGPT Ads on 4 Dec 2026.",
+  "terms": [
+   "chatgpt_ads",
+   "chatgpt",
+   "buy_chatgpt",
+   "ads_fix",
+   "ads",
+   "salesforce_data",
+   "data_connects",
+   "connects_chatgpt",
+   "ads_move",
+   "move_target-cost",
+   "target-cost_bidding",
+   "bidding_adoutreach"
+  ],
+  "events": [
+   {
+    "date": "4 Dec",
+    "text": "Salesforce Data 360 connected to ChatGPT Ads on 4 Dec 2026.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-04",
+    "n": 3
+   }
+  ],
+  "dates": [
+   "2026-12-04"
+  ],
+  "first_seen": "2026-12-04",
+  "last_seen": "2026-12-04"
+ },
+ {
+  "id": "s-2026-12-04-c214",
+  "headline": "Meta rejects European Union preliminary Digital Services Act scam advertisement findings",
+  "tldr": "Meta rejected the European Union's preliminary DSA scam-ad findings on 3 Dec 2026.",
+  "terms": [
+   "meta_rejects",
+   "scam_advertisement",
+   "preliminary_dsa",
+   "rejects",
+   "findings",
+   "advertisement",
+   "dsa",
+   "preliminary",
+   "meta",
+   "rejects_findings",
+   "findings_scam",
+   "advertisement_risks"
+  ],
+  "events": [
+   {
+    "date": "4 Dec",
+    "text": "Meta rejected the European Union's preliminary DSA scam-ad findings on 3 Dec 2026.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-04",
+    "n": 3
+   }
+  ],
+  "dates": [
+   "2026-12-04"
+  ],
+  "first_seen": "2026-12-04",
+  "last_seen": "2026-12-04"
+ },
+ {
+  "id": "s-2026-12-04-c329",
+  "headline": "OpenAI moves ChatGPT advertising closer to performance marketing with Salesforce partnership",
+  "tldr": "OpenAI expanded ChatGPT advertising toward performance marketing via Salesforce on 4 Dec 2026.",
+  "terms": [
+   "takes_chatgpt",
+   "chatgpt_advertising",
+   "advertising_closer",
+   "closer_performance",
+   "marketing_salesforce",
+   "salesforce_partnership",
+   "openai_takes",
+   "performance_marketing",
+   "closer",
+   "takes",
+   "performance",
+   "partnership"
+  ],
+  "events": [
+   {
+    "date": "4 Dec",
+    "text": "OpenAI expanded ChatGPT advertising toward performance marketing via Salesforce on 4 Dec 2026.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-04",
+    "n": 1
+   }
+  ],
+  "dates": [
+   "2026-12-04"
+  ],
+  "first_seen": "2026-12-04",
+  "last_seen": "2026-12-04"
+ },
+ {
+  "id": "s-2026-12-04-c342",
+  "headline": "OpenAI releases Salesforce plugin for ChatGPT to add marketing and revenue workflows in beta",
+  "tldr": "OpenAI released a Salesforce plugin for ChatGPT in beta on 2 December 2026.",
+  "terms": [
+   "chatgpt_salesforce",
+   "salesforce_plugin",
+   "plugin_adds",
+   "adds_marketing",
+   "marketing_revenue",
+   "revenue_workflows",
+   "workflows_beta",
+   "plugin",
+   "beta",
+   "workflows",
+   "salesforce",
+   "adds"
+  ],
+  "events": [
+   {
+    "date": "4 Dec",
+    "text": "OpenAI released a Salesforce plugin for ChatGPT in beta on 2 December 2026.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-04",
+    "n": 1
+   }
+  ],
+  "dates": [
+   "2026-12-04"
+  ],
+  "first_seen": "2026-12-04",
+  "last_seen": "2026-12-04"
+ },
+ {
+  "id": "s-2026-12-04-c14",
+  "headline": "DressX and Rakuten Advertising team up to bring performance-based ads to AI search",
+  "tldr": "DressX and Rakuten Advertising partnered to launch performance-based ads in AI search on 3 December 2026.",
+  "terms": [
+   "dressx_rakuten",
+   "rakuten_advertising",
+   "advertising_team",
+   "team_bring",
+   "bring_performance-based",
+   "performance-based_ads",
+   "ads_search",
+   "dressx",
+   "rakuten",
+   "performance-based",
+   "team",
+   "bring"
+  ],
+  "events": [
+   {
+    "date": "4 Dec",
+    "text": "DressX and Rakuten Advertising partnered to launch performance-based ads in AI search on 3 December 2026.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-04",
+    "n": 1
+   }
+  ],
+  "dates": [
+   "2026-12-04"
+  ],
+  "first_seen": "2026-12-04",
+  "last_seen": "2026-12-04"
+ },
+ {
+  "id": "s-2026-12-04-c57",
+  "headline": "AppLovin posts $1.4 billion in Q3 free cash flow as The Trade Desk revenue falls",
+  "tldr": "AppLovin reported $1.4 billion in Q3 free cash flow while The Trade Desk revenue fell 0.5%.",
+  "terms": [
+   "free_cash",
+   "flow_trade",
+   "cash_flow",
+   "flow",
+   "trade_desk",
+   "cash",
+   "free",
+   "desk",
+   "trade",
+   "applovin",
+   "reported_$1.4",
+   "$1.4_billion"
+  ],
+  "events": [
+   {
+    "date": "4 Dec",
+    "text": "AppLovin reported $1.4 billion in Q3 free cash flow while The Trade Desk revenue fell 0.5%.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-04",
+    "n": 2
+   }
+  ],
+  "dates": [
+   "2026-12-04"
+  ],
+  "first_seen": "2026-12-04",
+  "last_seen": "2026-12-04"
+ },
+ {
+  "id": "s-2026-12-04-c212",
+  "headline": "Meta Platforms reports strong ad revenue acceleration driven by its AI monetization strategy",
+  "tldr": "Meta Platforms reported strong ad revenue acceleration reaffirming its artificial intelligence monetization strategy.",
+  "terms": [
+   "strong_revenue",
+   "revenue_acceleration",
+   "acceleration_reaffirms",
+   "reaffirms_monetization",
+   "monetization_strategy",
+   "strategy_meta",
+   "platforms_meta",
+   "meta",
+   "meta_platforms",
+   "acceleration",
+   "reaffirms",
+   "monetization"
+  ],
+  "events": [
+   {
+    "date": "4 Dec",
+    "text": "Meta Platforms reported strong ad revenue acceleration reaffirming its artificial intelligence monetization strategy.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-04",
+    "n": 1
+   }
+  ],
+  "dates": [
+   "2026-12-04"
+  ],
+  "first_seen": "2026-12-04",
+  "last_seen": "2026-12-04"
+ },
+ {
+  "id": "s-2026-12-04-c338",
+  "headline": "OpenAI annualized revenue stalls at $50 billion as GPT-6.2 growth cools down",
+  "tldr": "OpenAI annualized revenue stalled at $50 billion as GPT-6.2 growth cooled.",
+  "terms": [
+   "revenue",
+   "openai_revenue",
+   "growth_slowing",
+   "slowing_gpt-6.2",
+   "gpt-6.2_cools",
+   "cools_annualized",
+   "annualized_revenue",
+   "revenue_stalls",
+   "stalls_$50",
+   "$50_billion",
+   "revenue_growth",
+   "slowing"
+  ],
+  "events": [
+   {
+    "date": "4 Dec",
+    "text": "OpenAI annualized revenue stalled at $50 billion as GPT-6.2 growth cooled.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-04",
+    "n": 1
+   }
+  ],
+  "dates": [
+   "2026-12-04"
+  ],
+  "first_seen": "2026-12-04",
+  "last_seen": "2026-12-04"
+ },
+ {
+  "id": "s-2026-12-04-c159",
+  "headline": "Cloudflare CEO warns of encryption risks while The Trade Desk faces competitive headwinds",
+  "tldr": "Cloudflare CEO Matthew Prince warned about encryption risks as The Trade Desk faced competitive headwinds.",
+  "terms": [
+   "keep_coming",
+   "keep",
+   "coming",
+   "competitive_headwinds",
+   "headwinds_keep",
+   "coming_trade",
+   "rumors",
+   "rumors_encryption",
+   "encryption_apocalypse",
+   "apocalypse_keep",
+   "encryption",
+   "competitive"
+  ],
+  "events": [
+   {
+    "date": "4 Dec",
+    "text": "Cloudflare CEO Matthew Prince warned about encryption risks as The Trade Desk faced competitive headwinds.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-04",
+    "n": 2
+   }
+  ],
+  "dates": [
+   "2026-12-04"
+  ],
+  "first_seen": "2026-12-04",
+  "last_seen": "2026-12-04"
+ },
+ {
+  "id": "s-2026-12-04-c510",
+  "headline": "FTC sends $19.6 million in refunds to Leader Automotive Group customers for deceptive pricing",
+  "tldr": "Federal Trade Commission sends $19.6 million in refunds to Leader Automotive Group customers on 3 Dec 2026.",
+  "terms": [
+   "leader_automotive",
+   "automotive_group",
+   "automotive",
+   "leader",
+   "group",
+   "ftc",
+   "ftc_send",
+   "send_$19.6",
+   "$19.6_million",
+   "million_refunds",
+   "refunds_leader",
+   "group_customers"
+  ],
+  "events": [
+   {
+    "date": "4 Dec",
+    "text": "Federal Trade Commission sends $19.6 million in refunds to Leader Automotive Group customers on 3 Dec 2026.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-04",
+    "n": 2
+   }
+  ],
+  "dates": [
+   "2026-12-04"
+  ],
+  "first_seen": "2026-12-04",
+  "last_seen": "2026-12-04"
  }
 ]
