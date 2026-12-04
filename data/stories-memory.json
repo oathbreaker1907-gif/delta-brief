@@ -799,16 +799,16 @@
   "terms": [
    "repo_rate",
    "repo",
-   "rbi",
    "rate",
-   "hikes_repo",
-   "rate_basis",
-   "basis_points",
+   "rbi",
    "raises_repo",
    "rbi_raises",
    "raises",
+   "bps",
    "rbi_mpc",
-   "bps"
+   "rate_bps",
+   "mpc",
+   "rate_basis"
   ],
   "events": [
    {
@@ -820,6 +820,11 @@
     "date": "4 Dec",
     "text": "The Reserve Bank of India executed a larger 50 basis point hike to 6 percent on 4 December 2026.",
     "cites": []
+   },
+   {
+    "date": "5 Dec",
+    "text": "The Reserve Bank of India raised the repo rate by 50 basis points to 6 percent on 4 December 2026.",
+    "cites": []
    }
   ],
   "outlets": [
@@ -830,15 +835,20 @@
    {
     "date": "2026-12-04",
     "n": 16
+   },
+   {
+    "date": "2026-12-05",
+    "n": 16
    }
   ],
   "dates": [
    "2026-12-01",
    "2026-12-03",
-   "2026-12-04"
+   "2026-12-04",
+   "2026-12-05"
   ],
   "first_seen": "2026-12-01",
-  "last_seen": "2026-12-04"
+  "last_seen": "2026-12-05"
  },
  {
   "id": "s-2026-12-01-c631",
@@ -1367,44 +1377,59 @@
  },
  {
   "id": "s-2026-12-02-c34",
-  "headline": "Koddi acquires Subjective to add commerce data to CTV",
+  "headline": "Koddi acquires Subjective on 4 Dec to integrate shopping data into streaming TV ads",
+  "tldr": "Koddi buys Subjective to boost connected TV advertising with shopping data on 4 Dec 2026.",
   "terms": [
-   "koddi",
-   "subjective",
-   "subjective_expand",
-   "expand_ctv",
-   "ctv",
    "koddi_buys",
    "buys_subjective",
+   "koddi",
+   "subjective",
    "buys",
-   "expand",
-   "koddi_agrees",
-   "agrees_acquire",
-   "acquire_subjective"
+   "subjective_boost",
+   "boost_connected",
+   "connected_advertising",
+   "subjective_bring",
+   "bring_shopping",
+   "shopping_data",
+   "data_streaming"
+  ],
+  "events": [
+   {
+    "date": "5 Dec",
+    "text": "Koddi acquires Subjective to bring shopping data into streaming TV ads.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-05",
+    "n": 2
+   }
   ],
   "dates": [
-   "2026-12-02"
+   "2026-12-02",
+   "2026-12-05"
   ],
   "first_seen": "2026-12-02",
-  "last_seen": "2026-12-02"
+  "last_seen": "2026-12-05"
  },
  {
   "id": "s-2026-12-02-c253",
-  "headline": "Google adds AI search click data and query groups to Search Console",
-  "tldr": "Google adds AI search click data and query groups to Search Console on 3 Dec.",
+  "headline": "Google adds AI search click data and query groups to Search Console on 3 Dec",
+  "tldr": "Google added AI search click data and query groups to Search Console on 3 Dec.",
   "terms": [
-   "clicks",
-   "overviews_mode",
    "search_console",
    "console",
-   "google",
-   "overviews",
-   "mode",
-   "now",
    "search",
+   "google",
+   "click",
    "google_now",
    "now_shows",
-   "shows_clicks"
+   "shows_clicks",
+   "clicks_search",
+   "console_show",
+   "google_overview",
+   "overview_click"
   ],
   "events": [
    {
@@ -1416,6 +1441,11 @@
     "date": "4 Dec",
     "text": "Google expands Search Console reporting to isolate click data from AI Overviews and AI Mode.",
     "cites": []
+   },
+   {
+    "date": "5 Dec",
+    "text": "Google adds AI search click data and query groups to Search Console on 3 Dec.",
+    "cites": []
    }
   ],
   "outlets": [
@@ -1426,15 +1456,20 @@
    {
     "date": "2026-12-04",
     "n": 3
+   },
+   {
+    "date": "2026-12-05",
+    "n": 3
    }
   ],
   "dates": [
    "2026-12-02",
    "2026-12-03",
-   "2026-12-04"
+   "2026-12-04",
+   "2026-12-05"
   ],
   "first_seen": "2026-12-02",
-  "last_seen": "2026-12-04"
+  "last_seen": "2026-12-05"
  },
  {
   "id": "s-2026-12-02-c607",
@@ -1675,21 +1710,21 @@
  },
  {
   "id": "s-2026-12-03-c332",
-  "headline": "Salesforce and OpenAI launch ChatGPTforce to bring voice CRM workflows into ChatGPT",
+  "headline": "Salesforce and OpenAI launch ChatGPTforce to bring voice CRM workflows into ChatGPT on 2 Dec 2026",
   "tldr": "Salesforce and OpenAI launched ChatGPTforce for voice-enabled CRM workflows on 2 Dec 2026.",
   "terms": [
    "salesforce_openai",
-   "salesforce",
    "chatgptforce",
-   "openai",
+   "salesforce",
    "crm",
+   "openai",
+   "openai_launch",
    "launch_chatgptforce",
-   "crm_workflows",
    "openai_introduce",
    "introduce_chatgptforce",
-   "chatgpt",
-   "introduce",
-   "launch"
+   "chatgptforce_bring",
+   "bring_crm",
+   "crm_workflows"
   ],
   "events": [
    {
@@ -1700,6 +1735,11 @@
    {
     "date": "4 Dec",
     "text": "Salesforce and OpenAI launched ChatGPTforce for voice-enabled CRM workflows on 2 Dec 2026.",
+    "cites": []
+   },
+   {
+    "date": "5 Dec",
+    "text": "Salesforce and OpenAI expanded their partnership to launch ChatGPTforce in beta for voice-controlled CRM workflows.",
     "cites": []
    }
   ],
@@ -1711,32 +1751,37 @@
    {
     "date": "2026-12-04",
     "n": 6
+   },
+   {
+    "date": "2026-12-05",
+    "n": 12
    }
   ],
   "dates": [
    "2026-12-03",
-   "2026-12-04"
+   "2026-12-04",
+   "2026-12-05"
   ],
   "first_seen": "2026-12-03",
-  "last_seen": "2026-12-04"
+  "last_seen": "2026-12-05"
  },
  {
   "id": "s-2026-12-03-c318",
-  "headline": "Business Insider cuts 25% of workforce on 2 Dec as AI search traffic declines",
-  "tldr": "Business Insider cut 25% of its workforce on 2 Dec 2026 due to AI search traffic declines.",
+  "headline": "Business Insider cuts 25 percent of workforce on 2 Dec as AI search traffic declines",
+  "tldr": "Business Insider cut 25 percent of its workforce on 2 Dec 2026 due to traffic declines.",
   "terms": [
    "business_insider",
    "insider_cut",
    "insider",
+   "25%_staff",
+   "cut_25%",
+   "staff",
+   "cut",
+   "traffic",
    "25%",
    "business",
-   "cut_25%",
-   "cut",
-   "25%_staff",
-   "staff",
-   "traffic",
-   "disrupts_digital",
-   "digital_publishing"
+   "staff_hits",
+   "hits_web"
   ],
   "events": [
    {
@@ -1748,6 +1793,11 @@
     "date": "4 Dec",
     "text": "Business Insider cut 25% of its workforce on 2 Dec 2026 due to AI search traffic declines.",
     "cites": []
+   },
+   {
+    "date": "5 Dec",
+    "text": "Business Insider executes a 25% staff reduction and pivots strategy toward premium content.",
+    "cites": []
    }
   ],
   "outlets": [
@@ -1758,14 +1808,19 @@
    {
     "date": "2026-12-04",
     "n": 7
+   },
+   {
+    "date": "2026-12-05",
+    "n": 5
    }
   ],
   "dates": [
    "2026-12-03",
-   "2026-12-04"
+   "2026-12-04",
+   "2026-12-05"
   ],
   "first_seen": "2026-12-03",
-  "last_seen": "2026-12-04"
+  "last_seen": "2026-12-05"
  },
  {
   "id": "s-2026-12-03-c335",
@@ -2233,14 +2288,14 @@
  },
  {
   "id": "s-2026-12-04-c539",
-  "headline": "European Union designates Amazon and Microsoft cloud units under Digital Markets Act rules",
-  "tldr": "The European Union targeted Amazon and Microsoft cloud services for DMA gatekeeper status on 3 Dec 2026.",
+  "headline": "European Union designates Amazon and Microsoft cloud units under Digital Markets Act on 3 Dec",
+  "tldr": "The European Union designated Amazon and Microsoft cloud units under Digital Markets Act rules on 3 Dec 2026.",
   "terms": [
-   "amazon_microsoft",
    "microsoft_cloud",
+   "amazon_microsoft",
    "cloud",
-   "amazon",
    "microsoft",
+   "amazon",
    "cloud_services",
    "services_reportedly",
    "reportedly_headed",
@@ -2254,19 +2309,29 @@
     "date": "4 Dec",
     "text": "The European Union targeted Amazon and Microsoft cloud services for DMA gatekeeper status on 3 Dec 2026.",
     "cites": []
+   },
+   {
+    "date": "5 Dec",
+    "text": "The European Union designated Amazon and Microsoft cloud services for DMA gatekeeper status on 3 Dec 2026.",
+    "cites": []
    }
   ],
   "outlets": [
    {
     "date": "2026-12-04",
     "n": 2
+   },
+   {
+    "date": "2026-12-05",
+    "n": 2
    }
   ],
   "dates": [
-   "2026-12-04"
+   "2026-12-04",
+   "2026-12-05"
   ],
   "first_seen": "2026-12-04",
-  "last_seen": "2026-12-04"
+  "last_seen": "2026-12-05"
  },
  {
   "id": "s-2026-12-04-c330",
@@ -2456,24 +2521,29 @@
  {
   "id": "s-2026-12-04-c57",
   "headline": "AppLovin generates $1.4 billion in Q3 free cash flow as The Trade Desk revenue falls",
-  "tldr": "AppLovin reported $1.4 billion in Q3 free cash flow while The Trade Desk revenue fell 0.5 percent.",
+  "tldr": "AppLovin generated $1.4 billion in Q3 free cash flow while The Trade Desk revenue fell 0.5 percent.",
   "terms": [
    "free_cash",
    "flow_trade",
    "cash_flow",
-   "flow",
    "cash",
-   "trade_desk",
+   "flow",
    "free",
-   "desk",
+   "trade_desk",
    "reported_$1.4",
    "$1.4_billion",
    "billion_free",
-   "desk_revenue"
+   "desk_revenue",
+   "revenue_fell"
   ],
   "events": [
    {
     "date": "4 Dec",
+    "text": "AppLovin reported $1.4 billion in Q3 free cash flow while The Trade Desk revenue fell 0.5 percent.",
+    "cites": []
+   },
+   {
+    "date": "5 Dec",
     "text": "AppLovin reported $1.4 billion in Q3 free cash flow while The Trade Desk revenue fell 0.5 percent.",
     "cites": []
    }
@@ -2482,13 +2552,18 @@
    {
     "date": "2026-12-04",
     "n": 2
+   },
+   {
+    "date": "2026-12-05",
+    "n": 2
    }
   ],
   "dates": [
-   "2026-12-04"
+   "2026-12-04",
+   "2026-12-05"
   ],
   "first_seen": "2026-12-04",
-  "last_seen": "2026-12-04"
+  "last_seen": "2026-12-05"
  },
  {
   "id": "s-2026-12-04-c212",
@@ -2640,26 +2715,31 @@
  },
  {
   "id": "s-2026-12-04-c88",
-  "headline": "EU targets Meta with potential 6% fine over scam ads on Facebook and Instagram",
-  "tldr": "The European Commission warns Meta on 4 Dec that it fails to curb scam ads on Facebook and Instagram.",
+  "headline": "European Commission warns Meta of potential 6 percent fine over Facebook and Instagram scam ads",
+  "tldr": "The European Commission warns Meta on 4 Dec 2026 over scam advertisements.",
   "terms": [
    "scam_ads",
-   "ads",
-   "facebook_instagram",
-   "meta",
    "scam",
+   "meta",
+   "facebook_instagram",
    "instagram",
    "facebook",
+   "ads",
    "ads_facebook",
    "meta_faces",
-   "meta_failed",
-   "faces",
-   "failed"
+   "fine",
+   "meta_failing",
+   "meta_scam"
   ],
   "events": [
    {
     "date": "4 Dec",
     "text": "The European Commission warns Meta on 4 Dec that it fails to curb scam ads on Facebook and Instagram.",
+    "cites": []
+   },
+   {
+    "date": "5 Dec",
+    "text": "The European Commission issues a formal warning to Meta over AI-powered scam advertisements.",
     "cites": []
    }
   ],
@@ -2667,36 +2747,46 @@
    {
     "date": "2026-12-04",
     "n": 42
+   },
+   {
+    "date": "2026-12-05",
+    "n": 26
    }
   ],
   "dates": [
-   "2026-12-04"
+   "2026-12-04",
+   "2026-12-05"
   ],
   "first_seen": "2026-12-04",
-  "last_seen": "2026-12-04"
+  "last_seen": "2026-12-05"
  },
  {
   "id": "s-2026-12-04-c48",
-  "headline": "YouTube considers opening ad inventory to Yahoo and Trade Desk, lifting shares 7%",
-  "tldr": "YouTube considers opening its ad inventory to third-party platforms like Yahoo and Trade Desk on 4 Dec.",
+  "headline": "YouTube weighs opening ad inventory to Yahoo and Trade Desk, pushing shares up 7%",
+  "tldr": "YouTube considers opening ad sales to Yahoo and The Trade Desk on 4 Dec 2026.",
   "terms": [
    "youtube",
-   "weighs_opening",
    "trade_desk",
-   "opening_inventory",
-   "youtube_weighs",
-   "youtube_considers",
-   "inventory",
-   "opening",
    "desk",
    "trade",
-   "considers",
-   "weighs"
+   "opening",
+   "outside_firms",
+   "opening_sales",
+   "outside",
+   "desk_stock",
+   "youtube_considers",
+   "youtube_weighs",
+   "firms"
   ],
   "events": [
    {
     "date": "4 Dec",
     "text": "YouTube considers opening its ad inventory to third-party platforms like Yahoo and Trade Desk on 4 Dec.",
+    "cites": []
+   },
+   {
+    "date": "5 Dec",
+    "text": "YouTube discusses opening ad sales to outside firms including Yahoo and The Trade Desk.",
     "cites": []
    }
   ],
@@ -2704,18 +2794,23 @@
    {
     "date": "2026-12-04",
     "n": 21
+   },
+   {
+    "date": "2026-12-05",
+    "n": 21
    }
   ],
   "dates": [
-   "2026-12-04"
+   "2026-12-04",
+   "2026-12-05"
   ],
   "first_seen": "2026-12-04",
-  "last_seen": "2026-12-04"
+  "last_seen": "2026-12-05"
  },
  {
   "id": "s-2026-12-04-c398",
-  "headline": "OpenAI misses year-end revenue target as GPT-6.2 demand disappoints investors",
-  "tldr": "OpenAI falls 20 percent short of its year-end revenue target as demand for GPT-6.2 cools.",
+  "headline": "OpenAI misses year-end revenue target by 20 percent as GPT-6.2 demand disappoints investors",
+  "tldr": "OpenAI falls 20 percent short of its year-end revenue target on 4 Dec 2026.",
   "terms": [
    "short",
    "falls",
@@ -2725,15 +2820,20 @@
    "year-end_revenue",
    "falls_20%",
    "20%_short",
-   "target",
    "openai_falls",
    "short_revenue",
-   "falls_short"
+   "falls_short",
+   "target"
   ],
   "events": [
    {
     "date": "4 Dec",
     "text": "OpenAI falls 20 percent short of its year-end revenue target as demand for GPT-6.2 cools.",
+    "cites": []
+   },
+   {
+    "date": "5 Dec",
+    "text": "OpenAI reports annualized revenue stalling at $50 billion, missing internal goals.",
     "cites": []
    }
   ],
@@ -2741,13 +2841,18 @@
    {
     "date": "2026-12-04",
     "n": 13
+   },
+   {
+    "date": "2026-12-05",
+    "n": 12
    }
   ],
   "dates": [
-   "2026-12-04"
+   "2026-12-04",
+   "2026-12-05"
   ],
   "first_seen": "2026-12-04",
-  "last_seen": "2026-12-04"
+  "last_seen": "2026-12-05"
  },
  {
   "id": "s-2026-12-04-c252",
@@ -2824,16 +2929,16 @@
  },
  {
   "id": "s-2026-12-04-c395",
-  "headline": "OpenAI hits a $3B ChatGPT Ads run rate while overall revenue stalls",
+  "headline": "OpenAI hits a $3B ChatGPT Ads run rate as overall revenue stalls on 4 Dec 2026",
   "tldr": "OpenAI reached a $3B ChatGPT Ads run rate on 4 Dec 2026.",
   "terms": [
    "ads_hit",
    "hit_$3b",
    "$3b_run",
-   "run_rate",
    "rate_openai",
    "openai_growth",
    "growth_stalls",
+   "run_rate",
    "chatgpt_ads",
    "$3b",
    "run",
@@ -2845,19 +2950,29 @@
     "date": "4 Dec",
     "text": "OpenAI reached a $3B ChatGPT Ads run rate on 4 Dec 2026.",
     "cites": []
+   },
+   {
+    "date": "5 Dec",
+    "text": "OpenAI reported a $3B ad run rate while overall revenue growth stalled below fourth-quarter targets.",
+    "cites": []
    }
   ],
   "outlets": [
    {
     "date": "2026-12-04",
     "n": 2
+   },
+   {
+    "date": "2026-12-05",
+    "n": 2
    }
   ],
   "dates": [
-   "2026-12-04"
+   "2026-12-04",
+   "2026-12-05"
   ],
   "first_seen": "2026-12-04",
-  "last_seen": "2026-12-04"
+  "last_seen": "2026-12-05"
  },
  {
   "id": "s-2026-12-04-c83",
@@ -2898,25 +3013,30 @@
  },
  {
   "id": "s-2026-12-04-c412",
-  "headline": "Nasdaq falls 1 percent as OpenAI revenue concerns hit artificial intelligence stocks on 4 December",
-  "tldr": "Nasdaq fell 1 percent on 4 December 2026 after reports revealed OpenAI missed internal revenue targets.",
+  "headline": "Nasdaq falls 1 percent on 4 Dec 2026 as OpenAI revenue miss rattles artificial intelligence stocks",
+  "tldr": "Nasdaq fell 1 percent on 4 Dec 2026 after reports revealed OpenAI missed revenue targets.",
   "terms": [
    "openai_revenue",
    "revenue",
-   "nasdaq_futures",
-   "slide",
+   "fall_openai",
    "openai",
-   "nasdaq",
-   "stocks",
+   "fall",
    "revenue_concerns",
-   "concerns_hit",
-   "futures_fall",
-   "futures",
-   "2.6%_openai"
+   "stocks",
+   "nasdaq_futures",
+   "concerns",
+   "stocks_fall",
+   "nasdaq",
+   "concerns_hit"
   ],
   "events": [
    {
     "date": "4 Dec",
+    "text": "Nasdaq fell 1 percent on 4 December 2026 after reports revealed OpenAI missed internal revenue targets.",
+    "cites": []
+   },
+   {
+    "date": "5 Dec",
     "text": "Nasdaq fell 1 percent on 4 December 2026 after reports revealed OpenAI missed internal revenue targets.",
     "cites": []
    }
@@ -2925,13 +3045,18 @@
    {
     "date": "2026-12-04",
     "n": 7
+   },
+   {
+    "date": "2026-12-05",
+    "n": 10
    }
   ],
   "dates": [
-   "2026-12-04"
+   "2026-12-04",
+   "2026-12-05"
   ],
   "first_seen": "2026-12-04",
-  "last_seen": "2026-12-04"
+  "last_seen": "2026-12-05"
  },
  {
   "id": "s-2026-12-04-c559",
@@ -3006,5 +3131,227 @@
   ],
   "first_seen": "2026-12-04",
   "last_seen": "2026-12-04"
+ },
+ {
+  "id": "s-2026-12-05-c532",
+  "headline": "Google gives publishers global access to AI search data as Apple strikes Siri deals on 3 Dec 2026",
+  "tldr": "Google gave publishers global AI search data access and Apple signed Siri publisher deals on 3 Dec 2026.",
+  "terms": [
+   "digest_google",
+   "google_gives",
+   "gives_publishers",
+   "publishers_global",
+   "global_access",
+   "access_search",
+   "search_data",
+   "data_apple",
+   "apple_strikes",
+   "strikes_publisher",
+   "publisher_deals",
+   "deals_power"
+  ],
+  "events": [
+   {
+    "date": "5 Dec",
+    "text": "Google gave publishers global AI search data access and Apple signed Siri publisher deals on 3 Dec 2026.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-05",
+    "n": 1
+   }
+  ],
+  "dates": [
+   "2026-12-05"
+  ],
+  "first_seen": "2026-12-05",
+  "last_seen": "2026-12-05"
+ },
+ {
+  "id": "s-2026-12-05-c55",
+  "headline": "Google removes Shopping ads in Italy on 15 Dec while Brussels targets Meta on scams",
+  "tldr": "Google removes Shopping ads in Italy on 15 Dec as Brussels targets Meta over scam ads on 4 Dec 2026.",
+  "terms": [
+   "ads",
+   "ads_italy",
+   "shopping_ads",
+   "italy",
+   "google",
+   "ads_google",
+   "shopping",
+   "google_temporarily",
+   "temporarily_remove",
+   "remove_shopping",
+   "ads_key",
+   "key_differences"
+  ],
+  "events": [
+   {
+    "date": "5 Dec",
+    "text": "Google removes Shopping ads in Italy on 15 Dec as Brussels targets Meta over scam ads on 4 Dec 2026.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-05",
+    "n": 4
+   }
+  ],
+  "dates": [
+   "2026-12-05"
+  ],
+  "first_seen": "2026-12-05",
+  "last_seen": "2026-12-05"
+ },
+ {
+  "id": "s-2026-12-05-c209",
+  "headline": "Best Buy Ads expands retail media network into commerce media and connected TV",
+  "tldr": "Best Buy Ads expands into commerce media and connected TV as reported on 3 Dec 2026.",
+  "terms": [
+   "best_buy",
+   "ads_pushes",
+   "pushes_further",
+   "further_commerce",
+   "media_ctv",
+   "buy_ads",
+   "commerce_media",
+   "pushes",
+   "further",
+   "commerce",
+   "ctv",
+   "buy"
+  ],
+  "events": [
+   {
+    "date": "5 Dec",
+    "text": "Best Buy Ads expands into commerce media and connected TV as reported on 3 Dec 2026.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-05",
+    "n": 1
+   }
+  ],
+  "dates": [
+   "2026-12-05"
+  ],
+  "first_seen": "2026-12-05",
+  "last_seen": "2026-12-05"
+ },
+ {
+  "id": "s-2026-12-05-c443",
+  "headline": "OpenAI reported revenue rose from $1.6 billion in 2023 to about $50 billion",
+  "tldr": "OpenAI reported revenue rose from $1.6 billion in 2023 to about $50 billion.",
+  "terms": [
+   "openai_reported",
+   "reported_revenue",
+   "reported",
+   "revenue_rose",
+   "rose_$1.6b",
+   "$1.6b_$50b",
+   "$1.6b",
+   "revenue",
+   "revenue_shortfall",
+   "shortfall_threatens",
+   "threatens_tech",
+   "stock_gains"
+  ],
+  "events": [
+   {
+    "date": "5 Dec",
+    "text": "OpenAI reported revenue rose from $1.6 billion in 2023 to about $50 billion.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-05",
+    "n": 2
+   }
+  ],
+  "dates": [
+   "2026-12-05"
+  ],
+  "first_seen": "2026-12-05",
+  "last_seen": "2026-12-05"
+ },
+ {
+  "id": "s-2026-12-05-c455",
+  "headline": "OpenAI reports a $3 billion ad run rate based on Cyber Monday sales, drawing scrutiny",
+  "tldr": "OpenAI CFO Sarah Friar disclosed a $3 billion ad run rate calculated from Cyber Monday sales.",
+  "terms": [
+   "openai_billion",
+   "cyber_monday",
+   "run_rate",
+   "monday",
+   "run",
+   "cyber",
+   "billion",
+   "billion_run",
+   "rate_draws",
+   "draws_scrutiny",
+   "scrutiny_cyber",
+   "draws"
+  ],
+  "events": [
+   {
+    "date": "5 Dec",
+    "text": "OpenAI CFO Sarah Friar disclosed a $3 billion ad run rate calculated from Cyber Monday sales.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-05",
+    "n": 2
+   }
+  ],
+  "dates": [
+   "2026-12-05"
+  ],
+  "first_seen": "2026-12-05",
+  "last_seen": "2026-12-05"
+ },
+ {
+  "id": "s-2026-12-05-c574",
+  "headline": "WhatsApp opens European group chats to third-party apps with a 20-person cap",
+  "tldr": "WhatsApp enabled third-party group chats in Europe, starting with app Balsio under a 20-person limit.",
+  "terms": [
+   "group_chats",
+   "chats",
+   "whatsapp",
+   "group",
+   "whatsapp_opens",
+   "opens_group",
+   "whatsapp_group",
+   "third-party",
+   "europe",
+   "opens",
+   "apps",
+   "chats_now"
+  ],
+  "events": [
+   {
+    "date": "5 Dec",
+    "text": "WhatsApp enabled third-party group chats in Europe, starting with app Balsio under a 20-person limit.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-05",
+    "n": 16
+   }
+  ],
+  "dates": [
+   "2026-12-05"
+  ],
+  "first_seen": "2026-12-05",
+  "last_seen": "2026-12-05"
  }
 ]
