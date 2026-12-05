@@ -610,26 +610,41 @@
  },
  {
   "id": "s-2026-12-01-c31",
-  "headline": "Google targets 2027 launch for personal AI agent search",
+  "headline": "Google shares AI Search click data with UK publishers via Search Console",
+  "tldr": "Google begins sharing AI Search click data with UK publishers through Search Console.",
   "terms": [
+   "search_console",
+   "console",
+   "console_traffic",
+   "traffic_features",
    "google_search",
    "search",
    "google",
-   "search_console",
-   "agent",
-   "console",
-   "personal_agent",
-   "become",
-   "personal",
-   "click_data",
-   "click",
-   "get"
+   "features",
+   "click_metrics",
+   "metrics_explained",
+   "explained_search",
+   "console_data"
+  ],
+  "events": [
+   {
+    "date": "6 Dec",
+    "text": "Google begins sharing AI Search click data with UK publishers via Search Console.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-06",
+    "n": 3
+   }
   ],
   "dates": [
-   "2026-12-01"
+   "2026-12-01",
+   "2026-12-06"
   ],
   "first_seen": "2026-12-01",
-  "last_seen": "2026-12-01"
+  "last_seen": "2026-12-06"
  },
  {
   "id": "s-2026-12-01-c365",
@@ -2093,21 +2108,21 @@
  },
  {
   "id": "s-2026-12-03-c694",
-  "headline": "RBI maintains repo rate as Sensex gains 800 points on 4 Dec",
-  "tldr": "The Sensex gained 800 points and the Nifty rose 150 points on 4 Dec following the RBI decision.",
+  "headline": "RBI raises repo rate by 50 basis points to 6 percent on 5 Dec 2026",
+  "tldr": "The Reserve Bank of India raised the repo rate by 50 bps to 6% on 5 Dec 2026.",
   "terms": [
-   "policy",
-   "rbi",
-   "policy_decision",
    "rbi_monetary",
    "monetary_policy",
-   "decision",
-   "rbi_policy",
-   "ahead_rbi",
    "monetary",
-   "ahead",
-   "sensex_nifty",
-   "nifty"
+   "policy",
+   "rbi",
+   "quote_rbi",
+   "quote",
+   "policy_commitee",
+   "commitee",
+   "policy_committee",
+   "december",
+   "founder"
   ],
   "events": [
    {
@@ -2119,6 +2134,11 @@
     "date": "4 Dec",
     "text": "The RBI policy decision is now public, triggering an 800-point gain in the Sensex.",
     "cites": []
+   },
+   {
+    "date": "6 Dec",
+    "text": "The Reserve Bank of India raised the repo rate to 6 percent and retained its calibrated tightening stance.",
+    "cites": []
    }
   ],
   "outlets": [
@@ -2129,14 +2149,19 @@
    {
     "date": "2026-12-04",
     "n": 20
+   },
+   {
+    "date": "2026-12-06",
+    "n": 13
    }
   ],
   "dates": [
    "2026-12-03",
-   "2026-12-04"
+   "2026-12-04",
+   "2026-12-06"
   ],
   "first_seen": "2026-12-03",
-  "last_seen": "2026-12-04"
+  "last_seen": "2026-12-06"
  },
  {
   "id": "s-2026-12-03-c473",
@@ -2725,21 +2750,21 @@
  },
  {
   "id": "s-2026-12-04-c88",
-  "headline": "European Commission warns Meta of potential 6 percent fine over scam ads",
-  "tldr": "The European Commission warns Meta on 4 Dec 2026 over scam ads, threatening a fine of up to 6 percent of turnover.",
+  "headline": "European Commission warns Meta on 4 Dec 2026 over scam ads with 6 percent fine threat",
+  "tldr": "The European Commission warned Meta on 4 Dec 2026 over scam ads, threatening a 6 percent turnover fine.",
   "terms": [
-   "scam_ads",
    "facebook_instagram",
+   "scam_ads",
    "scam",
    "instagram",
-   "meta",
    "facebook",
+   "meta",
    "ads_facebook",
-   "ads",
    "meta_faces",
-   "meta_failed",
+   "ads",
    "faces",
-   "failed"
+   "meta_failed",
+   "fine"
   ],
   "events": [
    {
@@ -2751,6 +2776,11 @@
     "date": "5 Dec",
     "text": "The European Commission escalates enforcement with a potential 6 percent turnover penalty.",
     "cites": []
+   },
+   {
+    "date": "6 Dec",
+    "text": "The European Commission escalated enforcement with a potential 6 percent turnover penalty under the Digital Services Act.",
+    "cites": []
    }
   ],
   "outlets": [
@@ -2761,32 +2791,37 @@
    {
     "date": "2026-12-05",
     "n": 11
+   },
+   {
+    "date": "2026-12-06",
+    "n": 7
    }
   ],
   "dates": [
    "2026-12-04",
-   "2026-12-05"
+   "2026-12-05",
+   "2026-12-06"
   ],
   "first_seen": "2026-12-04",
-  "last_seen": "2026-12-05"
+  "last_seen": "2026-12-06"
  },
  {
   "id": "s-2026-12-04-c48",
-  "headline": "YouTube weighs opening ad sales to Yahoo and Trade Desk as growth slows",
-  "tldr": "YouTube discusses opening ad sales to outside firms including Yahoo and The Trade Desk on 4 Dec 2026.",
+  "headline": "YouTube discusses opening ad sales to Yahoo and The Trade Desk on 4 Dec",
+  "tldr": "YouTube discussed opening ad sales to outside firms including Yahoo and The Trade Desk on 4 Dec.",
   "terms": [
-   "youtube",
-   "opening",
-   "outside",
-   "opening_sales",
-   "youtube_weighs",
    "outside_firms",
-   "weighs_opening",
+   "opening_sales",
+   "opening",
+   "youtube",
    "firms",
-   "sales_outside",
-   "weighs",
+   "outside",
+   "youtube_weighs",
    "sales",
-   "youtube_discusses"
+   "weighs",
+   "weighs_opening",
+   "sales_outside",
+   "sales_third-party"
   ],
   "events": [
    {
@@ -2798,6 +2833,11 @@
     "date": "5 Dec",
     "text": "Alphabet shares face pressure as YouTube explores external ad distribution.",
     "cites": []
+   },
+   {
+    "date": "6 Dec",
+    "text": "YouTube discussed opening ad sales to outside firms including Yahoo and The Trade Desk on 4 Dec.",
+    "cites": []
    }
   ],
   "outlets": [
@@ -2808,14 +2848,19 @@
    {
     "date": "2026-12-05",
     "n": 28
+   },
+   {
+    "date": "2026-12-06",
+    "n": 31
    }
   ],
   "dates": [
    "2026-12-04",
-   "2026-12-05"
+   "2026-12-05",
+   "2026-12-06"
   ],
   "first_seen": "2026-12-04",
-  "last_seen": "2026-12-05"
+  "last_seen": "2026-12-06"
  },
  {
   "id": "s-2026-12-04-c398",
@@ -3302,26 +3347,31 @@
  },
  {
   "id": "s-2026-12-05-c455",
-  "headline": "OpenAI reports a $3 billion ad run rate based on Cyber Monday sales, drawing scrutiny",
-  "tldr": "OpenAI CFO Sarah Friar disclosed a $3 billion ad run rate calculated from Cyber Monday sales.",
+  "headline": "OpenAI CFO Sarah Friar discloses a $3 billion ad run rate on 5 Dec",
+  "tldr": "OpenAI CFO Sarah Friar disclosed a $3 billion ad run rate calculated from Cyber Monday sales on 5 Dec.",
   "terms": [
-   "openai_billion",
-   "cyber_monday",
    "run_rate",
-   "monday",
    "run",
+   "cyber_monday",
+   "$3b_run",
+   "monday",
    "cyber",
-   "billion",
-   "billion_run",
-   "rate_draws",
-   "draws_scrutiny",
-   "scrutiny_cyber",
-   "draws"
+   "chatgpt_ads",
+   "rate",
+   "$3b",
+   "openai",
+   "openai_billion",
+   "ads"
   ],
   "events": [
    {
     "date": "5 Dec",
     "text": "OpenAI CFO Sarah Friar disclosed a $3 billion ad run rate calculated from Cyber Monday sales.",
+    "cites": []
+   },
+   {
+    "date": "6 Dec",
+    "text": "OpenAI CFO Sarah Friar disclosed a $3 billion ad run rate calculated from Cyber Monday sales on 5 Dec.",
     "cites": []
    }
   ],
@@ -3329,36 +3379,46 @@
    {
     "date": "2026-12-05",
     "n": 2
+   },
+   {
+    "date": "2026-12-06",
+    "n": 8
    }
   ],
   "dates": [
-   "2026-12-05"
+   "2026-12-05",
+   "2026-12-06"
   ],
   "first_seen": "2026-12-05",
-  "last_seen": "2026-12-05"
+  "last_seen": "2026-12-06"
  },
  {
   "id": "s-2026-12-05-c574",
-  "headline": "WhatsApp opens European group chats to third-party apps with a 20-person cap",
-  "tldr": "WhatsApp enabled third-party group chats in Europe, starting with app Balsio under a 20-person limit.",
+  "headline": "Meta opens European WhatsApp group chats to third-party apps with a 20-person cap",
+  "tldr": "Wisevoter reported that Meta opened WhatsApp group chats to third-party apps in Europe.",
   "terms": [
    "group_chats",
    "chats",
    "whatsapp",
    "group",
-   "whatsapp_opens",
-   "opens_group",
    "whatsapp_group",
    "third-party",
-   "europe",
+   "whatsapp_opens",
+   "opens_group",
+   "chats_third-party",
    "opens",
    "apps",
-   "chats_now"
+   "europe"
   ],
   "events": [
    {
     "date": "5 Dec",
     "text": "WhatsApp enabled third-party group chats in Europe, starting with app Balsio under a 20-person limit.",
+    "cites": []
+   },
+   {
+    "date": "6 Dec",
+    "text": "Meta enabled third-party group chats starting with app Balsio under a 20-person limit.",
     "cites": []
    }
   ],
@@ -3366,13 +3426,18 @@
    {
     "date": "2026-12-05",
     "n": 16
+   },
+   {
+    "date": "2026-12-06",
+    "n": 20
    }
   ],
   "dates": [
-   "2026-12-05"
+   "2026-12-05",
+   "2026-12-06"
   ],
   "first_seen": "2026-12-05",
-  "last_seen": "2026-12-05"
+  "last_seen": "2026-12-06"
  },
  {
   "id": "s-2026-12-05-c40",
@@ -3413,7 +3478,7 @@
  },
  {
   "id": "s-2026-12-05-c33",
-  "headline": "The Trade Desk stock rallies on investor hopes of access to YouTube's $11B ad business.",
+  "headline": "The Trade Desk Stock Rallies on Investor Hopes of Access to YouTube's $11B Ad Business",
   "tldr": "The Trade Desk stock rallied on 4 Dec 2026 on speculation regarding YouTube's $11B ad business.",
   "terms": [
    "desk_rallies",
@@ -3434,19 +3499,29 @@
     "date": "5 Dec",
     "text": "The Trade Desk stock rallied on 4 Dec 2026 on speculation regarding YouTube's $11B ad business.",
     "cites": []
+   },
+   {
+    "date": "6 Dec",
+    "text": "The Trade Desk stock rallied on 4 Dec 2026 on investor hopes of securing access to YouTube's ad inventory.",
+    "cites": []
    }
   ],
   "outlets": [
    {
     "date": "2026-12-05",
     "n": 2
+   },
+   {
+    "date": "2026-12-06",
+    "n": 2
    }
   ],
   "dates": [
-   "2026-12-05"
+   "2026-12-05",
+   "2026-12-06"
   ],
   "first_seen": "2026-12-05",
-  "last_seen": "2026-12-05"
+  "last_seen": "2026-12-06"
  },
  {
   "id": "s-2026-12-05-c113",
@@ -3487,16 +3562,16 @@
  },
  {
   "id": "s-2026-12-05-c208",
-  "headline": "Amazon drops A&E from the publisher list for its streaming TV ads on 4 Dec 2026",
-  "tldr": "Amazon dropped A&E from the publisher list for its streaming TV ads on 4 Dec 2026.",
+  "headline": "Amazon drops A&E from its streaming TV ad publisher list on 4 Dec 2026",
+  "tldr": "Amazon drops A&E from its publisher list for streaming TV ads on 4 Dec 2026.",
   "terms": [
    "amazon_drops",
    "drops_publisher",
    "publisher_list",
    "list_streaming",
    "streaming_ads",
-   "list",
    "publisher",
+   "list",
    "streaming",
    "drops",
    "amazon",
@@ -3507,19 +3582,29 @@
     "date": "5 Dec",
     "text": "Amazon dropped A&E from the publisher list for its streaming TV ads on 4 Dec 2026.",
     "cites": []
+   },
+   {
+    "date": "6 Dec",
+    "text": "Amazon drops A&E from its streaming TV ad publisher list on 4 Dec 2026.",
+    "cites": []
    }
   ],
   "outlets": [
    {
     "date": "2026-12-05",
     "n": 1
+   },
+   {
+    "date": "2026-12-06",
+    "n": 1
    }
   ],
   "dates": [
-   "2026-12-05"
+   "2026-12-05",
+   "2026-12-06"
   ],
   "first_seen": "2026-12-05",
-  "last_seen": "2026-12-05"
+  "last_seen": "2026-12-06"
  },
  {
   "id": "s-2026-12-05-c695",
@@ -3560,26 +3645,31 @@
  },
  {
   "id": "s-2026-12-05-c686",
-  "headline": "The Federal Reserve updates interest rate policy amid inflation reports and growth pressures.",
-  "tldr": "The Federal Reserve prepares an interest rate policy update next week amid inflation and home sales reports.",
+  "headline": "Federal Reserve prepares December interest rate policy update amid inflation data",
+  "tldr": "The Federal Reserve scheduled an interest rate policy update amid inflation and home sales reports on 4 Dec.",
   "terms": [
-   "federal_reserve",
-   "reserve",
-   "federal",
-   "interest_rate",
    "rate_policy",
-   "interest",
-   "reserve_updates",
-   "updates_interest",
-   "rate",
+   "interest_rate",
+   "federal_reserve",
    "inflation_home",
    "home_sales",
-   "strong_growth"
+   "reserve",
+   "federal",
+   "interest",
+   "home",
+   "reserve_interest",
+   "policy_next",
+   "next_inflation"
   ],
   "events": [
    {
     "date": "5 Dec",
     "text": "The Federal Reserve prepares an interest rate policy update next week amid inflation and home sales reports.",
+    "cites": []
+   },
+   {
+    "date": "6 Dec",
+    "text": "The Federal Reserve prepared an interest rate policy update for the coming week on 4 Dec.",
     "cites": []
    }
   ],
@@ -3587,13 +3677,18 @@
    {
     "date": "2026-12-05",
     "n": 9
+   },
+   {
+    "date": "2026-12-06",
+    "n": 18
    }
   ],
   "dates": [
-   "2026-12-05"
+   "2026-12-05",
+   "2026-12-06"
   ],
   "first_seen": "2026-12-05",
-  "last_seen": "2026-12-05"
+  "last_seen": "2026-12-06"
  },
  {
   "id": "s-2026-12-05-c702",
@@ -3705,5 +3800,264 @@
   ],
   "first_seen": "2026-12-05",
   "last_seen": "2026-12-05"
+ },
+ {
+  "id": "s-2026-12-06-c357",
+  "headline": "OpenAI annualized revenue hovers at $50 billion on 5 Dec amid target misses",
+  "tldr": "OpenAI reported annualized revenue stalling near $50 billion, missing targets by nearly 20 percent on 5 Dec.",
+  "terms": [
+   "annualized_revenue",
+   "reportedly_hovers",
+   "hovers_$50b",
+   "reportedly",
+   "$50b",
+   "openai_annualized",
+   "revenue_reportedly",
+   "annualized",
+   "hovers",
+   "revenue",
+   "openai",
+   "near_$50b"
+  ],
+  "events": [
+   {
+    "date": "6 Dec",
+    "text": "OpenAI reported annualized revenue stalling near $50 billion, missing targets by nearly 20 percent on 5 Dec.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-06",
+    "n": 11
+   }
+  ],
+  "dates": [
+   "2026-12-06"
+  ],
+  "first_seen": "2026-12-06",
+  "last_seen": "2026-12-06"
+ },
+ {
+  "id": "s-2026-12-06-c539",
+  "headline": "Nasdaq Drops 586 Points as OpenAI Revenue Shortfall Triggers Tech Stock Selloff",
+  "tldr": "Nasdaq dropped 586 points on 4 Dec 2026 as OpenAI revenue shortfall fears triggered tech stock selloffs.",
+  "terms": [
+   "stock_market",
+   "market_openai",
+   "tech_stocks",
+   "stock",
+   "market",
+   "tech",
+   "openai",
+   "stocks",
+   "openai_big",
+   "big_whiff",
+   "whiff_rattles",
+   "rattles_tech"
+  ],
+  "events": [
+   {
+    "date": "6 Dec",
+    "text": "Nasdaq dropped 586 points on 4 Dec 2026 as OpenAI revenue shortfall fears triggered tech stock selloffs.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-06",
+    "n": 9
+   }
+  ],
+  "dates": [
+   "2026-12-06"
+  ],
+  "first_seen": "2026-12-06",
+  "last_seen": "2026-12-06"
+ },
+ {
+  "id": "s-2026-12-06-c9",
+  "headline": "ProSiebenSat.1 Sells AdTech Unit Virtual Minds to MediaScale Capital on 4 Dec 2026",
+  "tldr": "ProSiebenSat.1 sold ad tech unit Virtual Minds to MediaScale Capital on 4 Dec 2026.",
+  "terms": [
+   "virtual_minds",
+   "mediascale_capital",
+   "mediascale",
+   "virtual",
+   "minds",
+   "minds_mediascale",
+   "capital",
+   "prosiebensat.1",
+   "sells",
+   "sells_virtual",
+   "prosiebensat.1_sells",
+   "prosieben_sells"
+  ],
+  "events": [
+   {
+    "date": "6 Dec",
+    "text": "ProSiebenSat.1 sold ad tech unit Virtual Minds to MediaScale Capital on 4 Dec 2026.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-06",
+    "n": 4
+   }
+  ],
+  "dates": [
+   "2026-12-06"
+  ],
+  "first_seen": "2026-12-06",
+  "last_seen": "2026-12-06"
+ },
+ {
+  "id": "s-2026-12-06-c362",
+  "headline": "Alphabet Shares Fall on OpenAI Revenue Miss and Reported YouTube Ad Shift",
+  "tldr": "Alphabet shares fell on 4 Dec 2026 following reports of an OpenAI revenue miss and YouTube ad shifts.",
+  "terms": [
+   "openai_revenue",
+   "fall_openai",
+   "fall",
+   "revenue",
+   "openai",
+   "stocks_fall",
+   "shares_fall",
+   "chip_stocks",
+   "stocks",
+   "chip",
+   "infrastructure_chip",
+   "shares"
+  ],
+  "events": [
+   {
+    "date": "6 Dec",
+    "text": "Alphabet shares fell on 4 Dec 2026 following reports of an OpenAI revenue miss and YouTube ad shifts.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-06",
+    "n": 4
+   }
+  ],
+  "dates": [
+   "2026-12-06"
+  ],
+  "first_seen": "2026-12-06",
+  "last_seen": "2026-12-06"
+ },
+ {
+  "id": "s-2026-12-06-c373",
+  "headline": "OpenAI keeps ChatGPT free while pushing subscriptions and ads ahead of its IPO",
+  "tldr": "OpenAI retains ChatGPT's free tier while prioritizing subscriptions and ads ahead of its IPO.",
+  "terms": [
+   "chatgpt_free",
+   "free_tier",
+   "tier_stay",
+   "stay_openai",
+   "openai_push",
+   "push_subscriptions",
+   "subscriptions_ads",
+   "ads_revenue",
+   "revenue_takes",
+   "takes_priority",
+   "priority_ahead",
+   "ahead_ipo"
+  ],
+  "events": [
+   {
+    "date": "6 Dec",
+    "text": "OpenAI retains ChatGPT's free tier while prioritizing subscriptions and ads ahead of its IPO.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-06",
+    "n": 1
+   }
+  ],
+  "dates": [
+   "2026-12-06"
+  ],
+  "first_seen": "2026-12-06",
+  "last_seen": "2026-12-06"
+ },
+ {
+  "id": "s-2026-12-06-c340",
+  "headline": "Google adds setting to exclude sites from AI search without affecting regular search",
+  "tldr": "Google adds a setting to exclude sites from AI search without affecting regular search.",
+  "terms": [
+   "search",
+   "adds_setting",
+   "setting_exclude",
+   "exclude_sites",
+   "sites_search",
+   "search_effect",
+   "effect_regular",
+   "regular_search",
+   "google_adds",
+   "setting",
+   "exclude",
+   "regular"
+  ],
+  "events": [
+   {
+    "date": "6 Dec",
+    "text": "Google adds a setting to exclude sites from AI search without affecting regular search.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-06",
+    "n": 1
+   }
+  ],
+  "dates": [
+   "2026-12-06"
+  ],
+  "first_seen": "2026-12-06",
+  "last_seen": "2026-12-06"
+ },
+ {
+  "id": "s-2026-12-06-c75",
+  "headline": "PubMatic stock surges 30 percent in three months as Trade Desk rally lifts ad tech",
+  "tldr": "GuruFocus reported that PubMatic stock surged 30 percent in three months.",
+  "terms": [
+   "pubm_stock",
+   "pubmatic_pubm",
+   "pubm",
+   "pubmatic",
+   "stock_trade",
+   "desk_rally",
+   "rally_lifts",
+   "lifts_tech",
+   "surges_30%",
+   "30%_months",
+   "months_significantly",
+   "significantly_overvalued"
+  ],
+  "events": [
+   {
+    "date": "6 Dec",
+    "text": "GuruFocus reported that PubMatic stock surged 30 percent in three months.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-06",
+    "n": 1
+   }
+  ],
+  "dates": [
+   "2026-12-06"
+  ],
+  "first_seen": "2026-12-06",
+  "last_seen": "2026-12-06"
  }
 ]
