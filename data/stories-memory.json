@@ -1185,21 +1185,21 @@
  },
  {
   "id": "s-2026-12-01-c32",
-  "headline": "The Trade Desk maintains fair valuation status as YouTube buzz lifts market interest",
+  "headline": "Simply Wall St evaluates The Trade Desk as fairly valued on 6 December 2026",
   "tldr": "Simply Wall St evaluates The Trade Desk as fairly valued on 6 December 2026.",
   "terms": [
-   "desk_ttd",
    "trade_desk",
-   "ttd",
+   "desk_ttd",
    "desk",
+   "ttd",
    "trade",
-   "ttd_stock",
    "stock_forecasts",
-   "ttd_fresh",
-   "fresh_attention",
-   "attention_building",
-   "building_around",
-   "forecasts"
+   "ttd_stock",
+   "forecasts",
+   "reasons_trade",
+   "ttd_looks",
+   "valued_youtube",
+   "youtube_buzz"
   ],
   "events": [
    {
@@ -1211,6 +1211,11 @@
     "date": "6 Dec",
     "text": "Simply Wall St publishes fair valuation analysis driven by YouTube buzz on 6 December 2026.",
     "cites": []
+   },
+   {
+    "date": "7 Dec",
+    "text": "Simply Wall St evaluates The Trade Desk as fairly valued on 6 December 2026.",
+    "cites": []
    }
   ],
   "outlets": [
@@ -1221,16 +1226,21 @@
    {
     "date": "2026-12-06",
     "n": 3
+   },
+   {
+    "date": "2026-12-07",
+    "n": 2
    }
   ],
   "dates": [
    "2026-12-01",
    "2026-12-02",
    "2026-12-03",
-   "2026-12-06"
+   "2026-12-06",
+   "2026-12-07"
   ],
   "first_seen": "2026-12-01",
-  "last_seen": "2026-12-06"
+  "last_seen": "2026-12-07"
  },
  {
   "id": "s-2026-12-01-c132",
@@ -2664,26 +2674,31 @@
  },
  {
   "id": "s-2026-12-04-c338",
-  "headline": "OpenAI annualized revenue stalls at $50 billion as GPT-6.2 growth cools down",
-  "tldr": "OpenAI annualized revenue stalled at $50 billion as GPT-6.2 growth cooled.",
+  "headline": "OpenAI annualized revenue stalls at $50 billion as growth misses target by 20%",
+  "tldr": "OpenAI annualized revenue stalls at $50 billion, missing targets by 20% amid slowing growth momentum.",
   "terms": [
+   "revenue_stalls",
+   "stalls",
+   "$50_billion",
    "revenue",
    "openai_revenue",
-   "growth_slowing",
-   "slowing_gpt-6.2",
-   "gpt-6.2_cools",
-   "cools_annualized",
-   "annualized_revenue",
-   "revenue_stalls",
+   "$50",
+   "openai",
    "stalls_$50",
-   "$50_billion",
-   "revenue_growth",
-   "slowing"
+   "billion",
+   "target",
+   "openai_annualized",
+   "stalls_around"
   ],
   "events": [
    {
     "date": "4 Dec",
     "text": "OpenAI annualized revenue stalled at $50 billion as GPT-6.2 growth cooled.",
+    "cites": []
+   },
+   {
+    "date": "7 Dec",
+    "text": "OpenAI trails its internal revenue target by 20% while Alphabet shares drop 2.3% in response to the slowdown.",
     "cites": []
    }
   ],
@@ -2691,13 +2706,18 @@
    {
     "date": "2026-12-04",
     "n": 1
+   },
+   {
+    "date": "2026-12-07",
+    "n": 7
    }
   ],
   "dates": [
-   "2026-12-04"
+   "2026-12-04",
+   "2026-12-07"
   ],
   "first_seen": "2026-12-04",
-  "last_seen": "2026-12-04"
+  "last_seen": "2026-12-07"
  },
  {
   "id": "s-2026-12-04-c159",
@@ -3372,21 +3392,21 @@
  },
  {
   "id": "s-2026-12-05-c455",
-  "headline": "OpenAI CFO Sarah Friar discloses a $3 billion annualized ad run rate",
-  "tldr": "OpenAI CFO Sarah Friar discloses a $3 billion annualized ad run rate based on Cyber Monday.",
+  "headline": "OpenAI defends $3 billion ad run rate calculated from Cyber Monday sales data",
+  "tldr": "OpenAI CFO Sarah Friar reports a $3 billion annualized ad run rate based on Cyber Monday sales.",
   "terms": [
    "run_rate",
    "cyber_monday",
+   "$3b",
    "monday",
    "run",
-   "cyber",
-   "rate",
-   "openai_billion",
-   "rate_draws",
-   "$3b",
-   "one_cyber",
+   "chatgpt_ads",
    "$3b_run",
-   "openai"
+   "cyber",
+   "openai_cfo",
+   "cfo",
+   "annualized",
+   "chatgpt"
   ],
   "events": [
    {
@@ -3398,6 +3418,11 @@
     "date": "6 Dec",
     "text": "OpenAI faces growing scrutiny from analysts regarding the methodology of annualizing ad revenue from a single peak shopping day.",
     "cites": []
+   },
+   {
+    "date": "7 Dec",
+    "text": "Analysts intensify scrutiny over the methodology of annualizing ad revenue from a single shopping day.",
+    "cites": []
    }
   ],
   "outlets": [
@@ -3408,14 +3433,19 @@
    {
     "date": "2026-12-06",
     "n": 5
+   },
+   {
+    "date": "2026-12-07",
+    "n": 4
    }
   ],
   "dates": [
    "2026-12-05",
-   "2026-12-06"
+   "2026-12-06",
+   "2026-12-07"
   ],
   "first_seen": "2026-12-05",
-  "last_seen": "2026-12-06"
+  "last_seen": "2026-12-07"
  },
  {
   "id": "s-2026-12-05-c574",
@@ -3670,21 +3700,21 @@
  },
  {
   "id": "s-2026-12-05-c686",
-  "headline": "Federal Reserve prepares December interest rate policy update amid inflation data",
-  "tldr": "The Federal Reserve scheduled an interest rate policy update amid inflation and home sales reports on 4 Dec.",
+  "headline": "Donald Trump demands giant Federal Reserve rate cut on 6 December 2026",
+  "tldr": "Donald Trump demands a giant Federal Reserve interest rate cut on 6 December 2026.",
   "terms": [
-   "rate_policy",
-   "interest_rate",
+   "trump",
+   "cut",
+   "rate_cut",
    "federal_reserve",
-   "inflation_home",
-   "home_sales",
-   "reserve",
-   "federal",
+   "rate",
    "interest",
-   "home",
-   "reserve_interest",
-   "policy_next",
-   "next_inflation"
+   "federal",
+   "interest_rate",
+   "giant",
+   "reserve",
+   "trump_demands",
+   "trump_calls"
   ],
   "events": [
    {
@@ -3696,6 +3726,11 @@
     "date": "6 Dec",
     "text": "The Federal Reserve prepared an interest rate policy update for the coming week on 4 Dec.",
     "cites": []
+   },
+   {
+    "date": "7 Dec",
+    "text": "Donald Trump demands a giant Federal Reserve interest rate cut on 6 December 2026.",
+    "cites": []
    }
   ],
   "outlets": [
@@ -3706,14 +3741,19 @@
    {
     "date": "2026-12-06",
     "n": 18
+   },
+   {
+    "date": "2026-12-07",
+    "n": 33
    }
   ],
   "dates": [
    "2026-12-05",
-   "2026-12-06"
+   "2026-12-06",
+   "2026-12-07"
   ],
   "first_seen": "2026-12-05",
-  "last_seen": "2026-12-06"
+  "last_seen": "2026-12-07"
  },
  {
   "id": "s-2026-12-05-c702",
@@ -4161,8 +4201,8 @@
  },
  {
   "id": "s-2026-12-06-c223",
-  "headline": "Google began sharing AI Search click data with UK publishers on 5 Dec",
-  "tldr": "Google began sharing AI Search click data with UK publishers on 5 Dec 2026.",
+  "headline": "Google shares AI Search click data with UK publishers starting 5 December",
+  "tldr": "Google begins sharing AI Search click data with UK publishers on 5 December 2026.",
   "terms": [
    "google_begins",
    "begins_sharing",
@@ -4171,9 +4211,9 @@
    "data_publishers",
    "click_data",
    "sharing",
-   "publishers",
-   "begins",
    "click",
+   "begins",
+   "publishers",
    "search",
    "google"
   ],
@@ -4182,19 +4222,29 @@
     "date": "6 Dec",
     "text": "Google began sharing AI Search click data with UK publishers on 5 Dec 2026.",
     "cites": []
+   },
+   {
+    "date": "7 Dec",
+    "text": "Google begins sharing AI Search click data with UK publishers on 5 December 2026.",
+    "cites": []
    }
   ],
   "outlets": [
    {
     "date": "2026-12-06",
     "n": 1
+   },
+   {
+    "date": "2026-12-07",
+    "n": 1
    }
   ],
   "dates": [
-   "2026-12-06"
+   "2026-12-06",
+   "2026-12-07"
   ],
   "first_seen": "2026-12-06",
-  "last_seen": "2026-12-06"
+  "last_seen": "2026-12-07"
  },
  {
   "id": "s-2026-12-06-c138",
@@ -4304,26 +4354,31 @@
  },
  {
   "id": "s-2026-12-06-c492",
-  "headline": "RBI tackles core inflation challenge following repo rate hike amid rising growth",
-  "tldr": "The Reserve Bank of India manages core inflation challenges following a repo rate hike in December 2026.",
+  "headline": "Reserve Bank of India raises repo rate by 50 basis points to 6 percent on 6 December 2026",
+  "tldr": "The Reserve Bank of India raises the repo rate by 50 basis points to 6 percent on 6 December 2026.",
   "terms": [
-   "growth_inflation",
-   "repo",
-   "inflation",
    "rate_hike",
-   "repo_rate",
-   "rbi",
-   "hike_growth",
-   "inflation_trade-off",
    "hike",
-   "growth",
-   "rbi_repo",
-   "trade-off"
+   "repo_rate",
+   "rate",
+   "repo",
+   "december_rate",
+   "rbi_bps",
+   "bps_repo",
+   "rbi",
+   "home_loan",
+   "borrowers",
+   "hike_growth"
   ],
   "events": [
    {
     "date": "6 Dec",
     "text": "The Reserve Bank of India manages core inflation challenges following a repo rate hike in December 2026.",
+    "cites": []
+   },
+   {
+    "date": "7 Dec",
+    "text": "The Reserve Bank of India raises the repo rate by 50 basis points to 6 percent on 6 December 2026.",
     "cites": []
    }
   ],
@@ -4331,12 +4386,424 @@
    {
     "date": "2026-12-06",
     "n": 3
+   },
+   {
+    "date": "2026-12-07",
+    "n": 20
    }
   ],
   "dates": [
-   "2026-12-06"
+   "2026-12-06",
+   "2026-12-07"
   ],
   "first_seen": "2026-12-06",
-  "last_seen": "2026-12-06"
+  "last_seen": "2026-12-07"
+ },
+ {
+  "id": "s-2026-12-07-c139",
+  "headline": "European Union charges Meta under Digital Services Act over scam advertisements",
+  "tldr": "The European Union charges Meta under the Digital Services Act over scam ads on Facebook and Instagram.",
+  "terms": [
+   "scam_ads",
+   "scam",
+   "ads",
+   "meta",
+   "ads_meta",
+   "meta_vetting",
+   "vetting_run",
+   "faces_trouble",
+   "trouble_brussels",
+   "brussels_because",
+   "because_scam",
+   "vetting"
+  ],
+  "events": [
+   {
+    "date": "7 Dec",
+    "text": "The European Union charges Meta under the Digital Services Act over scam ads on Facebook and Instagram.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-07",
+    "n": 4
+   }
+  ],
+  "dates": [
+   "2026-12-07"
+  ],
+  "first_seen": "2026-12-07",
+  "last_seen": "2026-12-07"
+ },
+ {
+  "id": "s-2026-12-07-c473",
+  "headline": "Microsoft Azure faces EU gatekeeper scrutiny as OpenAI revenue miss weighs on shares",
+  "tldr": "Microsoft faces EU Azure scrutiny as OpenAI revenue misses expectations.",
+  "terms": [
+   "microsoft_azure",
+   "azure_faces",
+   "faces_gatekeeper",
+   "gatekeeper_scrutiny",
+   "scrutiny_openai",
+   "miss_weighs",
+   "weighs_shares",
+   "revenue_miss",
+   "openai_revenue",
+   "azure",
+   "gatekeeper",
+   "scrutiny"
+  ],
+  "events": [
+   {
+    "date": "7 Dec",
+    "text": "Microsoft faces EU Azure scrutiny as OpenAI revenue misses expectations.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-07",
+    "n": 1
+   }
+  ],
+  "dates": [
+   "2026-12-07"
+  ],
+  "first_seen": "2026-12-07",
+  "last_seen": "2026-12-07"
+ },
+ {
+  "id": "s-2026-12-07-c335",
+  "headline": "OpenAI and Anthropic pull post-quantum cryptography shift to H1 2027 after finding internet encryption flaws",
+  "tldr": "OpenAI and Anthropic pull PQC shift to H1 2027 after exposing cryptography flaws.",
+  "terms": [
+   "internet_encryption",
+   "encryption",
+   "openai_anthropic",
+   "anthropic_uncover",
+   "encryption_weaknesses",
+   "anthropic",
+   "internet",
+   "openai",
+   "found",
+   "uncover",
+   "weaknesses",
+   "uncover_internet"
+  ],
+  "events": [
+   {
+    "date": "7 Dec",
+    "text": "OpenAI and Anthropic pull PQC shift to H1 2027 after exposing cryptography flaws.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-07",
+    "n": 9
+   }
+  ],
+  "dates": [
+   "2026-12-07"
+  ],
+  "first_seen": "2026-12-07",
+  "last_seen": "2026-12-07"
+ },
+ {
+  "id": "s-2026-12-07-c77",
+  "headline": "Hisense smart TVs fingerprint audio every 2.7 seconds and send IDs to Nexxen",
+  "tldr": "Hisense smart TVs fingerprint audio every 2.7 seconds and send IDs to Nexxen.",
+  "terms": [
+   "tvs_fingerprint",
+   "every_2.7",
+   "2.7_seconds",
+   "ids_nexxen",
+   "hisense_smart",
+   "smart_tvs",
+   "researcher",
+   "2.7",
+   "seconds",
+   "ids",
+   "hisense",
+   "tvs"
+  ],
+  "events": [
+   {
+    "date": "7 Dec",
+    "text": "Hisense smart TVs fingerprint audio every 2.7 seconds and send IDs to Nexxen.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-07",
+    "n": 2
+   }
+  ],
+  "dates": [
+   "2026-12-07"
+  ],
+  "first_seen": "2026-12-07",
+  "last_seen": "2026-12-07"
+ },
+ {
+  "id": "s-2026-12-07-c209",
+  "headline": "Meta removes 1.5 million under-16 accounts in Australia as social media ban hits first year",
+  "tldr": "Meta removed 1.5 million teen accounts in Australia under the social media ban.",
+  "terms": [
+   "teen_accounts",
+   "australia_social",
+   "media_ban",
+   "accounts",
+   "social_media",
+   "australia",
+   "meta",
+   "teen",
+   "ban",
+   "1.5_million",
+   "social",
+   "1.5"
+  ],
+  "events": [
+   {
+    "date": "7 Dec",
+    "text": "Meta removed 1.5 million teen accounts in Australia under the social media ban.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-07",
+    "n": 4
+   }
+  ],
+  "dates": [
+   "2026-12-07"
+  ],
+  "first_seen": "2026-12-07",
+  "last_seen": "2026-12-07"
+ },
+ {
+  "id": "s-2026-12-07-c155",
+  "headline": "Anthropic exceeds Meta Platforms in market value on 6 December 2026",
+  "tldr": "Anthropic surpasses Meta Platforms in market value on 6 December 2026.",
+  "terms": [
+   "meta_platforms",
+   "platforms",
+   "buy",
+   "here",
+   "anthropic_now",
+   "now_worth",
+   "worth_meta",
+   "platforms_here",
+   "here_better",
+   "platforms_dead",
+   "dead_money",
+   "money_here"
+  ],
+  "events": [
+   {
+    "date": "7 Dec",
+    "text": "Anthropic surpasses Meta Platforms in market value on 6 December 2026.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-07",
+    "n": 2
+   }
+  ],
+  "dates": [
+   "2026-12-07"
+  ],
+  "first_seen": "2026-12-07",
+  "last_seen": "2026-12-07"
+ },
+ {
+  "id": "s-2026-12-07-c221",
+  "headline": "Microsoft releases Asset Performance Ratings for Responsive Search Ads on 6 December 2026",
+  "tldr": "Microsoft launches Asset Performance Ratings for Responsive Search Ads on 6 December 2026.",
+  "terms": [
+   "microsoft_introduces",
+   "introduces_asset",
+   "asset_performance",
+   "performance_ratings",
+   "ratings_responsive",
+   "responsive_search",
+   "search_ads",
+   "ads_optimization",
+   "ratings",
+   "responsive",
+   "introduces",
+   "optimization"
+  ],
+  "events": [
+   {
+    "date": "7 Dec",
+    "text": "Microsoft launches Asset Performance Ratings for Responsive Search Ads on 6 December 2026.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-07",
+    "n": 1
+   }
+  ],
+  "dates": [
+   "2026-12-07"
+  ],
+  "first_seen": "2026-12-07",
+  "last_seen": "2026-12-07"
+ },
+ {
+  "id": "s-2026-12-07-c177",
+  "headline": "Amazon applies Brand and Performance tactics directly within DVA plus on 6 December 2026",
+  "tldr": "Amazon integrates Brand+ and Performance+ tactics directly into DVA+ on 6 December 2026.",
+  "terms": [
+   "amazon_dva",
+   "dva_now",
+   "now_applies",
+   "applies_brand",
+   "brand_performance",
+   "performance_tactics",
+   "tactics_own",
+   "dva",
+   "applies",
+   "tactics",
+   "own",
+   "performance"
+  ],
+  "events": [
+   {
+    "date": "7 Dec",
+    "text": "Amazon integrates Brand+ and Performance+ tactics directly into DVA+ on 6 December 2026.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-07",
+    "n": 1
+   }
+  ],
+  "dates": [
+   "2026-12-07"
+  ],
+  "first_seen": "2026-12-07",
+  "last_seen": "2026-12-07"
+ },
+ {
+  "id": "s-2026-12-07-c24",
+  "headline": "Wpp Media proposes four retail media measurement standards beyond ROAS on 5 December 2026",
+  "tldr": "WPP Media proposes four retail media measurement standards on 5 December 2026.",
+  "terms": [
+   "wpp_media",
+   "media_wants",
+   "wants_retail",
+   "media_judged",
+   "judged_four",
+   "four_measures",
+   "measures_roas",
+   "roas_alone",
+   "media",
+   "retail_media",
+   "wpp",
+   "judged"
+  ],
+  "events": [
+   {
+    "date": "7 Dec",
+    "text": "WPP Media proposes four retail media measurement standards on 5 December 2026.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-07",
+    "n": 1
+   }
+  ],
+  "dates": [
+   "2026-12-07"
+  ],
+  "first_seen": "2026-12-07",
+  "last_seen": "2026-12-07"
+ },
+ {
+  "id": "s-2026-12-07-c237",
+  "headline": "Communication services sector rebounds as AppLovin leads November gains",
+  "tldr": "AppLovin leads communication services sector gains in November 2026.",
+  "terms": [
+   "communication_services",
+   "services_sector",
+   "sector_rebounds",
+   "applovin_leads",
+   "communication",
+   "sector",
+   "rebounds",
+   "november",
+   "leads",
+   "applovin",
+   "gains",
+   "services"
+  ],
+  "events": [
+   {
+    "date": "7 Dec",
+    "text": "AppLovin leads communication services sector gains in November 2026.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-07",
+    "n": 2
+   }
+  ],
+  "dates": [
+   "2026-12-07"
+  ],
+  "first_seen": "2026-12-07",
+  "last_seen": "2026-12-07"
+ },
+ {
+  "id": "s-2026-12-07-c51",
+  "headline": "Pluto TV's new head says the streaming market holds too many free channels",
+  "tldr": "Pluto TV appointed a new head who states the market holds too many free streaming channels.",
+  "terms": [
+   "there_too",
+   "too_many",
+   "many",
+   "there",
+   "too",
+   "recaps",
+   "many_yearly",
+   "yearly_app",
+   "app_recaps",
+   "head_pluto",
+   "pluto_thinks",
+   "thinks_there"
+  ],
+  "events": [
+   {
+    "date": "7 Dec",
+    "text": "Pluto TV appointed a new head who states the market holds too many free streaming channels.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-07",
+    "n": 2
+   }
+  ],
+  "dates": [
+   "2026-12-07"
+  ],
+  "first_seen": "2026-12-07",
+  "last_seen": "2026-12-07"
  }
 ]
