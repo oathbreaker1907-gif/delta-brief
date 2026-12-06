@@ -540,27 +540,42 @@
  },
  {
   "id": "s-2026-11-30-c464",
-  "headline": "US bond yields rise on December Federal Reserve rate hike bets",
+  "headline": "US Federal Reserve set to raise interest rates on 9 Dec",
+  "tldr": "The US Federal Reserve prepares to raise interest rates on 9 Dec despite weak jobs data.",
   "terms": [
-   "fed_rate",
-   "fed",
    "rate_hike",
-   "rate",
-   "hike_bets",
+   "fed_rate",
    "hike",
-   "threaten_recovery",
-   "bets",
-   "threaten",
-   "bond",
-   "rate_hikes",
-   "recovery"
+   "fed",
+   "jobs",
+   "rate",
+   "jobs_unlikely",
+   "unlikely_derail",
+   "derail_fed",
+   "hike_seen",
+   "seen_next",
+   "next_two"
+  ],
+  "events": [
+   {
+    "date": "6 Dec",
+    "text": "Global financial markets price in the confirmed 9 Dec Federal Reserve rate hike despite disappointing November jobs data.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-06",
+    "n": 8
+   }
   ],
   "dates": [
    "2026-11-30",
-   "2026-12-02"
+   "2026-12-02",
+   "2026-12-06"
   ],
   "first_seen": "2026-11-30",
-  "last_seen": "2026-12-02"
+  "last_seen": "2026-12-06"
  },
  {
   "id": "s-2026-11-30-c434",
@@ -1170,8 +1185,8 @@
  },
  {
   "id": "s-2026-12-01-c32",
-  "headline": "The Trade Desk unveils free ad measurement platform as outcome push deepens",
-  "tldr": "Simply Wall St reports The Trade Desk unveiled a free ad measurement platform on 3 December 2026.",
+  "headline": "The Trade Desk maintains fair valuation status as YouTube buzz lifts market interest",
+  "tldr": "Simply Wall St evaluates The Trade Desk as fairly valued on 6 December 2026.",
   "terms": [
    "desk_ttd",
    "trade_desk",
@@ -1179,17 +1194,22 @@
    "desk",
    "trade",
    "ttd_stock",
-   "stock",
    "stock_forecasts",
-   "unveils",
-   "measurement",
-   "forecasts",
-   "ttd_interactive"
+   "ttd_fresh",
+   "fresh_attention",
+   "attention_building",
+   "building_around",
+   "forecasts"
   ],
   "events": [
    {
     "date": "3 Dec",
     "text": "The Trade Desk introduces its free ad measurement platform amid stock price adjustments on 3 December 2026.",
+    "cites": []
+   },
+   {
+    "date": "6 Dec",
+    "text": "Simply Wall St publishes fair valuation analysis driven by YouTube buzz on 6 December 2026.",
     "cites": []
    }
   ],
@@ -1197,15 +1217,20 @@
    {
     "date": "2026-12-03",
     "n": 8
+   },
+   {
+    "date": "2026-12-06",
+    "n": 3
    }
   ],
   "dates": [
    "2026-12-01",
    "2026-12-02",
-   "2026-12-03"
+   "2026-12-03",
+   "2026-12-06"
   ],
   "first_seen": "2026-12-01",
-  "last_seen": "2026-12-03"
+  "last_seen": "2026-12-06"
  },
  {
   "id": "s-2026-12-01-c132",
@@ -2108,21 +2133,21 @@
  },
  {
   "id": "s-2026-12-03-c694",
-  "headline": "RBI raises repo rate by 50 basis points to 6 percent on 5 Dec 2026",
-  "tldr": "The Reserve Bank of India raised the repo rate by 50 bps to 6% on 5 Dec 2026.",
+  "headline": "The Reserve Bank of India raised its repo rate by 50 basis points to 6 percent on 5 Dec",
+  "tldr": "The Reserve Bank of India raised the repo rate by 50 basis points to 6 percent on 5 Dec 2026.",
   "terms": [
    "rbi_monetary",
    "monetary_policy",
    "monetary",
    "policy",
-   "rbi",
    "quote_rbi",
+   "rbi",
    "quote",
    "policy_commitee",
+   "december",
    "commitee",
    "policy_committee",
-   "december",
-   "founder"
+   "policy_december"
   ],
   "events": [
    {
@@ -2137,7 +2162,7 @@
    },
    {
     "date": "6 Dec",
-    "text": "The Reserve Bank of India raised the repo rate to 6 percent and retained its calibrated tightening stance.",
+    "text": "The Reserve Bank of India implemented a 50 basis point rate hike to 6 percent.",
     "cites": []
    }
   ],
@@ -2152,7 +2177,7 @@
    },
    {
     "date": "2026-12-06",
-    "n": 13
+    "n": 10
    }
   ],
   "dates": [
@@ -2750,21 +2775,21 @@
  },
  {
   "id": "s-2026-12-04-c88",
-  "headline": "European Commission warns Meta on 4 Dec 2026 over scam ads with 6 percent fine threat",
+  "headline": "The European Commission warned Meta over scam ads on 4 Dec with a 6 percent fine threat",
   "tldr": "The European Commission warned Meta on 4 Dec 2026 over scam ads, threatening a 6 percent turnover fine.",
   "terms": [
-   "facebook_instagram",
    "scam_ads",
    "scam",
-   "instagram",
-   "facebook",
+   "facebook_instagram",
    "meta",
-   "ads_facebook",
-   "meta_faces",
+   "instagram",
    "ads",
-   "faces",
+   "facebook",
+   "ads_facebook",
+   "meta_scam",
+   "failed",
    "meta_failed",
-   "fine"
+   "failed_curb"
   ],
   "events": [
    {
@@ -2779,7 +2804,7 @@
    },
    {
     "date": "6 Dec",
-    "text": "The European Commission escalated enforcement with a potential 6 percent turnover penalty under the Digital Services Act.",
+    "text": "The European Commission issued a formal warning and a 6 percent turnover penalty threat against Meta.",
     "cites": []
    }
   ],
@@ -2794,7 +2819,7 @@
    },
    {
     "date": "2026-12-06",
-    "n": 7
+    "n": 6
    }
   ],
   "dates": [
@@ -3347,21 +3372,21 @@
  },
  {
   "id": "s-2026-12-05-c455",
-  "headline": "OpenAI CFO Sarah Friar discloses a $3 billion ad run rate on 5 Dec",
-  "tldr": "OpenAI CFO Sarah Friar disclosed a $3 billion ad run rate calculated from Cyber Monday sales on 5 Dec.",
+  "headline": "OpenAI CFO Sarah Friar discloses a $3 billion annualized ad run rate",
+  "tldr": "OpenAI CFO Sarah Friar discloses a $3 billion annualized ad run rate based on Cyber Monday.",
   "terms": [
    "run_rate",
-   "run",
    "cyber_monday",
-   "$3b_run",
    "monday",
+   "run",
    "cyber",
-   "chatgpt_ads",
    "rate",
-   "$3b",
-   "openai",
    "openai_billion",
-   "ads"
+   "rate_draws",
+   "$3b",
+   "one_cyber",
+   "$3b_run",
+   "openai"
   ],
   "events": [
    {
@@ -3371,7 +3396,7 @@
    },
    {
     "date": "6 Dec",
-    "text": "OpenAI CFO Sarah Friar disclosed a $3 billion ad run rate calculated from Cyber Monday sales on 5 Dec.",
+    "text": "OpenAI faces growing scrutiny from analysts regarding the methodology of annualizing ad revenue from a single peak shopping day.",
     "cites": []
    }
   ],
@@ -3382,7 +3407,7 @@
    },
    {
     "date": "2026-12-06",
-    "n": 8
+    "n": 5
    }
   ],
   "dates": [
@@ -3803,33 +3828,33 @@
  },
  {
   "id": "s-2026-12-06-c357",
-  "headline": "OpenAI annualized revenue hovers at $50 billion on 5 Dec amid target misses",
-  "tldr": "OpenAI reported annualized revenue stalling near $50 billion, missing targets by nearly 20 percent on 5 Dec.",
+  "headline": "OpenAI annualized revenue stalls at $50 billion amid target misses",
+  "tldr": "OpenAI reports annualized revenue stalling near $50 billion, missing targets by 20 percent.",
   "terms": [
+   "openai_annualized",
    "annualized_revenue",
+   "revenue_reportedly",
+   "$50b",
+   "reportedly",
+   "annualized",
    "reportedly_hovers",
    "hovers_$50b",
-   "reportedly",
-   "$50b",
-   "openai_annualized",
-   "revenue_reportedly",
-   "annualized",
-   "hovers",
    "revenue",
+   "hovers",
    "openai",
-   "near_$50b"
+   "reportedly_reached"
   ],
   "events": [
    {
     "date": "6 Dec",
-    "text": "OpenAI reported annualized revenue stalling near $50 billion, missing targets by nearly 20 percent on 5 Dec.",
+    "text": "OpenAI reports annualized revenue stalling near $50 billion, missing targets by 20 percent.",
     "cites": []
    }
   ],
   "outlets": [
    {
     "date": "2026-12-06",
-    "n": 11
+    "n": 6
    }
   ],
   "dates": [
@@ -3877,33 +3902,33 @@
  },
  {
   "id": "s-2026-12-06-c9",
-  "headline": "ProSiebenSat.1 Sells AdTech Unit Virtual Minds to MediaScale Capital on 4 Dec 2026",
-  "tldr": "ProSiebenSat.1 sold ad tech unit Virtual Minds to MediaScale Capital on 4 Dec 2026.",
+  "headline": "IAB Europe guide flags retail media tax as brands pay to stay on shelves",
+  "tldr": "IAB Europe flags retail media tax concerns in a guidance document published on 5 December 2026.",
   "terms": [
-   "virtual_minds",
-   "mediascale_capital",
-   "mediascale",
-   "virtual",
-   "minds",
-   "minds_mediascale",
-   "capital",
-   "prosiebensat.1",
-   "sells",
-   "sells_virtual",
-   "prosiebensat.1_sells",
-   "prosieben_sells"
+   "pay_stay",
+   "stay_shelf",
+   "shelf_iab",
+   "europe_guide",
+   "guide_flags",
+   "flags_retail",
+   "media_tax",
+   "iab_europe",
+   "retail_media",
+   "shelf",
+   "pay",
+   "stay"
   ],
   "events": [
    {
     "date": "6 Dec",
-    "text": "ProSiebenSat.1 sold ad tech unit Virtual Minds to MediaScale Capital on 4 Dec 2026.",
+    "text": "IAB Europe flags retail media tax concerns in a guidance document published on 5 December 2026.",
     "cites": []
    }
   ],
   "outlets": [
    {
     "date": "2026-12-06",
-    "n": 4
+    "n": 1
    }
   ],
   "dates": [
@@ -3951,7 +3976,7 @@
  },
  {
   "id": "s-2026-12-06-c373",
-  "headline": "OpenAI keeps ChatGPT free while pushing subscriptions and ads ahead of its IPO",
+  "headline": "OpenAI keeps ChatGPT free while pushing subscriptions and ads ahead of its 2027 IPO",
   "tldr": "OpenAI retains ChatGPT's free tier while prioritizing subscriptions and ads ahead of its IPO.",
   "terms": [
    "chatgpt_free",
@@ -4052,6 +4077,260 @@
    {
     "date": "2026-12-06",
     "n": 1
+   }
+  ],
+  "dates": [
+   "2026-12-06"
+  ],
+  "first_seen": "2026-12-06",
+  "last_seen": "2026-12-06"
+ },
+ {
+  "id": "s-2026-12-06-c25",
+  "headline": "Google explores opening YouTube ad sales to Yahoo and The Trade Desk",
+  "tldr": "Google considers opening YouTube ad sales to external platforms including Yahoo and The Trade Desk.",
+  "terms": [
+   "open_sales",
+   "youtube_open",
+   "open",
+   "sales",
+   "sales_external",
+   "external_platforms",
+   "youtube",
+   "external",
+   "sales_yahoo",
+   "yahoo_trade",
+   "desk_slowing",
+   "slowing_growth"
+  ],
+  "events": [
+   {
+    "date": "6 Dec",
+    "text": "Google considers opening YouTube ad sales to external platforms including Yahoo and The Trade Desk.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-06",
+    "n": 4
+   }
+  ],
+  "dates": [
+   "2026-12-06"
+  ],
+  "first_seen": "2026-12-06",
+  "last_seen": "2026-12-06"
+ },
+ {
+  "id": "s-2026-12-06-c2",
+  "headline": "EU antitrust chief Ribera backed a digital tax on 5 Dec to raise $6.45 billion annually",
+  "tldr": "EU antitrust chief Ribera backed a digital tax on 5 Dec 2026 to raise $6.45 billion annually.",
+  "terms": [
+   "antitrust_chief",
+   "digital_tax",
+   "antitrust",
+   "chief",
+   "tax",
+   "chief_ribera",
+   "ribera_calls",
+   "calls_big",
+   "big_tech",
+   "tech_digital",
+   "tax_peanuts",
+   "digital"
+  ],
+  "events": [
+   {
+    "date": "6 Dec",
+    "text": "EU antitrust chief Ribera backed a digital tax on 5 Dec 2026 to raise $6.45 billion annually.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-06",
+    "n": 2
+   }
+  ],
+  "dates": [
+   "2026-12-06"
+  ],
+  "first_seen": "2026-12-06",
+  "last_seen": "2026-12-06"
+ },
+ {
+  "id": "s-2026-12-06-c223",
+  "headline": "Google began sharing AI Search click data with UK publishers on 5 Dec",
+  "tldr": "Google began sharing AI Search click data with UK publishers on 5 Dec 2026.",
+  "terms": [
+   "google_begins",
+   "begins_sharing",
+   "sharing_search",
+   "search_click",
+   "data_publishers",
+   "click_data",
+   "sharing",
+   "publishers",
+   "begins",
+   "click",
+   "search",
+   "google"
+  ],
+  "events": [
+   {
+    "date": "6 Dec",
+    "text": "Google began sharing AI Search click data with UK publishers on 5 Dec 2026.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-06",
+    "n": 1
+   }
+  ],
+  "dates": [
+   "2026-12-06"
+  ],
+  "first_seen": "2026-12-06",
+  "last_seen": "2026-12-06"
+ },
+ {
+  "id": "s-2026-12-06-c138",
+  "headline": "Meta reports 26 percent year-over-year ad revenue growth in fourth quarter report",
+  "tldr": "Meta's ad revenue grew 26% year over year in December 2026.",
+  "terms": [
+   "meta_revenue",
+   "revenue_grew",
+   "grew_26%",
+   "grew",
+   "26%",
+   "meta",
+   "revenue"
+  ],
+  "events": [
+   {
+    "date": "6 Dec",
+    "text": "Meta's ad revenue grew 26% year over year in December 2026.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-06",
+    "n": 1
+   }
+  ],
+  "dates": [
+   "2026-12-06"
+  ],
+  "first_seen": "2026-12-06",
+  "last_seen": "2026-12-06"
+ },
+ {
+  "id": "s-2026-12-06-c132",
+  "headline": "ITV urges advertisers to avoid Meta ads and align budgets with its content",
+  "tldr": "ITV tells advertisers on 5 Dec 2026 to avoid Meta ads and align with ITV content.",
+  "terms": [
+   "itv_don",
+   "don_waste",
+   "waste_money",
+   "money_meta",
+   "ads_align",
+   "align_content",
+   "meta_ads",
+   "itv",
+   "waste",
+   "align",
+   "content",
+   "don"
+  ],
+  "events": [
+   {
+    "date": "6 Dec",
+    "text": "ITV tells advertisers on 5 Dec 2026 to avoid Meta ads and align with ITV content.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-06",
+    "n": 1
+   }
+  ],
+  "dates": [
+   "2026-12-06"
+  ],
+  "first_seen": "2026-12-06",
+  "last_seen": "2026-12-06"
+ },
+ {
+  "id": "s-2026-12-06-c91",
+  "headline": "Teads cuts 17% of its workforce as debt and falling revenue deepen crisis",
+  "tldr": "Teads cuts 17 percent of its workforce on 5 December 2026 amid debt and revenue declines.",
+  "terms": [
+   "teads_cuts",
+   "cuts_17%",
+   "17%_workforce",
+   "workforce_debt",
+   "debt_declining",
+   "declining_revenue",
+   "revenue_deepen",
+   "deepen_crisis",
+   "teads",
+   "17%",
+   "workforce",
+   "crisis"
+  ],
+  "events": [
+   {
+    "date": "6 Dec",
+    "text": "Teads cuts 17 percent of its workforce on 5 December 2026 amid debt and revenue declines.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-06",
+    "n": 1
+   }
+  ],
+  "dates": [
+   "2026-12-06"
+  ],
+  "first_seen": "2026-12-06",
+  "last_seen": "2026-12-06"
+ },
+ {
+  "id": "s-2026-12-06-c492",
+  "headline": "RBI tackles core inflation challenge following repo rate hike amid rising growth",
+  "tldr": "The Reserve Bank of India manages core inflation challenges following a repo rate hike in December 2026.",
+  "terms": [
+   "growth_inflation",
+   "repo",
+   "inflation",
+   "rate_hike",
+   "repo_rate",
+   "rbi",
+   "hike_growth",
+   "inflation_trade-off",
+   "hike",
+   "growth",
+   "rbi_repo",
+   "trade-off"
+  ],
+  "events": [
+   {
+    "date": "6 Dec",
+    "text": "The Reserve Bank of India manages core inflation challenges following a repo rate hike in December 2026.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-06",
+    "n": 3
    }
   ],
   "dates": [
