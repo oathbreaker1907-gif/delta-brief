@@ -2116,26 +2116,31 @@
  },
  {
   "id": "s-2026-12-03-c419",
-  "headline": "Gold prices edge higher and 10-year Treasury yield climbs above 5 percent",
-  "tldr": "The 10-year U.S. Treasury yield climbed back above 5 percent amid rate hike expectations.",
+  "headline": "Federal Reserve Faces Heat Over Likely Rate Hike As Treasury Yields Climb Above 5 Percent",
+  "tldr": "Federal Reserve faces rate hike pressure while the 10-year U.S. Treasury yield climbs above 5 percent.",
   "terms": [
-   "reserve_rate",
    "federal_reserve",
    "federal",
    "reserve",
+   "reserve_rate",
    "rate",
-   "rate_hike",
-   "hike",
-   "hikes_set",
-   "set_bitcoin",
-   "bitcoin_crash",
-   "price",
-   "expectations"
+   "rate_hikes",
+   "reserve_interest",
+   "hikes",
+   "rate_path",
+   "market_pricing",
+   "pricing_rabobank",
+   "expected"
   ],
   "events": [
    {
     "date": "3 Dec",
     "text": "The 10-year U.S. Treasury yield climbed back above 5 percent amid rate hike expectations.",
+    "cites": []
+   },
+   {
+    "date": "7 Dec",
+    "text": "Rabobank notes the Federal Reserve rate path undershoots market pricing, while TD Securities expects three consecutive rate hikes.",
     "cites": []
    }
   ],
@@ -2143,13 +2148,18 @@
    {
     "date": "2026-12-03",
     "n": 6
+   },
+   {
+    "date": "2026-12-07",
+    "n": 24
    }
   ],
   "dates": [
-   "2026-12-03"
+   "2026-12-03",
+   "2026-12-07"
   ],
   "first_seen": "2026-12-03",
-  "last_seen": "2026-12-03"
+  "last_seen": "2026-12-07"
  },
  {
   "id": "s-2026-12-03-c694",
@@ -2684,21 +2694,21 @@
  },
  {
   "id": "s-2026-12-04-c338",
-  "headline": "OpenAI annualized revenue stalls at $50 billion, missing targets by 20%",
-  "tldr": "OpenAI annualized revenue stalls at $50 billion as growth misses target by 20%.",
+  "headline": "OpenAI annual revenue stalls at $50 billion as growth misses internal targets by 20%",
+  "tldr": "OpenAI hits $50 billion in annualized revenue while missing internal growth targets by 20 percent.",
   "terms": [
    "$50_billion",
+   "billion_growth",
    "$50",
    "revenue_stalls",
    "stalls_$50",
-   "billion_growth",
+   "growth_momentum",
+   "momentum_slowing",
    "billion",
    "revenue",
-   "stalls",
+   "openai_revenue",
    "openai",
-   "openai_misses",
-   "misses_target",
-   "target_revenue"
+   "growth"
   ],
   "events": [
    {
@@ -2708,7 +2718,7 @@
    },
    {
     "date": "7 Dec",
-    "text": "OpenAI trails its internal revenue target by 20% while Alphabet shares drop 2.3% in response to the slowdown.",
+    "text": "OpenAI growth misses internal targets by 20 percent despite new model launches.",
     "cites": []
    }
   ],
@@ -2719,7 +2729,7 @@
    },
    {
     "date": "2026-12-07",
-    "n": 5
+    "n": 2
    }
   ],
   "dates": [
@@ -2862,21 +2872,21 @@
  },
  {
   "id": "s-2026-12-04-c48",
-  "headline": "YouTube considers opening ad sales to Yahoo and The Trade Desk",
-  "tldr": "YouTube discussed opening ad sales to outside firms including Yahoo and The Trade Desk on 4 Dec.",
+  "headline": "YouTube weighs opening ad sales to Yahoo and The Trade Desk on 4 Dec",
+  "tldr": "YouTube discussed opening ad sales to Yahoo and The Trade Desk on 4 Dec.",
   "terms": [
+   "weighs",
    "youtube_weighs",
    "weighs_opening",
-   "opening",
-   "outside",
-   "weighs",
    "youtube",
+   "trade_desk",
+   "opening",
+   "yahoo",
+   "outside",
+   "desk",
    "opening_space",
    "space_outside",
-   "outside_buyers",
-   "buyers",
-   "opening_sales",
-   "sales_trade"
+   "outside_buyers"
   ],
   "events": [
    {
@@ -2896,7 +2906,7 @@
    },
    {
     "date": "7 Dec",
-    "text": "YouTube weighs opening ad sales to The Trade Desk, Yahoo and other outside platforms.",
+    "text": "Alphabet shares reacted to potential external ad distribution.",
     "cites": []
    }
   ],
@@ -3412,21 +3422,21 @@
  },
  {
   "id": "s-2026-12-05-c455",
-  "headline": "OpenAI CFO Sarah Friar calculates a $3 billion ad run rate from Cyber Monday",
-  "tldr": "OpenAI CFO Sarah Friar reports a $3 billion annualized ad run rate based on Cyber Monday sales.",
+  "headline": "OpenAI CFO Sarah Friar reports a $3 billion ChatGPT ad run rate from Cyber Monday",
+  "tldr": "OpenAI CFO Sarah Friar reports a $3 billion ChatGPT ad run rate on 5 Dec.",
   "terms": [
    "run_rate",
-   "cyber_monday",
    "run",
-   "billion_run",
+   "cyber_monday",
    "hits_billion",
    "chatgpt",
-   "chatgpt_ads",
-   "cyber",
-   "monday",
+   "rate",
+   "openai",
    "billion",
-   "one_cyber",
-   "hits"
+   "hits",
+   "billion_run",
+   "cyber",
+   "monday"
   ],
   "events": [
    {
@@ -3441,7 +3451,7 @@
    },
    {
     "date": "7 Dec",
-    "text": "OpenAI faces growing scrutiny from analysts regarding the methodology of annualizing ad revenue from a single peak shopping day.",
+    "text": "Analysts questioned the methodology of annualizing ad revenue from a single peak shopping day.",
     "cites": []
    }
   ],
@@ -3456,7 +3466,7 @@
    },
    {
     "date": "2026-12-07",
-    "n": 5
+    "n": 11
    }
   ],
   "dates": [
@@ -3824,26 +3834,31 @@
  },
  {
   "id": "s-2026-12-05-c379",
-  "headline": "OpenAI prioritizes revenue over user growth as its IPO approaches and run rate falls short",
-  "tldr": "OpenAI prioritizes revenue over user growth ahead of an IPO as its $50 billion run rate falls short.",
+  "headline": "OpenAI Tells Employees To Prioritize Revenue Over User Growth Ahead Of IPO",
+  "tldr": "OpenAI tells employees to prioritize revenue over user growth ahead of its IPO.",
   "terms": [
-   "puts_revenue",
-   "revenue_ahead",
-   "puts",
-   "openai_reportedly",
-   "reportedly_puts",
-   "ahead_user",
    "user_growth",
-   "ahead",
+   "growth_ipo",
    "user",
+   "ipo",
    "revenue",
+   "openai_telling",
+   "telling_employees",
+   "employees_prioritize",
+   "prioritize_revenue",
+   "revenue_user",
    "openai_puts",
-   "ahead_users"
+   "puts_revenue"
   ],
   "events": [
    {
     "date": "5 Dec",
     "text": "OpenAI prioritizes revenue over user growth ahead of an IPO as its $50 billion run rate falls short.",
+    "cites": []
+   },
+   {
+    "date": "7 Dec",
+    "text": "Quartz and CNBC report employees are directly instructed to prioritize revenue over user growth before the IPO.",
     "cites": []
    }
   ],
@@ -3851,13 +3866,18 @@
    {
     "date": "2026-12-05",
     "n": 2
+   },
+   {
+    "date": "2026-12-07",
+    "n": 2
    }
   ],
   "dates": [
-   "2026-12-05"
+   "2026-12-05",
+   "2026-12-07"
   ],
   "first_seen": "2026-12-05",
-  "last_seen": "2026-12-05"
+  "last_seen": "2026-12-07"
  },
  {
   "id": "s-2026-12-05-c51",
@@ -4875,21 +4895,21 @@
  },
  {
   "id": "s-2026-12-07-c7",
-  "headline": "WPP Media raises 2026 global ad growth forecast to 11% with India surging 11.1%",
+  "headline": "WPP Media raises 2026 global ad growth forecast to 11% as India surges",
   "tldr": "WPP Media raised the 2026 global ad growth forecast to 11% on 7 Dec 2026.",
   "terms": [
    "wpp_media",
-   "global_growth",
    "wpp",
-   "growth_forecast",
-   "growth",
    "media",
-   "11.1%",
-   "market_grow",
-   "global",
+   "global_growth",
+   "growth",
+   "growth_forecast",
+   "grow",
+   "india",
    "forecast",
+   "global",
    "india_market",
-   "india"
+   "market"
   ],
   "events": [
    {
@@ -4901,7 +4921,7 @@
   "outlets": [
    {
     "date": "2026-12-07",
-    "n": 7
+    "n": 11
    }
   ],
   "dates": [
@@ -4986,7 +5006,7 @@
  },
  {
   "id": "s-2026-12-07-c13",
-  "headline": "WPP warns of radical uncertainty and declining ad revenue growth in 2027",
+  "headline": "WPP warns of radical uncertainty and declining ad revenue growth for 2027",
   "tldr": "WPP warned of radical uncertainty and a decline in ad revenue growth on 7 December 2026.",
   "terms": [
    "radical_uncertainty",
@@ -4996,11 +5016,11 @@
    "strap_radical",
    "uncertainty_decline",
    "decline_revenue",
-   "revenue_growth",
-   "strap",
-   "decline",
-   "wpp",
-   "revenue"
+   "social_video",
+   "video_overtake",
+   "overtake_radical",
+   "uncertainty_global",
+   "global_market"
   ],
   "events": [
    {
@@ -5012,7 +5032,7 @@
   "outlets": [
    {
     "date": "2026-12-07",
-    "n": 2
+    "n": 3
    }
   ],
   "dates": [
@@ -5050,6 +5070,412 @@
    {
     "date": "2026-12-07",
     "n": 4
+   }
+  ],
+  "dates": [
+   "2026-12-07"
+  ],
+  "first_seen": "2026-12-07",
+  "last_seen": "2026-12-07"
+ },
+ {
+  "id": "s-2026-12-07-c175",
+  "headline": "Google opens AI Overviews ads to exact and phrase match keywords on 6 Dec",
+  "tldr": "Google let exact and phrase match ads into its AI answers on 6 Dec.",
+  "terms": [
+   "exact_phrase",
+   "phrase_match",
+   "exact",
+   "phrase",
+   "match",
+   "google_lets",
+   "lets_exact",
+   "match_ads",
+   "ads_answers",
+   "google_opens",
+   "opens_overviews",
+   "overviews_ads"
+  ],
+  "events": [
+   {
+    "date": "7 Dec",
+    "text": "Google let exact and phrase match ads into its AI answers on 6 Dec.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-07",
+    "n": 2
+   }
+  ],
+  "dates": [
+   "2026-12-07"
+  ],
+  "first_seen": "2026-12-07",
+  "last_seen": "2026-12-07"
+ },
+ {
+  "id": "s-2026-12-07-c297",
+  "headline": "Meta launches Muse AI agent in the European Union on 7 Dec",
+  "tldr": "Meta launched its Muse AI agent in the EU on 7 Dec.",
+  "terms": [
+   "muse",
+   "meta",
+   "meta_muse",
+   "muse_agent",
+   "agent",
+   "now_available",
+   "available",
+   "meta_launches",
+   "launches_muse",
+   "launches",
+   "now",
+   "app_now"
+  ],
+  "events": [
+   {
+    "date": "7 Dec",
+    "text": "Meta launched its Muse AI agent in the EU on 7 Dec.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-07",
+    "n": 15
+   }
+  ],
+  "dates": [
+   "2026-12-07"
+  ],
+  "first_seen": "2026-12-07",
+  "last_seen": "2026-12-07"
+ },
+ {
+  "id": "s-2026-12-07-c481",
+  "headline": "WPP Media projects AI search ad spend to reach $22.9 billion by 2027",
+  "tldr": "WPP Media projects AI search ad spend will more than double to $22.9 billion in 2027.",
+  "terms": [
+   "media_sees",
+   "sees_search",
+   "ads_doubling",
+   "doubling_$22.9",
+   "search_ads",
+   "$22.9_billion",
+   "doubling",
+   "$22.9",
+   "wpp_media",
+   "sees",
+   "search",
+   "wpp"
+  ],
+  "events": [
+   {
+    "date": "7 Dec",
+    "text": "WPP Media projects AI search ad spend will more than double to $22.9 billion in 2027.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-07",
+    "n": 1
+   }
+  ],
+  "dates": [
+   "2026-12-07"
+  ],
+  "first_seen": "2026-12-07",
+  "last_seen": "2026-12-07"
+ },
+ {
+  "id": "s-2026-12-07-c0",
+  "headline": "Brave sues Google over default-search agreements following federal antitrust rulings",
+  "tldr": "Brave sues Google over default-search deals, citing an antitrust ruling Google is appealing.",
+  "terms": [
+   "brave_sues",
+   "sues_google",
+   "brave",
+   "sues",
+   "google",
+   "deals",
+   "google_default-search",
+   "default-search_deals",
+   "default-search",
+   "google_default",
+   "default_deals",
+   "deals_judge"
+  ],
+  "events": [
+   {
+    "date": "7 Dec",
+    "text": "Brave sues Google over default-search deals, citing an antitrust ruling Google is appealing.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-07",
+    "n": 3
+   }
+  ],
+  "dates": [
+   "2026-12-07"
+  ],
+  "first_seen": "2026-12-07",
+  "last_seen": "2026-12-07"
+ },
+ {
+  "id": "s-2026-12-07-c366",
+  "headline": "Google plans to convert search into a personal AI agent, reshaping customer acquisition",
+  "tldr": "Google plans to turn Search into a personal AI agent, upending business customer acquisition.",
+  "terms": [
+   "search_personal",
+   "personal_agent",
+   "turn",
+   "personal",
+   "google_plans",
+   "plans_turn",
+   "turn_search",
+   "google",
+   "search",
+   "agent",
+   "plans",
+   "google_reported"
+  ],
+  "events": [
+   {
+    "date": "7 Dec",
+    "text": "Google plans to turn Search into a personal AI agent, upending business customer acquisition.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-07",
+    "n": 2
+   }
+  ],
+  "dates": [
+   "2026-12-07"
+  ],
+  "first_seen": "2026-12-07",
+  "last_seen": "2026-12-07"
+ },
+ {
+  "id": "s-2026-12-07-c488",
+  "headline": "Google DeepMind job posting indicates ads are coming to Gemini",
+  "tldr": "Google DeepMind published a job posting on 6 Dec 2026 indicating ads are coming to Gemini.",
+  "terms": [
+   "ads_coming",
+   "coming_gemini",
+   "job_posting",
+   "suggests",
+   "job",
+   "posting",
+   "gemini",
+   "google",
+   "coming",
+   "gemini_suggests",
+   "suggests_google",
+   "google_job"
+  ],
+  "events": [
+   {
+    "date": "7 Dec",
+    "text": "Google DeepMind published a job posting on 6 Dec 2026 indicating ads are coming to Gemini.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-07",
+    "n": 2
+   }
+  ],
+  "dates": [
+   "2026-12-07"
+  ],
+  "first_seen": "2026-12-07",
+  "last_seen": "2026-12-07"
+ },
+ {
+  "id": "s-2026-12-07-c478",
+  "headline": "OpenAI tests visual ChatGPT ads featuring call-to-action buttons",
+  "tldr": "OpenAI tested visual ChatGPT ads with call-to-action features on 7 Dec 2026.",
+  "terms": [
+   "openai_tests",
+   "tests_visual",
+   "visual_chatgpt",
+   "ads_call-to-action",
+   "visual",
+   "call-to-action",
+   "chatgpt_ads",
+   "tests",
+   "chatgpt",
+   "openai",
+   "ads"
+  ],
+  "events": [
+   {
+    "date": "7 Dec",
+    "text": "OpenAI tested visual ChatGPT ads with call-to-action features on 7 Dec 2026.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-07",
+    "n": 1
+   }
+  ],
+  "dates": [
+   "2026-12-07"
+  ],
+  "first_seen": "2026-12-07",
+  "last_seen": "2026-12-07"
+ },
+ {
+  "id": "s-2026-12-07-c4",
+  "headline": "ITV expands programmatic advertising through partnerships with Roku and Index Exchange",
+  "tldr": "ITV partnered with Roku and Index Exchange on 7 Dec 2026 to expand programmatic sales.",
+  "terms": [
+   "index_exchange",
+   "itv",
+   "roku_index",
+   "programmatic",
+   "exchange",
+   "index",
+   "roku",
+   "itv_expands",
+   "expands_programmatic",
+   "programmatic_advertising",
+   "expands",
+   "advertising_roku"
+  ],
+  "events": [
+   {
+    "date": "7 Dec",
+    "text": "ITV partnered with Roku and Index Exchange on 7 Dec 2026 to expand programmatic sales.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-07",
+    "n": 4
+   }
+  ],
+  "dates": [
+   "2026-12-07"
+  ],
+  "first_seen": "2026-12-07",
+  "last_seen": "2026-12-07"
+ },
+ {
+  "id": "s-2026-12-07-c86",
+  "headline": "India Ad Market Heads Towards Rs 2 Trillion As Social Media, Retail Media, And AI Grow",
+  "tldr": "Open Magazine reports India's ad market heads towards Rs 2 trillion driven by social media, retail media, and AI.",
+  "terms": [
+   "market_heads",
+   "heads_towards",
+   "towards_trillion",
+   "trillion_social",
+   "media_retail",
+   "media_reshape",
+   "reshape_advertising",
+   "retail_media",
+   "media",
+   "india_market",
+   "towards",
+   "heads"
+  ],
+  "events": [
+   {
+    "date": "7 Dec",
+    "text": "Open Magazine reports India's ad market heads towards Rs 2 trillion driven by social media, retail media, and AI.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-07",
+    "n": 1
+   }
+  ],
+  "dates": [
+   "2026-12-07"
+  ],
+  "first_seen": "2026-12-07",
+  "last_seen": "2026-12-07"
+ },
+ {
+  "id": "s-2026-12-07-c672",
+  "headline": "Nasdaq Slides 1.7 Percent Amid Stock Market Turmoil, Tech Sell-Off, and Tesla Drop",
+  "tldr": "Nasdaq slides 1.7 percent and Tesla tumbles 10 percent amid market turmoil.",
+  "terms": [
+   "market_turmoil",
+   "turmoil_hits",
+   "hits_tech",
+   "tech_again",
+   "again_nasdaq",
+   "tesla_tumbles",
+   "nasdaq_slides",
+   "tumbles_10%",
+   "turmoil",
+   "tumbles",
+   "slides",
+   "hits"
+  ],
+  "events": [
+   {
+    "date": "7 Dec",
+    "text": "Nasdaq slides 1.7 percent and Tesla tumbles 10 percent amid market turmoil.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-07",
+    "n": 10
+   }
+  ],
+  "dates": [
+   "2026-12-07"
+  ],
+  "first_seen": "2026-12-07",
+  "last_seen": "2026-12-07"
+ },
+ {
+  "id": "s-2026-12-07-c2",
+  "headline": "Google hires former PhonePe executive Shivnath Thukral as India public policy vice president",
+  "tldr": "Google names Shivnath Thukral as vice president of government affairs and public policy in India.",
+  "terms": [
+   "shivnath_thukral",
+   "public_policy",
+   "shivnath",
+   "thukral",
+   "thukral_join",
+   "join_google",
+   "affairs_public",
+   "public",
+   "affairs",
+   "policy",
+   "government_affairs",
+   "join"
+  ],
+  "events": [
+   {
+    "date": "7 Dec",
+    "text": "Google names Shivnath Thukral as vice president of government affairs and public policy in India.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-07",
+    "n": 6
    }
   ],
   "dates": [
