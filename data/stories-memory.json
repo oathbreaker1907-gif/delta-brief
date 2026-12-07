@@ -824,21 +824,21 @@
  },
  {
   "id": "s-2026-12-01-c719",
-  "headline": "Reserve Bank of India raises the repo rate by 50 basis points to 6%.",
+  "headline": "Reserve Bank of India raises repo rate by 50 basis points to 6%",
   "tldr": "The Reserve Bank of India raised the repo rate by 50 basis points to 6 percent on 4 December 2026.",
   "terms": [
    "repo_rate",
    "repo",
-   "rbi",
    "rate",
-   "bps",
-   "rate_bps",
-   "raises_repo",
-   "hikes_repo",
-   "raises",
+   "rbi",
    "rbi_raises",
-   "hikes",
-   "mpc"
+   "raises_repo",
+   "rate_basis",
+   "rate_hike",
+   "raises",
+   "inflation",
+   "basis_points",
+   "rbi_hikes"
   ],
   "events": [
    {
@@ -855,6 +855,11 @@
     "date": "5 Dec",
     "text": "The Reserve Bank of India raised the repo rate by 50 basis points to 6 percent on 4 December 2026.",
     "cites": []
+   },
+   {
+    "date": "7 Dec",
+    "text": "The Reserve Bank of India executed a 50 basis point hike to 6 percent on 4 December 2026 in its second consecutive rise.",
+    "cites": []
    }
   ],
   "outlets": [
@@ -869,16 +874,21 @@
    {
     "date": "2026-12-05",
     "n": 14
+   },
+   {
+    "date": "2026-12-07",
+    "n": 10
    }
   ],
   "dates": [
    "2026-12-01",
    "2026-12-03",
    "2026-12-04",
-   "2026-12-05"
+   "2026-12-05",
+   "2026-12-07"
   ],
   "first_seen": "2026-12-01",
-  "last_seen": "2026-12-05"
+  "last_seen": "2026-12-07"
  },
  {
   "id": "s-2026-12-01-c631",
@@ -1185,21 +1195,21 @@
  },
  {
   "id": "s-2026-12-01-c32",
-  "headline": "Simply Wall St evaluates The Trade Desk as fairly valued on 6 December 2026",
+  "headline": "The Trade Desk faces competitive headwinds as Simply Wall St values the stock as fair.",
   "tldr": "Simply Wall St evaluates The Trade Desk as fairly valued on 6 December 2026.",
   "terms": [
    "trade_desk",
-   "desk_ttd",
    "desk",
-   "ttd",
+   "desk_ttd",
    "trade",
-   "stock_forecasts",
+   "ttd",
    "ttd_stock",
-   "forecasts",
-   "reasons_trade",
-   "ttd_looks",
-   "valued_youtube",
-   "youtube_buzz"
+   "stock_forecasts",
+   "competitive_headwinds",
+   "headwinds_keep",
+   "keep_coming",
+   "coming_trade",
+   "forecasts"
   ],
   "events": [
    {
@@ -1214,7 +1224,7 @@
    },
    {
     "date": "7 Dec",
-    "text": "Simply Wall St evaluates The Trade Desk as fairly valued on 6 December 2026.",
+    "text": "Simply Wall St publishes fair valuation analysis driven by YouTube buzz on 6 December 2026.",
     "cites": []
    }
   ],
@@ -1229,7 +1239,7 @@
    },
    {
     "date": "2026-12-07",
-    "n": 2
+    "n": 3
    }
   ],
   "dates": [
@@ -2674,21 +2684,21 @@
  },
  {
   "id": "s-2026-12-04-c338",
-  "headline": "OpenAI annualized revenue stalls at $50 billion as growth misses target by 20%",
-  "tldr": "OpenAI annualized revenue stalls at $50 billion, missing targets by 20% amid slowing growth momentum.",
+  "headline": "OpenAI annualized revenue stalls at $50 billion, missing targets by 20%",
+  "tldr": "OpenAI annualized revenue stalls at $50 billion as growth misses target by 20%.",
   "terms": [
-   "revenue_stalls",
-   "stalls",
    "$50_billion",
-   "revenue",
-   "openai_revenue",
    "$50",
-   "openai",
+   "revenue_stalls",
    "stalls_$50",
+   "billion_growth",
    "billion",
-   "target",
-   "openai_annualized",
-   "stalls_around"
+   "revenue",
+   "stalls",
+   "openai",
+   "openai_misses",
+   "misses_target",
+   "target_revenue"
   ],
   "events": [
    {
@@ -2709,7 +2719,7 @@
    },
    {
     "date": "2026-12-07",
-    "n": 7
+    "n": 5
    }
   ],
   "dates": [
@@ -2852,21 +2862,21 @@
  },
  {
   "id": "s-2026-12-04-c48",
-  "headline": "YouTube discusses opening ad sales to Yahoo and The Trade Desk on 4 Dec",
+  "headline": "YouTube considers opening ad sales to Yahoo and The Trade Desk",
   "tldr": "YouTube discussed opening ad sales to outside firms including Yahoo and The Trade Desk on 4 Dec.",
   "terms": [
-   "outside_firms",
-   "opening_sales",
-   "opening",
-   "youtube",
-   "firms",
-   "outside",
    "youtube_weighs",
-   "sales",
-   "weighs",
    "weighs_opening",
-   "sales_outside",
-   "sales_third-party"
+   "opening",
+   "outside",
+   "weighs",
+   "youtube",
+   "opening_space",
+   "space_outside",
+   "outside_buyers",
+   "buyers",
+   "opening_sales",
+   "sales_trade"
   ],
   "events": [
    {
@@ -2883,6 +2893,11 @@
     "date": "6 Dec",
     "text": "YouTube discussed opening ad sales to outside firms including Yahoo and The Trade Desk on 4 Dec.",
     "cites": []
+   },
+   {
+    "date": "7 Dec",
+    "text": "YouTube weighs opening ad sales to The Trade Desk, Yahoo and other outside platforms.",
+    "cites": []
    }
   ],
   "outlets": [
@@ -2897,15 +2912,20 @@
    {
     "date": "2026-12-06",
     "n": 31
+   },
+   {
+    "date": "2026-12-07",
+    "n": 3
    }
   ],
   "dates": [
    "2026-12-04",
    "2026-12-05",
-   "2026-12-06"
+   "2026-12-06",
+   "2026-12-07"
   ],
   "first_seen": "2026-12-04",
-  "last_seen": "2026-12-06"
+  "last_seen": "2026-12-07"
  },
  {
   "id": "s-2026-12-04-c398",
@@ -3392,21 +3412,21 @@
  },
  {
   "id": "s-2026-12-05-c455",
-  "headline": "OpenAI defends $3 billion ad run rate calculated from Cyber Monday sales data",
+  "headline": "OpenAI CFO Sarah Friar calculates a $3 billion ad run rate from Cyber Monday",
   "tldr": "OpenAI CFO Sarah Friar reports a $3 billion annualized ad run rate based on Cyber Monday sales.",
   "terms": [
    "run_rate",
    "cyber_monday",
-   "$3b",
-   "monday",
    "run",
+   "billion_run",
+   "hits_billion",
+   "chatgpt",
    "chatgpt_ads",
-   "$3b_run",
    "cyber",
-   "openai_cfo",
-   "cfo",
-   "annualized",
-   "chatgpt"
+   "monday",
+   "billion",
+   "one_cyber",
+   "hits"
   ],
   "events": [
    {
@@ -3421,7 +3441,7 @@
    },
    {
     "date": "7 Dec",
-    "text": "Analysts intensify scrutiny over the methodology of annualizing ad revenue from a single shopping day.",
+    "text": "OpenAI faces growing scrutiny from analysts regarding the methodology of annualizing ad revenue from a single peak shopping day.",
     "cites": []
    }
   ],
@@ -3436,7 +3456,7 @@
    },
    {
     "date": "2026-12-07",
-    "n": 4
+    "n": 5
    }
   ],
   "dates": [
@@ -3496,26 +3516,31 @@
  },
  {
   "id": "s-2026-12-05-c40",
-  "headline": "Researchers find US banks shared Social Security numbers with Reddit and X during applications.",
-  "tldr": "Researchers reported on 3 Dec 2026 that US banks shared Social Security numbers with Reddit and X.",
+  "headline": "Researchers report US banks shared hashed Social Security numbers with Reddit and X",
+  "tldr": "Researchers reported on 7 Dec 2026 that US banks shared hashed Social Security numbers with Reddit and X.",
   "terms": [
    "social_security",
-   "security_numbers",
-   "banks",
+   "reddit",
    "social",
    "security",
-   "reddit",
-   "numbers",
-   "sharing_social",
-   "numbers_advertising",
-   "advertising_giants",
-   "giants_reddit",
-   "banks_sharing"
+   "hashed_social",
+   "security_number",
+   "number_reddit",
+   "hashed",
+   "sent",
+   "number",
+   "banks",
+   "reddit_rddt"
   ],
   "events": [
    {
     "date": "5 Dec",
     "text": "Researchers reported on 3 Dec 2026 that US banks shared Social Security numbers with Reddit and X.",
+    "cites": []
+   },
+   {
+    "date": "7 Dec",
+    "text": "Investor disclosures and consumer steps emerge following the data sharing revelation.",
     "cites": []
    }
   ],
@@ -3523,13 +3548,18 @@
    {
     "date": "2026-12-05",
     "n": 4
+   },
+   {
+    "date": "2026-12-07",
+    "n": 3
    }
   ],
   "dates": [
-   "2026-12-05"
+   "2026-12-05",
+   "2026-12-07"
   ],
   "first_seen": "2026-12-05",
-  "last_seen": "2026-12-05"
+  "last_seen": "2026-12-07"
  },
  {
   "id": "s-2026-12-05-c33",
@@ -3700,20 +3730,20 @@
  },
  {
   "id": "s-2026-12-05-c686",
-  "headline": "Donald Trump demands giant Federal Reserve rate cut on 6 December 2026",
-  "tldr": "Donald Trump demands a giant Federal Reserve interest rate cut on 6 December 2026.",
+  "headline": "Donald Trump demands giant Federal Reserve interest rate cut ahead of expected hike",
+  "tldr": "Donald Trump demanded a giant Federal Reserve interest rate cut on 6 December 2026.",
   "terms": [
    "trump",
-   "cut",
    "rate_cut",
-   "federal_reserve",
-   "rate",
-   "interest",
-   "federal",
-   "interest_rate",
-   "giant",
-   "reserve",
+   "cut",
    "trump_demands",
+   "giant",
+   "demands",
+   "rate",
+   "demands_giant",
+   "giant_rate",
+   "fed",
+   "federal_reserve",
    "trump_calls"
   ],
   "events": [
@@ -3729,7 +3759,7 @@
    },
    {
     "date": "7 Dec",
-    "text": "Donald Trump demands a giant Federal Reserve interest rate cut on 6 December 2026.",
+    "text": "Donald Trump publicly demanded a giant interest rate cut on 6 December 2026.",
     "cites": []
    }
   ],
@@ -3744,7 +3774,7 @@
    },
    {
     "date": "2026-12-07",
-    "n": 33
+    "n": 24
    }
   ],
   "dates": [
@@ -4402,12 +4432,12 @@
  {
   "id": "s-2026-12-07-c139",
   "headline": "European Union charges Meta under Digital Services Act over scam advertisements",
-  "tldr": "The European Union charges Meta under the Digital Services Act over scam ads on Facebook and Instagram.",
+  "tldr": "The European Union charged Meta on 7 Dec 2026 over scam ads reaching billions of views.",
   "terms": [
    "scam_ads",
    "scam",
-   "ads",
    "meta",
+   "ads",
    "ads_meta",
    "meta_vetting",
    "vetting_run",
@@ -4420,7 +4450,7 @@
   "events": [
    {
     "date": "7 Dec",
-    "text": "The European Union charges Meta under the Digital Services Act over scam ads on Facebook and Instagram.",
+    "text": "The European Union charged Meta on 7 Dec 2026 over scam ads reaching billions of views.",
     "cites": []
    }
   ],
@@ -4515,17 +4545,17 @@
   "headline": "Hisense smart TVs fingerprint audio every 2.7 seconds and send IDs to Nexxen",
   "tldr": "Hisense smart TVs fingerprint audio every 2.7 seconds and send IDs to Nexxen.",
   "terms": [
-   "tvs_fingerprint",
    "every_2.7",
    "2.7_seconds",
-   "ids_nexxen",
-   "hisense_smart",
-   "smart_tvs",
-   "researcher",
+   "hisense",
    "2.7",
    "seconds",
-   "ids",
-   "hisense",
+   "every",
+   "hisense_smart",
+   "smart_tvs",
+   "tvs_fingerprint",
+   "ids_nexxen",
+   "researcher",
    "tvs"
   ],
   "events": [
@@ -4538,7 +4568,7 @@
   "outlets": [
    {
     "date": "2026-12-07",
-    "n": 2
+    "n": 3
    }
   ],
   "dates": [
@@ -4623,7 +4653,7 @@
  },
  {
   "id": "s-2026-12-07-c221",
-  "headline": "Microsoft releases Asset Performance Ratings for Responsive Search Ads on 6 December 2026",
+  "headline": "Microsoft releases Asset Performance Ratings for Responsive Search Ads on 6 December 2026.",
   "tldr": "Microsoft launches Asset Performance Ratings for Responsive Search Ads on 6 December 2026.",
   "terms": [
    "microsoft_introduces",
@@ -4636,8 +4666,8 @@
    "ads_optimization",
    "ratings",
    "responsive",
-   "introduces",
-   "optimization"
+   "optimization",
+   "introduces"
   ],
   "events": [
    {
@@ -4798,6 +4828,228 @@
    {
     "date": "2026-12-07",
     "n": 2
+   }
+  ],
+  "dates": [
+   "2026-12-07"
+  ],
+  "first_seen": "2026-12-07",
+  "last_seen": "2026-12-07"
+ },
+ {
+  "id": "s-2026-12-07-c201",
+  "headline": "Alphabet sheds 2.3% as OpenAI's revenue reality check weighs on AI trade",
+  "tldr": "Alphabet lost 2.3% on 6 Dec 2026 as OpenAI's revenue figures weighed on the AI trade.",
+  "terms": [
+   "alphabet_sheds",
+   "sheds_2.3%",
+   "2.3%_openai",
+   "revenue_reality",
+   "check_weighs",
+   "weighs_trade",
+   "openai_revenue",
+   "reality_check",
+   "sheds",
+   "2.3%",
+   "alphabet",
+   "reality"
+  ],
+  "events": [
+   {
+    "date": "7 Dec",
+    "text": "Alphabet lost 2.3% on 6 Dec 2026 as OpenAI's revenue figures weighed on the AI trade.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-07",
+    "n": 1
+   }
+  ],
+  "dates": [
+   "2026-12-07"
+  ],
+  "first_seen": "2026-12-07",
+  "last_seen": "2026-12-07"
+ },
+ {
+  "id": "s-2026-12-07-c7",
+  "headline": "WPP Media raises 2026 global ad growth forecast to 11% with India surging 11.1%",
+  "tldr": "WPP Media raised the 2026 global ad growth forecast to 11% on 7 Dec 2026.",
+  "terms": [
+   "wpp_media",
+   "global_growth",
+   "wpp",
+   "growth_forecast",
+   "growth",
+   "media",
+   "11.1%",
+   "market_grow",
+   "global",
+   "forecast",
+   "india_market",
+   "india"
+  ],
+  "events": [
+   {
+    "date": "7 Dec",
+    "text": "WPP Media raised the 2026 global ad growth forecast to 11% on 7 Dec 2026.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-07",
+    "n": 7
+   }
+  ],
+  "dates": [
+   "2026-12-07"
+  ],
+  "first_seen": "2026-12-07",
+  "last_seen": "2026-12-07"
+ },
+ {
+  "id": "s-2026-12-07-c67",
+  "headline": "WPP Media projects India's advertising market to grow 13.4% to $26 billion in 2027.",
+  "tldr": "WPP Media projects India advertising market growth to $26 billion in 2027.",
+  "terms": [
+   "india_advertising",
+   "set_grow",
+   "grow_13.4%",
+   "13.4%_$26",
+   "$26_billion",
+   "billion_wpp",
+   "market_set",
+   "advertising_market",
+   "$26",
+   "wpp_media",
+   "13.4%",
+   "set"
+  ],
+  "events": [
+   {
+    "date": "7 Dec",
+    "text": "WPP Media projects India advertising market growth to $26 billion in 2027.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-07",
+    "n": 1
+   }
+  ],
+  "dates": [
+   "2026-12-07"
+  ],
+  "first_seen": "2026-12-07",
+  "last_seen": "2026-12-07"
+ },
+ {
+  "id": "s-2026-12-07-c115",
+  "headline": "WPP Media projects digital streaming to lead ad revenue growth in India during 2027.",
+  "tldr": "WPP Media projects digital streaming to lead ad revenue growth in 2027.",
+  "terms": [
+   "digital_streaming",
+   "streaming_projected",
+   "projected_see",
+   "see_revenue",
+   "revenue_growth",
+   "growth_wpp",
+   "projected",
+   "wpp_media",
+   "streaming",
+   "see",
+   "revenue",
+   "wpp"
+  ],
+  "events": [
+   {
+    "date": "7 Dec",
+    "text": "WPP Media projects digital streaming to lead ad revenue growth in 2027.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-07",
+    "n": 1
+   }
+  ],
+  "dates": [
+   "2026-12-07"
+  ],
+  "first_seen": "2026-12-07",
+  "last_seen": "2026-12-07"
+ },
+ {
+  "id": "s-2026-12-07-c13",
+  "headline": "WPP warns of radical uncertainty and declining ad revenue growth in 2027",
+  "tldr": "WPP warned of radical uncertainty and a decline in ad revenue growth on 7 December 2026.",
+  "terms": [
+   "radical_uncertainty",
+   "radical",
+   "uncertainty",
+   "wpp_strap",
+   "strap_radical",
+   "uncertainty_decline",
+   "decline_revenue",
+   "revenue_growth",
+   "strap",
+   "decline",
+   "wpp",
+   "revenue"
+  ],
+  "events": [
+   {
+    "date": "7 Dec",
+    "text": "WPP warned of radical uncertainty and a decline in ad revenue growth on 7 December 2026.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-07",
+    "n": 2
+   }
+  ],
+  "dates": [
+   "2026-12-07"
+  ],
+  "first_seen": "2026-12-07",
+  "last_seen": "2026-12-07"
+ },
+ {
+  "id": "s-2026-12-07-c78",
+  "headline": "LASAA marks 20 years and commits to tech-driven outdoor advertising regulation in Lagos",
+  "tldr": "LASAA marked 20 years and committed to tech-driven outdoor advertising regulation on 7 December 2026.",
+  "terms": [
+   "lasaa_marks",
+   "lasaa",
+   "marks",
+   "marks_promises",
+   "promises_better",
+   "better_oversight",
+   "marks_commits",
+   "commits_fairness",
+   "fairness_transparency",
+   "marks_regulating",
+   "regulating_outdoor",
+   "outdoor_advertising"
+  ],
+  "events": [
+   {
+    "date": "7 Dec",
+    "text": "LASAA marked 20 years and committed to tech-driven outdoor advertising regulation on 7 December 2026.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-07",
+    "n": 4
    }
   ],
   "dates": [
