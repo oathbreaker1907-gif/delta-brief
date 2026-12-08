@@ -829,16 +829,16 @@
   "terms": [
    "repo_rate",
    "repo",
-   "rate",
    "rbi",
-   "rbi_raises",
-   "raises_repo",
    "rate_basis",
-   "rate_hike",
-   "raises",
-   "inflation",
    "basis_points",
-   "rbi_hikes"
+   "rate",
+   "inflation",
+   "rbi_repo",
+   "basis",
+   "points",
+   "rbi_raises",
+   "raises_repo"
   ],
   "events": [
    {
@@ -860,6 +860,11 @@
     "date": "7 Dec",
     "text": "The Reserve Bank of India executed a 50 basis point hike to 6 percent on 4 December 2026 in its second consecutive rise.",
     "cites": []
+   },
+   {
+    "date": "8 Dec",
+    "text": "Global brokerages see further RBI repo rate hikes to contain inflation.",
+    "cites": []
    }
   ],
   "outlets": [
@@ -878,6 +883,10 @@
    {
     "date": "2026-12-07",
     "n": 10
+   },
+   {
+    "date": "2026-12-08",
+    "n": 7
    }
   ],
   "dates": [
@@ -885,10 +894,11 @@
    "2026-12-03",
    "2026-12-04",
    "2026-12-05",
-   "2026-12-07"
+   "2026-12-07",
+   "2026-12-08"
   ],
   "first_seen": "2026-12-01",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  {
   "id": "s-2026-12-01-c631",
@@ -1709,26 +1719,31 @@
  },
  {
   "id": "s-2026-12-02-c517",
-  "headline": "Dow jumps more than 300 points as tech stocks slide and investors rotate",
-  "tldr": "The Dow jumped more than 300 points on 2 December 2026 as tech stocks slid.",
+  "headline": "S&P 500 slips 1.02 percent and Nasdaq drops 1.49 percent as Nvidia and Tesla sink",
+  "tldr": "Nasdaq dropped 1.49 percent and the S&P 500 slipped 1.02 percent as Nvidia and Tesla sank.",
   "terms": [
    "stock_market",
-   "market",
    "stock",
-   "dec",
+   "market",
+   "taiwan_stock",
+   "market_open",
    "market_dec",
-   "wall_street",
-   "wall",
-   "street",
+   "taiwan",
+   "nasdaq",
+   "market_nasdaq",
+   "nvidia",
    "dow",
-   "dec_huge",
-   "huge_stock",
-   "dec_dow"
+   "monday"
   ],
   "events": [
    {
     "date": "3 Dec",
     "text": "The Dow surged while Nasdaq and tech shares fell due to profit-taking.",
+    "cites": []
+   },
+   {
+    "date": "8 Dec",
+    "text": "S&P 500 slipped 1.02 percent and Nasdaq dropped 1.49 percent amid persistent chip stock declines.",
     "cites": []
    }
   ],
@@ -1736,14 +1751,19 @@
    {
     "date": "2026-12-03",
     "n": 7
+   },
+   {
+    "date": "2026-12-08",
+    "n": 9
    }
   ],
   "dates": [
    "2026-12-02",
-   "2026-12-03"
+   "2026-12-03",
+   "2026-12-08"
   ],
   "first_seen": "2026-12-02",
-  "last_seen": "2026-12-03"
+  "last_seen": "2026-12-08"
  },
  {
   "id": "s-2026-12-02-c246",
@@ -2116,21 +2136,21 @@
  },
  {
   "id": "s-2026-12-03-c419",
-  "headline": "Federal Reserve Faces Heat Over Likely Rate Hike As Treasury Yields Climb Above 5 Percent",
-  "tldr": "Federal Reserve faces rate hike pressure while the 10-year U.S. Treasury yield climbs above 5 percent.",
+  "headline": "Federal Reserve faces rate hike pressure in December as Treasury yields climb past 5 percent",
+  "tldr": "Moomoo reports a December Federal Reserve rate hike is certain as Treasury yields cross 5 percent.",
   "terms": [
    "federal_reserve",
    "federal",
    "reserve",
-   "reserve_rate",
    "rate",
+   "reserve_rate",
    "rate_hikes",
    "reserve_interest",
+   "expected",
    "hikes",
-   "rate_path",
-   "market_pricing",
-   "pricing_rabobank",
-   "expected"
+   "rate_hike",
+   "pricing",
+   "hike"
   ],
   "events": [
    {
@@ -2142,6 +2162,11 @@
     "date": "7 Dec",
     "text": "Rabobank notes the Federal Reserve rate path undershoots market pricing, while TD Securities expects three consecutive rate hikes.",
     "cites": []
+   },
+   {
+    "date": "8 Dec",
+    "text": "Markets shift focus from the upcoming hike to the duration of elevated rates and 2027 forecasts.",
+    "cites": []
    }
   ],
   "outlets": [
@@ -2152,14 +2177,19 @@
    {
     "date": "2026-12-07",
     "n": 24
+   },
+   {
+    "date": "2026-12-08",
+    "n": 11
    }
   ],
   "dates": [
    "2026-12-03",
-   "2026-12-07"
+   "2026-12-07",
+   "2026-12-08"
   ],
   "first_seen": "2026-12-03",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  {
   "id": "s-2026-12-03-c694",
@@ -2694,21 +2724,21 @@
  },
  {
   "id": "s-2026-12-04-c338",
-  "headline": "OpenAI annual revenue stalls at $50 billion as growth misses internal targets by 20%",
-  "tldr": "OpenAI hits $50 billion in annualized revenue while missing internal growth targets by 20 percent.",
+  "headline": "OpenAI hits $50 billion annualized revenue as growth misses internal targets by 20 percent",
+  "tldr": "OpenAI hit $50 billion in annualized revenue while missing internal growth targets by 20 percent.",
   "terms": [
    "$50_billion",
    "billion_growth",
    "$50",
+   "revenue",
    "revenue_stalls",
    "stalls_$50",
    "growth_momentum",
    "momentum_slowing",
    "billion",
-   "revenue",
    "openai_revenue",
    "openai",
-   "growth"
+   "openai_annual"
   ],
   "events": [
    {
@@ -2718,6 +2748,11 @@
    },
    {
     "date": "7 Dec",
+    "text": "OpenAI growth misses internal targets by 20 percent despite new model launches.",
+    "cites": []
+   },
+   {
+    "date": "8 Dec",
     "text": "OpenAI growth misses internal targets by 20 percent despite new model launches.",
     "cites": []
    }
@@ -2730,14 +2765,19 @@
    {
     "date": "2026-12-07",
     "n": 2
+   },
+   {
+    "date": "2026-12-08",
+    "n": 2
    }
   ],
   "dates": [
    "2026-12-04",
-   "2026-12-07"
+   "2026-12-07",
+   "2026-12-08"
   ],
   "first_seen": "2026-12-04",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  {
   "id": "s-2026-12-04-c159",
@@ -3422,20 +3462,20 @@
  },
  {
   "id": "s-2026-12-05-c455",
-  "headline": "OpenAI CFO Sarah Friar reports a $3 billion ChatGPT ad run rate from Cyber Monday",
-  "tldr": "OpenAI CFO Sarah Friar reports a $3 billion ChatGPT ad run rate on 5 Dec.",
+  "headline": "OpenAI reports a $3 billion ChatGPT ad run rate built on Cyber Monday",
+  "tldr": "OpenAI CFO Sarah Friar reported a $3 billion ChatGPT ad run rate on 5 Dec 2026.",
   "terms": [
    "run_rate",
    "run",
    "cyber_monday",
    "hits_billion",
-   "chatgpt",
-   "rate",
    "openai",
+   "rate",
+   "chatgpt",
    "billion",
    "hits",
-   "billion_run",
    "cyber",
+   "billion_run",
    "monday"
   ],
   "events": [
@@ -3453,6 +3493,11 @@
     "date": "7 Dec",
     "text": "Analysts questioned the methodology of annualizing ad revenue from a single peak shopping day.",
     "cites": []
+   },
+   {
+    "date": "8 Dec",
+    "text": "Analysts questioned the methodology of annualizing ad revenue from a single peak shopping day.",
+    "cites": []
    }
   ],
   "outlets": [
@@ -3467,15 +3512,20 @@
    {
     "date": "2026-12-07",
     "n": 11
+   },
+   {
+    "date": "2026-12-08",
+    "n": 11
    }
   ],
   "dates": [
    "2026-12-05",
    "2026-12-06",
-   "2026-12-07"
+   "2026-12-07",
+   "2026-12-08"
   ],
   "first_seen": "2026-12-05",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  {
   "id": "s-2026-12-05-c574",
@@ -3740,21 +3790,21 @@
  },
  {
   "id": "s-2026-12-05-c686",
-  "headline": "Donald Trump demands giant Federal Reserve interest rate cut ahead of expected hike",
+  "headline": "Donald Trump demands giant Federal Reserve interest rate cut ahead of December policy update",
   "tldr": "Donald Trump demanded a giant Federal Reserve interest rate cut on 6 December 2026.",
   "terms": [
-   "trump",
    "rate_cut",
    "cut",
-   "trump_demands",
    "giant",
-   "demands",
+   "trump",
    "rate",
-   "demands_giant",
-   "giant_rate",
+   "trump_demands",
+   "trump_calls",
+   "calls_giant",
    "fed",
-   "federal_reserve",
-   "trump_calls"
+   "cut_fed",
+   "giant_rate",
+   "demands_giant"
   ],
   "events": [
    {
@@ -3771,6 +3821,11 @@
     "date": "7 Dec",
     "text": "Donald Trump publicly demanded a giant interest rate cut on 6 December 2026.",
     "cites": []
+   },
+   {
+    "date": "8 Dec",
+    "text": "Donald Trump escalated political demands for a giant interest rate cut just days before the Federal Reserve meeting.",
+    "cites": []
    }
   ],
   "outlets": [
@@ -3785,15 +3840,20 @@
    {
     "date": "2026-12-07",
     "n": 24
+   },
+   {
+    "date": "2026-12-08",
+    "n": 9
    }
   ],
   "dates": [
    "2026-12-05",
    "2026-12-06",
-   "2026-12-07"
+   "2026-12-07",
+   "2026-12-08"
   ],
   "first_seen": "2026-12-05",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  {
   "id": "s-2026-12-05-c702",
@@ -4901,20 +4961,25 @@
    "wpp_media",
    "wpp",
    "media",
-   "global_growth",
    "growth",
+   "global_growth",
+   "india",
    "growth_forecast",
    "grow",
-   "india",
-   "forecast",
-   "global",
    "india_market",
-   "market"
+   "market",
+   "forecast",
+   "global"
   ],
   "events": [
    {
     "date": "7 Dec",
     "text": "WPP Media raised the 2026 global ad growth forecast to 11% on 7 Dec 2026.",
+    "cites": []
+   },
+   {
+    "date": "8 Dec",
+    "text": "WPP Media detailed specific 2027 growth figures for India reaching $26 billion.",
     "cites": []
    }
   ],
@@ -4922,13 +4987,18 @@
    {
     "date": "2026-12-07",
     "n": 11
+   },
+   {
+    "date": "2026-12-08",
+    "n": 12
    }
   ],
   "dates": [
-   "2026-12-07"
+   "2026-12-07",
+   "2026-12-08"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  {
   "id": "s-2026-12-07-c67",
@@ -5027,19 +5097,29 @@
     "date": "7 Dec",
     "text": "WPP warned of radical uncertainty and a decline in ad revenue growth on 7 December 2026.",
     "cites": []
+   },
+   {
+    "date": "8 Dec",
+    "text": "Social video to overtake TV amid radical uncertainty in global ad market.",
+    "cites": []
    }
   ],
   "outlets": [
    {
     "date": "2026-12-07",
     "n": 3
+   },
+   {
+    "date": "2026-12-08",
+    "n": 3
    }
   ],
   "dates": [
-   "2026-12-07"
+   "2026-12-07",
+   "2026-12-08"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  {
   "id": "s-2026-12-07-c78",
@@ -5117,26 +5197,31 @@
  },
  {
   "id": "s-2026-12-07-c297",
-  "headline": "Meta launches Muse AI agent in the European Union on 7 Dec",
-  "tldr": "Meta launched its Muse AI agent in the EU on 7 Dec.",
+  "headline": "Meta launches Muse AI agent across the European Union with app integrations",
+  "tldr": "Meta launched its Muse AI agent in the EU on 7 Dec 2026.",
   "terms": [
    "muse",
    "meta",
    "meta_muse",
    "muse_agent",
    "agent",
-   "now_available",
-   "available",
    "meta_launches",
    "launches_muse",
    "launches",
+   "now_available",
+   "available",
    "now",
-   "app_now"
+   "app"
   ],
   "events": [
    {
     "date": "7 Dec",
     "text": "Meta launched its Muse AI agent in the EU on 7 Dec.",
+    "cites": []
+   },
+   {
+    "date": "8 Dec",
+    "text": "Meta made Muse available across iOS, Android, and muse.ai for EU users.",
     "cites": []
    }
   ],
@@ -5144,36 +5229,46 @@
    {
     "date": "2026-12-07",
     "n": 15
+   },
+   {
+    "date": "2026-12-08",
+    "n": 22
    }
   ],
   "dates": [
-   "2026-12-07"
+   "2026-12-07",
+   "2026-12-08"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  {
   "id": "s-2026-12-07-c481",
   "headline": "WPP Media projects AI search ad spend to reach $22.9 billion by 2027",
-  "tldr": "WPP Media projects AI search ad spend will more than double to $22.9 billion in 2027.",
+  "tldr": "WPP Media forecasts AI search ad spend to hit $22.9 billion in 2027.",
   "terms": [
-   "media_sees",
+   "$22.9_billion",
+   "$22.9",
+   "billion",
+   "answer_ads",
+   "ads_forecast",
+   "forecast_double",
+   "double_$22.9",
    "sees_search",
+   "search_ads",
    "ads_doubling",
    "doubling_$22.9",
-   "search_ads",
-   "$22.9_billion",
-   "doubling",
-   "$22.9",
-   "wpp_media",
-   "sees",
-   "search",
-   "wpp"
+   "ads"
   ],
   "events": [
    {
     "date": "7 Dec",
     "text": "WPP Media projects AI search ad spend will more than double to $22.9 billion in 2027.",
+    "cites": []
+   },
+   {
+    "date": "8 Dec",
+    "text": "WPP Media forecasts AI search ad spend to hit $22.9 billion in 2027.",
     "cites": []
    }
   ],
@@ -5181,36 +5276,46 @@
    {
     "date": "2026-12-07",
     "n": 1
+   },
+   {
+    "date": "2026-12-08",
+    "n": 2
    }
   ],
   "dates": [
-   "2026-12-07"
+   "2026-12-07",
+   "2026-12-08"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  {
   "id": "s-2026-12-07-c0",
   "headline": "Brave sues Google over default-search agreements following federal antitrust rulings",
-  "tldr": "Brave sues Google over default-search deals, citing an antitrust ruling Google is appealing.",
+  "tldr": "Brave sued Google over default-search agreements on 7 Dec 2026.",
   "terms": [
-   "brave_sues",
    "sues_google",
    "brave",
+   "brave_sues",
    "sues",
    "google",
-   "deals",
+   "google_search",
+   "antitrust",
    "google_default-search",
    "default-search_deals",
-   "default-search",
-   "google_default",
-   "default_deals",
-   "deals_judge"
+   "google_alleged",
+   "alleged_antitrust",
+   "antitrust_violations"
   ],
   "events": [
    {
     "date": "7 Dec",
     "text": "Brave sues Google over default-search deals, citing an antitrust ruling Google is appealing.",
+    "cites": []
+   },
+   {
+    "date": "8 Dec",
+    "text": "Brave sued Google over default-search agreements on 7 Dec 2026.",
     "cites": []
    }
   ],
@@ -5218,18 +5323,23 @@
    {
     "date": "2026-12-07",
     "n": 3
+   },
+   {
+    "date": "2026-12-08",
+    "n": 4
    }
   ],
   "dates": [
-   "2026-12-07"
+   "2026-12-07",
+   "2026-12-08"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  {
   "id": "s-2026-12-07-c366",
-  "headline": "Google plans to convert search into a personal AI agent, reshaping customer acquisition",
-  "tldr": "Google plans to turn Search into a personal AI agent, upending business customer acquisition.",
+  "headline": "Google plans to turn Search into a personal AI agent, reshaping customer acquisition",
+  "tldr": "Google plans to transform Search into a personal AI agent.",
   "terms": [
    "search_personal",
    "personal_agent",
@@ -5249,24 +5359,34 @@
     "date": "7 Dec",
     "text": "Google plans to turn Search into a personal AI agent, upending business customer acquisition.",
     "cites": []
+   },
+   {
+    "date": "8 Dec",
+    "text": "Google plans to transform Search into a personal AI agent.",
+    "cites": []
    }
   ],
   "outlets": [
    {
     "date": "2026-12-07",
     "n": 2
+   },
+   {
+    "date": "2026-12-08",
+    "n": 2
    }
   ],
   "dates": [
-   "2026-12-07"
+   "2026-12-07",
+   "2026-12-08"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  {
   "id": "s-2026-12-07-c488",
-  "headline": "Google DeepMind job posting indicates ads are coming to Gemini",
-  "tldr": "Google DeepMind published a job posting on 6 Dec 2026 indicating ads are coming to Gemini.",
+  "headline": "Google DeepMind publishes a job posting on 6 Dec 2026 indicating ads are coming to Gemini",
+  "tldr": "Google DeepMind job posting on 6 Dec 2026 points to ads in Gemini.",
   "terms": [
    "ads_coming",
    "coming_gemini",
@@ -5274,9 +5394,9 @@
    "suggests",
    "job",
    "posting",
-   "gemini",
    "google",
    "coming",
+   "gemini",
    "gemini_suggests",
    "suggests_google",
    "google_job"
@@ -5286,19 +5406,29 @@
     "date": "7 Dec",
     "text": "Google DeepMind published a job posting on 6 Dec 2026 indicating ads are coming to Gemini.",
     "cites": []
+   },
+   {
+    "date": "8 Dec",
+    "text": "Google DeepMind job posting on 6 Dec 2026 points to ads in Gemini.",
+    "cites": []
    }
   ],
   "outlets": [
    {
     "date": "2026-12-07",
     "n": 2
+   },
+   {
+    "date": "2026-12-08",
+    "n": 2
    }
   ],
   "dates": [
-   "2026-12-07"
+   "2026-12-07",
+   "2026-12-08"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  {
   "id": "s-2026-12-07-c478",
@@ -5341,16 +5471,16 @@
   "headline": "ITV expands programmatic advertising through partnerships with Roku and Index Exchange",
   "tldr": "ITV partnered with Roku and Index Exchange on 7 Dec 2026 to expand programmatic sales.",
   "terms": [
-   "index_exchange",
-   "itv",
    "roku_index",
-   "programmatic",
+   "index_exchange",
    "exchange",
-   "index",
+   "itv",
+   "programmatic",
    "roku",
    "itv_expands",
    "expands_programmatic",
    "programmatic_advertising",
+   "index",
    "expands",
    "advertising_roku"
   ],
@@ -5359,23 +5489,33 @@
     "date": "7 Dec",
     "text": "ITV partnered with Roku and Index Exchange on 7 Dec 2026 to expand programmatic sales.",
     "cites": []
+   },
+   {
+    "date": "8 Dec",
+    "text": "ITV partnered with Roku and Index Exchange on 7 Dec 2026 to expand programmatic sales.",
+    "cites": []
    }
   ],
   "outlets": [
    {
     "date": "2026-12-07",
     "n": 4
+   },
+   {
+    "date": "2026-12-08",
+    "n": 3
    }
   ],
   "dates": [
-   "2026-12-07"
+   "2026-12-07",
+   "2026-12-08"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  {
   "id": "s-2026-12-07-c86",
-  "headline": "India Ad Market Heads Towards Rs 2 Trillion As Social Media, Retail Media, And AI Grow",
+  "headline": "India ad market heads towards Rs 2 trillion driven by social, retail, and AI",
   "tldr": "Open Magazine reports India's ad market heads towards Rs 2 trillion driven by social media, retail media, and AI.",
   "terms": [
    "market_heads",
@@ -5388,12 +5528,17 @@
    "retail_media",
    "media",
    "india_market",
-   "towards",
-   "heads"
+   "social_media",
+   "towards"
   ],
   "events": [
    {
     "date": "7 Dec",
+    "text": "Open Magazine reports India's ad market heads towards Rs 2 trillion driven by social media, retail media, and AI.",
+    "cites": []
+   },
+   {
+    "date": "8 Dec",
     "text": "Open Magazine reports India's ad market heads towards Rs 2 trillion driven by social media, retail media, and AI.",
     "cites": []
    }
@@ -5402,36 +5547,46 @@
    {
     "date": "2026-12-07",
     "n": 1
+   },
+   {
+    "date": "2026-12-08",
+    "n": 1
    }
   ],
   "dates": [
-   "2026-12-07"
+   "2026-12-07",
+   "2026-12-08"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  {
   "id": "s-2026-12-07-c672",
-  "headline": "Nasdaq Slides 1.7 Percent Amid Stock Market Turmoil, Tech Sell-Off, and Tesla Drop",
-  "tldr": "Nasdaq slides 1.7 percent and Tesla tumbles 10 percent amid market turmoil.",
+  "headline": "Nasdaq slides 1.7 percent and Tesla tumbles 10 percent amid technology stock sell-off",
+  "tldr": "Nasdaq slid 1.7 percent and Tesla tumbled 10 percent as tech stocks dragged Wall Street lower.",
   "terms": [
+   "tesla_tumbles",
+   "tumbles_10%",
+   "tumbles",
    "market_turmoil",
    "turmoil_hits",
    "hits_tech",
    "tech_again",
    "again_nasdaq",
-   "tesla_tumbles",
    "nasdaq_slides",
-   "tumbles_10%",
-   "turmoil",
-   "tumbles",
-   "slides",
-   "hits"
+   "tesla",
+   "10%",
+   "turmoil"
   ],
   "events": [
    {
     "date": "7 Dec",
     "text": "Nasdaq slides 1.7 percent and Tesla tumbles 10 percent amid market turmoil.",
+    "cites": []
+   },
+   {
+    "date": "8 Dec",
+    "text": "Nasdaq recorded a 1.7 percent drop alongside a 10 percent decline in Tesla shares.",
     "cites": []
    }
   ],
@@ -5439,13 +5594,18 @@
    {
     "date": "2026-12-07",
     "n": 10
+   },
+   {
+    "date": "2026-12-08",
+    "n": 5
    }
   ],
   "dates": [
-   "2026-12-07"
+   "2026-12-07",
+   "2026-12-08"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-08"
  },
  {
   "id": "s-2026-12-07-c2",
@@ -5483,5 +5643,116 @@
   ],
   "first_seen": "2026-12-07",
   "last_seen": "2026-12-07"
+ },
+ {
+  "id": "s-2026-12-08-c165",
+  "headline": "YouTube weighs selling ad inventory through Yahoo and The Trade Desk by 2026",
+  "tldr": "YouTube evaluates selling ad space through Yahoo and The Trade Desk.",
+  "terms": [
+   "youtube_reportedly",
+   "reportedly_weighs",
+   "weighs_selling",
+   "selling_ads",
+   "ads_through",
+   "through_yahoo",
+   "yahoo_trade",
+   "trade_desk",
+   "selling",
+   "reportedly",
+   "yahoo",
+   "weighs"
+  ],
+  "events": [
+   {
+    "date": "8 Dec",
+    "text": "YouTube evaluates selling ad space through Yahoo and The Trade Desk.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-08",
+    "n": 3
+   }
+  ],
+  "dates": [
+   "2026-12-08"
+  ],
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-08"
+ },
+ {
+  "id": "s-2026-12-08-c99",
+  "headline": "IAB finds 39 percent of advertisers losing search query data while 45 percent gain it",
+  "tldr": "The IAB reports 39 percent of advertisers are losing search query data to AI.",
+  "terms": [
+   "39%_advertisers",
+   "advertisers_losing",
+   "losing_search",
+   "search_query",
+   "query_data",
+   "iab_finds",
+   "39%",
+   "query",
+   "losing",
+   "iab",
+   "finds",
+   "advertisers"
+  ],
+  "events": [
+   {
+    "date": "8 Dec",
+    "text": "The IAB reports 39 percent of advertisers are losing search query data to AI.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-08",
+    "n": 2
+   }
+  ],
+  "dates": [
+   "2026-12-08"
+  ],
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-08"
+ },
+ {
+  "id": "s-2026-12-08-c762",
+  "headline": "YourNest Venture Capital launches Rs 1,500 crore Fund IV for deeptech startups",
+  "tldr": "YourNest Venture Capital launched a Rs 1,500 crore Fund IV on 7 December 2026 to back deeptech startups.",
+  "terms": [
+   "yournest",
+   "deeptech_startups",
+   "deeptech",
+   "fund",
+   "fund_back",
+   "back_deeptech",
+   "crore_fund",
+   "startups",
+   "crore",
+   "yournest_launches",
+   "launches",
+   "back"
+  ],
+  "events": [
+   {
+    "date": "8 Dec",
+    "text": "YourNest Venture Capital launched a Rs 1,500 crore Fund IV on 7 December 2026 to back deeptech startups.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-08",
+    "n": 5
+   }
+  ],
+  "dates": [
+   "2026-12-08"
+  ],
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-08"
  }
 ]
