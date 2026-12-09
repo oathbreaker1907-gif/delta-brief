@@ -2398,21 +2398,21 @@
  },
  {
   "id": "s-2026-12-04-c539",
-  "headline": "European Union designates Amazon and Microsoft cloud units under Digital Markets Act on 3 Dec",
-  "tldr": "The European Union designated Amazon and Microsoft cloud units under Digital Markets Act rules on 3 Dec 2026.",
+  "headline": "European Union designates Amazon and Microsoft cloud services as Digital Markets Act gatekeepers",
+  "tldr": "The European Union designated Amazon and Microsoft cloud units as DMA gatekeepers on 3 Dec 2026.",
   "terms": [
-   "microsoft_cloud",
    "amazon_microsoft",
-   "cloud",
-   "microsoft",
    "amazon",
-   "cloud_services",
-   "services_reportedly",
-   "reportedly_headed",
-   "headed_dma",
-   "dma_gatekeeper",
-   "gatekeeper_status",
-   "cpi_set"
+   "microsoft",
+   "cloud",
+   "gatekeepers",
+   "microsoft_cloud",
+   "azure",
+   "aws",
+   "aws_azure",
+   "rules",
+   "under",
+   "gatekeepers_under"
   ],
   "events": [
    {
@@ -2424,6 +2424,11 @@
     "date": "5 Dec",
     "text": "The European Union designated Amazon and Microsoft cloud services for DMA gatekeeper status on 3 Dec 2026.",
     "cites": []
+   },
+   {
+    "date": "9 Dec",
+    "text": "The European Union officially finalized the AWS and Azure gatekeeper designations on 9 Dec 2026, triggering a strict six-month compliance window.",
+    "cites": []
    }
   ],
   "outlets": [
@@ -2434,14 +2439,19 @@
    {
     "date": "2026-12-05",
     "n": 2
+   },
+   {
+    "date": "2026-12-09",
+    "n": 56
    }
   ],
   "dates": [
    "2026-12-04",
-   "2026-12-05"
+   "2026-12-05",
+   "2026-12-09"
   ],
   "first_seen": "2026-12-04",
-  "last_seen": "2026-12-05"
+  "last_seen": "2026-12-09"
  },
  {
   "id": "s-2026-12-04-c330",
@@ -5754,5 +5764,671 @@
   ],
   "first_seen": "2026-12-08",
   "last_seen": "2026-12-08"
+ },
+ {
+  "id": "s-2026-12-09-c659",
+  "headline": "Federal Reserve expected to raise interest rates as political pressure mounts from Donald Trump",
+  "tldr": "The Federal Reserve faces expectations to raise interest rates while Donald Trump pushes for cuts.",
+  "terms": [
+   "interest_rates",
+   "rates",
+   "federal_reserve",
+   "interest",
+   "reserve",
+   "federal",
+   "raise",
+   "expected_raise",
+   "raise_interest",
+   "expected",
+   "fed_expected",
+   "fed"
+  ],
+  "events": [
+   {
+    "date": "9 Dec",
+    "text": "The Federal Reserve faces expectations to raise interest rates while Donald Trump pushes for cuts.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-09",
+    "n": 42
+   }
+  ],
+  "dates": [
+   "2026-12-09"
+  ],
+  "first_seen": "2026-12-09",
+  "last_seen": "2026-12-09"
+ },
+ {
+  "id": "s-2026-12-09-c69",
+  "headline": "Magnite agrees to acquire Yospace to expand its connected TV advertising technology platform",
+  "tldr": "Magnite signed an agreement to acquire dynamic ad insertion provider Yospace on 8 Dec 2026.",
+  "terms": [
+   "acquire_yospace",
+   "acquire",
+   "magnite_acquire",
+   "yospace",
+   "magnite",
+   "ctv",
+   "rtl_deutschland",
+   "dynamic_insertion",
+   "rtl",
+   "deutschland",
+   "dynamic",
+   "insertion"
+  ],
+  "events": [
+   {
+    "date": "9 Dec",
+    "text": "Magnite signed an agreement to acquire dynamic ad insertion provider Yospace on 8 Dec 2026.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-09",
+    "n": 34
+   }
+  ],
+  "dates": [
+   "2026-12-09"
+  ],
+  "first_seen": "2026-12-09",
+  "last_seen": "2026-12-09"
+ },
+ {
+  "id": "s-2026-12-09-c290",
+  "headline": "EU General Court dismisses Meta challenge against targeted advertising ban",
+  "tldr": "The EU General Court dismissed Meta's challenge against the targeted advertising ban on 9 Dec 2026.",
+  "terms": [
+   "targeted_advertising",
+   "ban_targeted",
+   "targeted",
+   "ban",
+   "court",
+   "court_dismisses",
+   "dismisses_meta",
+   "meta_challenge",
+   "meta",
+   "dismisses",
+   "advertising",
+   "against_ban"
+  ],
+  "events": [
+   {
+    "date": "9 Dec",
+    "text": "The EU General Court dismissed Meta's challenge against the targeted advertising ban on 9 Dec 2026.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-09",
+    "n": 8
+   }
+  ],
+  "dates": [
+   "2026-12-09"
+  ],
+  "first_seen": "2026-12-09",
+  "last_seen": "2026-12-09"
+ },
+ {
+  "id": "s-2026-12-09-c277",
+  "headline": "Google hires engineering talent to insert paid advertisements directly into the Gemini app",
+  "tldr": "Google posts job openings to build native advertising units inside the Gemini app on 8 Dec.",
+  "terms": [
+   "gemini_app",
+   "gemini",
+   "app",
+   "google_hiring",
+   "hiring_build",
+   "build_ads",
+   "ads_inside",
+   "inside_gemini",
+   "google",
+   "ads",
+   "nielsen_splits",
+   "splits_four"
+  ],
+  "events": [
+   {
+    "date": "9 Dec",
+    "text": "Google posts job openings to build native advertising units inside the Gemini app on 8 Dec.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-09",
+    "n": 2
+   }
+  ],
+  "dates": [
+   "2026-12-09"
+  ],
+  "first_seen": "2026-12-09",
+  "last_seen": "2026-12-09"
+ },
+ {
+  "id": "s-2026-12-09-c310",
+  "headline": "Microsoft urges urgent government legislation to restrict artificial intelligence before a crisis occurs",
+  "tldr": "Microsoft president calls for urgent government laws to restrict artificial intelligence on 9 Dec.",
+  "terms": [
+   "microsoft_president",
+   "president_calls",
+   "calls_urgent",
+   "calls",
+   "urgent",
+   "crisis",
+   "action",
+   "president",
+   "microsoft",
+   "calls_increased",
+   "increased_safety",
+   "safety_regulations"
+  ],
+  "events": [
+   {
+    "date": "9 Dec",
+    "text": "Microsoft president calls for urgent government laws to restrict artificial intelligence on 9 Dec.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-09",
+    "n": 4
+   }
+  ],
+  "dates": [
+   "2026-12-09"
+  ],
+  "first_seen": "2026-12-09",
+  "last_seen": "2026-12-09"
+ },
+ {
+  "id": "s-2026-12-09-c5",
+  "headline": "Brazil proposes a 5 percent digital tax on local revenue generated by Google and Meta",
+  "tldr": "Brazil proposes a 5 percent tax on local digital revenue for Google and Meta on 8 Dec.",
+  "terms": [
+   "brazil_big",
+   "tech_tax",
+   "tax_proposal",
+   "proposal_take",
+   "take_google",
+   "meta_local",
+   "local_digital",
+   "digital_revenue",
+   "google_meta",
+   "brazil",
+   "proposal",
+   "big_tech"
+  ],
+  "events": [
+   {
+    "date": "9 Dec",
+    "text": "Brazil proposes a 5 percent tax on local digital revenue for Google and Meta on 8 Dec.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-09",
+    "n": 1
+   }
+  ],
+  "dates": [
+   "2026-12-09"
+  ],
+  "first_seen": "2026-12-09",
+  "last_seen": "2026-12-09"
+ },
+ {
+  "id": "s-2026-12-09-c469",
+  "headline": "The New York Times sues Elon Musk's SpaceXAI for training Grok on copyrighted content",
+  "tldr": "The New York Times sues SpaceXAI over Grok AI training data on 8 Dec.",
+  "terms": [
+   "york_times",
+   "times_sues",
+   "times",
+   "york",
+   "grok",
+   "sues",
+   "grok_models",
+   "models_destroyed",
+   "musk",
+   "sues_elon",
+   "elon_musk",
+   "destroyed"
+  ],
+  "events": [
+   {
+    "date": "9 Dec",
+    "text": "The New York Times sues SpaceXAI over Grok AI training data on 8 Dec.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-09",
+    "n": 6
+   }
+  ],
+  "dates": [
+   "2026-12-09"
+  ],
+  "first_seen": "2026-12-09",
+  "last_seen": "2026-12-09"
+ },
+ {
+  "id": "s-2026-12-09-c94",
+  "headline": "IAB Tech Lab releases Trusted Server on 8 Dec 2026 to bypass Safari tracking blocks",
+  "tldr": "IAB Tech Lab released Trusted Server on 8 Dec 2026 to help publishers counter Safari blocks.",
+  "terms": [
+   "iab_tech",
+   "tech_lab",
+   "lab",
+   "iab",
+   "trusted_server",
+   "server_ready",
+   "trusted",
+   "ready",
+   "publishers",
+   "tech",
+   "server",
+   "lab_releases"
+  ],
+  "events": [
+   {
+    "date": "9 Dec",
+    "text": "IAB Tech Lab released Trusted Server on 8 Dec 2026 to help publishers counter Safari blocks.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-09",
+    "n": 3
+   }
+  ],
+  "dates": [
+   "2026-12-09"
+  ],
+  "first_seen": "2026-12-09",
+  "last_seen": "2026-12-09"
+ },
+ {
+  "id": "s-2026-12-09-c29",
+  "headline": "Amazon changes display ad impression counting rules starting in 2027",
+  "tldr": "Amazon announced display ad impression counting changes for 2027 on 8 Dec 2026.",
+  "terms": [
+   "impression_counting",
+   "impression",
+   "counting",
+   "amazon_change",
+   "change_display",
+   "display_impression",
+   "tech_briefing",
+   "briefing_amazon",
+   "amazon_google",
+   "google_rewrite",
+   "rewrite_rules",
+   "rules_impression"
+  ],
+  "events": [
+   {
+    "date": "9 Dec",
+    "text": "Amazon announced display ad impression counting changes for 2027 on 8 Dec 2026.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-09",
+    "n": 2
+   }
+  ],
+  "dates": [
+   "2026-12-09"
+  ],
+  "first_seen": "2026-12-09",
+  "last_seen": "2026-12-09"
+ },
+ {
+  "id": "s-2026-12-09-c690",
+  "headline": "OpenAI offers up to $300,000 in ad credits on 9 Dec 2026 for ChatGPT Ads",
+  "tldr": "OpenAI offered up to $300,000 in ad credits on 9 Dec 2026 to secure Q4 budgets.",
+  "terms": [
+   "openai_paying",
+   "paying_advertisers",
+   "advertisers_help",
+   "help_chatgpt",
+   "ads_hit",
+   "hit_first",
+   "first_numbers",
+   "chatgpt_ads",
+   "numbers",
+   "paying",
+   "advertisers",
+   "help"
+  ],
+  "events": [
+   {
+    "date": "9 Dec",
+    "text": "OpenAI offered up to $300,000 in ad credits on 9 Dec 2026 to secure Q4 budgets.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-09",
+    "n": 1
+   }
+  ],
+  "dates": [
+   "2026-12-09"
+  ],
+  "first_seen": "2026-12-09",
+  "last_seen": "2026-12-09"
+ },
+ {
+  "id": "s-2026-12-09-c156",
+  "headline": "Adform named OpenAI technology partner on 8 Dec 2026 for ChatGPT APAC rollout",
+  "tldr": "OpenAI selected Adform as its APAC technology partner for ChatGPT Ads on 8 Dec 2026.",
+  "terms": [
+   "adform_selected",
+   "selected_openai",
+   "openai_technology",
+   "partner_chatgpt",
+   "ads_rollout",
+   "rollout_across",
+   "across_apac",
+   "technology_partner",
+   "chatgpt_ads",
+   "adform",
+   "selected",
+   "rollout"
+  ],
+  "events": [
+   {
+    "date": "9 Dec",
+    "text": "OpenAI selected Adform as its APAC technology partner for ChatGPT Ads on 8 Dec 2026.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-09",
+    "n": 1
+   }
+  ],
+  "dates": [
+   "2026-12-09"
+  ],
+  "first_seen": "2026-12-09",
+  "last_seen": "2026-12-09"
+ },
+ {
+  "id": "s-2026-12-09-c204",
+  "headline": "NewtonX study shows 59% of buyers feel pressured to buy retail ads to secure search placement",
+  "tldr": "NewtonX reports 59% of buyers feel pressured to buy retail ads on 8 Dec 2026.",
+  "terms": [
+   "search_footing",
+   "footing_retail",
+   "media_bill",
+   "retail_media",
+   "footing",
+   "bill",
+   "retail",
+   "search",
+   "media",
+   "59%",
+   "feel",
+   "newtonx"
+  ],
+  "events": [
+   {
+    "date": "9 Dec",
+    "text": "NewtonX reports 59% of buyers feel pressured to buy retail ads on 8 Dec 2026.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-09",
+    "n": 2
+   }
+  ],
+  "dates": [
+   "2026-12-09"
+  ],
+  "first_seen": "2026-12-09",
+  "last_seen": "2026-12-09"
+ },
+ {
+  "id": "s-2026-12-09-c80",
+  "headline": "Amazon shoppers bypass Alexa AI for ChatGPT and Gemini, threatening $80 billion in ad revenue",
+  "tldr": "Amazon shoppers prefer ChatGPT and Gemini over Alexa AI on 8 Dec 2026.",
+  "terms": [
+   "amazon_shoppers",
+   "alexa",
+   "shoppers",
+   "chatgpt",
+   "shoppers_bypass",
+   "bypass_alexa",
+   "alexa_favour",
+   "favour_chatgpt",
+   "chatgpt_gemini",
+   "shoppers_prefer",
+   "prefer_chatgpt",
+   "chatgpt_alexa"
+  ],
+  "events": [
+   {
+    "date": "9 Dec",
+    "text": "Amazon shoppers prefer ChatGPT and Gemini over Alexa AI on 8 Dec 2026.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-09",
+    "n": 3
+   }
+  ],
+  "dates": [
+   "2026-12-09"
+  ],
+  "first_seen": "2026-12-09",
+  "last_seen": "2026-12-09"
+ },
+ {
+  "id": "s-2026-12-09-c195",
+  "headline": "Omnicom Media India unifies linear TV and CTV planning under the Omni platform",
+  "tldr": "Omnicom Media India unifies linear TV and CTV planning on Omni on 9 Dec 2026.",
+  "terms": [
+   "omnicom_media",
+   "media_india",
+   "linear_ctv",
+   "ctv_planning",
+   "omnicom",
+   "linear",
+   "planning",
+   "ctv",
+   "india_unifies",
+   "unifies_linear",
+   "planning_omni",
+   "india_brings"
+  ],
+  "events": [
+   {
+    "date": "9 Dec",
+    "text": "Omnicom Media India unifies linear TV and CTV planning on Omni on 9 Dec 2026.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-09",
+    "n": 2
+   }
+  ],
+  "dates": [
+   "2026-12-09"
+  ],
+  "first_seen": "2026-12-09",
+  "last_seen": "2026-12-09"
+ },
+ {
+  "id": "s-2026-12-09-c473",
+  "headline": "Google reports AI Mode queries ran three times longer than traditional search in 2026",
+  "tldr": "Google reports AI Mode queries ran three times longer than search in 2026.",
+  "terms": [
+   "google_mode",
+   "mode",
+   "mode_send",
+   "send_sites",
+   "sites_traffic",
+   "google",
+   "sites",
+   "mode_queries",
+   "queries_ran",
+   "ran_three",
+   "three_times",
+   "times_longer"
+  ],
+  "events": [
+   {
+    "date": "9 Dec",
+    "text": "Google reports AI Mode queries ran three times longer than search in 2026.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-09",
+    "n": 2
+   }
+  ],
+  "dates": [
+   "2026-12-09"
+  ],
+  "first_seen": "2026-12-09",
+  "last_seen": "2026-12-09"
+ },
+ {
+  "id": "s-2026-12-09-c292",
+  "headline": "India's Data Protection Board remains vacant as 13 firms apply for consent management",
+  "tldr": "Thirteen firms applied for consent manager status while the Indian government delays Data Protection Board appointments.",
+  "terms": [
+   "protection_board",
+   "data_protection",
+   "board",
+   "protection",
+   "court_backs",
+   "backs_data",
+   "board_decision",
+   "decision_meta",
+   "general_court",
+   "meta_advertising",
+   "dpdp_consent",
+   "consent_managers"
+  ],
+  "events": [
+   {
+    "date": "9 Dec",
+    "text": "Thirteen firms applied for consent manager status while the Indian government delays Data Protection Board appointments.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-09",
+    "n": 2
+   }
+  ],
+  "dates": [
+   "2026-12-09"
+  ],
+  "first_seen": "2026-12-09",
+  "last_seen": "2026-12-09"
+ },
+ {
+  "id": "s-2026-12-09-c200",
+  "headline": "Meta, TikTok, and YouTube to control 72% of video advertising market by 2031",
+  "tldr": "Omdia projects Meta, TikTok, and YouTube will capture 72% of video advertising revenue by 2031.",
+  "terms": [
+   "meta_tiktok",
+   "tiktok_youtube",
+   "72%_video",
+   "video_advertising",
+   "72%",
+   "tiktok",
+   "youtube",
+   "video",
+   "youtube_take",
+   "take_72%",
+   "meta",
+   "omdia_meta"
+  ],
+  "events": [
+   {
+    "date": "9 Dec",
+    "text": "Omdia projects Meta, TikTok, and YouTube will capture 72% of video advertising revenue by 2031.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-09",
+    "n": 2
+   }
+  ],
+  "dates": [
+   "2026-12-09"
+  ],
+  "first_seen": "2026-12-09",
+  "last_seen": "2026-12-09"
+ },
+ {
+  "id": "s-2026-12-09-c21",
+  "headline": "Global appoints Ollie Deane as Managing Director of Advanced Advertising",
+  "tldr": "Global appointed Ollie Deane as Managing Director of Advanced Advertising.",
+  "terms": [
+   "ollie_deane",
+   "advanced_advertising",
+   "deane",
+   "ollie",
+   "advanced",
+   "global",
+   "director_advanced",
+   "managing_director",
+   "global_appoints",
+   "appoints_ollie",
+   "deane_managing",
+   "advertising"
+  ],
+  "events": [
+   {
+    "date": "9 Dec",
+    "text": "Global appointed Ollie Deane as Managing Director of Advanced Advertising.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-09",
+    "n": 8
+   }
+  ],
+  "dates": [
+   "2026-12-09"
+  ],
+  "first_seen": "2026-12-09",
+  "last_seen": "2026-12-09"
  }
 ]
