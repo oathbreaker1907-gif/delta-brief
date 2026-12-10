@@ -2399,20 +2399,20 @@
  {
   "id": "s-2026-12-04-c539",
   "headline": "European Union designates Amazon and Microsoft cloud services as Digital Markets Act gatekeepers",
-  "tldr": "The European Union designated Amazon and Microsoft cloud units as DMA gatekeepers on 3 Dec 2026.",
+  "tldr": "The European Union finalized AWS and Azure gatekeeper designations on 9 Dec 2026, triggering a six-month compliance window.",
   "terms": [
    "amazon_microsoft",
-   "amazon",
-   "microsoft",
    "cloud",
+   "microsoft",
    "gatekeepers",
    "microsoft_cloud",
+   "amazon",
    "azure",
    "aws",
+   "cloud_gatekeepers",
    "aws_azure",
-   "rules",
-   "under",
-   "gatekeepers_under"
+   "designates",
+   "designates_amazon"
   ],
   "events": [
    {
@@ -2429,6 +2429,11 @@
     "date": "9 Dec",
     "text": "The European Union officially finalized the AWS and Azure gatekeeper designations on 9 Dec 2026, triggering a strict six-month compliance window.",
     "cites": []
+   },
+   {
+    "date": "10 Dec",
+    "text": "The European Union officially finalized the AWS and Azure gatekeeper designations on 9 Dec 2026, triggering a strict six-month compliance window.",
+    "cites": []
    }
   ],
   "outlets": [
@@ -2443,15 +2448,20 @@
    {
     "date": "2026-12-09",
     "n": 56
+   },
+   {
+    "date": "2026-12-10",
+    "n": 27
    }
   ],
   "dates": [
    "2026-12-04",
    "2026-12-05",
-   "2026-12-09"
+   "2026-12-09",
+   "2026-12-10"
   ],
   "first_seen": "2026-12-04",
-  "last_seen": "2026-12-09"
+  "last_seen": "2026-12-10"
  },
  {
   "id": "s-2026-12-04-c330",
@@ -3476,17 +3486,17 @@
   "tldr": "OpenAI CFO Sarah Friar reported a $3 billion ChatGPT ad run rate on 5 Dec 2026.",
   "terms": [
    "run_rate",
-   "run",
    "cyber_monday",
-   "hits_billion",
-   "openai",
-   "rate",
-   "chatgpt",
-   "billion",
-   "hits",
+   "monday",
+   "rate_came",
+   "came_single",
+   "single_cyber",
+   "run",
    "cyber",
-   "billion_run",
-   "monday"
+   "came",
+   "single",
+   "rate",
+   "billion_run"
   ],
   "events": [
    {
@@ -3508,6 +3518,11 @@
     "date": "8 Dec",
     "text": "Analysts questioned the methodology of annualizing ad revenue from a single peak shopping day.",
     "cites": []
+   },
+   {
+    "date": "10 Dec",
+    "text": "Crypto Briefing reported on 9 Dec 2026 that the ChatGPT ad business hit a $1B run rate in 7 months and $3B on Cyber Monday.",
+    "cites": []
    }
   ],
   "outlets": [
@@ -3526,16 +3541,21 @@
    {
     "date": "2026-12-08",
     "n": 11
+   },
+   {
+    "date": "2026-12-10",
+    "n": 3
    }
   ],
   "dates": [
    "2026-12-05",
    "2026-12-06",
    "2026-12-07",
-   "2026-12-08"
+   "2026-12-08",
+   "2026-12-10"
   ],
   "first_seen": "2026-12-05",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-10"
  },
  {
   "id": "s-2026-12-05-c574",
@@ -5804,26 +5824,31 @@
  },
  {
   "id": "s-2026-12-09-c69",
-  "headline": "Magnite agrees to acquire Yospace to expand its connected TV advertising technology platform",
+  "headline": "Magnite agrees to acquire Yospace on 8 Dec 2026 to expand connected TV advertising technology",
   "tldr": "Magnite signed an agreement to acquire dynamic ad insertion provider Yospace on 8 Dec 2026.",
   "terms": [
    "acquire_yospace",
    "acquire",
-   "magnite_acquire",
    "yospace",
+   "magnite_acquire",
    "magnite",
-   "ctv",
-   "rtl_deutschland",
    "dynamic_insertion",
-   "rtl",
-   "deutschland",
+   "insertion",
    "dynamic",
-   "insertion"
+   "yospace_rtl",
+   "rtl_deutschland",
+   "magnite_announced",
+   "announced_intent"
   ],
   "events": [
    {
     "date": "9 Dec",
     "text": "Magnite signed an agreement to acquire dynamic ad insertion provider Yospace on 8 Dec 2026.",
+    "cites": []
+   },
+   {
+    "date": "10 Dec",
+    "text": "Magnite signed an agreement to acquire Yospace on 8 Dec 2026, boosting its stock by 2.1 percent.",
     "cites": []
    }
   ],
@@ -5831,36 +5856,46 @@
    {
     "date": "2026-12-09",
     "n": 34
+   },
+   {
+    "date": "2026-12-10",
+    "n": 8
    }
   ],
   "dates": [
-   "2026-12-09"
+   "2026-12-09",
+   "2026-12-10"
   ],
   "first_seen": "2026-12-09",
-  "last_seen": "2026-12-09"
+  "last_seen": "2026-12-10"
  },
  {
   "id": "s-2026-12-09-c290",
-  "headline": "EU General Court dismisses Meta challenge against targeted advertising ban",
+  "headline": "EU General Court dismisses Meta challenge against targeted advertising ban on 9 Dec",
   "tldr": "The EU General Court dismissed Meta's challenge against the targeted advertising ban on 9 Dec 2026.",
   "terms": [
-   "targeted_advertising",
-   "ban_targeted",
-   "targeted",
-   "ban",
-   "court",
-   "court_dismisses",
-   "dismisses_meta",
-   "meta_challenge",
+   "meta_loses",
    "meta",
-   "dismisses",
+   "court",
+   "targeted",
+   "loses_court",
+   "loses",
+   "targeted_advertising",
+   "ban",
+   "court_fight",
    "advertising",
-   "against_ban"
+   "targeted_ads",
+   "ban_targeted"
   ],
   "events": [
    {
     "date": "9 Dec",
     "text": "The EU General Court dismissed Meta's challenge against the targeted advertising ban on 9 Dec 2026.",
+    "cites": []
+   },
+   {
+    "date": "10 Dec",
+    "text": "The EU General Court officially dismissed Meta's challenge against the targeted advertising ban on 9 Dec 2026.",
     "cites": []
    }
   ],
@@ -5868,36 +5903,46 @@
    {
     "date": "2026-12-09",
     "n": 8
+   },
+   {
+    "date": "2026-12-10",
+    "n": 24
    }
   ],
   "dates": [
-   "2026-12-09"
+   "2026-12-09",
+   "2026-12-10"
   ],
   "first_seen": "2026-12-09",
-  "last_seen": "2026-12-09"
+  "last_seen": "2026-12-10"
  },
  {
   "id": "s-2026-12-09-c277",
-  "headline": "Google hires engineering talent to insert paid advertisements directly into the Gemini app",
-  "tldr": "Google posts job openings to build native advertising units inside the Gemini app on 8 Dec.",
+  "headline": "Google posts job openings to build native advertising units inside the Gemini app",
+  "tldr": "Google posted job openings on 8 Dec 2026 to build native advertising units inside the Gemini app.",
   "terms": [
    "gemini_app",
+   "ads_gemini",
    "gemini",
    "app",
+   "ads",
+   "get_ready",
+   "ready_ads",
    "google_hiring",
    "hiring_build",
    "build_ads",
    "ads_inside",
-   "inside_gemini",
-   "google",
-   "ads",
-   "nielsen_splits",
-   "splits_four"
+   "inside_gemini"
   ],
   "events": [
    {
     "date": "9 Dec",
     "text": "Google posts job openings to build native advertising units inside the Gemini app on 8 Dec.",
+    "cites": []
+   },
+   {
+    "date": "10 Dec",
+    "text": "Google posted engineering job openings to construct native advertising units directly inside the Gemini app.",
     "cites": []
    }
   ],
@@ -5905,13 +5950,18 @@
    {
     "date": "2026-12-09",
     "n": 2
+   },
+   {
+    "date": "2026-12-10",
+    "n": 3
    }
   ],
   "dates": [
-   "2026-12-09"
+   "2026-12-09",
+   "2026-12-10"
   ],
   "first_seen": "2026-12-09",
-  "last_seen": "2026-12-09"
+  "last_seen": "2026-12-10"
  },
  {
   "id": "s-2026-12-09-c310",
@@ -6101,7 +6151,7 @@
  {
   "id": "s-2026-12-09-c690",
   "headline": "OpenAI offers up to $300,000 in ad credits on 9 Dec 2026 for ChatGPT Ads",
-  "tldr": "OpenAI offered up to $300,000 in ad credits on 9 Dec 2026 to secure Q4 budgets.",
+  "tldr": "OpenAI offered up to $300,000 in ad credits on 9 Dec 2026 to secure fourth-quarter budgets.",
   "terms": [
    "openai_paying",
    "paying_advertisers",
@@ -6111,15 +6161,20 @@
    "hit_first",
    "first_numbers",
    "chatgpt_ads",
-   "numbers",
    "paying",
+   "numbers",
    "advertisers",
-   "help"
+   "hit"
   ],
   "events": [
    {
     "date": "9 Dec",
     "text": "OpenAI offered up to $300,000 in ad credits on 9 Dec 2026 to secure Q4 budgets.",
+    "cites": []
+   },
+   {
+    "date": "10 Dec",
+    "text": "OpenAI offered up to $300,000 in ad credits on 9 Dec 2026 to secure fourth-quarter budgets.",
     "cites": []
    }
   ],
@@ -6127,13 +6182,18 @@
    {
     "date": "2026-12-09",
     "n": 1
+   },
+   {
+    "date": "2026-12-10",
+    "n": 1
    }
   ],
   "dates": [
-   "2026-12-09"
+   "2026-12-09",
+   "2026-12-10"
   ],
   "first_seen": "2026-12-09",
-  "last_seen": "2026-12-09"
+  "last_seen": "2026-12-10"
  },
  {
   "id": "s-2026-12-09-c156",
@@ -6430,5 +6490,298 @@
   ],
   "first_seen": "2026-12-09",
   "last_seen": "2026-12-09"
+ },
+ {
+  "id": "s-2026-12-10-c814",
+  "headline": "Fed raises interest rates by a quarter point and projects two additional hikes in 2027",
+  "tldr": "The Federal Reserve raised interest rates by a quarter point on 10 Dec 2026 and projected two additional hikes in 2027.",
+  "terms": [
+   "raises_rates",
+   "fed_raises",
+   "raises",
+   "fed",
+   "rates",
+   "rates_again",
+   "too_high",
+   "hikes",
+   "again_plans",
+   "again",
+   "trump",
+   "too"
+  ],
+  "events": [
+   {
+    "date": "10 Dec",
+    "text": "The Federal Reserve raised interest rates by a quarter point on 10 Dec 2026 and projected two additional hikes in 2027.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-10",
+    "n": 45
+   }
+  ],
+  "dates": [
+   "2026-12-10"
+  ],
+  "first_seen": "2026-12-10",
+  "last_seen": "2026-12-10"
+ },
+ {
+  "id": "s-2026-12-10-c276",
+  "headline": "Meta lost an E.U. court challenge over Facebook and Instagram ad data ban",
+  "tldr": "Meta lost a legal challenge at the European Union court over Facebook and Instagram ad data bans.",
+  "terms": [
+   "meta_lost",
+   "facebook_instagram",
+   "lost",
+   "facebook",
+   "instagram",
+   "lost_e.u",
+   "e.u_court",
+   "challenge_facebook",
+   "data_ban",
+   "lost_case",
+   "court_concerning",
+   "concerning_data"
+  ],
+  "events": [
+   {
+    "date": "10 Dec",
+    "text": "Meta lost a legal challenge at the European Union court over Facebook and Instagram ad data bans.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-10",
+    "n": 2
+   }
+  ],
+  "dates": [
+   "2026-12-10"
+  ],
+  "first_seen": "2026-12-10",
+  "last_seen": "2026-12-10"
+ },
+ {
+  "id": "s-2026-12-10-c490",
+  "headline": "Advertisers report low retention rates and product-market fit hurdles for ChatGPT Ads",
+  "tldr": "Startup Daily reported on 9 Dec 2026 that ChatGPT Ads face retention and product-market fit challenges.",
+  "terms": [
+   "chatgpt_ads",
+   "ads_opportunity",
+   "opportunity_seen",
+   "chatgpt",
+   "opportunity",
+   "ads",
+   "seen",
+   "ads_product-market",
+   "product-market_fit",
+   "fit_problem",
+   "many_try",
+   "try_chatgpt"
+  ],
+  "events": [
+   {
+    "date": "10 Dec",
+    "text": "Startup Daily reported on 9 Dec 2026 that ChatGPT Ads face retention and product-market fit challenges.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-10",
+    "n": 4
+   }
+  ],
+  "dates": [
+   "2026-12-10"
+  ],
+  "first_seen": "2026-12-10",
+  "last_seen": "2026-12-10"
+ },
+ {
+  "id": "s-2026-12-10-c84",
+  "headline": "Exchange4Media publishes analysis on 9 Dec 2026 regarding intent ownership in the artificial intelligence era",
+  "tldr": "Exchange4Media published an analysis on 9 Dec 2026 examining intent ownership in the artificial intelligence era.",
+  "terms": [
+   "owned",
+   "google_owned",
+   "owned_search",
+   "search_meta",
+   "meta_owned",
+   "owned_audiences",
+   "audiences_own",
+   "own_intent",
+   "intent_era",
+   "era",
+   "intent",
+   "audiences"
+  ],
+  "events": [
+   {
+    "date": "10 Dec",
+    "text": "Exchange4Media published an analysis on 9 Dec 2026 examining intent ownership in the artificial intelligence era.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-10",
+    "n": 1
+   }
+  ],
+  "dates": [
+   "2026-12-10"
+  ],
+  "first_seen": "2026-12-10",
+  "last_seen": "2026-12-10"
+ },
+ {
+  "id": "s-2026-12-10-c103",
+  "headline": "Google tests discovery ads on 9 Dec 2026 as artificial intelligence reshapes search monetization",
+  "tldr": "Google began testing discovery ads on 9 Dec 2026 as artificial intelligence reshapes search.",
+  "terms": [
+   "google_begins",
+   "begins_testing",
+   "testing_discovery",
+   "discovery_ads",
+   "ads_reshapes",
+   "reshapes_search",
+   "begins",
+   "discovery",
+   "testing",
+   "reshapes",
+   "search",
+   "google"
+  ],
+  "events": [
+   {
+    "date": "10 Dec",
+    "text": "Google began testing discovery ads on 9 Dec 2026 as artificial intelligence reshapes search.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-10",
+    "n": 1
+   }
+  ],
+  "dates": [
+   "2026-12-10"
+  ],
+  "first_seen": "2026-12-10",
+  "last_seen": "2026-12-10"
+ },
+ {
+  "id": "s-2026-12-10-c244",
+  "headline": "Amazon signs creator Kai Cenat to a multiyear deal worth up to $125 million",
+  "tldr": "Amazon signs streamer Kai Cenat to a multiyear content and ads deal worth up to $125 million on 8 Dec.",
+  "terms": [
+   "kai_cenat",
+   "kai",
+   "cenat",
+   "deal",
+   "amazon",
+   "multiyear",
+   "amazon_kai",
+   "cenat_deal",
+   "creator",
+   "amazon_deal",
+   "signs",
+   "historic"
+  ],
+  "events": [
+   {
+    "date": "10 Dec",
+    "text": "Amazon signs streamer Kai Cenat to a multiyear content and ads deal worth up to $125 million on 8 Dec.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-10",
+    "n": 7
+   }
+  ],
+  "dates": [
+   "2026-12-10"
+  ],
+  "first_seen": "2026-12-10",
+  "last_seen": "2026-12-10"
+ },
+ {
+  "id": "s-2026-12-10-c116",
+  "headline": "Google adds AI labels to Shopping ads and clarifies Italy suspension impacts on Performance Max",
+  "tldr": "Google introduces AI labels to Shopping ads and details Italy PMax suspension rules on 8 Dec.",
+  "terms": [
+   "shopping_ads",
+   "google_shopping",
+   "ads_label",
+   "shopping",
+   "google",
+   "label",
+   "ads",
+   "google_clarifies",
+   "clarifies_italy",
+   "italy_shopping",
+   "ads_suspension",
+   "suspension_impact"
+  ],
+  "events": [
+   {
+    "date": "10 Dec",
+    "text": "Google introduces AI labels to Shopping ads and details Italy PMax suspension rules on 8 Dec.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-10",
+    "n": 2
+   }
+  ],
+  "dates": [
+   "2026-12-10"
+  ],
+  "first_seen": "2026-12-10",
+  "last_seen": "2026-12-10"
+ },
+ {
+  "id": "s-2026-12-10-c247",
+  "headline": "FTC alleges Amazon deceived advertisers in regulatory complaint filed on 1 Sept",
+  "tldr": "The FTC alleges Amazon deceived advertisers in a regulatory action filed on 1 Sept.",
+  "terms": [
+   "amazon_deceived",
+   "deceived_advertisers",
+   "advertisers_ftc",
+   "ftc_alleges",
+   "deceived",
+   "alleges",
+   "advertisers",
+   "ftc",
+   "amazon"
+  ],
+  "events": [
+   {
+    "date": "10 Dec",
+    "text": "The FTC alleges Amazon deceived advertisers in a regulatory action filed on 1 Sept.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-10",
+    "n": 1
+   }
+  ],
+  "dates": [
+   "2026-12-10"
+  ],
+  "first_seen": "2026-12-10",
+  "last_seen": "2026-12-10"
  }
 ]
