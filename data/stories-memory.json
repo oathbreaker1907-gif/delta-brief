@@ -2398,21 +2398,21 @@
  },
  {
   "id": "s-2026-12-04-c539",
-  "headline": "European Union designates Amazon and Microsoft cloud services as Digital Markets Act gatekeepers",
-  "tldr": "The European Union finalized AWS and Azure gatekeeper designations on 9 Dec 2026, triggering a six-month compliance window.",
+  "headline": "The European Union finalizes AWS and Azure gatekeeper designations under the Digital Markets Act.",
+  "tldr": "The European Union designated Amazon Web Services and Microsoft Azure as DMA gatekeepers on 9 Dec 2026.",
   "terms": [
-   "amazon_microsoft",
-   "cloud",
-   "microsoft",
-   "gatekeepers",
-   "microsoft_cloud",
-   "amazon",
-   "azure",
-   "aws",
-   "cloud_gatekeepers",
+   "digital_markets",
+   "markets_act",
    "aws_azure",
+   "azure",
+   "markets",
+   "act",
    "designates",
-   "designates_amazon"
+   "gatekeepers",
+   "digital",
+   "aws",
+   "act_now",
+   "now_aws"
   ],
   "events": [
    {
@@ -2434,6 +2434,11 @@
     "date": "10 Dec",
     "text": "The European Union officially finalized the AWS and Azure gatekeeper designations on 9 Dec 2026, triggering a strict six-month compliance window.",
     "cites": []
+   },
+   {
+    "date": "11 Dec",
+    "text": "The European Union finalized the AWS and Azure gatekeeper designations on 9 Dec 2026, initiating the compliance countdown.",
+    "cites": []
    }
   ],
   "outlets": [
@@ -2452,16 +2457,21 @@
    {
     "date": "2026-12-10",
     "n": 27
+   },
+   {
+    "date": "2026-12-11",
+    "n": 11
    }
   ],
   "dates": [
    "2026-12-04",
    "2026-12-05",
    "2026-12-09",
-   "2026-12-10"
+   "2026-12-10",
+   "2026-12-11"
   ],
   "first_seen": "2026-12-04",
-  "last_seen": "2026-12-10"
+  "last_seen": "2026-12-11"
  },
  {
   "id": "s-2026-12-04-c330",
@@ -5787,20 +5797,20 @@
  },
  {
   "id": "s-2026-12-09-c659",
-  "headline": "Federal Reserve expected to raise interest rates as political pressure mounts from Donald Trump",
-  "tldr": "The Federal Reserve faces expectations to raise interest rates while Donald Trump pushes for cuts.",
+  "headline": "The Federal Reserve raises key interest rate by a quarter point to 4.25% on 10 Dec 2026.",
+  "tldr": "The Federal Reserve raised its key interest rate by a quarter point to 4.25% on 10 Dec 2026.",
   "terms": [
+   "federal_reserve",
    "interest_rates",
    "rates",
-   "federal_reserve",
    "interest",
    "reserve",
    "federal",
-   "raise",
-   "expected_raise",
-   "raise_interest",
-   "expected",
-   "fed_expected",
+   "raises",
+   "raises_interest",
+   "reserve_raises",
+   "hikes",
+   "fed_raises",
    "fed"
   ],
   "events": [
@@ -5808,37 +5818,47 @@
     "date": "9 Dec",
     "text": "The Federal Reserve faces expectations to raise interest rates while Donald Trump pushes for cuts.",
     "cites": []
+   },
+   {
+    "date": "11 Dec",
+    "text": "The Federal Reserve raised the benchmark interest rate to 4.25% on 10 Dec 2026 and signaled two more hikes for 2027.",
+    "cites": []
    }
   ],
   "outlets": [
    {
     "date": "2026-12-09",
     "n": 42
+   },
+   {
+    "date": "2026-12-11",
+    "n": 59
    }
   ],
   "dates": [
-   "2026-12-09"
+   "2026-12-09",
+   "2026-12-11"
   ],
   "first_seen": "2026-12-09",
-  "last_seen": "2026-12-09"
+  "last_seen": "2026-12-11"
  },
  {
   "id": "s-2026-12-09-c69",
-  "headline": "Magnite agrees to acquire Yospace on 8 Dec 2026 to expand connected TV advertising technology",
-  "tldr": "Magnite signed an agreement to acquire dynamic ad insertion provider Yospace on 8 Dec 2026.",
+  "headline": "Magnite agrees to acquire Yospace on 8 Dec 2026 to expand dynamic ad insertion",
+  "tldr": "Magnite agreed to acquire dynamic ad insertion provider Yospace on 8 Dec 2026, boosting its stock by 2.1 per cent.",
   "terms": [
-   "acquire_yospace",
    "acquire",
    "yospace",
-   "magnite_acquire",
-   "magnite",
+   "acquire_yospace",
    "dynamic_insertion",
-   "insertion",
+   "magnite",
    "dynamic",
-   "yospace_rtl",
-   "rtl_deutschland",
-   "magnite_announced",
-   "announced_intent"
+   "insertion",
+   "magnite_acquire",
+   "yospace_dynamic",
+   "insertion_firm",
+   "magnite_announces",
+   "announces_plans"
   ],
   "events": [
    {
@@ -5850,6 +5870,11 @@
     "date": "10 Dec",
     "text": "Magnite signed an agreement to acquire Yospace on 8 Dec 2026, boosting its stock by 2.1 percent.",
     "cites": []
+   },
+   {
+    "date": "11 Dec",
+    "text": "Magnite stock rose 2.1 per cent following the acquisition announcement.",
+    "cites": []
    }
   ],
   "outlets": [
@@ -5860,14 +5885,19 @@
    {
     "date": "2026-12-10",
     "n": 8
+   },
+   {
+    "date": "2026-12-11",
+    "n": 3
    }
   ],
   "dates": [
    "2026-12-09",
-   "2026-12-10"
+   "2026-12-10",
+   "2026-12-11"
   ],
   "first_seen": "2026-12-09",
-  "last_seen": "2026-12-10"
+  "last_seen": "2026-12-11"
  },
  {
   "id": "s-2026-12-09-c290",
@@ -6308,26 +6338,31 @@
  },
  {
   "id": "s-2026-12-09-c195",
-  "headline": "Omnicom Media India unifies linear TV and CTV planning under the Omni platform",
-  "tldr": "Omnicom Media India unifies linear TV and CTV planning on Omni on 9 Dec 2026.",
+  "headline": "Omnicom Media India unifies linear TV and CTV planning on Omni on 9 Dec",
+  "tldr": "Omnicom Media India unified linear TV and CTV planning on the Omni platform on 9 Dec.",
   "terms": [
-   "omnicom_media",
-   "media_india",
-   "linear_ctv",
    "ctv_planning",
-   "omnicom",
-   "linear",
    "planning",
+   "omnicom",
+   "omnicom_media",
+   "linear_ctv",
    "ctv",
-   "india_unifies",
-   "unifies_linear",
-   "planning_omni",
-   "india_brings"
+   "linear",
+   "media_launches",
+   "launches_tool",
+   "tool_combine",
+   "combine_ctv",
+   "media_india"
   ],
   "events": [
    {
     "date": "9 Dec",
     "text": "Omnicom Media India unifies linear TV and CTV planning on Omni on 9 Dec 2026.",
+    "cites": []
+   },
+   {
+    "date": "11 Dec",
+    "text": "Omnicom Media India combined linear television and connected TV planning onto the Omni platform on 9 Dec.",
     "cites": []
    }
   ],
@@ -6335,13 +6370,18 @@
    {
     "date": "2026-12-09",
     "n": 2
+   },
+   {
+    "date": "2026-12-11",
+    "n": 3
    }
   ],
   "dates": [
-   "2026-12-09"
+   "2026-12-09",
+   "2026-12-11"
   ],
   "first_seen": "2026-12-09",
-  "last_seen": "2026-12-09"
+  "last_seen": "2026-12-11"
  },
  {
   "id": "s-2026-12-09-c473",
@@ -6641,26 +6681,31 @@
  },
  {
   "id": "s-2026-12-10-c103",
-  "headline": "Google tests discovery ads on 9 Dec 2026 as artificial intelligence reshapes search monetization",
-  "tldr": "Google began testing discovery ads on 9 Dec 2026 as artificial intelligence reshapes search.",
+  "headline": "Google tests discovery ads in AI Search on 9 Dec 2026 to reinvent search monetization.",
+  "tldr": "Google began testing discovery ads on 9 Dec 2026 to monetize the discovery stage of AI search.",
   "terms": [
+   "discovery",
+   "discovery_ads",
+   "search",
+   "google_pilots",
    "google_begins",
    "begins_testing",
    "testing_discovery",
-   "discovery_ads",
-   "ads_reshapes",
-   "reshapes_search",
-   "begins",
-   "discovery",
-   "testing",
-   "reshapes",
-   "search",
-   "google"
+   "google",
+   "ads_search",
+   "ads",
+   "pilots",
+   "begins"
   ],
   "events": [
    {
     "date": "10 Dec",
     "text": "Google began testing discovery ads on 9 Dec 2026 as artificial intelligence reshapes search.",
+    "cites": []
+   },
+   {
+    "date": "11 Dec",
+    "text": "Google began testing a new discovery ads format in AI search on 9 Dec 2026.",
     "cites": []
    }
   ],
@@ -6668,13 +6713,18 @@
    {
     "date": "2026-12-10",
     "n": 1
+   },
+   {
+    "date": "2026-12-11",
+    "n": 4
    }
   ],
   "dates": [
-   "2026-12-10"
+   "2026-12-10",
+   "2026-12-11"
   ],
   "first_seen": "2026-12-10",
-  "last_seen": "2026-12-10"
+  "last_seen": "2026-12-11"
  },
  {
   "id": "s-2026-12-10-c244",
@@ -6783,5 +6833,412 @@
   ],
   "first_seen": "2026-12-10",
   "last_seen": "2026-12-10"
+ },
+ {
+  "id": "s-2026-12-11-c125",
+  "headline": "The EU General Court rejects Meta's appeal against the ban on targeted advertising data consent.",
+  "tldr": "The EU General Court rejected Meta's appeal against restrictions on using personal data for targeted advertising on 10 Dec 2026.",
+  "terms": [
+   "ban_upheld",
+   "upheld_facebook",
+   "facebook_still",
+   "still_show",
+   "show_personalized",
+   "personalized_ads",
+   "advertising_ban",
+   "meta_targeted",
+   "upheld",
+   "targeted_advertising",
+   "personalized",
+   "still"
+  ],
+  "events": [
+   {
+    "date": "11 Dec",
+    "text": "The EU General Court rejected Meta's appeal against restrictions on using personal data for targeted advertising on 10 Dec 2026.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-11",
+    "n": 31
+   }
+  ],
+  "dates": [
+   "2026-12-11"
+  ],
+  "first_seen": "2026-12-11",
+  "last_seen": "2026-12-11"
+ },
+ {
+  "id": "s-2026-12-11-c309",
+  "headline": "Google adds UCP checkout to YouTube ads on mobile and TV in the US",
+  "tldr": "Google enables direct purchasing inside YouTube ads on mobile and TV in the US using UCP checkout.",
+  "terms": [
+   "youtube_ads",
+   "directly",
+   "buy_directly",
+   "directly_youtube",
+   "youtube",
+   "ads",
+   "buy",
+   "shoppers_now",
+   "now_buy",
+   "directly_within",
+   "within_youtube",
+   "google_enables"
+  ],
+  "events": [
+   {
+    "date": "11 Dec",
+    "text": "Google enables direct purchasing inside YouTube ads on mobile and TV in the US using UCP checkout.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-11",
+    "n": 3
+   }
+  ],
+  "dates": [
+   "2026-12-11"
+  ],
+  "first_seen": "2026-12-11",
+  "last_seen": "2026-12-11"
+ },
+ {
+  "id": "s-2026-12-11-c666",
+  "headline": "US Supreme Court rules Video Privacy Protection Act applies to online data sharing",
+  "tldr": "The US Supreme Court unanimously rules that the Video Privacy Protection Act applies to online data-sharing.",
+  "terms": [
+   "privacy_law",
+   "law",
+   "privacy",
+   "applies",
+   "law_algorithmic",
+   "algorithmic_pricing",
+   "algorithmic",
+   "justices_privacy",
+   "law_applies",
+   "applies_online",
+   "online_data-sharing",
+   "pricing"
+  ],
+  "events": [
+   {
+    "date": "11 Dec",
+    "text": "The US Supreme Court unanimously rules that the Video Privacy Protection Act applies to online data-sharing.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-11",
+    "n": 7
+   }
+  ],
+  "dates": [
+   "2026-12-11"
+  ],
+  "first_seen": "2026-12-11",
+  "last_seen": "2026-12-11"
+ },
+ {
+  "id": "s-2026-12-11-c557",
+  "headline": "BigGo Finance reports ChatGPT ads purchase rate at 0.37 percent",
+  "tldr": "BigGo Finance reports ChatGPT ads record a 0.37 percent purchase rate.",
+  "terms": [
+   "ads_purchase",
+   "purchase_rate",
+   "rate_0.37%",
+   "0.37%_third",
+   "third_google",
+   "search_three",
+   "three_conditions",
+   "conditions_deciding",
+   "deciding_whether",
+   "whether_advertise",
+   "google_search",
+   "purchase"
+  ],
+  "events": [
+   {
+    "date": "11 Dec",
+    "text": "BigGo Finance reports ChatGPT ads record a 0.37 percent purchase rate.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-11",
+    "n": 1
+   }
+  ],
+  "dates": [
+   "2026-12-11"
+  ],
+  "first_seen": "2026-12-11",
+  "last_seen": "2026-12-11"
+ },
+ {
+  "id": "s-2026-12-11-c554",
+  "headline": "Adobe expands OpenAI partnership to bring marketing and creative tools into ChatGPT",
+  "tldr": "Adobe expands its OpenAI partnership to integrate marketing and creative tools into ChatGPT.",
+  "terms": [
+   "adobe",
+   "partnership_bring",
+   "partnership",
+   "bring",
+   "tools_chatgpt",
+   "adobe_expands",
+   "openai",
+   "tools",
+   "bring_creative",
+   "openai_expand",
+   "expand_partnership",
+   "creative"
+  ],
+  "events": [
+   {
+    "date": "11 Dec",
+    "text": "Adobe expands its OpenAI partnership to integrate marketing and creative tools into ChatGPT.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-11",
+    "n": 7
+   }
+  ],
+  "dates": [
+   "2026-12-11"
+  ],
+  "first_seen": "2026-12-11",
+  "last_seen": "2026-12-11"
+ },
+ {
+  "id": "s-2026-12-11-c502",
+  "headline": "Curium raises $9 million on 9 Dec 2026 to optimize brand visibility in AI search",
+  "tldr": "AI startup Curium raised $9 million on 9 Dec 2026 to help brands appear in ChatGPT recommendations.",
+  "terms": [
+   "show_search",
+   "million_help",
+   "help_brands",
+   "curium_raises",
+   "raises_million",
+   "show",
+   "curium",
+   "help",
+   "search",
+   "brand_non-brand",
+   "non-brand_takes",
+   "takes_hotel"
+  ],
+  "events": [
+   {
+    "date": "11 Dec",
+    "text": "AI startup Curium raised $9 million on 9 Dec 2026 to help brands appear in ChatGPT recommendations.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-11",
+    "n": 3
+   }
+  ],
+  "dates": [
+   "2026-12-11"
+  ],
+  "first_seen": "2026-12-11",
+  "last_seen": "2026-12-11"
+ },
+ {
+  "id": "s-2026-12-11-c164",
+  "headline": "Seventy-three per cent of advertisers plan to increase connected TV spending in 2027",
+  "tldr": "Seventy-three per cent of advertisers plan to increase connected TV budgets in 2027, according to a 10 Dec survey.",
+  "terms": [
+   "advertisers_plan",
+   "advertisers",
+   "bigger_ctv",
+   "ctv",
+   "plan",
+   "plan_boost",
+   "bigger",
+   "survey",
+   "boost",
+   "spending",
+   "boost_ctv",
+   "ctv_investment"
+  ],
+  "events": [
+   {
+    "date": "11 Dec",
+    "text": "Seventy-three per cent of advertisers plan to increase connected TV budgets in 2027, according to a 10 Dec survey.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-11",
+    "n": 4
+   }
+  ],
+  "dates": [
+   "2026-12-11"
+  ],
+  "first_seen": "2026-12-11",
+  "last_seen": "2026-12-11"
+ },
+ {
+  "id": "s-2026-12-11-c41",
+  "headline": "Zee5 partners with Magnite on 9 Dec 2026 to strengthen streaming ad monetization",
+  "tldr": "Zee5 partnered with Magnite on 9 Dec 2026 to use the SpringServe platform for streaming ad monetization.",
+  "terms": [
+   "streaming_monetisation",
+   "monetisation",
+   "zee_partners",
+   "partners_magnite",
+   "monetisation_strategy",
+   "strengthen_streaming",
+   "streaming",
+   "magnite",
+   "zee",
+   "strengthen",
+   "strategy",
+   "partners"
+  ],
+  "events": [
+   {
+    "date": "11 Dec",
+    "text": "Zee5 partnered with Magnite on 9 Dec 2026 to use the SpringServe platform for streaming ad monetization.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-11",
+    "n": 3
+   }
+  ],
+  "dates": [
+   "2026-12-11"
+  ],
+  "first_seen": "2026-12-11",
+  "last_seen": "2026-12-11"
+ },
+ {
+  "id": "s-2026-12-11-c2",
+  "headline": "Magnite outlines CTV gains and Google upside at Wells Fargo TMT Summit on 9 Dec",
+  "tldr": "Magnite discussed CTV gains and Google upside at the Wells Fargo TMT Summit on 9 Dec.",
+  "terms": [
+   "magnite_wells",
+   "fargo_tmt",
+   "tmt_summit",
+   "summit_ctv",
+   "ctv_gains",
+   "gains_google",
+   "google_upside",
+   "wells_fargo",
+   "tmt",
+   "upside",
+   "wells",
+   "fargo"
+  ],
+  "events": [
+   {
+    "date": "11 Dec",
+    "text": "Magnite discussed CTV gains and Google upside at the Wells Fargo TMT Summit on 9 Dec.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-11",
+    "n": 1
+   }
+  ],
+  "dates": [
+   "2026-12-11"
+  ],
+  "first_seen": "2026-12-11",
+  "last_seen": "2026-12-11"
+ },
+ {
+  "id": "s-2026-12-11-c12",
+  "headline": "WunderKIND Ads launches programmatic CTV home screen ads, achieving 4X CPG brand lift",
+  "tldr": "WunderKIND Ads launched programmatic CTV home screen ads driving 4X CPG brand lift on 10 Dec.",
+  "terms": [
+   "wunderkind_ads",
+   "ctv_home",
+   "home_screen",
+   "wunderkind",
+   "screen",
+   "home",
+   "programmatic",
+   "ads",
+   "ads_takes",
+   "takes_ctv",
+   "screen_advertising",
+   "advertising_programmatic"
+  ],
+  "events": [
+   {
+    "date": "11 Dec",
+    "text": "WunderKIND Ads launched programmatic CTV home screen ads driving 4X CPG brand lift on 10 Dec.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-11",
+    "n": 2
+   }
+  ],
+  "dates": [
+   "2026-12-11"
+  ],
+  "first_seen": "2026-12-11",
+  "last_seen": "2026-12-11"
+ },
+ {
+  "id": "s-2026-12-11-c79",
+  "headline": "Wedbush adds AppLovin to Best Ideas List on 10 Dec, retaining a $600 price target",
+  "tldr": "Wedbush added AppLovin to its Best Ideas List with a $600 price target on 10 Dec.",
+  "terms": [
+   "best_ideas",
+   "ideas_list",
+   "ideas",
+   "wedbush",
+   "list",
+   "best",
+   "applovin",
+   "wedbush_adds",
+   "adds_applovin",
+   "$600",
+   "adds",
+   "applovin_app"
+  ],
+  "events": [
+   {
+    "date": "11 Dec",
+    "text": "Wedbush added AppLovin to its Best Ideas List with a $600 price target on 10 Dec.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-11",
+    "n": 6
+   }
+  ],
+  "dates": [
+   "2026-12-11"
+  ],
+  "first_seen": "2026-12-11",
+  "last_seen": "2026-12-11"
  }
 ]
