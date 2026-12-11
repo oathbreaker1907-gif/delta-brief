@@ -1205,21 +1205,21 @@
  },
  {
   "id": "s-2026-12-01-c32",
-  "headline": "The Trade Desk faces competitive headwinds as Simply Wall St values the stock as fair.",
-  "tldr": "Simply Wall St evaluates The Trade Desk as fairly valued on 6 December 2026.",
+  "headline": "The Trade Desk stock drops below fair value after losing 60 percent in 2026",
+  "tldr": "The Trade Desk loses more than 60 percent in 2026 as downward momentum persists.",
   "terms": [
-   "trade_desk",
-   "desk",
-   "desk_ttd",
    "trade",
-   "ttd",
-   "ttd_stock",
-   "stock_forecasts",
-   "competitive_headwinds",
-   "headwinds_keep",
-   "keep_coming",
-   "coming_trade",
-   "forecasts"
+   "trade_desk",
+   "price_quote",
+   "quote_history",
+   "stock_price",
+   "desk",
+   "history",
+   "quote",
+   "stock",
+   "price",
+   "desk_ttd",
+   "ttd_stock"
   ],
   "events": [
    {
@@ -1236,6 +1236,11 @@
     "date": "7 Dec",
     "text": "Simply Wall St publishes fair valuation analysis driven by YouTube buzz on 6 December 2026.",
     "cites": []
+   },
+   {
+    "date": "11 Dec",
+    "text": "The Trade Desk stock extends losses past 60 percent for 2026 amid persistent downward momentum.",
+    "cites": []
    }
   ],
   "outlets": [
@@ -1250,6 +1255,10 @@
    {
     "date": "2026-12-07",
     "n": 3
+   },
+   {
+    "date": "2026-12-11",
+    "n": 7
    }
   ],
   "dates": [
@@ -1257,10 +1266,11 @@
    "2026-12-02",
    "2026-12-03",
    "2026-12-06",
-   "2026-12-07"
+   "2026-12-07",
+   "2026-12-11"
   ],
   "first_seen": "2026-12-01",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-11"
  },
  {
   "id": "s-2026-12-01-c132",
@@ -5237,21 +5247,21 @@
  },
  {
   "id": "s-2026-12-07-c297",
-  "headline": "Meta launches Muse AI agent across the European Union with app integrations",
-  "tldr": "Meta launched its Muse AI agent in the EU on 7 Dec 2026.",
+  "headline": "Meta expands Muse AI agent integrations for small businesses across multiple regions",
+  "tldr": "Meta added seven connectors to its Muse AI agent for small businesses on 11 Dec 2026.",
   "terms": [
-   "muse",
-   "meta",
    "meta_muse",
+   "muse",
    "muse_agent",
+   "meta",
    "agent",
-   "meta_launches",
-   "launches_muse",
-   "launches",
-   "now_available",
-   "available",
-   "now",
-   "app"
+   "small_businesses",
+   "takes",
+   "small",
+   "agent_goes",
+   "goes_uae",
+   "uae_use",
+   "businesses"
   ],
   "events": [
    {
@@ -5263,6 +5273,11 @@
     "date": "8 Dec",
     "text": "Meta made Muse available across iOS, Android, and muse.ai for EU users.",
     "cites": []
+   },
+   {
+    "date": "11 Dec",
+    "text": "Meta added seven connectors to Muse for small businesses on 11 Dec 2026.",
+    "cites": []
    }
   ],
   "outlets": [
@@ -5273,14 +5288,19 @@
    {
     "date": "2026-12-08",
     "n": 22
+   },
+   {
+    "date": "2026-12-11",
+    "n": 11
    }
   ],
   "dates": [
    "2026-12-07",
-   "2026-12-08"
+   "2026-12-08",
+   "2026-12-11"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-11"
  },
  {
   "id": "s-2026-12-07-c481",
@@ -5797,21 +5817,21 @@
  },
  {
   "id": "s-2026-12-09-c659",
-  "headline": "The Federal Reserve raises key interest rate by a quarter point to 4.25% on 10 Dec 2026.",
+  "headline": "Federal Reserve raises interest rates to 4.25% on 10 Dec 2026 and signals two more hikes",
   "tldr": "The Federal Reserve raised its key interest rate by a quarter point to 4.25% on 10 Dec 2026.",
   "terms": [
-   "federal_reserve",
    "interest_rates",
-   "rates",
+   "federal_reserve",
    "interest",
+   "raises_interest",
    "reserve",
    "federal",
-   "raises",
-   "raises_interest",
+   "rates",
    "reserve_raises",
-   "hikes",
+   "raises",
    "fed_raises",
-   "fed"
+   "rates_inflation",
+   "interest_rate"
   ],
   "events": [
    {
@@ -5832,7 +5852,7 @@
    },
    {
     "date": "2026-12-11",
-    "n": 59
+    "n": 27
    }
   ],
   "dates": [
@@ -5901,21 +5921,21 @@
  },
  {
   "id": "s-2026-12-09-c290",
-  "headline": "EU General Court dismisses Meta challenge against targeted advertising ban on 9 Dec",
+  "headline": "EU General Court dismisses Meta challenge against targeted advertising ban on 9 Dec 2026",
   "tldr": "The EU General Court dismissed Meta's challenge against the targeted advertising ban on 9 Dec 2026.",
   "terms": [
    "meta_loses",
+   "loses",
+   "loses_court",
    "meta",
    "court",
-   "targeted",
-   "loses_court",
-   "loses",
-   "targeted_advertising",
-   "ban",
+   "fight",
+   "data",
    "court_fight",
-   "advertising",
-   "targeted_ads",
-   "ban_targeted"
+   "court_appeal",
+   "court_battle",
+   "battle",
+   "appeal"
   ],
   "events": [
    {
@@ -5925,6 +5945,11 @@
    },
    {
     "date": "10 Dec",
+    "text": "The EU General Court officially dismissed Meta's challenge against the targeted advertising ban on 9 Dec 2026.",
+    "cites": []
+   },
+   {
+    "date": "11 Dec",
     "text": "The EU General Court officially dismissed Meta's challenge against the targeted advertising ban on 9 Dec 2026.",
     "cites": []
    }
@@ -5937,14 +5962,19 @@
    {
     "date": "2026-12-10",
     "n": 24
+   },
+   {
+    "date": "2026-12-11",
+    "n": 13
    }
   ],
   "dates": [
    "2026-12-09",
-   "2026-12-10"
+   "2026-12-10",
+   "2026-12-11"
   ],
   "first_seen": "2026-12-09",
-  "last_seen": "2026-12-10"
+  "last_seen": "2026-12-11"
  },
  {
   "id": "s-2026-12-09-c277",
@@ -6681,21 +6711,21 @@
  },
  {
   "id": "s-2026-12-10-c103",
-  "headline": "Google tests discovery ads in AI Search on 9 Dec 2026 to reinvent search monetization.",
-  "tldr": "Google began testing discovery ads on 9 Dec 2026 to monetize the discovery stage of AI search.",
+  "headline": "Google begins testing discovery ads in AI Search on 9 Dec 2026 to monetize discovery",
+  "tldr": "Google began testing discovery ads in AI search on 9 Dec 2026.",
   "terms": [
    "discovery",
-   "discovery_ads",
-   "search",
-   "google_pilots",
-   "google_begins",
-   "begins_testing",
-   "testing_discovery",
-   "google",
    "ads_search",
+   "search",
+   "discovery_ads",
+   "google_pilots",
    "ads",
+   "google",
    "pilots",
-   "begins"
+   "pilots_ads",
+   "ads_discovery",
+   "discovery_stage",
+   "stage_search"
   ],
   "events": [
    {
@@ -6873,33 +6903,33 @@
  },
  {
   "id": "s-2026-12-11-c309",
-  "headline": "Google adds UCP checkout to YouTube ads on mobile and TV in the US",
-  "tldr": "Google enables direct purchasing inside YouTube ads on mobile and TV in the US using UCP checkout.",
+  "headline": "Google adds UCP checkout directly to YouTube ads on mobile and television in the US",
+  "tldr": "Google launched direct purchasing inside YouTube ads on mobile and television in the US using UCP checkout.",
   "terms": [
    "youtube_ads",
-   "directly",
-   "buy_directly",
-   "directly_youtube",
    "youtube",
    "ads",
-   "buy",
-   "shoppers_now",
-   "now_buy",
-   "directly_within",
-   "within_youtube",
-   "google_enables"
+   "checkout",
+   "google",
+   "checkout_youtube",
+   "directly",
+   "google_brings",
+   "mobile",
+   "ads_mobile",
+   "buy_directly",
+   "directly_youtube"
   ],
   "events": [
    {
     "date": "11 Dec",
-    "text": "Google enables direct purchasing inside YouTube ads on mobile and TV in the US using UCP checkout.",
+    "text": "Google launched direct purchasing inside YouTube ads on mobile and television in the US using UCP checkout.",
     "cites": []
    }
   ],
   "outlets": [
    {
     "date": "2026-12-11",
-    "n": 3
+    "n": 11
    }
   ],
   "dates": [
@@ -6947,8 +6977,8 @@
  },
  {
   "id": "s-2026-12-11-c557",
-  "headline": "BigGo Finance reports ChatGPT ads purchase rate at 0.37 percent",
-  "tldr": "BigGo Finance reports ChatGPT ads record a 0.37 percent purchase rate.",
+  "headline": "BigGo Finance reports ChatGPT ads record a 0.37 percent purchase rate",
+  "tldr": "BigGo Finance reported that ChatGPT ads recorded a 0.37 percent purchase rate.",
   "terms": [
    "ads_purchase",
    "purchase_rate",
@@ -6961,12 +6991,12 @@
    "deciding_whether",
    "whether_advertise",
    "google_search",
-   "purchase"
+   "chatgpt_ads"
   ],
   "events": [
    {
     "date": "11 Dec",
-    "text": "BigGo Finance reports ChatGPT ads record a 0.37 percent purchase rate.",
+    "text": "BigGo Finance reported that ChatGPT ads recorded a 0.37 percent purchase rate.",
     "cites": []
    }
   ],
@@ -6984,33 +7014,33 @@
  },
  {
   "id": "s-2026-12-11-c554",
-  "headline": "Adobe expands OpenAI partnership to bring marketing and creative tools into ChatGPT",
-  "tldr": "Adobe expands its OpenAI partnership to integrate marketing and creative tools into ChatGPT.",
+  "headline": "Adobe expands OpenAI partnership to integrate marketing and creative tools into ChatGPT",
+  "tldr": "Adobe expanded its OpenAI partnership to bring creative and marketing tools into ChatGPT.",
   "terms": [
    "adobe",
-   "partnership_bring",
    "partnership",
+   "partnership_bring",
    "bring",
    "tools_chatgpt",
+   "adobe_openai",
    "adobe_expands",
    "openai",
+   "chatgpt",
    "tools",
    "bring_creative",
-   "openai_expand",
-   "expand_partnership",
-   "creative"
+   "openai_expand"
   ],
   "events": [
    {
     "date": "11 Dec",
-    "text": "Adobe expands its OpenAI partnership to integrate marketing and creative tools into ChatGPT.",
+    "text": "Adobe expanded its OpenAI partnership to bring creative and marketing tools into ChatGPT.",
     "cites": []
    }
   ],
   "outlets": [
    {
     "date": "2026-12-11",
-    "n": 7
+    "n": 8
    }
   ],
   "dates": [
@@ -7059,32 +7089,32 @@
  {
   "id": "s-2026-12-11-c164",
   "headline": "Seventy-three per cent of advertisers plan to increase connected TV spending in 2027",
-  "tldr": "Seventy-three per cent of advertisers plan to increase connected TV budgets in 2027, according to a 10 Dec survey.",
+  "tldr": "Seventy-three per cent of advertisers plan to boost connected TV spending in 2027 according to a 10 Dec survey.",
   "terms": [
-   "advertisers_plan",
-   "advertisers",
-   "bigger_ctv",
-   "ctv",
-   "plan",
    "plan_boost",
-   "bigger",
-   "survey",
+   "plan",
+   "advertisers_plan",
    "boost",
+   "advertisers",
+   "ctv",
    "spending",
    "boost_ctv",
-   "ctv_investment"
+   "ctv_investment",
+   "plan_bigger",
+   "bigger_ctv",
+   "ctv_spending"
   ],
   "events": [
    {
     "date": "11 Dec",
-    "text": "Seventy-three per cent of advertisers plan to increase connected TV budgets in 2027, according to a 10 Dec survey.",
+    "text": "Seventy-three per cent of advertisers plan to boost connected TV spending in 2027 according to a 10 Dec survey.",
     "cites": []
    }
   ],
   "outlets": [
    {
     "date": "2026-12-11",
-    "n": 4
+    "n": 5
    }
   ],
   "dates": [
@@ -7233,6 +7263,302 @@
    {
     "date": "2026-12-11",
     "n": 6
+   }
+  ],
+  "dates": [
+   "2026-12-11"
+  ],
+  "first_seen": "2026-12-11",
+  "last_seen": "2026-12-11"
+ },
+ {
+  "id": "s-2026-12-11-c650",
+  "headline": "EU designates Amazon Web Services and Microsoft Azure as Digital Markets Act gatekeepers",
+  "tldr": "The EU designated Amazon Web Services and Microsoft Azure as Digital Markets Act gatekeepers.",
+  "terms": [
+   "amazon_web",
+   "web_services",
+   "web",
+   "services",
+   "azure",
+   "designates_amazon",
+   "services_microsoft",
+   "azure_digital",
+   "act_gatekeepers",
+   "amazon",
+   "digital_markets",
+   "markets_act"
+  ],
+  "events": [
+   {
+    "date": "11 Dec",
+    "text": "The EU designated Amazon Web Services and Microsoft Azure as Digital Markets Act gatekeepers.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-11",
+    "n": 6
+   }
+  ],
+  "dates": [
+   "2026-12-11"
+  ],
+  "first_seen": "2026-12-11",
+  "last_seen": "2026-12-11"
+ },
+ {
+  "id": "s-2026-12-11-c284",
+  "headline": "Trump extends US-China trade truce past Jan 10 ahead of Miami G20 Xi meeting",
+  "tldr": "President Trump announced an extension of the US-China trade truce ahead of meeting Xi at the Miami G20.",
+  "terms": [
+   "trade_truce",
+   "truce",
+   "trade",
+   "trump",
+   "extend",
+   "trump_extend",
+   "china_trade",
+   "china",
+   "trump_china",
+   "extend_us-china",
+   "us-china_trade",
+   "truce_ahead"
+  ],
+  "events": [
+   {
+    "date": "11 Dec",
+    "text": "President Trump announced an extension of the US-China trade truce ahead of meeting Xi at the Miami G20.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-11",
+    "n": 4
+   }
+  ],
+  "dates": [
+   "2026-12-11"
+  ],
+  "first_seen": "2026-12-11",
+  "last_seen": "2026-12-11"
+ },
+ {
+  "id": "s-2026-12-11-c478",
+  "headline": "Google updates Search Console API to return AI Overviews and AI Mode data",
+  "tldr": "Google updated the Search Console API on 10 Dec 2026 to return AI Overviews data.",
+  "terms": [
+   "search_console",
+   "console_api",
+   "console",
+   "api",
+   "search",
+   "adds_data",
+   "data_search",
+   "google_adds",
+   "google",
+   "api_opens",
+   "opens_instagram",
+   "instagram_tiktok"
+  ],
+  "events": [
+   {
+    "date": "11 Dec",
+    "text": "Google updated the Search Console API on 10 Dec 2026 to return AI Overviews data.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-11",
+    "n": 3
+   }
+  ],
+  "dates": [
+   "2026-12-11"
+  ],
+  "first_seen": "2026-12-11",
+  "last_seen": "2026-12-11"
+ },
+ {
+  "id": "s-2026-12-11-c91",
+  "headline": "YouTube expands connected TV advertising and creator shows in India with 120 million viewers",
+  "tldr": "YouTube reported 120 million connected TV viewers in India on 11 Dec 2026.",
+  "terms": [
+   "expands_ctv",
+   "ctv_advertising",
+   "ctv",
+   "expands",
+   "youtube_expands",
+   "advertising_creator-led",
+   "shows_india",
+   "creator-led_shows",
+   "lemma_expands",
+   "advertising_capabilities",
+   "capabilities_india",
+   "india_hmd"
+  ],
+  "events": [
+   {
+    "date": "11 Dec",
+    "text": "YouTube reported 120 million connected TV viewers in India on 11 Dec 2026.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-11",
+    "n": 4
+   }
+  ],
+  "dates": [
+   "2026-12-11"
+  ],
+  "first_seen": "2026-12-11",
+  "last_seen": "2026-12-11"
+ },
+ {
+  "id": "s-2026-12-11-c379",
+  "headline": "Google expands AI Max rollout and releases API update version 26.3 on 11 December",
+  "tldr": "Google expands the AI Max rollout and releases version 26.3 of its API on 11 December 2026.",
+  "terms": [
+   "google_ads",
+   "ads",
+   "google",
+   "ads_max",
+   "max_watch",
+   "watch_rollout",
+   "rollout_expands",
+   "max",
+   "ads_releases",
+   "releases_minor",
+   "minor_google",
+   "ads_api"
+  ],
+  "events": [
+   {
+    "date": "11 Dec",
+    "text": "Google expands the AI Max rollout and releases version 26.3 of its API on 11 December 2026.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-11",
+    "n": 2
+   }
+  ],
+  "dates": [
+   "2026-12-11"
+  ],
+  "first_seen": "2026-12-11",
+  "last_seen": "2026-12-11"
+ },
+ {
+  "id": "s-2026-12-11-c700",
+  "headline": "Stock markets slide on inflation data and Micron falls 4 percent on 10 December",
+  "tldr": "Stock markets slide on inflation data on 10 December 2026 while Micron shares fall 4 percent.",
+  "terms": [
+   "stock_market",
+   "stock",
+   "market",
+   "market_dec",
+   "dec",
+   "warning_stock",
+   "market_winter",
+   "winter_least",
+   "inflation",
+   "indian_stock",
+   "market_under",
+   "pressure_inflation"
+  ],
+  "events": [
+   {
+    "date": "11 Dec",
+    "text": "Stock markets slide on inflation data on 10 December 2026 while Micron shares fall 4 percent.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-11",
+    "n": 5
+   }
+  ],
+  "dates": [
+   "2026-12-11"
+  ],
+  "first_seen": "2026-12-11",
+  "last_seen": "2026-12-11"
+ },
+ {
+  "id": "s-2026-12-11-c336",
+  "headline": "Criteo rallies 61 percent in a month despite falling earnings reports",
+  "tldr": "Criteo rallies 61.42 percent in a month as shares climb 20.23 percent in a week.",
+  "terms": [
+   "criteo_nasdaq",
+   "nasdaq_crto",
+   "crto",
+   "criteo",
+   "61.42%",
+   "crto_20.23%",
+   "nasdaq",
+   "61.42%_month",
+   "20.23%",
+   "month",
+   "20.23%_despite",
+   "despite_falling"
+  ],
+  "events": [
+   {
+    "date": "11 Dec",
+    "text": "Criteo rallies 61.42 percent in a month as shares climb 20.23 percent in a week.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-11",
+    "n": 2
+   }
+  ],
+  "dates": [
+   "2026-12-11"
+  ],
+  "first_seen": "2026-12-11",
+  "last_seen": "2026-12-11"
+ },
+ {
+  "id": "s-2026-12-11-c548",
+  "headline": "OpenAI adds custom date range picker to ChatGPT Business Hub Insights on 11 Dec",
+  "tldr": "OpenAI adds a custom date range picker to ChatGPT Business Hub Insights on 11 Dec.",
+  "terms": [
+   "chatgpt_business",
+   "business_hub",
+   "business",
+   "hub",
+   "chatgpt",
+   "hub_insights",
+   "insights_gets",
+   "gets_custom",
+   "custom_date",
+   "date_range",
+   "range_picker",
+   "google_business"
+  ],
+  "events": [
+   {
+    "date": "11 Dec",
+    "text": "OpenAI adds a custom date range picker to ChatGPT Business Hub Insights on 11 Dec.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-11",
+    "n": 2
    }
   ],
   "dates": [
