@@ -6563,21 +6563,21 @@
  },
  {
   "id": "s-2026-12-10-c814",
-  "headline": "Federal Reserve raises interest rates to 4.25% and signals two more hikes in 2027",
-  "tldr": "The Federal Reserve raised interest rates by 0.25 percentage points to 4.25% on 10 Dec 2026.",
+  "headline": "Federal Reserve raises interest rates to 4.25% on 10 Dec and signals two 2027 hikes",
+  "tldr": "Federal Reserve raised interest rates to 4.25% on 10 Dec 2026 and signaled two more hikes in 2027.",
   "terms": [
-   "raises_rates",
-   "fed_raises",
-   "raises",
-   "rates",
-   "fed",
-   "rates_consumers",
-   "consumers_expect",
-   "expect_pay",
-   "pay_hike",
    "rates_4.25%",
    "4.25%_signals",
-   "signals_two"
+   "signals_two",
+   "two_hikes",
+   "signals",
+   "hikes",
+   "4.25%",
+   "rates",
+   "two",
+   "fed",
+   "fed_raises",
+   "raises_rates"
   ],
   "events": [
    {
@@ -6589,6 +6589,11 @@
     "date": "13 Dec",
     "text": "The Federal Reserve raised rates to 4.25% on 10 Dec 2026 and signaled two more hikes in 2027.",
     "cites": []
+   },
+   {
+    "date": "14 Dec",
+    "text": "Donald Trump accused the Federal Reserve of trying to kill the US economy after the 10 Dec rate hike.",
+    "cites": []
    }
   ],
   "outlets": [
@@ -6599,14 +6604,19 @@
    {
     "date": "2026-12-13",
     "n": 20
+   },
+   {
+    "date": "2026-12-14",
+    "n": 16
    }
   ],
   "dates": [
    "2026-12-10",
-   "2026-12-13"
+   "2026-12-13",
+   "2026-12-14"
   ],
   "first_seen": "2026-12-10",
-  "last_seen": "2026-12-13"
+  "last_seen": "2026-12-14"
  },
  {
   "id": "s-2026-12-10-c276",
@@ -7616,8 +7626,8 @@
  },
  {
   "id": "s-2026-12-13-c324",
-  "headline": "ChatGPT ad business reaches $3 billion in annualized revenue as retention is tested",
-  "tldr": "ChatGPT ad business hit $3 billion in annualized revenue on 12 Dec 2026.",
+  "headline": "ChatGPT ad business hits 3 billion dollars in annualized revenue on 12 Dec 2026",
+  "tldr": "ChatGPT ad business hit 3 billion dollars in annualized revenue on 12 Dec 2026.",
   "terms": [
    "business_hits",
    "hits_billion",
@@ -7629,50 +7639,18 @@
    "key_test",
    "chatgpt_business",
    "annualized",
-   "retention",
-   "advertiser"
+   "advertiser",
+   "retention"
   ],
   "events": [
    {
     "date": "13 Dec",
     "text": "ChatGPT ad business hit $3 billion in annualized revenue on 12 Dec 2026.",
     "cites": []
-   }
-  ],
-  "outlets": [
+   },
    {
-    "date": "2026-12-13",
-    "n": 1
-   }
-  ],
-  "dates": [
-   "2026-12-13"
-  ],
-  "first_seen": "2026-12-13",
-  "last_seen": "2026-12-13"
- },
- {
-  "id": "s-2026-12-13-c99",
-  "headline": "Google pilots search advertisements for users browsing without specific intent",
-  "tldr": "Google launched a search ads pilot for users browsing without specific intent on 12 Dec 2026.",
-  "terms": [
-   "google_pilots",
-   "pilots_search",
-   "search_ads",
-   "ads_people",
-   "people_looking",
-   "looking_nick",
-   "nick_fox",
-   "pilots",
-   "looking",
-   "nick",
-   "people",
-   "fox"
-  ],
-  "events": [
-   {
-    "date": "13 Dec",
-    "text": "Google launched a search ads pilot for users browsing without specific intent on 12 Dec 2026.",
+    "date": "14 Dec",
+    "text": "ChatGPT ad business hits 3 billion dollars in annualized revenue.",
     "cites": []
    }
   ],
@@ -7680,13 +7658,65 @@
    {
     "date": "2026-12-13",
     "n": 1
+   },
+   {
+    "date": "2026-12-14",
+    "n": 1
    }
   ],
   "dates": [
-   "2026-12-13"
+   "2026-12-13",
+   "2026-12-14"
   ],
   "first_seen": "2026-12-13",
-  "last_seen": "2026-12-13"
+  "last_seen": "2026-12-14"
+ },
+ {
+  "id": "s-2026-12-13-c99",
+  "headline": "Google pilots search ads for users browsing without specific intent on 12 Dec 2026",
+  "tldr": "Google launched a search ads pilot for users browsing without specific intent on 12 Dec 2026.",
+  "terms": [
+   "google_pilots",
+   "pilots_search",
+   "people_looking",
+   "looking_nick",
+   "nick_fox",
+   "search_ads",
+   "ads_people",
+   "pilots",
+   "fox",
+   "looking",
+   "nick",
+   "people"
+  ],
+  "events": [
+   {
+    "date": "13 Dec",
+    "text": "Google launched a search ads pilot for users browsing without specific intent on 12 Dec 2026.",
+    "cites": []
+   },
+   {
+    "date": "14 Dec",
+    "text": "Google pilots search ads for users browsing without specific intent.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-13",
+    "n": 1
+   },
+   {
+    "date": "2026-12-14",
+    "n": 1
+   }
+  ],
+  "dates": [
+   "2026-12-13",
+   "2026-12-14"
+  ],
+  "first_seen": "2026-12-13",
+  "last_seen": "2026-12-14"
  },
  {
   "id": "s-2026-12-13-c180",
@@ -7838,19 +7868,19 @@
  },
  {
   "id": "s-2026-12-13-c51",
-  "headline": "Adobe gives its DSP advertisers direct access to ChatGPT ads on 12 Dec",
-  "tldr": "Adobe opens ChatGPT ads access through its DSP on 12 Dec.",
+  "headline": "Adobe gives DSP advertisers direct access to ChatGPT ads on 12 Dec 2026",
+  "tldr": "Adobe opened ChatGPT ads access through its DSP on 12 Dec 2026 for advertisers.",
   "terms": [
    "adobe_opens",
    "opens_chatgpt",
    "chatgpt_ads",
-   "dsp",
    "adobe",
+   "dsp",
    "opens",
-   "chatgpt",
    "ads_access",
    "access_through",
    "through_dsp",
+   "chatgpt",
    "ads_route",
    "route_dsp"
   ],
@@ -7859,19 +7889,29 @@
     "date": "13 Dec",
     "text": "Adobe opens ChatGPT ads access through its DSP on 12 Dec.",
     "cites": []
+   },
+   {
+    "date": "14 Dec",
+    "text": "Adobe opened ChatGPT ads access through its DSP on 12 Dec 2026 for advertisers.",
+    "cites": []
    }
   ],
   "outlets": [
    {
     "date": "2026-12-13",
     "n": 2
+   },
+   {
+    "date": "2026-12-14",
+    "n": 2
    }
   ],
   "dates": [
-   "2026-12-13"
+   "2026-12-13",
+   "2026-12-14"
   ],
   "first_seen": "2026-12-13",
-  "last_seen": "2026-12-13"
+  "last_seen": "2026-12-14"
  },
  {
   "id": "s-2026-12-13-c83",
@@ -7912,16 +7952,16 @@
  },
  {
   "id": "s-2026-12-13-c182",
-  "headline": "ChatGPT Ads moves product feed setup directly into ChatGPT on 12 Dec",
-  "tldr": "ChatGPT Ads moves product feed setup into ChatGPT itself on 12 Dec.",
+  "headline": "ChatGPT Ads integrates product feed setup directly into the ChatGPT interface",
+  "tldr": "ChatGPT Ads moves product feed setup directly into ChatGPT on 12 Dec.",
   "terms": [
-   "chatgpt",
    "ads_moves",
    "moves_product",
    "product_feed",
    "feed_setup",
    "setup_chatgpt",
    "chatgpt_itself",
+   "chatgpt",
    "chatgpt_ads",
    "setup",
    "feed",
@@ -7933,19 +7973,29 @@
     "date": "13 Dec",
     "text": "ChatGPT Ads moves product feed setup into ChatGPT itself on 12 Dec.",
     "cites": []
+   },
+   {
+    "date": "14 Dec",
+    "text": "Product feed setup now happens directly inside the ChatGPT interface.",
+    "cites": []
    }
   ],
   "outlets": [
    {
     "date": "2026-12-13",
     "n": 1
+   },
+   {
+    "date": "2026-12-14",
+    "n": 1
    }
   ],
   "dates": [
-   "2026-12-13"
+   "2026-12-13",
+   "2026-12-14"
   ],
   "first_seen": "2026-12-13",
-  "last_seen": "2026-12-13"
+  "last_seen": "2026-12-14"
  },
  {
   "id": "s-2026-12-13-c122",
@@ -8204,5 +8254,449 @@
   ],
   "first_seen": "2026-12-13",
   "last_seen": "2026-12-13"
+ },
+ {
+  "id": "s-2026-12-14-c290",
+  "headline": "OpenAI misses Q4 revenue target by 42% as sales growth slows in November 2026",
+  "tldr": "OpenAI missed its Q4 revenue target by 42% as monthly sales growth slowed to 3% in November 2026.",
+  "terms": [
+   "openai_misses",
+   "misses",
+   "targets",
+   "openai",
+   "revenue_targets",
+   "misses_revenue",
+   "revenue",
+   "sales",
+   "misses_key",
+   "key_sales",
+   "sales_targets",
+   "targets_ipo"
+  ],
+  "events": [
+   {
+    "date": "14 Dec",
+    "text": "OpenAI missed its Q4 revenue target by 42% as monthly sales growth slowed to 3% in November 2026.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-14",
+    "n": 7
+   }
+  ],
+  "dates": [
+   "2026-12-14"
+  ],
+  "first_seen": "2026-12-14",
+  "last_seen": "2026-12-14"
+ },
+ {
+  "id": "s-2026-12-14-c169",
+  "headline": "Meta's $145 billion AI spending plan faces scrutiny as debt markets tighten",
+  "tldr": "Meta's up to $145 billion AI spending plan faces financial scrutiny as debt markets tighten.",
+  "terms": [
+   "meta_$145",
+   "$145_billion",
+   "$145",
+   "faces",
+   "billion",
+   "meta",
+   "billion_spending",
+   "spending_plan",
+   "plan_faces",
+   "faces_tougher",
+   "tougher_crowd",
+   "crowd_motley"
+  ],
+  "events": [
+   {
+    "date": "14 Dec",
+    "text": "Meta's up to $145 billion AI spending plan faces financial scrutiny as debt markets tighten.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-14",
+    "n": 2
+   }
+  ],
+  "dates": [
+   "2026-12-14"
+  ],
+  "first_seen": "2026-12-14",
+  "last_seen": "2026-12-14"
+ },
+ {
+  "id": "s-2026-12-14-c170",
+  "headline": "Meta Muse AI app passes 10 million downloads with weekly active user growth slowing",
+  "tldr": "Meta Muse passed 10 million downloads without ads on 12 Dec 2026.",
+  "terms": [
+   "meta_muse",
+   "muse",
+   "meta",
+   "downloads",
+   "muse_10m",
+   "10m_accounts",
+   "accounts_capacity",
+   "users",
+   "muse_passes",
+   "passes_million",
+   "million_downloads",
+   "downloads_ads"
+  ],
+  "events": [
+   {
+    "date": "14 Dec",
+    "text": "Meta Muse passed 10 million downloads without ads on 12 Dec 2026.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-14",
+    "n": 5
+   }
+  ],
+  "dates": [
+   "2026-12-14"
+  ],
+  "first_seen": "2026-12-14",
+  "last_seen": "2026-12-14"
+ },
+ {
+  "id": "s-2026-12-14-c230",
+  "headline": "Microsoft and OpenAI call for stronger artificial intelligence laws on 12 Dec 2026",
+  "tldr": "Microsoft called for stronger artificial intelligence laws on 13 Dec 2026.",
+  "terms": [
+   "calls_stronger",
+   "calls",
+   "stronger",
+   "openai_anthropic",
+   "anthropic_calls",
+   "stronger_regulation",
+   "microsoft_sounds",
+   "alarm_calls",
+   "stronger_laws",
+   "sounds_alarm",
+   "regulation",
+   "anthropic"
+  ],
+  "events": [
+   {
+    "date": "14 Dec",
+    "text": "Microsoft called for stronger artificial intelligence laws on 13 Dec 2026.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-14",
+    "n": 2
+   }
+  ],
+  "dates": [
+   "2026-12-14"
+  ],
+  "first_seen": "2026-12-14",
+  "last_seen": "2026-12-14"
+ },
+ {
+  "id": "s-2026-12-14-c286",
+  "headline": "Pew finds 70% of Americans get search news while AI summaries hit 50%",
+  "tldr": "Pew Research Center reports 70% of Americans get news from search engines on 13 Dec.",
+  "terms": [
+   "americans_get",
+   "pew",
+   "americans",
+   "get",
+   "finds",
+   "search",
+   "70%_americans",
+   "get_search",
+   "search_only",
+   "only_12%",
+   "12%_prefer",
+   "prefer_pew"
+  ],
+  "events": [
+   {
+    "date": "14 Dec",
+    "text": "Pew Research Center reports 70% of Americans get news from search engines on 13 Dec.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-14",
+    "n": 2
+   }
+  ],
+  "dates": [
+   "2026-12-14"
+  ],
+  "first_seen": "2026-12-14",
+  "last_seen": "2026-12-14"
+ },
+ {
+  "id": "s-2026-12-14-c130",
+  "headline": "CommerceIQ brands cut Amazon ads 21% while Tinuiti brands spend 35% more",
+  "tldr": "CommerceIQ brands cut Amazon ad spend 21% while Tinuiti brands increased spend 35% on 13 Dec.",
+  "terms": [
+   "brands_cut",
+   "cut_amazon",
+   "brands",
+   "commerceiq",
+   "21%",
+   "cut",
+   "spend_21%",
+   "21%_black",
+   "friday_weekend",
+   "weekend_commerceiq",
+   "commerceiq_finds",
+   "amazon_spend"
+  ],
+  "events": [
+   {
+    "date": "14 Dec",
+    "text": "CommerceIQ brands cut Amazon ad spend 21% while Tinuiti brands increased spend 35% on 13 Dec.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-14",
+    "n": 1
+   }
+  ],
+  "dates": [
+   "2026-12-14"
+  ],
+  "first_seen": "2026-12-14",
+  "last_seen": "2026-12-14"
+ },
+ {
+  "id": "s-2026-12-14-c64",
+  "headline": "Google executive Sandhu addresses streaming ad load puzzle on 13 Dec",
+  "tldr": "Google's Sandhu discusses streaming ad load optimization on 13 Dec.",
+  "terms": [
+   "revenue_15s",
+   "15s_google",
+   "google_sandhu",
+   "sandhu_streaming",
+   "streaming_load",
+   "load_puzzle",
+   "15s",
+   "sandhu",
+   "load",
+   "puzzle",
+   "streaming",
+   "revenue"
+  ],
+  "events": [
+   {
+    "date": "14 Dec",
+    "text": "Google's Sandhu discusses streaming ad load optimization on 13 Dec.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-14",
+    "n": 1
+   }
+  ],
+  "dates": [
+   "2026-12-14"
+  ],
+  "first_seen": "2026-12-14",
+  "last_seen": "2026-12-14"
+ },
+ {
+  "id": "s-2026-12-14-c142",
+  "headline": "Amazon bypasses its bot filter on guaranteed TV ad deals from outside publishers",
+  "tldr": "Amazon omits its bot filter on guaranteed TV deals from outside publishers on 13 Dec 2026.",
+  "terms": [
+   "amazon_skips",
+   "skips_bot",
+   "bot_filter",
+   "filter_guaranteed",
+   "guaranteed_deals",
+   "deals_outside",
+   "outside_publishers",
+   "skips",
+   "filter",
+   "guaranteed",
+   "bot",
+   "publishers"
+  ],
+  "events": [
+   {
+    "date": "14 Dec",
+    "text": "Amazon omits its bot filter on guaranteed TV deals from outside publishers on 13 Dec 2026.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-14",
+    "n": 1
+   }
+  ],
+  "dates": [
+   "2026-12-14"
+  ],
+  "first_seen": "2026-12-14",
+  "last_seen": "2026-12-14"
+ },
+ {
+  "id": "s-2026-12-14-c512",
+  "headline": "Federal Reserve rate hike pushes credit card spreads to 18.5 points on 13 Dec",
+  "tldr": "The Federal Reserve raises interest rates, driving credit card spreads to 18.5 points on 13 Dec 2026.",
+  "terms": [
+   "rate_hike",
+   "fed_rate",
+   "hike",
+   "rate",
+   "credit_card",
+   "fed",
+   "card",
+   "credit",
+   "costs",
+   "hike_affect",
+   "affect_wallets",
+   "card_debt"
+  ],
+  "events": [
+   {
+    "date": "14 Dec",
+    "text": "The Federal Reserve raises interest rates, driving credit card spreads to 18.5 points on 13 Dec 2026.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-14",
+    "n": 7
+   }
+  ],
+  "dates": [
+   "2026-12-14"
+  ],
+  "first_seen": "2026-12-14",
+  "last_seen": "2026-12-14"
+ },
+ {
+  "id": "s-2026-12-14-c421",
+  "headline": "US stock market faces sell-off pressure ahead of Oracle and Micron earnings on 13 Dec",
+  "tldr": "Oracle and Micron report earnings to test AI stock resilience following a market sell-off on 13 Dec 2026.",
+  "terms": [
+   "oracle_micron",
+   "micron_earnings",
+   "oracle",
+   "micron",
+   "earnings",
+   "market_oracle",
+   "earnings_stop",
+   "stop_stock",
+   "futures_due",
+   "due_ugly",
+   "ugly_oracle",
+   "earnings_loom"
+  ],
+  "events": [
+   {
+    "date": "14 Dec",
+    "text": "Oracle and Micron report earnings to test AI stock resilience following a market sell-off on 13 Dec 2026.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-14",
+    "n": 2
+   }
+  ],
+  "dates": [
+   "2026-12-14"
+  ],
+  "first_seen": "2026-12-14",
+  "last_seen": "2026-12-14"
+ },
+ {
+  "id": "s-2026-12-14-c167",
+  "headline": "Meta stock rises on 13 Dec as analysts predict further gains",
+  "tldr": "Meta stock rises on 13 Dec 2026 as analysts forecast continued upward momentum.",
+  "terms": [
+   "meta_stock",
+   "stock_rising",
+   "meta",
+   "rising",
+   "stock",
+   "prediction_meta",
+   "stock_room",
+   "room_run",
+   "run_despite",
+   "despite_recent",
+   "recent_rally",
+   "prediction"
+  ],
+  "events": [
+   {
+    "date": "14 Dec",
+    "text": "Meta stock rises on 13 Dec 2026 as analysts forecast continued upward momentum.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-14",
+    "n": 2
+   }
+  ],
+  "dates": [
+   "2026-12-14"
+  ],
+  "first_seen": "2026-12-14",
+  "last_seen": "2026-12-14"
+ },
+ {
+  "id": "s-2026-12-14-c45",
+  "headline": "Microsoft prices Solitaire Premium at $19.99 a year to remove ads on Windows PCs",
+  "tldr": "Microsoft launches a $19.99 annual subscription for Microsoft Solitaire to remove ads on Windows PCs.",
+  "terms": [
+   "microsoft_solitaire",
+   "solitaire",
+   "microsoft",
+   "ads",
+   "solitaire_ads",
+   "ads_windows",
+   "windows_explained",
+   "solitaire_premium",
+   "premium_$19.99",
+   "$19.99_drop",
+   "drop_ads",
+   "windows"
+  ],
+  "events": [
+   {
+    "date": "14 Dec",
+    "text": "Microsoft launches a $19.99 annual subscription for Microsoft Solitaire to remove ads on Windows PCs.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-14",
+    "n": 3
+   }
+  ],
+  "dates": [
+   "2026-12-14"
+  ],
+  "first_seen": "2026-12-14",
+  "last_seen": "2026-12-14"
  }
 ]
