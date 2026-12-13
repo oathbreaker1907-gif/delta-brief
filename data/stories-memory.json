@@ -6563,26 +6563,31 @@
  },
  {
   "id": "s-2026-12-10-c814",
-  "headline": "Fed raises interest rates by a quarter point and projects two additional hikes in 2027",
-  "tldr": "The Federal Reserve raised interest rates by a quarter point on 10 Dec 2026 and projected two additional hikes in 2027.",
+  "headline": "Federal Reserve raises interest rates to 4.25% and signals two more hikes in 2027",
+  "tldr": "The Federal Reserve raised interest rates by 0.25 percentage points to 4.25% on 10 Dec 2026.",
   "terms": [
    "raises_rates",
    "fed_raises",
    "raises",
-   "fed",
    "rates",
-   "rates_again",
-   "too_high",
-   "hikes",
-   "again_plans",
-   "again",
-   "trump",
-   "too"
+   "fed",
+   "rates_consumers",
+   "consumers_expect",
+   "expect_pay",
+   "pay_hike",
+   "rates_4.25%",
+   "4.25%_signals",
+   "signals_two"
   ],
   "events": [
    {
     "date": "10 Dec",
     "text": "The Federal Reserve raised interest rates by a quarter point on 10 Dec 2026 and projected two additional hikes in 2027.",
+    "cites": []
+   },
+   {
+    "date": "13 Dec",
+    "text": "The Federal Reserve raised rates to 4.25% on 10 Dec 2026 and signaled two more hikes in 2027.",
     "cites": []
    }
   ],
@@ -6590,13 +6595,18 @@
    {
     "date": "2026-12-10",
     "n": 45
+   },
+   {
+    "date": "2026-12-13",
+    "n": 20
    }
   ],
   "dates": [
-   "2026-12-10"
+   "2026-12-10",
+   "2026-12-13"
   ],
   "first_seen": "2026-12-10",
-  "last_seen": "2026-12-10"
+  "last_seen": "2026-12-13"
  },
  {
   "id": "s-2026-12-10-c276",
@@ -7566,5 +7576,633 @@
   ],
   "first_seen": "2026-12-11",
   "last_seen": "2026-12-11"
+ },
+ {
+  "id": "s-2026-12-13-c326",
+  "headline": "OpenAI misses fourth-quarter enterprise product revenue target by 42 percent",
+  "tldr": "OpenAI missed its enterprise product revenue target by 42 percent in November 2026.",
+  "terms": [
+   "ran_42%",
+   "ran",
+   "42%",
+   "target",
+   "revenue",
+   "openai_enterprise",
+   "enterprise_product",
+   "revenue_ran",
+   "42%_below",
+   "below_target",
+   "reportedly_ran",
+   "42%_behind"
+  ],
+  "events": [
+   {
+    "date": "13 Dec",
+    "text": "OpenAI missed its enterprise product revenue target by 42 percent in November 2026.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-13",
+    "n": 12
+   }
+  ],
+  "dates": [
+   "2026-12-13"
+  ],
+  "first_seen": "2026-12-13",
+  "last_seen": "2026-12-13"
+ },
+ {
+  "id": "s-2026-12-13-c324",
+  "headline": "ChatGPT ad business reaches $3 billion in annualized revenue as retention is tested",
+  "tldr": "ChatGPT ad business hit $3 billion in annualized revenue on 12 Dec 2026.",
+  "terms": [
+   "business_hits",
+   "hits_billion",
+   "billion_annualized",
+   "annualized_revenue",
+   "revenue_advertiser",
+   "advertiser_retention",
+   "retention_key",
+   "key_test",
+   "chatgpt_business",
+   "annualized",
+   "retention",
+   "advertiser"
+  ],
+  "events": [
+   {
+    "date": "13 Dec",
+    "text": "ChatGPT ad business hit $3 billion in annualized revenue on 12 Dec 2026.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-13",
+    "n": 1
+   }
+  ],
+  "dates": [
+   "2026-12-13"
+  ],
+  "first_seen": "2026-12-13",
+  "last_seen": "2026-12-13"
+ },
+ {
+  "id": "s-2026-12-13-c99",
+  "headline": "Google pilots search advertisements for users browsing without specific intent",
+  "tldr": "Google launched a search ads pilot for users browsing without specific intent on 12 Dec 2026.",
+  "terms": [
+   "google_pilots",
+   "pilots_search",
+   "search_ads",
+   "ads_people",
+   "people_looking",
+   "looking_nick",
+   "nick_fox",
+   "pilots",
+   "looking",
+   "nick",
+   "people",
+   "fox"
+  ],
+  "events": [
+   {
+    "date": "13 Dec",
+    "text": "Google launched a search ads pilot for users browsing without specific intent on 12 Dec 2026.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-13",
+    "n": 1
+   }
+  ],
+  "dates": [
+   "2026-12-13"
+  ],
+  "first_seen": "2026-12-13",
+  "last_seen": "2026-12-13"
+ },
+ {
+  "id": "s-2026-12-13-c180",
+  "headline": "Meta shares gain 5.85% after JPMorgan names the firm a top 2027 pick",
+  "tldr": "Meta stock rises 5.85% on 13 Dec after JPMorgan names the company a top 2027 internet pick.",
+  "terms": [
+   "meta_stock",
+   "jpmorgan_names",
+   "top_internet",
+   "names_top",
+   "stock",
+   "stock_jumps",
+   "internet",
+   "meta",
+   "jpmorgan",
+   "names",
+   "top",
+   "internet_pick"
+  ],
+  "events": [
+   {
+    "date": "13 Dec",
+    "text": "Meta stock rises 5.85% on 13 Dec after JPMorgan names the company a top 2027 internet pick.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-13",
+    "n": 5
+   }
+  ],
+  "dates": [
+   "2026-12-13"
+  ],
+  "first_seen": "2026-12-13",
+  "last_seen": "2026-12-13"
+ },
+ {
+  "id": "s-2026-12-13-c142",
+  "headline": "Netflix secures US streaming rights for 2030 and 2034 FIFA World Cups in $4B deal",
+  "tldr": "Netflix wins US rights to the 2030 and 2034 FIFA World Cups in a $4 billion deal on 12 Dec.",
+  "terms": [
+   "netflix_wins",
+   "rights",
+   "wins_rights",
+   "wins",
+   "netflix",
+   "world",
+   "world_cup",
+   "rights_world",
+   "world_cups",
+   "fifa",
+   "fox",
+   "cup"
+  ],
+  "events": [
+   {
+    "date": "13 Dec",
+    "text": "Netflix wins US rights to the 2030 and 2034 FIFA World Cups in a $4 billion deal on 12 Dec.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-13",
+    "n": 3
+   }
+  ],
+  "dates": [
+   "2026-12-13"
+  ],
+  "first_seen": "2026-12-13",
+  "last_seen": "2026-12-13"
+ },
+ {
+  "id": "s-2026-12-13-c123",
+  "headline": "Google enables US shoppers to buy products directly inside YouTube ads on two screens",
+  "tldr": "Google launches direct in-ad purchasing for US shoppers on two YouTube screens on 12 Dec.",
+  "terms": [
+   "google_now",
+   "now_lets",
+   "youtube_ads",
+   "lets",
+   "youtube",
+   "buy",
+   "now",
+   "lets_buy",
+   "buy_products",
+   "products_directly",
+   "directly_youtube",
+   "google"
+  ],
+  "events": [
+   {
+    "date": "13 Dec",
+    "text": "Google launches direct in-ad purchasing for US shoppers on two YouTube screens on 12 Dec.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-13",
+    "n": 2
+   }
+  ],
+  "dates": [
+   "2026-12-13"
+  ],
+  "first_seen": "2026-12-13",
+  "last_seen": "2026-12-13"
+ },
+ {
+  "id": "s-2026-12-13-c43",
+  "headline": "OpenAI releases GPT-6.3 Astra for ChatGPT and Codex platforms",
+  "tldr": "OpenAI launches GPT-6.3 Astra for ChatGPT and Codex on 12 Dec.",
+  "terms": [
+   "gpt-6.3_astra",
+   "gpt-6.3",
+   "astra",
+   "openai",
+   "astra_openai",
+   "openai_unveils",
+   "unveils_model",
+   "openai_launches",
+   "launches_gpt-6.3",
+   "astra_chatgpt",
+   "chatgpt_codex",
+   "unveils"
+  ],
+  "events": [
+   {
+    "date": "13 Dec",
+    "text": "OpenAI launches GPT-6.3 Astra for ChatGPT and Codex on 12 Dec.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-13",
+    "n": 3
+   }
+  ],
+  "dates": [
+   "2026-12-13"
+  ],
+  "first_seen": "2026-12-13",
+  "last_seen": "2026-12-13"
+ },
+ {
+  "id": "s-2026-12-13-c51",
+  "headline": "Adobe gives its DSP advertisers direct access to ChatGPT ads on 12 Dec",
+  "tldr": "Adobe opens ChatGPT ads access through its DSP on 12 Dec.",
+  "terms": [
+   "adobe_opens",
+   "opens_chatgpt",
+   "chatgpt_ads",
+   "dsp",
+   "adobe",
+   "opens",
+   "chatgpt",
+   "ads_access",
+   "access_through",
+   "through_dsp",
+   "ads_route",
+   "route_dsp"
+  ],
+  "events": [
+   {
+    "date": "13 Dec",
+    "text": "Adobe opens ChatGPT ads access through its DSP on 12 Dec.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-13",
+    "n": 2
+   }
+  ],
+  "dates": [
+   "2026-12-13"
+  ],
+  "first_seen": "2026-12-13",
+  "last_seen": "2026-12-13"
+ },
+ {
+  "id": "s-2026-12-13-c83",
+  "headline": "WPP Media raises global growth forecast to 11% as AI ad revenue hits $9.8bn",
+  "tldr": "WPP Media lifts global growth forecast to 11% on 11 Dec as AI ad revenue hits $9.8bn.",
+  "terms": [
+   "revenue_hit",
+   "hit_$9.8bn",
+   "$9.8bn_wpp",
+   "wpp_media",
+   "media_lifts",
+   "lifts_global",
+   "global_growth",
+   "growth_forecast",
+   "forecast_11%",
+   "$9.8bn",
+   "11%",
+   "wpp"
+  ],
+  "events": [
+   {
+    "date": "13 Dec",
+    "text": "WPP Media lifts global growth forecast to 11% on 11 Dec as AI ad revenue hits $9.8bn.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-13",
+    "n": 1
+   }
+  ],
+  "dates": [
+   "2026-12-13"
+  ],
+  "first_seen": "2026-12-13",
+  "last_seen": "2026-12-13"
+ },
+ {
+  "id": "s-2026-12-13-c182",
+  "headline": "ChatGPT Ads moves product feed setup directly into ChatGPT on 12 Dec",
+  "tldr": "ChatGPT Ads moves product feed setup into ChatGPT itself on 12 Dec.",
+  "terms": [
+   "chatgpt",
+   "ads_moves",
+   "moves_product",
+   "product_feed",
+   "feed_setup",
+   "setup_chatgpt",
+   "chatgpt_itself",
+   "chatgpt_ads",
+   "setup",
+   "feed",
+   "itself",
+   "moves"
+  ],
+  "events": [
+   {
+    "date": "13 Dec",
+    "text": "ChatGPT Ads moves product feed setup into ChatGPT itself on 12 Dec.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-13",
+    "n": 1
+   }
+  ],
+  "dates": [
+   "2026-12-13"
+  ],
+  "first_seen": "2026-12-13",
+  "last_seen": "2026-12-13"
+ },
+ {
+  "id": "s-2026-12-13-c122",
+  "headline": "Gamified CTV ads offer brands differentiation as streaming inventory swells on 11 Dec",
+  "tldr": "eMarketer publishes data on 11 Dec showing gamified CTV ads help brands stand out.",
+  "terms": [
+   "exclusive_data",
+   "data_streaming",
+   "streaming_inventory",
+   "inventory_swells",
+   "swells_gamified",
+   "gamified_ctv",
+   "ctv_ads",
+   "ads_offer",
+   "offer_brands",
+   "brands_way",
+   "way_stand",
+   "swells"
+  ],
+  "events": [
+   {
+    "date": "13 Dec",
+    "text": "eMarketer publishes data on 11 Dec showing gamified CTV ads help brands stand out.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-13",
+    "n": 1
+   }
+  ],
+  "dates": [
+   "2026-12-13"
+  ],
+  "first_seen": "2026-12-13",
+  "last_seen": "2026-12-13"
+ },
+ {
+  "id": "s-2026-12-13-c133",
+  "headline": "Amazon Ads launches new advertising formats on Twitch to capture video marketing budgets",
+  "tldr": "Amazon Ads launches new advertising formats on Twitch.",
+  "terms": [
+   "amazon_ads",
+   "ads_launching",
+   "launching_advertising",
+   "advertising_formats",
+   "formats_twitch",
+   "launching",
+   "formats",
+   "twitch",
+   "advertising",
+   "amazon",
+   "ads"
+  ],
+  "events": [
+   {
+    "date": "13 Dec",
+    "text": "Amazon Ads launches new advertising formats on Twitch.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-13",
+    "n": 1
+   }
+  ],
+  "dates": [
+   "2026-12-13"
+  ],
+  "first_seen": "2026-12-13",
+  "last_seen": "2026-12-13"
+ },
+ {
+  "id": "s-2026-12-13-c14",
+  "headline": "Retail media moves beyond performance marketing in 2026 review",
+  "tldr": "Exchange4Media reviews how retail media moves beyond performance marketing.",
+  "terms": [
+   "2026inreview_retail",
+   "retail_media",
+   "media_moved",
+   "moved_beyond",
+   "beyond_performance",
+   "performance_marketing",
+   "2026inreview",
+   "performance",
+   "retail",
+   "moved",
+   "beyond",
+   "media"
+  ],
+  "events": [
+   {
+    "date": "13 Dec",
+    "text": "Exchange4Media reviews how retail media moves beyond performance marketing.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-13",
+    "n": 1
+   }
+  ],
+  "dates": [
+   "2026-12-13"
+  ],
+  "first_seen": "2026-12-13",
+  "last_seen": "2026-12-13"
+ },
+ {
+  "id": "s-2026-12-13-c462",
+  "headline": "Broadcom AI revenue surges 245% as Nasdaq rises 1.09% on tech stock rebound",
+  "tldr": "Broadcom reports a 245% AI revenue surge as the Nasdaq rises 1.09%.",
+  "terms": [
+   "stocks_rebound",
+   "tech_stocks",
+   "rebound",
+   "1.09%",
+   "rises_1.09%",
+   "stocks",
+   "nasdaq_rises",
+   "tech",
+   "nasdaq",
+   "rises",
+   "1.09%_tech",
+   "rebound_bargain"
+  ],
+  "events": [
+   {
+    "date": "13 Dec",
+    "text": "Broadcom reports a 245% AI revenue surge as the Nasdaq rises 1.09%.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-13",
+    "n": 4
+   }
+  ],
+  "dates": [
+   "2026-12-13"
+  ],
+  "first_seen": "2026-12-13",
+  "last_seen": "2026-12-13"
+ },
+ {
+  "id": "s-2026-12-13-c584",
+  "headline": "RBI proposes tighter NBFC ownership rules requiring approval for 25% stakes",
+  "tldr": "The RBI proposes rules requiring approval for 25% NBFC stakes.",
+  "terms": [
+   "nbfc_ownership",
+   "ownership",
+   "ownership_rules",
+   "nbfc",
+   "rules",
+   "tighter",
+   "rbi",
+   "draft_nbfc",
+   "rbi_draft",
+   "draft",
+   "trusts",
+   "investors"
+  ],
+  "events": [
+   {
+    "date": "13 Dec",
+    "text": "The RBI proposes rules requiring approval for 25% NBFC stakes.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-13",
+    "n": 10
+   }
+  ],
+  "dates": [
+   "2026-12-13"
+  ],
+  "first_seen": "2026-12-13",
+  "last_seen": "2026-12-13"
+ },
+ {
+  "id": "s-2026-12-13-c220",
+  "headline": "Nasdaq Jumps 1% as Nvidia and Broadcom Rally while Dow Falls on 11 Dec",
+  "tldr": "Nasdaq jumps 1% on 11 Dec as Nvidia and Broadcom rally and the Dow falls.",
+  "terms": [
+   "stock_market",
+   "market",
+   "stock",
+   "trane_technologies",
+   "technologies_outpaced",
+   "outpaced_stock",
+   "market_stock",
+   "market_analysis",
+   "reserve_crushed",
+   "crushed_stock",
+   "market_here",
+   "here_worried"
+  ],
+  "events": [
+   {
+    "date": "13 Dec",
+    "text": "Nasdaq jumps 1% on 11 Dec as Nvidia and Broadcom rally and the Dow falls.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-13",
+    "n": 4
+   }
+  ],
+  "dates": [
+   "2026-12-13"
+  ],
+  "first_seen": "2026-12-13",
+  "last_seen": "2026-12-13"
+ },
+ {
+  "id": "s-2026-12-13-c481",
+  "headline": "Meta, Tesla, Amazon, and Palantir Stock Performance Diverges as Nasdaq Falls 3.03%",
+  "tldr": "Nasdaq falls 3.03 percent on 11 Dec, testing large tech stocks including Meta and Tesla.",
+  "terms": [
+   "nasdaq",
+   "meta",
+   "top_large",
+   "large_tech",
+   "stocks_held",
+   "held_best",
+   "best_nasdaq",
+   "nasdaq_fell",
+   "fell_3.03%",
+   "3.03%_meta",
+   "meta_tesla",
+   "tesla_nasdaq"
+  ],
+  "events": [
+   {
+    "date": "13 Dec",
+    "text": "Nasdaq falls 3.03 percent on 11 Dec, testing large tech stocks including Meta and Tesla.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-13",
+    "n": 1
+   }
+  ],
+  "dates": [
+   "2026-12-13"
+  ],
+  "first_seen": "2026-12-13",
+  "last_seen": "2026-12-13"
  }
 ]
