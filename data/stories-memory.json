@@ -5817,21 +5817,21 @@
  },
  {
   "id": "s-2026-12-09-c659",
-  "headline": "Federal Reserve raises interest rates to 4.25% on 10 Dec 2026 and signals two more hikes",
-  "tldr": "The Federal Reserve raised its key interest rate by a quarter point to 4.25% on 10 Dec 2026.",
+  "headline": "Federal Reserve raises interest rates to 4.25% on 10 Dec and signals two more hikes",
+  "tldr": "The Federal Reserve raised its benchmark interest rate by 0.25 percentage points to 4.25% on 10 Dec 2026.",
   "terms": [
-   "interest_rates",
+   "reserve_raises",
    "federal_reserve",
-   "interest",
    "raises_interest",
    "reserve",
    "federal",
-   "rates",
-   "reserve_raises",
    "raises",
-   "fed_raises",
-   "rates_inflation",
-   "interest_rate"
+   "interest_rates",
+   "rates",
+   "interest",
+   "again_signals",
+   "raises_rates",
+   "rates_again"
   ],
   "events": [
    {
@@ -5841,6 +5841,11 @@
    },
    {
     "date": "11 Dec",
+    "text": "The Federal Reserve raised the benchmark interest rate to 4.25% on 10 Dec 2026 and signaled two more hikes for 2027.",
+    "cites": []
+   },
+   {
+    "date": "14 Dec",
     "text": "The Federal Reserve raised the benchmark interest rate to 4.25% on 10 Dec 2026 and signaled two more hikes for 2027.",
     "cites": []
    }
@@ -5853,14 +5858,19 @@
    {
     "date": "2026-12-11",
     "n": 27
+   },
+   {
+    "date": "2026-12-14",
+    "n": 4
    }
   ],
   "dates": [
    "2026-12-09",
-   "2026-12-11"
+   "2026-12-11",
+   "2026-12-14"
   ],
   "first_seen": "2026-12-09",
-  "last_seen": "2026-12-11"
+  "last_seen": "2026-12-14"
  },
  {
   "id": "s-2026-12-09-c69",
@@ -6923,26 +6933,31 @@
  },
  {
   "id": "s-2026-12-11-c309",
-  "headline": "Google adds UCP checkout directly to YouTube ads on mobile and television in the US",
-  "tldr": "Google launched direct purchasing inside YouTube ads on mobile and television in the US using UCP checkout.",
+  "headline": "Google integrates UCP checkout into YouTube ads for mobile and television",
+  "tldr": "Google adds UCP checkout to YouTube ads on mobile and television as of 14 Dec.",
   "terms": [
    "youtube_ads",
-   "youtube",
-   "ads",
    "checkout",
+   "youtube",
    "google",
-   "checkout_youtube",
-   "directly",
-   "google_brings",
-   "mobile",
-   "ads_mobile",
-   "buy_directly",
-   "directly_youtube"
+   "ads_getting",
+   "getting_google",
+   "pay_checkout",
+   "checkout_sellers",
+   "sellers_need",
+   "expands_ucp",
+   "ucp_checkout",
+   "checkout_youtube"
   ],
   "events": [
    {
     "date": "11 Dec",
     "text": "Google launched direct purchasing inside YouTube ads on mobile and television in the US using UCP checkout.",
+    "cites": []
+   },
+   {
+    "date": "14 Dec",
+    "text": "Google confirms the expansion of UCP checkout to additional merchant platforms.",
     "cites": []
    }
   ],
@@ -6950,13 +6965,18 @@
    {
     "date": "2026-12-11",
     "n": 11
+   },
+   {
+    "date": "2026-12-14",
+    "n": 2
    }
   ],
   "dates": [
-   "2026-12-11"
+   "2026-12-11",
+   "2026-12-14"
   ],
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-11"
+  "last_seen": "2026-12-14"
  },
  {
   "id": "s-2026-12-11-c666",
@@ -8257,33 +8277,33 @@
  },
  {
   "id": "s-2026-12-14-c290",
-  "headline": "OpenAI misses Q4 revenue target by 42% as sales growth slows in November 2026",
-  "tldr": "OpenAI missed its Q4 revenue target by 42% as monthly sales growth slowed to 3% in November 2026.",
+  "headline": "OpenAI misses Q4 revenue target by 42% as growth slows to 3%",
+  "tldr": "OpenAI missed its Q4 revenue target by 42% as monthly sales growth slowed to 3%.",
   "terms": [
-   "openai_misses",
-   "misses",
-   "targets",
-   "openai",
-   "revenue_targets",
    "misses_revenue",
+   "target_42%",
+   "misses",
+   "revenue_target",
+   "42%",
+   "target",
+   "openai",
+   "openai_misses",
    "revenue",
+   "reportedly_misses",
    "sales",
-   "misses_key",
-   "key_sales",
-   "sales_targets",
-   "targets_ipo"
+   "openai_reportedly"
   ],
   "events": [
    {
     "date": "14 Dec",
-    "text": "OpenAI missed its Q4 revenue target by 42% as monthly sales growth slowed to 3% in November 2026.",
+    "text": "OpenAI missed its Q4 revenue target by 42% as monthly sales growth slowed to 3%.",
     "cites": []
    }
   ],
   "outlets": [
    {
     "date": "2026-12-14",
-    "n": 7
+    "n": 4
    }
   ],
   "dates": [
@@ -8479,8 +8499,8 @@
  },
  {
   "id": "s-2026-12-14-c64",
-  "headline": "Google executive Sandhu addresses streaming ad load puzzle on 13 Dec",
-  "tldr": "Google's Sandhu discusses streaming ad load optimization on 13 Dec.",
+  "headline": "Google Executive Sandhu Addresses Streaming Ad Load Optimization on 13 Dec",
+  "tldr": "Google's Sandhu addresses streaming ad load optimization on 13 Dec.",
   "terms": [
    "revenue_15s",
    "15s_google",
@@ -8490,15 +8510,15 @@
    "load_puzzle",
    "15s",
    "sandhu",
-   "load",
    "puzzle",
+   "load",
    "streaming",
    "revenue"
   ],
   "events": [
    {
     "date": "14 Dec",
-    "text": "Google's Sandhu discusses streaming ad load optimization on 13 Dec.",
+    "text": "Google's Sandhu addresses streaming ad load optimization on 13 Dec.",
     "cites": []
    }
   ],
@@ -8553,33 +8573,33 @@
  },
  {
   "id": "s-2026-12-14-c512",
-  "headline": "Federal Reserve rate hike pushes credit card spreads to 18.5 points on 13 Dec",
-  "tldr": "The Federal Reserve raises interest rates, driving credit card spreads to 18.5 points on 13 Dec 2026.",
+  "headline": "Federal Reserve rate hike drives credit card spreads to 18.5 points on 13 Dec",
+  "tldr": "The Federal Reserve rate hike pushed credit card spreads to 18.5 points on 13 Dec 2026.",
   "terms": [
    "rate_hike",
    "fed_rate",
    "hike",
    "rate",
-   "credit_card",
    "fed",
+   "credit_card",
+   "hike_concerns",
    "card",
+   "dollar",
    "credit",
-   "costs",
-   "hike_affect",
-   "affect_wallets",
-   "card_debt"
+   "concerns",
+   "gold"
   ],
   "events": [
    {
     "date": "14 Dec",
-    "text": "The Federal Reserve raises interest rates, driving credit card spreads to 18.5 points on 13 Dec 2026.",
+    "text": "The Federal Reserve rate hike pushed credit card spreads to 18.5 points on 13 Dec 2026.",
     "cites": []
    }
   ],
   "outlets": [
    {
     "date": "2026-12-14",
-    "n": 7
+    "n": 6
    }
   ],
   "dates": [
@@ -8691,6 +8711,561 @@
    {
     "date": "2026-12-14",
     "n": 3
+   }
+  ],
+  "dates": [
+   "2026-12-14"
+  ],
+  "first_seen": "2026-12-14",
+  "last_seen": "2026-12-14"
+ },
+ {
+  "id": "s-2026-12-14-c106",
+  "headline": "TF1 bids €1.9bn for M6 as Google tests Search ads for casual browsers",
+  "tldr": "TF1 offered €1.9bn for M6 while Google tests new Search ad formats for casual browsers.",
+  "terms": [
+   "tf1_bids",
+   "bids_1.9bn",
+   "1.9bn_google",
+   "google_tests",
+   "tests_search",
+   "search_ads",
+   "ads_people",
+   "people_browsing",
+   "tf1",
+   "bids",
+   "1.9bn",
+   "browsing"
+  ],
+  "events": [
+   {
+    "date": "14 Dec",
+    "text": "TF1 offered €1.9bn for M6 while Google tests new Search ad formats for casual browsers.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-14",
+    "n": 1
+   }
+  ],
+  "dates": [
+   "2026-12-14"
+  ],
+  "first_seen": "2026-12-14",
+  "last_seen": "2026-12-14"
+ },
+ {
+  "id": "s-2026-12-14-c448",
+  "headline": "OpenAI launches GPT-6.3 Astra, pushing valuation back to $1.4 trillion",
+  "tldr": "OpenAI released GPT-6.3 Astra, driving its implied valuation to $1.4 trillion.",
+  "terms": [
+   "gpt-6.3_astra",
+   "gpt-6.3",
+   "astra",
+   "openai",
+   "openai_codex",
+   "codex_gpt-6.3",
+   "astra_persistent",
+   "persistent_mode",
+   "openai_implied",
+   "implied_valuation",
+   "valuation_rebounds",
+   "rebounds_$1.4t"
+  ],
+  "events": [
+   {
+    "date": "14 Dec",
+    "text": "OpenAI released GPT-6.3 Astra, driving its implied valuation to $1.4 trillion.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-14",
+    "n": 3
+   }
+  ],
+  "dates": [
+   "2026-12-14"
+  ],
+  "first_seen": "2026-12-14",
+  "last_seen": "2026-12-14"
+ },
+ {
+  "id": "s-2026-12-14-c16",
+  "headline": "Q4 ad activity ends on a soft note, clouding 2027 outlook",
+  "tldr": "Q4 ad activity is ending weakly, with buyers holding budgets and streaming inventory remaining unsold.",
+  "terms": [
+   "media_buying",
+   "buying_briefing",
+   "briefing_activity",
+   "activity_ending",
+   "ending_soft",
+   "soft_note",
+   "note_doesn",
+   "doesn_bode",
+   "bode_well",
+   "soft",
+   "ending",
+   "doesn"
+  ],
+  "events": [
+   {
+    "date": "14 Dec",
+    "text": "Q4 ad activity is ending weakly, with buyers holding budgets and streaming inventory remaining unsold.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-14",
+    "n": 2
+   }
+  ],
+  "dates": [
+   "2026-12-14"
+  ],
+  "first_seen": "2026-12-14",
+  "last_seen": "2026-12-14"
+ },
+ {
+  "id": "s-2026-12-14-c519",
+  "headline": "Supreme Court expands Video Privacy Protection Act scope and defines consumer status.",
+  "tldr": "The Supreme Court expands the Video Privacy Protection Act scope and defines consumer status.",
+  "terms": [
+   "supreme_court",
+   "supreme",
+   "court",
+   "privacy",
+   "u.s_supreme",
+   "court_defined",
+   "defined_consumer",
+   "consumer_privacy",
+   "court_expands",
+   "expands_video",
+   "video_privacy",
+   "protection_act"
+  ],
+  "events": [
+   {
+    "date": "14 Dec",
+    "text": "The Supreme Court expands the Video Privacy Protection Act scope and defines consumer status.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-14",
+    "n": 2
+   }
+  ],
+  "dates": [
+   "2026-12-14"
+  ],
+  "first_seen": "2026-12-14",
+  "last_seen": "2026-12-14"
+ },
+ {
+  "id": "s-2026-12-14-c9",
+  "headline": "Brazil passes 5% big tech ad levy and Woolworths hack halts retail media.",
+  "tldr": "Brazil passes a 5% levy on big tech ads and a Woolworths hack halts retail media.",
+  "terms": [
+   "woolworths_hack",
+   "hack_halts",
+   "passes_levy",
+   "levy_big",
+   "tech_ads",
+   "big_tech",
+   "woolworths",
+   "hack",
+   "halts",
+   "ads",
+   "brazil",
+   "passes"
+  ],
+  "events": [
+   {
+    "date": "14 Dec",
+    "text": "Brazil passes a 5% levy on big tech ads and a Woolworths hack halts retail media.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-14",
+    "n": 1
+   }
+  ],
+  "dates": [
+   "2026-12-14"
+  ],
+  "first_seen": "2026-12-14",
+  "last_seen": "2026-12-14"
+ },
+ {
+  "id": "s-2026-12-14-c483",
+  "headline": "Alphabet Google Cloud revenue doubles as EU investigates Google AI content use.",
+  "tldr": "Alphabet Google Cloud revenue doubles as the EU investigates Google AI content use.",
+  "terms": [
+   "google",
+   "recap_alphabet",
+   "alphabet_google",
+   "google_cloud",
+   "cloud_revenue",
+   "revenue_doubles",
+   "doubles_investigates",
+   "investigates_google",
+   "google_content",
+   "content_use",
+   "weekly_recap",
+   "doubles"
+  ],
+  "events": [
+   {
+    "date": "14 Dec",
+    "text": "Alphabet Google Cloud revenue doubles as the EU investigates Google AI content use.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-14",
+    "n": 1
+   }
+  ],
+  "dates": [
+   "2026-12-14"
+  ],
+  "first_seen": "2026-12-14",
+  "last_seen": "2026-12-14"
+ },
+ {
+  "id": "s-2026-12-14-c740",
+  "headline": "Google CEO Sundar Pichai and Narendra Modi discuss AI initiatives and India digital growth.",
+  "tldr": "Google CEO Sundar Pichai meets Narendra Modi in Miami to discuss India digital growth.",
+  "terms": [
+   "google",
+   "google_ceo",
+   "ceo_sundar",
+   "pichai_met",
+   "met_prime",
+   "minister_narendra",
+   "narendra_modi",
+   "modi_sidelines",
+   "sidelines_21st",
+   "21st_g20",
+   "g20_leaders",
+   "leaders_summit"
+  ],
+  "events": [
+   {
+    "date": "14 Dec",
+    "text": "Google CEO Sundar Pichai meets Narendra Modi in Miami to discuss India digital growth.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-14",
+    "n": 1
+   }
+  ],
+  "dates": [
+   "2026-12-14"
+  ],
+  "first_seen": "2026-12-14",
+  "last_seen": "2026-12-14"
+ },
+ {
+  "id": "s-2026-12-14-c235",
+  "headline": "Amazon tells FTC that 1.2 million advertisers fall outside agency jurisdiction",
+  "tldr": "Amazon claims 1.2 million advertisers are exempt from FTC protection in a new legal filing.",
+  "terms": [
+   "amazon_argues",
+   "argues_1.2",
+   "1.2_million",
+   "million_advertisers",
+   "advertisers_fall",
+   "fall_outside",
+   "outside_ftc",
+   "ftc_protection",
+   "argues",
+   "1.2",
+   "outside",
+   "ftc"
+  ],
+  "events": [
+   {
+    "date": "14 Dec",
+    "text": "Amazon claims 1.2 million advertisers are exempt from FTC protection in a new legal filing.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-14",
+    "n": 1
+   }
+  ],
+  "dates": [
+   "2026-12-14"
+  ],
+  "first_seen": "2026-12-14",
+  "last_seen": "2026-12-14"
+ },
+ {
+  "id": "s-2026-12-14-c458",
+  "headline": "Meta Ads Manager experiences widespread outages affecting ad creation and reporting",
+  "tldr": "Meta Ads Manager faces major technical disruptions preventing ad creation and reporting as of 14 Dec.",
+  "terms": [
+   "meta_ads",
+   "manager_faces",
+   "faces_major",
+   "major_disruptions",
+   "disruptions_advertisers",
+   "advertisers_struggle",
+   "struggle_create",
+   "create_ads",
+   "ads_view",
+   "ads_manager",
+   "ads",
+   "struggle"
+  ],
+  "events": [
+   {
+    "date": "14 Dec",
+    "text": "Meta Ads Manager faces major technical disruptions preventing ad creation and reporting as of 14 Dec.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-14",
+    "n": 1
+   }
+  ],
+  "dates": [
+   "2026-12-14"
+  ],
+  "first_seen": "2026-12-14",
+  "last_seen": "2026-12-14"
+ },
+ {
+  "id": "s-2026-12-14-c93",
+  "headline": "AI-driven contextual targeting shifts how brands manage ad placement",
+  "tldr": "AI-driven contextual targeting is changing ad placement strategies for brands as of 13 Dec.",
+  "terms": [
+   "advertising_contextual",
+   "contextual_targeting",
+   "targeting_changing",
+   "changing_brands",
+   "brands_run",
+   "run_ads",
+   "digital_advertising",
+   "contextual",
+   "targeting",
+   "run",
+   "changing",
+   "brands"
+  ],
+  "events": [
+   {
+    "date": "14 Dec",
+    "text": "AI-driven contextual targeting is changing ad placement strategies for brands as of 13 Dec.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-14",
+    "n": 1
+   }
+  ],
+  "dates": [
+   "2026-12-14"
+  ],
+  "first_seen": "2026-12-14",
+  "last_seen": "2026-12-14"
+ },
+ {
+  "id": "s-2026-12-14-c258",
+  "headline": "Meta Outage Disrupts WhatsApp Business API and Ads Manager Globally",
+  "tldr": "Meta experiences a global outage affecting the WhatsApp Business API and Ads Manager on 14 Dec.",
+  "terms": [
+   "whatsapp_business",
+   "business_api",
+   "api",
+   "whatsapp",
+   "hits_whatsapp",
+   "api_ads",
+   "manager_apps",
+   "business",
+   "meta",
+   "ads_manager",
+   "meta_outage",
+   "outage_hits"
+  ],
+  "events": [
+   {
+    "date": "14 Dec",
+    "text": "Meta experiences a global outage affecting the WhatsApp Business API and Ads Manager on 14 Dec.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-14",
+    "n": 2
+   }
+  ],
+  "dates": [
+   "2026-12-14"
+  ],
+  "first_seen": "2026-12-14",
+  "last_seen": "2026-12-14"
+ },
+ {
+  "id": "s-2026-12-14-c10",
+  "headline": "Kiran Mani Exits OpenAI Less Than Six Months After Joining as APAC MD",
+  "tldr": "Kiran Mani exits OpenAI as Asia Pacific Managing Director after six months on 14 Dec.",
+  "terms": [
+   "kiran_mani",
+   "six_months",
+   "kiran",
+   "mani",
+   "six",
+   "months",
+   "mani_exits",
+   "exits_openai",
+   "openai_six",
+   "openai",
+   "exits",
+   "curious_case"
+  ],
+  "events": [
+   {
+    "date": "14 Dec",
+    "text": "Kiran Mani exits OpenAI as Asia Pacific Managing Director after six months on 14 Dec.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-14",
+    "n": 3
+   }
+  ],
+  "dates": [
+   "2026-12-14"
+  ],
+  "first_seen": "2026-12-14",
+  "last_seen": "2026-12-14"
+ },
+ {
+  "id": "s-2026-12-14-c97",
+  "headline": "Meta's Muse AI Agent Drives 9X More Conversions Than ChatGPT for Tea Brand",
+  "tldr": "Meta's Muse AI agent generates 9X more conversions than ChatGPT for a tea brand on 14 Dec.",
+  "terms": [
+   "meta_muse",
+   "muse",
+   "meta",
+   "muse_agent",
+   "agent_slowing",
+   "slowing_growth",
+   "growth_advertising",
+   "muse_drove",
+   "drove_conversions",
+   "conversions_chatgpt",
+   "chatgpt_tea",
+   "tea_brand"
+  ],
+  "events": [
+   {
+    "date": "14 Dec",
+    "text": "Meta's Muse AI agent generates 9X more conversions than ChatGPT for a tea brand on 14 Dec.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-14",
+    "n": 2
+   }
+  ],
+  "dates": [
+   "2026-12-14"
+  ],
+  "first_seen": "2026-12-14",
+  "last_seen": "2026-12-14"
+ },
+ {
+  "id": "s-2026-12-14-c777",
+  "headline": "India retail inflation climbs to 6.17% in November on food prices",
+  "tldr": "India's retail inflation touched a two-year high of 6.17% in November 2026, driven by food inflation.",
+  "terms": [
+   "6.17%_november",
+   "inflation",
+   "november",
+   "6.17%",
+   "india_retail",
+   "retail_inflation",
+   "india",
+   "retail",
+   "food",
+   "inflation_hits",
+   "hits_6.17%",
+   "food_prices"
+  ],
+  "events": [
+   {
+    "date": "14 Dec",
+    "text": "India's retail inflation touched a two-year high of 6.17% in November 2026, driven by food inflation.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-14",
+    "n": 11
+   }
+  ],
+  "dates": [
+   "2026-12-14"
+  ],
+  "first_seen": "2026-12-14",
+  "last_seen": "2026-12-14"
+ },
+ {
+  "id": "s-2026-12-14-c779",
+  "headline": "India retail inflation stays above RBI 6% ceiling at 6.17% in November",
+  "tldr": "India's retail inflation stayed above the RBI 6% ceiling for the second month at 6.17% in November 2026.",
+  "terms": [
+   "rbi_ceiling",
+   "retail_inflation",
+   "ceiling",
+   "month",
+   "6.17%",
+   "retail",
+   "6.17%_topping",
+   "topping_rbi",
+   "ceiling_second",
+   "second_month",
+   "rbi",
+   "inflation"
+  ],
+  "events": [
+   {
+    "date": "14 Dec",
+    "text": "India's retail inflation stayed above the RBI 6% ceiling for the second month at 6.17% in November 2026.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-14",
+    "n": 2
    }
   ],
   "dates": [
