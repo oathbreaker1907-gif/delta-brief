@@ -1,74 +1,5 @@
 [
  {
-  "id": "s-2026-11-30-c289",
-  "headline": "Big Tech Declares Code Red Amid Multiple Crises",
-  "terms": [
-   "google_openai",
-   "openai_microsoft",
-   "code_red",
-   "red",
-   "code",
-   "microsoft",
-   "openai",
-   "google",
-   "microsoft_hit",
-   "hit_code",
-   "red_went",
-   "microsoft_declare"
-  ],
-  "dates": [
-   "2026-11-30"
-  ],
-  "first_seen": "2026-11-30",
-  "last_seen": "2026-11-30"
- },
- {
-  "id": "s-2026-11-30-c107",
-  "headline": "The Trade Desk CEO criticizes last-click attribution",
-  "terms": [
-   "desk_ceo",
-   "ceo_blames",
-   "blames_last-click",
-   "last-click_slow",
-   "slow_brand",
-   "brand_growth",
-   "trade_desk",
-   "blames",
-   "last-click",
-   "desk",
-   "slow",
-   "brand"
-  ],
-  "dates": [
-   "2026-11-30"
-  ],
-  "first_seen": "2026-11-30",
-  "last_seen": "2026-11-30"
- },
- {
-  "id": "s-2026-11-30-c109",
-  "headline": "YouTube US TV viewership surpasses major streaming competitors combined",
-  "terms": [
-   "disney_amazon",
-   "amazon_peacock",
-   "paramount_combined",
-   "peacock_paramount",
-   "combined",
-   "viewership",
-   "peacock",
-   "paramount",
-   "youtube",
-   "disney",
-   "youtube_viewership",
-   "viewership_tops"
-  ],
-  "dates": [
-   "2026-11-30"
-  ],
-  "first_seen": "2026-11-30",
-  "last_seen": "2026-11-30"
- },
- {
   "id": "s-2026-11-30-c20",
   "headline": "Magnite gains from Google antitrust ruling and Connected TV growth",
   "terms": [
@@ -141,98 +72,6 @@
   "last_seen": "2026-12-01"
  },
  {
-  "id": "s-2026-11-30-c518",
-  "headline": "Indian Spacetech Startup Astrobase Raises $75 Million in Series A",
-  "terms": [
-   "astrobase_raises",
-   "astrobase",
-   "raises",
-   "raises_$75",
-   "$75_million",
-   "reusable_rockets",
-   "startup_astrobase",
-   "$75",
-   "million",
-   "reusable",
-   "rockets",
-   "startup"
-  ],
-  "dates": [
-   "2026-11-30"
-  ],
-  "first_seen": "2026-11-30",
-  "last_seen": "2026-11-30"
- },
- {
-  "id": "s-2026-11-30-c83",
-  "headline": "YouTube Surpasses Major Streaming Competitors",
-  "tldr": "Benzinga reports that YouTube has overtaken Disney, Amazon, Peacock, and Paramount in the streaming wars.",
-  "terms": [
-   "google_having",
-   "having_last",
-   "last_laugh",
-   "laugh_streaming",
-   "streaming_wars",
-   "wars_youtube",
-   "youtube_surpasses",
-   "surpasses_disney",
-   "disney_amazon",
-   "amazon_peacock",
-   "peacock_paramo",
-   "having"
-  ],
-  "dates": [
-   "2026-11-30"
-  ],
-  "first_seen": "2026-11-30",
-  "last_seen": "2026-11-30"
- },
- {
-  "id": "s-2026-11-30-c106",
-  "headline": "Ad Tech Stocks and Market Performance Updates",
-  "tldr": "Recent market data covers stock prices and business performance for major advertising technology firms including The Trade Desk and AppLovin.",
-  "terms": [
-   "price_quote",
-   "quote_history",
-   "trade_desk",
-   "stock_price",
-   "quote",
-   "desk",
-   "history",
-   "stock",
-   "trade",
-   "desk_business",
-   "business_shrink",
-   "shrink_like"
-  ],
-  "dates": [
-   "2026-11-30"
-  ],
-  "first_seen": "2026-11-30",
-  "last_seen": "2026-11-30"
- },
- {
-  "id": "s-2026-11-30-c84",
-  "headline": "Financial Services Emerges as New Advertising Opportunity",
-  "tldr": "Financial services media is highlighted as an emerging opportunity for advertisers seeking new engagement channels.",
-  "terms": [
-   "financial_services",
-   "services_media",
-   "media_advertising",
-   "advertising_opportunity",
-   "services",
-   "opportunity",
-   "financial",
-   "advertising",
-   "media"
-  ],
-  "dates": [
-   "2026-11-30"
-  ],
-  "first_seen": "2026-11-30",
-  "last_seen": "2026-11-30"
- },
- {
   "id": "s-2026-11-30-c19",
   "headline": "AI agents begin controlling holiday ad budgets",
   "terms": [
@@ -255,98 +94,6 @@
   ],
   "first_seen": "2026-11-30",
   "last_seen": "2026-12-01"
- },
- {
-  "id": "s-2026-11-30-c149",
-  "headline": "Ten AI ad generators for Meta ads utilized by agencies",
-  "terms": [
-   "generators_meta",
-   "meta_ads",
-   "ads_tools",
-   "tools_agencies",
-   "agencies_use",
-   "use_scale",
-   "scale_creative",
-   "generators",
-   "scale",
-   "creative",
-   "use",
-   "agencies"
-  ],
-  "dates": [
-   "2026-11-30"
-  ],
-  "first_seen": "2026-11-30",
-  "last_seen": "2026-11-30"
- },
- {
-  "id": "s-2026-11-30-c316",
-  "headline": "ChatGPT and Google AI Favor Agencies with Dedicated Pages",
-  "tldr": "Generative AI platforms like ChatGPT and Google AI show a preference for marketing agencies maintaining their own dedicated pages.",
-  "terms": [
-   "chatgpt_google",
-   "google_favour",
-   "favour_agencies",
-   "agencies_own",
-   "own_pages",
-   "favour",
-   "own",
-   "pages",
-   "agencies",
-   "chatgpt",
-   "google"
-  ],
-  "dates": [
-   "2026-11-30"
-  ],
-  "first_seen": "2026-11-30",
-  "last_seen": "2026-11-30"
- },
- {
-  "id": "s-2026-11-30-c415",
-  "headline": "Yen Stabilizes as Markets Weigh December Federal Reserve Rate Hike",
-  "terms": [
-   "december_rate",
-   "rate_hike",
-   "december",
-   "hike",
-   "rate",
-   "fed_december",
-   "hike_viewed",
-   "viewed_stubbornness",
-   "stubbornness_credibility",
-   "yen_stabilizes",
-   "stabilizes_ueda",
-   "ueda_strengthens"
-  ],
-  "dates": [
-   "2026-11-30"
-  ],
-  "first_seen": "2026-11-30",
-  "last_seen": "2026-11-30"
- },
- {
-  "id": "s-2026-11-30-c423",
-  "headline": "Wall Street Rebounds 5.6% Ahead of Jobs Data and Fed Signals",
-  "terms": [
-   "wall_street",
-   "wall",
-   "street",
-   "fed_rate",
-   "fed",
-   "stock_turmoil",
-   "turmoil_fed",
-   "rate_fears",
-   "fears_investors",
-   "investors_watching",
-   "watching_wall",
-   "street_next"
-  ],
-  "dates": [
-   "2026-11-30"
-  ],
-  "first_seen": "2026-11-30",
-  "last_seen": "2026-11-30"
  },
  {
   "id": "s-2026-11-30-c440",
@@ -373,54 +120,6 @@
   "last_seen": "2026-12-01"
  },
  {
-  "id": "s-2026-11-30-c515",
-  "headline": "Indian Rupee Gains at Start of RBI Policy Week",
-  "tldr": "The Indian Rupee advanced as the RBI policy week opened, supported by returning equity inflows and ongoing rate hike focus.",
-  "terms": [
-   "indian_rupee",
-   "rupee_gains",
-   "rupee",
-   "rbi_policy",
-   "indian",
-   "gains_start",
-   "start_rbi",
-   "gains",
-   "rbi",
-   "start",
-   "policy",
-   "policy_opens"
-  ],
-  "dates": [
-   "2026-11-30"
-  ],
-  "first_seen": "2026-11-30",
-  "last_seen": "2026-11-30"
- },
- {
-  "id": "s-2026-11-30-c462",
-  "headline": "Indian AI Startup Rocket to Shut Down in December",
-  "tldr": "Indian AI startup Rocket is shutting down by December 31 following fundraising collapses and the CEO's serious illness.",
-  "terms": [
-   "startup",
-   "rocket_shut",
-   "shut_down",
-   "indian_startup",
-   "startup_rocket",
-   "shut",
-   "down_december",
-   "december_funding",
-   "indian",
-   "rocket",
-   "startup_ipo",
-   "ipo_tracker"
-  ],
-  "dates": [
-   "2026-11-30"
-  ],
-  "first_seen": "2026-11-30",
-  "last_seen": "2026-11-30"
- },
- {
   "id": "s-2026-11-30-c328",
   "headline": "OpenAI challenges Delhi High Court copyright ruling on training",
   "terms": [
@@ -443,52 +142,6 @@
   ],
   "first_seen": "2026-11-30",
   "last_seen": "2026-12-01"
- },
- {
-  "id": "s-2026-11-30-c4",
-  "headline": "Magnite Outlines 2027 Connected TV Outlook",
-  "terms": [
-   "magnite_outlook",
-   "outlook_connected",
-   "connected_platform",
-   "platform_solidifies",
-   "solidifies_leadership",
-   "leadership_streaming",
-   "streaming_ads",
-   "solidifies",
-   "connected",
-   "leadership",
-   "platform",
-   "outlook"
-  ],
-  "dates": [
-   "2026-11-30"
-  ],
-  "first_seen": "2026-11-30",
-  "last_seen": "2026-11-30"
- },
- {
-  "id": "s-2026-11-30-c460",
-  "headline": "Global Central Banks Weigh December Rate Decisions",
-  "terms": [
-   "raise_rates",
-   "rates",
-   "raise",
-   "rates_december",
-   "december",
-   "rates_again",
-   "likely_raise",
-   "rbi_raise",
-   "rates_bps",
-   "fed",
-   "again",
-   "rbi"
-  ],
-  "dates": [
-   "2026-11-30"
-  ],
-  "first_seen": "2026-11-30",
-  "last_seen": "2026-11-30"
  },
  {
   "id": "s-2026-11-30-c330",
@@ -576,52 +229,6 @@
   ],
   "first_seen": "2026-11-30",
   "last_seen": "2026-12-06"
- },
- {
-  "id": "s-2026-11-30-c434",
-  "headline": "Nasdaq Futures and Asian Stocks Rise on AI and Tech Gains",
-  "terms": [
-   "nasdaq_futures",
-   "futures_rise",
-   "futures",
-   "nasdaq",
-   "stocks",
-   "rise",
-   "stocks_nasdaq",
-   "asian_stocks",
-   "rise_tech",
-   "asian",
-   "tech_stocks",
-   "dow_nasdaq"
-  ],
-  "dates": [
-   "2026-11-30"
-  ],
-  "first_seen": "2026-11-30",
-  "last_seen": "2026-11-30"
- },
- {
-  "id": "s-2026-11-30-c210",
-  "headline": "Magnite Insider Katie Evans Sells Over $1.02 Million in Stock",
-  "terms": [
-   "katie",
-   "evans",
-   "katie_seitz",
-   "seitz_evans",
-   "magnite",
-   "seitz",
-   "officer",
-   "magnite_katie",
-   "evans_officer",
-   "officer_september",
-   "form_magnite",
-   "evans_sells"
-  ],
-  "dates": [
-   "2026-11-30"
-  ],
-  "first_seen": "2026-11-30",
-  "last_seen": "2026-11-30"
  },
  {
   "id": "s-2026-12-01-c31",
@@ -5817,21 +5424,21 @@
  },
  {
   "id": "s-2026-12-09-c659",
-  "headline": "Federal Reserve raises interest rates to 4.25% on 10 Dec and signals two more hikes",
-  "tldr": "The Federal Reserve raised its benchmark interest rate by 0.25 percentage points to 4.25% on 10 Dec 2026.",
+  "headline": "Federal Reserve raises benchmark interest rate to 4.25% on 10 Dec and signals two more hikes",
+  "tldr": "The Federal Reserve raised interest rates to 4.25% on 10 Dec 2026 and signaled two more hikes.",
   "terms": [
-   "reserve_raises",
-   "federal_reserve",
-   "raises_interest",
-   "reserve",
-   "federal",
-   "raises",
    "interest_rates",
-   "rates",
    "interest",
-   "again_signals",
-   "raises_rates",
-   "rates_again"
+   "rates",
+   "fed",
+   "higher_interest",
+   "raises_interest",
+   "federal_reserve",
+   "raise_interest",
+   "raised_interest",
+   "reserve_raises",
+   "fed_raised",
+   "reserve"
   ],
   "events": [
    {
@@ -5848,6 +5455,11 @@
     "date": "14 Dec",
     "text": "The Federal Reserve raised the benchmark interest rate to 4.25% on 10 Dec 2026 and signaled two more hikes for 2027.",
     "cites": []
+   },
+   {
+    "date": "15 Dec",
+    "text": "Stifel warns that higher interest rates could drive the S&P 500 down to 7,000 in 2027.",
+    "cites": []
    }
   ],
   "outlets": [
@@ -5862,15 +5474,20 @@
    {
     "date": "2026-12-14",
     "n": 4
+   },
+   {
+    "date": "2026-12-15",
+    "n": 13
    }
   ],
   "dates": [
    "2026-12-09",
    "2026-12-11",
-   "2026-12-14"
+   "2026-12-14",
+   "2026-12-15"
   ],
   "first_seen": "2026-12-09",
-  "last_seen": "2026-12-14"
+  "last_seen": "2026-12-15"
  },
  {
   "id": "s-2026-12-09-c69",
@@ -7498,26 +7115,31 @@
  },
  {
   "id": "s-2026-12-11-c700",
-  "headline": "Stock markets slide on inflation data and Micron falls 4 percent on 10 December",
-  "tldr": "Stock markets slide on inflation data on 10 December 2026 while Micron shares fall 4 percent.",
+  "headline": "Yahoo Finance reports S&P 500 sinks 1% on 14 Dec as Oracle earnings raise AI trade stakes",
+  "tldr": "Yahoo Finance reported that the S&P 500 sank 1% on 14 Dec as Oracle earnings raised AI trade stakes.",
   "terms": [
-   "stock_market",
-   "stock",
-   "market",
    "market_dec",
+   "stock_market",
    "dec",
-   "warning_stock",
-   "market_winter",
-   "winter_least",
-   "inflation",
-   "indian_stock",
-   "market_under",
-   "pressure_inflation"
+   "market",
+   "stock",
+   "market_all",
+   "know_going",
+   "going_trade",
+   "trade_dec",
+   "trade",
+   "all_need",
+   "dec_sinks"
   ],
   "events": [
    {
     "date": "11 Dec",
     "text": "Stock markets slide on inflation data on 10 December 2026 while Micron shares fall 4 percent.",
+    "cites": []
+   },
+   {
+    "date": "15 Dec",
+    "text": "The S&P 500 sank 1% on 14 Dec as Oracle earnings heightened scrutiny on AI sector valuations.",
     "cites": []
    }
   ],
@@ -7525,13 +7147,18 @@
    {
     "date": "2026-12-11",
     "n": 5
+   },
+   {
+    "date": "2026-12-15",
+    "n": 2
    }
   ],
   "dates": [
-   "2026-12-11"
+   "2026-12-11",
+   "2026-12-15"
   ],
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-11"
+  "last_seen": "2026-12-15"
  },
  {
   "id": "s-2026-12-11-c336",
@@ -8573,26 +8200,31 @@
  },
  {
   "id": "s-2026-12-14-c512",
-  "headline": "Federal Reserve rate hike drives credit card spreads to 18.5 points on 13 Dec",
-  "tldr": "The Federal Reserve rate hike pushed credit card spreads to 18.5 points on 13 Dec 2026.",
+  "headline": "Yahoo Finance reports Bitcoin falls below $47,000 on 14 Dec as traders price in rate hikes",
+  "tldr": "Yahoo Finance reported that Bitcoin fell below $47,000 on 14 Dec as traders priced in Fed rate hikes.",
   "terms": [
-   "rate_hike",
    "fed_rate",
-   "hike",
-   "rate",
    "fed",
-   "credit_card",
-   "hike_concerns",
-   "card",
-   "dollar",
-   "credit",
-   "concerns",
-   "gold"
+   "rate",
+   "rate_hikes",
+   "stronger_dollar",
+   "hikes",
+   "gold",
+   "stronger",
+   "gold_futures",
+   "futures_fall",
+   "dollar_fed",
+   "dollar"
   ],
   "events": [
    {
     "date": "14 Dec",
     "text": "The Federal Reserve rate hike pushed credit card spreads to 18.5 points on 13 Dec 2026.",
+    "cites": []
+   },
+   {
+    "date": "15 Dec",
+    "text": "Traders priced in further Federal Reserve rate hikes on 14 Dec, pushing Bitcoin below $47,000.",
     "cites": []
    }
   ],
@@ -8600,13 +8232,18 @@
    {
     "date": "2026-12-14",
     "n": 6
+   },
+   {
+    "date": "2026-12-15",
+    "n": 6
    }
   ],
   "dates": [
-   "2026-12-14"
+   "2026-12-14",
+   "2026-12-15"
   ],
   "first_seen": "2026-12-14",
-  "last_seen": "2026-12-14"
+  "last_seen": "2026-12-15"
  },
  {
   "id": "s-2026-12-14-c421",
@@ -8869,8 +8506,8 @@
  },
  {
   "id": "s-2026-12-14-c9",
-  "headline": "Brazil passes 5% big tech ad levy and Woolworths hack halts retail media.",
-  "tldr": "Brazil passes a 5% levy on big tech ads and a Woolworths hack halts retail media.",
+  "headline": "Brazil passes 5% big tech ad levy as Woolworths hack halts retail media",
+  "tldr": "Brazil passed a 5% big tech ad levy on 14 Dec 2026 as a Woolworths hack halted retail media.",
   "terms": [
    "woolworths_hack",
    "hack_halts",
@@ -8881,14 +8518,19 @@
    "woolworths",
    "hack",
    "halts",
-   "ads",
-   "brazil",
-   "passes"
+   "levy",
+   "passes",
+   "brazil"
   ],
   "events": [
    {
     "date": "14 Dec",
     "text": "Brazil passes a 5% levy on big tech ads and a Woolworths hack halts retail media.",
+    "cites": []
+   },
+   {
+    "date": "15 Dec",
+    "text": "Brazil passed a 5% big tech ad levy on 14 Dec 2026 as a Woolworths hack halted retail media.",
     "cites": []
    }
   ],
@@ -8896,13 +8538,18 @@
    {
     "date": "2026-12-14",
     "n": 1
+   },
+   {
+    "date": "2026-12-15",
+    "n": 1
    }
   ],
   "dates": [
-   "2026-12-14"
+   "2026-12-14",
+   "2026-12-15"
   ],
   "first_seen": "2026-12-14",
-  "last_seen": "2026-12-14"
+  "last_seen": "2026-12-15"
  },
  {
   "id": "s-2026-12-14-c483",
@@ -9091,26 +8738,31 @@
  },
  {
   "id": "s-2026-12-14-c258",
-  "headline": "Meta Outage Disrupts WhatsApp Business API and Ads Manager Globally",
-  "tldr": "Meta experiences a global outage affecting the WhatsApp Business API and Ads Manager on 14 Dec.",
+  "headline": "Meta fixes WhatsApp Business API and Ads Manager after global outage on 14 Dec",
+  "tldr": "Meta fixes WhatsApp Cloud API and Ads Manager issues after a global outage on 14 Dec.",
   "terms": [
+   "api_ads",
+   "ads_manager",
+   "api",
+   "manager",
    "whatsapp_business",
    "business_api",
-   "api",
    "whatsapp",
-   "hits_whatsapp",
-   "api_ads",
-   "manager_apps",
-   "business",
+   "outage",
    "meta",
-   "ads_manager",
-   "meta_outage",
-   "outage_hits"
+   "ads",
+   "business",
+   "hits_whatsapp"
   ],
   "events": [
    {
     "date": "14 Dec",
     "text": "Meta experiences a global outage affecting the WhatsApp Business API and Ads Manager on 14 Dec.",
+    "cites": []
+   },
+   {
+    "date": "15 Dec",
+    "text": "Meta fixes the global technical outage affecting Ads Manager and WhatsApp Business API.",
     "cites": []
    }
   ],
@@ -9118,13 +8770,18 @@
    {
     "date": "2026-12-14",
     "n": 2
+   },
+   {
+    "date": "2026-12-15",
+    "n": 3
    }
   ],
   "dates": [
-   "2026-12-14"
+   "2026-12-14",
+   "2026-12-15"
   ],
   "first_seen": "2026-12-14",
-  "last_seen": "2026-12-14"
+  "last_seen": "2026-12-15"
  },
  {
   "id": "s-2026-12-14-c10",
@@ -9202,18 +8859,18 @@
  },
  {
   "id": "s-2026-12-14-c777",
-  "headline": "India retail inflation climbs to 6.17% in November on food prices",
-  "tldr": "India's retail inflation touched a two-year high of 6.17% in November 2026, driven by food inflation.",
+  "headline": "India retail inflation climbs to 6.17% in November, pushing RBI rate hike bets higher",
+  "tldr": "India's retail inflation touches a two-year high of 6.17% in November, driven by food inflation.",
   "terms": [
-   "6.17%_november",
-   "inflation",
-   "november",
-   "6.17%",
-   "india_retail",
    "retail_inflation",
-   "india",
+   "inflation",
+   "6.17%_november",
+   "6.17%",
+   "november",
    "retail",
-   "food",
+   "india_retail",
+   "india",
+   "rbi",
    "inflation_hits",
    "hits_6.17%",
    "food_prices"
@@ -9223,19 +8880,29 @@
     "date": "14 Dec",
     "text": "India's retail inflation touched a two-year high of 6.17% in November 2026, driven by food inflation.",
     "cites": []
+   },
+   {
+    "date": "15 Dec",
+    "text": "India's retail inflation touches a two-year high of 6.17% in November, driven by food inflation.",
+    "cites": []
    }
   ],
   "outlets": [
    {
     "date": "2026-12-14",
     "n": 11
+   },
+   {
+    "date": "2026-12-15",
+    "n": 12
    }
   ],
   "dates": [
-   "2026-12-14"
+   "2026-12-14",
+   "2026-12-15"
   ],
   "first_seen": "2026-12-14",
-  "last_seen": "2026-12-14"
+  "last_seen": "2026-12-15"
  },
  {
   "id": "s-2026-12-14-c779",
@@ -9273,5 +8940,486 @@
   ],
   "first_seen": "2026-12-14",
   "last_seen": "2026-12-14"
+ },
+ {
+  "id": "s-2026-12-15-c113",
+  "headline": "OpenAI taps Chinese ad agencies to sell overseas ChatGPT ads ahead of 2027 IPO",
+  "tldr": "OpenAI taps Chinese ad agencies on 15 Dec 2026 to sell overseas ChatGPT ads ahead of its 2027 IPO.",
+  "terms": [
+   "chinese",
+   "chinese_firms",
+   "ahead_ipo",
+   "openai_taps",
+   "taps_chinese",
+   "openai",
+   "firms",
+   "ipo",
+   "taps",
+   "revenue_ahead",
+   "ahead",
+   "chatgpt_ads"
+  ],
+  "events": [
+   {
+    "date": "15 Dec",
+    "text": "OpenAI taps Chinese ad agencies on 15 Dec 2026 to sell overseas ChatGPT ads ahead of its 2027 IPO.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-15",
+    "n": 7
+   }
+  ],
+  "dates": [
+   "2026-12-15"
+  ],
+  "first_seen": "2026-12-15",
+  "last_seen": "2026-12-15"
+ },
+ {
+  "id": "s-2026-12-15-c23",
+  "headline": "Meta restores Instagram, WhatsApp, and Facebook after a global outage on 14 Dec 2026",
+  "tldr": "Meta restored Instagram, WhatsApp, and Facebook after a global outage on 14 Dec 2026.",
+  "terms": [
+   "instagram",
+   "whatsapp",
+   "facebook",
+   "meta",
+   "instagram_whatsapp",
+   "outage",
+   "instagram_facebook",
+   "meta_restores",
+   "meta_outage",
+   "facebook_whatsapp",
+   "facebook_instagram",
+   "restores"
+  ],
+  "events": [
+   {
+    "date": "15 Dec",
+    "text": "Meta restored Instagram, WhatsApp, and Facebook after a global outage on 14 Dec 2026.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-15",
+    "n": 18
+   }
+  ],
+  "dates": [
+   "2026-12-15"
+  ],
+  "first_seen": "2026-12-15",
+  "last_seen": "2026-12-15"
+ },
+ {
+  "id": "s-2026-12-15-c547",
+  "headline": "ChatGPT ads challenge Google Search as brands test early publisher monetization mechanics in 2026",
+  "tldr": "Campaign Asia reports on early tests comparing ChatGPT ads against Google Search performance.",
+  "terms": [
+   "ads_versus",
+   "versus_google",
+   "search_early",
+   "early_tests",
+   "tests_reveal",
+   "google_search",
+   "chatgpt_ads",
+   "versus",
+   "reveal",
+   "tests",
+   "early",
+   "chatgpt"
+  ],
+  "events": [
+   {
+    "date": "15 Dec",
+    "text": "Campaign Asia reports on early tests comparing ChatGPT ads against Google Search performance.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-15",
+    "n": 1
+   }
+  ],
+  "dates": [
+   "2026-12-15"
+  ],
+  "first_seen": "2026-12-15",
+  "last_seen": "2026-12-15"
+ },
+ {
+  "id": "s-2026-12-15-c132",
+  "headline": "Russia enforces an advertising ban on Telegram and YouTube starting January 2025, fining local advertisers",
+  "tldr": "MarkHub24 reports Russia enforces an advertising ban and fines on Telegram and YouTube in January.",
+  "terms": [
+   "telegram_youtube",
+   "telegram",
+   "russia",
+   "russia_enforce",
+   "enforce_advertising",
+   "advertising_ban",
+   "ban_telegram",
+   "youtube",
+   "enforce",
+   "ban",
+   "january",
+   "youtube_january"
+  ],
+  "events": [
+   {
+    "date": "15 Dec",
+    "text": "MarkHub24 reports Russia enforces an advertising ban and fines on Telegram and YouTube in January.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-15",
+    "n": 3
+   }
+  ],
+  "dates": [
+   "2026-12-15"
+  ],
+  "first_seen": "2026-12-15",
+  "last_seen": "2026-12-15"
+ },
+ {
+  "id": "s-2026-12-15-c307",
+  "headline": "Michigan Attorney General Nessel sues Meta over scam advertisements and CSAM distribution on 15 Dec 2026",
+  "tldr": "The Alpena News reports Michigan Attorney General Nessel sues Meta over scam advertisements on 15 Dec 2026.",
+  "terms": [
+   "scam_advertisements",
+   "advertisements",
+   "nessel",
+   "meta",
+   "scam",
+   "nessel_accuses",
+   "accuses_meta",
+   "meta_distributing",
+   "distributing_csam",
+   "csam_scam",
+   "advertisements_lawsuit",
+   "meta_alleging"
+  ],
+  "events": [
+   {
+    "date": "15 Dec",
+    "text": "The Alpena News reports Michigan Attorney General Nessel sues Meta over scam advertisements on 15 Dec 2026.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-15",
+    "n": 2
+   }
+  ],
+  "dates": [
+   "2026-12-15"
+  ],
+  "first_seen": "2026-12-15",
+  "last_seen": "2026-12-15"
+ },
+ {
+  "id": "s-2026-12-15-c548",
+  "headline": "Veuno releases 2027 AI search outlook on 14 Dec 2026 as ads enter ChatGPT and Google AI mode",
+  "tldr": "The Des Moines Register reports Veuno shares its 2027 AI search outlook on 14 Dec 2026.",
+  "terms": [
+   "veuno_shares",
+   "shares_search",
+   "search_outlook",
+   "outlook_ads",
+   "ads_move",
+   "move_chatgpt",
+   "chatgpt_google",
+   "google_mode",
+   "veuno",
+   "mode",
+   "move",
+   "outlook"
+  ],
+  "events": [
+   {
+    "date": "15 Dec",
+    "text": "The Des Moines Register reports Veuno shares its 2027 AI search outlook on 14 Dec 2026.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-15",
+    "n": 1
+   }
+  ],
+  "dates": [
+   "2026-12-15"
+  ],
+  "first_seen": "2026-12-15",
+  "last_seen": "2026-12-15"
+ },
+ {
+  "id": "s-2026-12-15-c86",
+  "headline": "Microsoft ad privacy lead says third-party cookies remain shaky on 15 Dec",
+  "tldr": "Microsoft's ad privacy lead evaluates cookie reliability on 15 Dec.",
+  "terms": [
+   "cookies_shaky",
+   "shaky_best",
+   "best_times",
+   "times_microsoft",
+   "microsoft_privacy",
+   "privacy_lead",
+   "shaky",
+   "cookies",
+   "times",
+   "lead",
+   "best",
+   "privacy"
+  ],
+  "events": [
+   {
+    "date": "15 Dec",
+    "text": "Microsoft's ad privacy lead evaluates cookie reliability on 15 Dec.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-15",
+    "n": 1
+   }
+  ],
+  "dates": [
+   "2026-12-15"
+  ],
+  "first_seen": "2026-12-15",
+  "last_seen": "2026-12-15"
+ },
+ {
+  "id": "s-2026-12-15-c93",
+  "headline": "BIA Advisory Services forecasts local ad spending to reach $187.2 billion in 2027",
+  "tldr": "BIA Advisory Services projects local ad spending to reach $187.2 billion in 2027.",
+  "terms": [
+   "local",
+   "$187.2_billion",
+   "billion",
+   "bia",
+   "local_advertising",
+   "$187.2",
+   "local_spending",
+   "$187_billion",
+   "bia_local",
+   "spending",
+   "advertising_reach",
+   "reach_$187.2"
+  ],
+  "events": [
+   {
+    "date": "15 Dec",
+    "text": "BIA Advisory Services projects local ad spending to reach $187.2 billion in 2027.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-15",
+    "n": 6
+   }
+  ],
+  "dates": [
+   "2026-12-15"
+  ],
+  "first_seen": "2026-12-15",
+  "last_seen": "2026-12-15"
+ },
+ {
+  "id": "s-2026-12-15-c252",
+  "headline": "Roblox rolls out video ads on Dec 15, opening new inventory for game publishers",
+  "tldr": "Roblox introduces video advertisements at the start of mobile games on December 15.",
+  "terms": [
+   "roblox_introduce",
+   "introduce",
+   "games",
+   "roblox",
+   "introduce_ads",
+   "ads_start",
+   "start_video",
+   "video_games",
+   "video",
+   "ads",
+   "start",
+   "introduce_video"
+  ],
+  "events": [
+   {
+    "date": "15 Dec",
+    "text": "Roblox introduces video advertisements at the start of mobile games on December 15.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-15",
+    "n": 3
+   }
+  ],
+  "dates": [
+   "2026-12-15"
+  ],
+  "first_seen": "2026-12-15",
+  "last_seen": "2026-12-15"
+ },
+ {
+  "id": "s-2026-12-15-c6",
+  "headline": "LinkedIn enhances CTV advertising with programmatic buying through a Google partnership",
+  "tldr": "LinkedIn enhances CTV ads with programmatic buying via a Google partnership.",
+  "terms": [
+   "linkedin_enhances",
+   "enhances_ctv",
+   "ads_programmatic",
+   "programmatic_buying",
+   "buying_google",
+   "google_partnership",
+   "ctv_ads",
+   "linkedin",
+   "enhances",
+   "programmatic",
+   "buying",
+   "partnership"
+  ],
+  "events": [
+   {
+    "date": "15 Dec",
+    "text": "LinkedIn enhances CTV ads with programmatic buying via a Google partnership.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-15",
+    "n": 1
+   }
+  ],
+  "dates": [
+   "2026-12-15"
+  ],
+  "first_seen": "2026-12-15",
+  "last_seen": "2026-12-15"
+ },
+ {
+  "id": "s-2026-12-15-c843",
+  "headline": "Deutsche Bank expects Federal Reserve rate hikes in January and March as inflation persists",
+  "tldr": "Deutsche Bank forecasts Federal Reserve interest rate hikes in January and March.",
+  "terms": [
+   "federal_reserve",
+   "reserve_rate",
+   "reserve",
+   "federal",
+   "rate",
+   "rate_hikes",
+   "january_march",
+   "march_deutsche",
+   "deutsche_bank",
+   "hikes",
+   "deutsche",
+   "march"
+  ],
+  "events": [
+   {
+    "date": "15 Dec",
+    "text": "Deutsche Bank forecasts Federal Reserve interest rate hikes in January and March.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-15",
+    "n": 6
+   }
+  ],
+  "dates": [
+   "2026-12-15"
+  ],
+  "first_seen": "2026-12-15",
+  "last_seen": "2026-12-15"
+ },
+ {
+  "id": "s-2026-12-15-c712",
+  "headline": "Moomoo reports Nasdaq jumps 2.3% on 14 Dec as technology stocks power Wall Street higher",
+  "tldr": "Moomoo reported that the Nasdaq jumped 2.3% on 14 Dec as technology stocks powered Wall Street higher.",
+  "terms": [
+   "wall_street",
+   "street",
+   "technology_stocks",
+   "wall",
+   "stocks",
+   "dow_jones",
+   "higher_technology",
+   "stocks_recover",
+   "higher",
+   "technology",
+   "nasdaq",
+   "jones"
+  ],
+  "events": [
+   {
+    "date": "15 Dec",
+    "text": "Moomoo reported that the Nasdaq jumped 2.3% on 14 Dec as technology stocks powered Wall Street higher.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-15",
+    "n": 5
+   }
+  ],
+  "dates": [
+   "2026-12-15"
+  ],
+  "first_seen": "2026-12-15",
+  "last_seen": "2026-12-15"
+ },
+ {
+  "id": "s-2026-12-15-c869",
+  "headline": "LiveChennai reports gold prices fall below one lakh rupees on 15 Dec ahead of rate decisions",
+  "tldr": "LiveChennai reported that gold prices fell below one lakh rupees on 15 Dec ahead of Fed rate decisions.",
+  "terms": [
+   "rate_decision",
+   "decision",
+   "ecb_rate",
+   "rate",
+   "ecb",
+   "interest_rate",
+   "euro",
+   "decision_expect",
+   "expect_dec",
+   "lower",
+   "dollar",
+   "gold"
+  ],
+  "events": [
+   {
+    "date": "15 Dec",
+    "text": "LiveChennai reported that gold prices fell below one lakh rupees on 15 Dec ahead of Fed rate decisions.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-15",
+    "n": 4
+   }
+  ],
+  "dates": [
+   "2026-12-15"
+  ],
+  "first_seen": "2026-12-15",
+  "last_seen": "2026-12-15"
  }
 ]
