@@ -1,29 +1,5 @@
 [
  {
-  "id": "s-2026-11-30-c20",
-  "headline": "Magnite gains from Google antitrust ruling and Connected TV growth",
-  "terms": [
-   "google_antitrust",
-   "antitrust_ruling",
-   "antitrust",
-   "ruling",
-   "magnite",
-   "magnite_gains",
-   "gains_google",
-   "ruling_boo",
-   "boo",
-   "google",
-   "magnite_leads",
-   "tech_strong"
-  ],
-  "dates": [
-   "2026-11-30",
-   "2026-12-01"
-  ],
-  "first_seen": "2026-11-30",
-  "last_seen": "2026-12-01"
- },
- {
   "id": "s-2026-11-30-c282",
   "headline": "OpenAI updates ad auctions for ChatGPT",
   "terms": [
@@ -46,150 +22,6 @@
   ],
   "first_seen": "2026-11-30",
   "last_seen": "2026-12-02"
- },
- {
-  "id": "s-2026-11-30-c60",
-  "headline": "OpenAI expands advertising operations in Australia as ChatGPT turns four",
-  "terms": [
-   "turns_four",
-   "four_openai",
-   "openai_ramps",
-   "ramps_australian",
-   "australian_advertising",
-   "advertising_ambitions",
-   "ambitions_marketing-interactive",
-   "chatgpt_turns",
-   "marketing-interactive",
-   "ramps",
-   "australian",
-   "four"
-  ],
-  "dates": [
-   "2026-11-30",
-   "2026-12-01"
-  ],
-  "first_seen": "2026-11-30",
-  "last_seen": "2026-12-01"
- },
- {
-  "id": "s-2026-11-30-c19",
-  "headline": "AI agents begin controlling holiday ad budgets",
-  "terms": [
-   "need_know",
-   "know",
-   "need",
-   "everything_need",
-   "know_google",
-   "platform_updates",
-   "updates_need",
-   "know_november",
-   "everything",
-   "rise_ai-powered",
-   "ai-powered_shopping",
-   "shopping_retail"
-  ],
-  "dates": [
-   "2026-11-30",
-   "2026-12-01"
-  ],
-  "first_seen": "2026-11-30",
-  "last_seen": "2026-12-01"
- },
- {
-  "id": "s-2026-11-30-c440",
-  "headline": "US stock markets open higher led by technology sector rebound",
-  "terms": [
-   "stock_market",
-   "stock",
-   "market",
-   "market_nov",
-   "gdp_data",
-   "rbi_policy",
-   "nov",
-   "market_opens",
-   "opens_higher",
-   "higher_tech",
-   "tech_recovers",
-   "gdp"
-  ],
-  "dates": [
-   "2026-11-30",
-   "2026-12-01"
-  ],
-  "first_seen": "2026-11-30",
-  "last_seen": "2026-12-01"
- },
- {
-  "id": "s-2026-11-30-c328",
-  "headline": "OpenAI challenges Delhi High Court copyright ruling on training",
-  "terms": [
-   "copyright_law",
-   "overseas_training",
-   "copyright",
-   "training",
-   "overseas",
-   "openai",
-   "openai_challenges",
-   "law",
-   "indian_copyright",
-   "ruling",
-   "challenges_delhi",
-   "challenges"
-  ],
-  "dates": [
-   "2026-11-30",
-   "2026-12-01"
-  ],
-  "first_seen": "2026-11-30",
-  "last_seen": "2026-12-01"
- },
- {
-  "id": "s-2026-11-30-c330",
-  "headline": "OpenAI countersues Apple over trade secrets and supplier pressure",
-  "terms": [
-   "apple_trade",
-   "theft",
-   "trade",
-   "openai_apple",
-   "trade_accusations",
-   "accusations_theft",
-   "theft_technology",
-   "apple",
-   "openai",
-   "openai_countersuing",
-   "countersuing_apple",
-   "trade_secrets"
-  ],
-  "dates": [
-   "2026-11-30",
-   "2026-12-01"
-  ],
-  "first_seen": "2026-11-30",
-  "last_seen": "2026-12-01"
- },
- {
-  "id": "s-2026-11-30-c101",
-  "headline": "Bosch achieves 72 percent higher ROAS with Amazon DSP AI",
-  "terms": [
-   "bosch_achieves",
-   "achieves_72%",
-   "72%_higher",
-   "higher_roas",
-   "roas_amazon",
-   "amazon_dsp",
-   "dsp_ai-powered",
-   "ai-powered_advertising",
-   "advertising_solutions",
-   "achieves",
-   "72%",
-   "roas"
-  ],
-  "dates": [
-   "2026-11-30",
-   "2026-12-01"
-  ],
-  "first_seen": "2026-11-30",
-  "last_seen": "2026-12-01"
  },
  {
   "id": "s-2026-11-30-c464",
@@ -293,143 +125,6 @@
   "last_seen": "2026-12-02"
  },
  {
-  "id": "s-2026-12-01-c220",
-  "headline": "Trump warns European nations against 3% digital services tax",
-  "terms": [
-   "trump_warns",
-   "warns_europe",
-   "europe_off",
-   "off_digital",
-   "digital_tax",
-   "tax_google",
-   "google_meta",
-   "meta_amazon",
-   "amazon_here",
-   "here_lose",
-   "lose",
-   "warns"
-  ],
-  "dates": [
-   "2026-12-01"
-  ],
-  "first_seen": "2026-12-01",
-  "last_seen": "2026-12-01"
- },
- {
-  "id": "s-2026-12-01-c198",
-  "headline": "Meta avoids EU fine with two-click reporting tool",
-  "terms": [
-   "meta",
-   "illegal_content",
-   "fine",
-   "meta_avoids",
-   "reporting",
-   "illegal",
-   "avoids",
-   "fine_simplifying",
-   "avoids_fine",
-   "content",
-   "content_reporting",
-   "simplifying"
-  ],
-  "dates": [
-   "2026-12-01"
-  ],
-  "first_seen": "2026-12-01",
-  "last_seen": "2026-12-01"
- },
- {
-  "id": "s-2026-12-01-c519",
-  "headline": "EU prepares to designate Amazon and Microsoft cloud services as gatekeepers",
-  "terms": [
-   "aws_azure",
-   "azure",
-   "aws",
-   "azure_dma",
-   "dma_gatekeepers",
-   "name_aws",
-   "gatekeepers",
-   "dma",
-   "name",
-   "azure_cloud",
-   "cloud",
-   "set_name"
-  ],
-  "dates": [
-   "2026-12-01"
-  ],
-  "first_seen": "2026-12-01",
-  "last_seen": "2026-12-01"
- },
- {
-  "id": "s-2026-12-01-c28",
-  "headline": "Wisevoter report finds programmatic spend misses quality media",
-  "terms": [
-   "half_programmatic",
-   "programmatic_spend",
-   "spend_reaches",
-   "reaches_quality",
-   "quality_media",
-   "programmatic",
-   "half",
-   "quality",
-   "reaches",
-   "spend",
-   "media"
-  ],
-  "dates": [
-   "2026-12-01"
-  ],
-  "first_seen": "2026-12-01",
-  "last_seen": "2026-12-01"
- },
- {
-  "id": "s-2026-12-01-c200",
-  "headline": "Amazon ad revenue surpasses YouTube",
-  "terms": [
-   "amazon_now",
-   "now_sells",
-   "ads_youtube",
-   "youtube_agents",
-   "agents_don",
-   "don_look",
-   "look_ads",
-   "ads_nasdaq",
-   "nasdaq_amzn",
-   "sells_ads",
-   "ads",
-   "amzn"
-  ],
-  "dates": [
-   "2026-12-01"
-  ],
-  "first_seen": "2026-12-01",
-  "last_seen": "2026-12-01"
- },
- {
-  "id": "s-2026-12-01-c192",
-  "headline": "Meta reports surge in Muse AI users and Cyber Week traffic",
-  "terms": [
-   "meta_muse",
-   "meta",
-   "muse",
-   "revenue",
-   "meta_meta",
-   "muse_unlock",
-   "unlock_revenue",
-   "revenue_stream",
-   "muse_drives",
-   "drives_70%",
-   "70%_agent",
-   "agent_traffic"
-  ],
-  "dates": [
-   "2026-12-01"
-  ],
-  "first_seen": "2026-12-01",
-  "last_seen": "2026-12-01"
- },
- {
   "id": "s-2026-12-01-c719",
   "headline": "Reserve Bank of India raises repo rate by 50 basis points to 6%",
   "tldr": "The Reserve Bank of India raised the repo rate by 50 basis points to 6 percent on 4 December 2026.",
@@ -508,75 +203,6 @@
   "last_seen": "2026-12-08"
  },
  {
-  "id": "s-2026-12-01-c631",
-  "headline": "Bond traders bet on Federal Reserve rate hikes",
-  "terms": [
-   "rate_hikes",
-   "fed_rate",
-   "hikes",
-   "fed",
-   "rate",
-   "hikes_impact",
-   "impact_markets",
-   "stock_market",
-   "wobbling_stock",
-   "market_means",
-   "means_fed",
-   "forecast"
-  ],
-  "dates": [
-   "2026-12-01"
-  ],
-  "first_seen": "2026-12-01",
-  "last_seen": "2026-12-01"
- },
- {
-  "id": "s-2026-12-01-c639",
-  "headline": "Bond markets demand higher interest rates to inflate away debt",
-  "terms": [
-   "higher_interest",
-   "interest_rates",
-   "higher",
-   "interest",
-   "rates",
-   "economy_withstand",
-   "withstand_higher",
-   "data_ease",
-   "ease_calls",
-   "calls_higher",
-   "withstand",
-   "economy"
-  ],
-  "dates": [
-   "2026-12-01"
-  ],
-  "first_seen": "2026-12-01",
-  "last_seen": "2026-12-01"
- },
- {
-  "id": "s-2026-12-01-c20",
-  "headline": "The Trade Desk delivers strong Q3 advertising software earnings",
-  "terms": [
-   "advertising_software",
-   "software_earnings",
-   "earnings_trade",
-   "desk_simply",
-   "simply_best",
-   "trade_desk",
-   "simply",
-   "software",
-   "earnings",
-   "desk",
-   "trade",
-   "best"
-  ],
-  "dates": [
-   "2026-12-01"
-  ],
-  "first_seen": "2026-12-01",
-  "last_seen": "2026-12-01"
- },
- {
   "id": "s-2026-12-01-c2",
   "headline": "Nielsen completes acquisition of DoubleVerify for $2.15B",
   "terms": [
@@ -599,52 +225,6 @@
   ],
   "first_seen": "2026-12-01",
   "last_seen": "2026-12-02"
- },
- {
-  "id": "s-2026-12-01-c5",
-  "headline": "Audio ads drive listeners to search and brand websites",
-  "terms": [
-   "audio_ads",
-   "ads_send",
-   "send_listeners",
-   "listeners_search",
-   "search_brand",
-   "brand_sites",
-   "audio",
-   "listeners",
-   "sites",
-   "send",
-   "brand",
-   "search"
-  ],
-  "dates": [
-   "2026-12-01"
-  ],
-  "first_seen": "2026-12-01",
-  "last_seen": "2026-12-01"
- },
- {
-  "id": "s-2026-12-01-c612",
-  "headline": "Gold prices decline toward third consecutive monthly loss",
-  "terms": [
-   "third",
-   "monthly",
-   "monthly_loss",
-   "gold",
-   "loss",
-   "third_monthly",
-   "jobs_data",
-   "faces_third",
-   "monthly_decline",
-   "jobs",
-   "decline",
-   "third_consecutive"
-  ],
-  "dates": [
-   "2026-12-01"
-  ],
-  "first_seen": "2026-12-01",
-  "last_seen": "2026-12-01"
  },
  {
   "id": "s-2026-12-01-c428",
@@ -671,29 +251,6 @@
   "last_seen": "2026-12-02"
  },
  {
-  "id": "s-2026-12-01-c68",
-  "headline": "Pradeep Dwivedi resigns as Eros Media World Group CEO",
-  "terms": [
-   "pradeep_dwivedi",
-   "eros_media",
-   "media_world",
-   "group_ceo",
-   "pradeep",
-   "dwivedi",
-   "eros",
-   "world",
-   "ceo",
-   "group",
-   "world_group",
-   "world_nearly"
-  ],
-  "dates": [
-   "2026-12-01"
-  ],
-  "first_seen": "2026-12-01",
-  "last_seen": "2026-12-01"
- },
- {
   "id": "s-2026-12-01-c437",
   "headline": "SPUR urges five tech firms to honor publisher content blocks",
   "terms": [
@@ -716,29 +273,6 @@
   ],
   "first_seen": "2026-12-01",
   "last_seen": "2026-12-02"
- },
- {
-  "id": "s-2026-12-01-c40",
-  "headline": "Pinterest partners with Microsoft for search ad spend share",
-  "terms": [
-   "lbb",
-   "lbb_lbb",
-   "creative_targeting",
-   "targeting_solving",
-   "solving_signal",
-   "signal_loss",
-   "loss_adtech",
-   "adtech_lbb",
-   "microsoft",
-   "pinterest_eyes",
-   "eyes_bigger",
-   "bigger_share"
-  ],
-  "dates": [
-   "2026-12-01"
-  ],
-  "first_seen": "2026-12-01",
-  "last_seen": "2026-12-01"
  },
  {
   "id": "s-2026-12-01-c199",
@@ -765,68 +299,22 @@
   "last_seen": "2026-12-02"
  },
  {
-  "id": "s-2026-12-01-c113",
-  "headline": "Google tests online ads linking to physical store purchases",
-  "terms": [
-   "testing_advertising",
-   "advertising_links",
-   "links_online",
-   "ads_purchases",
-   "purchases_physical",
-   "physical_stores",
-   "google_testing",
-   "online_ads",
-   "testing",
-   "physical",
-   "links",
-   "purchases"
-  ],
-  "dates": [
-   "2026-12-01"
-  ],
-  "first_seen": "2026-12-01",
-  "last_seen": "2026-12-01"
- },
- {
-  "id": "s-2026-12-01-c564",
-  "headline": "Nasdaq jumps 1.45 percent on technology stock rebound",
-  "terms": [
-   "stocks_rebound",
-   "rebound",
-   "tech_stocks",
-   "stocks",
-   "nasdaq_forecast",
-   "forecast_tech",
-   "nasdaq",
-   "tech",
-   "surges_16%",
-   "anthropic_surges",
-   "forecast",
-   "1.45%"
-  ],
-  "dates": [
-   "2026-12-01"
-  ],
-  "first_seen": "2026-12-01",
-  "last_seen": "2026-12-01"
- },
- {
   "id": "s-2026-12-01-c32",
-  "headline": "The Trade Desk stock drops below fair value after losing 60 percent in 2026",
-  "tldr": "The Trade Desk loses more than 60 percent in 2026 as downward momentum persists.",
+  "headline": "The Trade Desk stock trades down 3.1% as analysts debate fair valuation amid 2026 losses",
+  "tldr": "The Trade Desk stock drops 3.1% on 16 Dec 2026, triggering renewed debate over its valuation score.",
   "terms": [
-   "trade",
-   "trade_desk",
-   "price_quote",
-   "quote_history",
-   "stock_price",
-   "desk",
-   "history",
-   "quote",
-   "stock",
-   "price",
    "desk_ttd",
-   "ttd_stock"
+   "trade_desk",
+   "ttd",
+   "desk",
+   "trade",
+   "ttd_stock",
+   "undervalued",
+   "ttd_turn",
+   "turn_better",
+   "better_results",
+   "results_revenue",
+   "ttd_rolls"
   ],
   "events": [
    {
@@ -848,6 +336,11 @@
     "date": "11 Dec",
     "text": "The Trade Desk stock extends losses past 60 percent for 2026 amid persistent downward momentum.",
     "cites": []
+   },
+   {
+    "date": "16 Dec",
+    "text": "GuruFocus analyzes The Trade Desk stock as potentially undervalued following a 3.1% decline on 16 Dec 2026.",
+    "cites": []
    }
   ],
   "outlets": [
@@ -866,6 +359,10 @@
    {
     "date": "2026-12-11",
     "n": 7
+   },
+   {
+    "date": "2026-12-16",
+    "n": 2
    }
   ],
   "dates": [
@@ -874,56 +371,11 @@
    "2026-12-03",
    "2026-12-06",
    "2026-12-07",
-   "2026-12-11"
+   "2026-12-11",
+   "2026-12-16"
   ],
   "first_seen": "2026-12-01",
-  "last_seen": "2026-12-11"
- },
- {
-  "id": "s-2026-12-01-c132",
-  "headline": "Google Chrome blocks heavy battery-draining ads",
-  "terms": [
-   "google_chrome",
-   "browser",
-   "chrome",
-   "chrome_browser",
-   "browser_block",
-   "block_battery-draining",
-   "battery-draining_data-guzzling",
-   "data-guzzling_ads",
-   "web_browser",
-   "browser_alternatives",
-   "alternatives_looking",
-   "looking_ditch"
-  ],
-  "dates": [
-   "2026-12-01"
-  ],
-  "first_seen": "2026-12-01",
-  "last_seen": "2026-12-01"
- },
- {
-  "id": "s-2026-12-01-c417",
-  "headline": "Supreme Court mandates 48-hour return of cyber fraud funds",
-  "terms": [
-   "cyber_fraud",
-   "frozen",
-   "hours",
-   "release_frozen",
-   "banks",
-   "fraud",
-   "release",
-   "banks_must",
-   "fraud_victims",
-   "cyber",
-   "funds",
-   "within_hours"
-  ],
-  "dates": [
-   "2026-12-01"
-  ],
-  "first_seen": "2026-12-01",
-  "last_seen": "2026-12-01"
+  "last_seen": "2026-12-16"
  },
  {
   "id": "s-2026-12-02-c461",
@@ -5424,21 +4876,21 @@
  },
  {
   "id": "s-2026-12-09-c659",
-  "headline": "Federal Reserve raises benchmark interest rate to 4.25% and signals two more hikes",
-  "tldr": "Federal Reserve raises benchmark interest rate to 4.25% on 10 Dec and signals two more hikes.",
+  "headline": "Federal Reserve raises benchmark interest rate to 4.25% as Donald Trump demands cuts",
+  "tldr": "The Federal Reserve raises the benchmark interest rate to 4.25% on 10 Dec 2026.",
   "terms": [
    "interest_rates",
-   "interest",
    "rates",
+   "interest",
+   "forecast",
+   "rates_forecast",
+   "reserve_raises",
    "raises_interest",
    "federal_reserve",
-   "reserve_raises",
-   "4.25%",
+   "forecast_rates",
    "reserve",
-   "rates_fed",
-   "fed_projects",
-   "federal",
-   "raises"
+   "raise_interest",
+   "federal"
   ],
   "events": [
    {
@@ -5460,6 +4912,11 @@
     "date": "15 Dec",
     "text": "Stifel warns higher interest rates could drive the S&P 500 down to 7,000 in 2027.",
     "cites": []
+   },
+   {
+    "date": "16 Dec",
+    "text": "The Federal Reserve implements a 0.25 percentage point rate increase to 4.25% and signals additional tightening.",
+    "cites": []
    }
   ],
   "outlets": [
@@ -5478,16 +4935,21 @@
    {
     "date": "2026-12-15",
     "n": 6
+   },
+   {
+    "date": "2026-12-16",
+    "n": 10
    }
   ],
   "dates": [
    "2026-12-09",
    "2026-12-11",
    "2026-12-14",
-   "2026-12-15"
+   "2026-12-15",
+   "2026-12-16"
   ],
   "first_seen": "2026-12-09",
-  "last_seen": "2026-12-15"
+  "last_seen": "2026-12-16"
  },
  {
   "id": "s-2026-12-09-c69",
@@ -7115,21 +6577,21 @@
  },
  {
   "id": "s-2026-12-11-c700",
-  "headline": "S&P 500 drops 1% on 14 Dec as Oracle earnings trigger AI sector volatility",
-  "tldr": "The S&P 500 sank 1% on 14 Dec as Oracle earnings heightened scrutiny on AI sector valuations.",
+  "headline": "US stock markets rise as Nasdaq and S&P 500 rebound following Oracle earnings",
+  "tldr": "The Nasdaq rose 0.77 percent and S&P 500 gained on 15 December 2026 after Oracle earnings.",
   "terms": [
-   "market_dec",
    "stock_market",
-   "dec",
    "market",
    "stock",
-   "oracle_earnings",
+   "market_nasdaq",
+   "market_dec",
    "oracle",
-   "earnings",
-   "market_falling",
-   "falling_dow",
-   "dow_drops",
-   "drops_points"
+   "rises_0.77%",
+   "nasdaq",
+   "nasdaq_rise",
+   "dec",
+   "oracle_jumps",
+   "stocks"
   ],
   "events": [
    {
@@ -7141,6 +6603,11 @@
     "date": "15 Dec",
     "text": "The S&P 500 sank 1% on 14 Dec as Oracle earnings heightened scrutiny on AI sector valuations.",
     "cites": []
+   },
+   {
+    "date": "16 Dec",
+    "text": "The Nasdaq and S&P 500 rebounded on 15 December 2026 despite sticky inflation data.",
+    "cites": []
    }
   ],
   "outlets": [
@@ -7151,14 +6618,19 @@
    {
     "date": "2026-12-15",
     "n": 2
+   },
+   {
+    "date": "2026-12-16",
+    "n": 12
    }
   ],
   "dates": [
    "2026-12-11",
-   "2026-12-15"
+   "2026-12-15",
+   "2026-12-16"
   ],
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-15"
+  "last_seen": "2026-12-16"
  },
  {
   "id": "s-2026-12-11-c336",
@@ -8963,26 +8435,31 @@
  },
  {
   "id": "s-2026-12-15-c113",
-  "headline": "OpenAI enlists Chinese ad agencies to sell ChatGPT ads before 2027 IPO",
-  "tldr": "OpenAI signed Chinese ad agencies on 15 Dec to sell ChatGPT ads to overseas markets.",
+  "headline": "OpenAI enlists Chinese ad agencies to sell ChatGPT ads ahead of 2027 IPO",
+  "tldr": "OpenAI signed Chinese ad agencies on 15 December 2026 to sell ChatGPT ads to overseas markets.",
   "terms": [
    "chinese",
    "openai",
-   "chinese_firms",
-   "firms",
    "ipo",
    "chinese_agencies",
-   "ahead_ipo",
+   "chinese_firms",
+   "openai_taps",
    "taps_chinese",
-   "chatgpt_ads",
-   "revenue_ahead",
+   "firms",
+   "agencies",
+   "ahead_ipo",
    "ahead",
-   "chatgpt"
+   "chatgpt_ads"
   ],
   "events": [
    {
     "date": "15 Dec",
     "text": "OpenAI signed Chinese ad agencies on 15 Dec to sell ChatGPT ads to overseas markets.",
+    "cites": []
+   },
+   {
+    "date": "16 Dec",
+    "text": "OpenAI engaged Chinese ad agencies BlueMedia, Meetsocial, and Tec-Do on 15 December 2026.",
     "cites": []
    }
   ],
@@ -8990,13 +8467,18 @@
    {
     "date": "2026-12-15",
     "n": 15
+   },
+   {
+    "date": "2026-12-16",
+    "n": 21
    }
   ],
   "dates": [
-   "2026-12-15"
+   "2026-12-15",
+   "2026-12-16"
   ],
   "first_seen": "2026-12-15",
-  "last_seen": "2026-12-15"
+  "last_seen": "2026-12-16"
  },
  {
   "id": "s-2026-12-15-c23",
@@ -9037,8 +8519,8 @@
  },
  {
   "id": "s-2026-12-15-c547",
-  "headline": "ChatGPT ads challenge Google Search as brands test publisher monetization in 2026",
-  "tldr": "Campaign Asia reports brands are testing ChatGPT ad performance against Google Search benchmarks as of 15 Dec.",
+  "headline": "Brands test ChatGPT ad performance against Google Search benchmarks in early trials",
+  "tldr": "Campaign Asia reports brands testing ChatGPT ad performance against Google Search benchmarks on 15 Dec 2026.",
   "terms": [
    "ads_versus",
    "versus_google",
@@ -9049,8 +8531,8 @@
    "versus",
    "reveal",
    "chatgpt_ads",
-   "early",
    "tests",
+   "early",
    "search"
   ],
   "events": [
@@ -9058,19 +8540,29 @@
     "date": "15 Dec",
     "text": "Campaign Asia reports brands are testing ChatGPT ad performance against Google Search benchmarks as of 15 Dec.",
     "cites": []
+   },
+   {
+    "date": "16 Dec",
+    "text": "Campaign Asia documents early brand tests comparing conversational AI ad performance directly against Google Search benchmarks.",
+    "cites": []
    }
   ],
   "outlets": [
    {
     "date": "2026-12-15",
     "n": 1
+   },
+   {
+    "date": "2026-12-16",
+    "n": 1
    }
   ],
   "dates": [
-   "2026-12-15"
+   "2026-12-15",
+   "2026-12-16"
   ],
   "first_seen": "2026-12-15",
-  "last_seen": "2026-12-15"
+  "last_seen": "2026-12-16"
  },
  {
   "id": "s-2026-12-15-c132",
@@ -9185,8 +8677,8 @@
  },
  {
   "id": "s-2026-12-15-c86",
-  "headline": "Microsoft ad privacy lead warns third-party cookies remain shaky on 15 Dec",
-  "tldr": "Microsoft's ad privacy lead evaluates third-party cookie reliability on 15 Dec.",
+  "headline": "Microsoft ad privacy lead warns third-party cookies remain shaky for advertisers",
+  "tldr": "Microsoft's ad privacy lead evaluates third-party cookie reliability on 15 Dec 2026.",
   "terms": [
    "cookies_shaky",
    "shaky_best",
@@ -9196,15 +8688,20 @@
    "privacy_lead",
    "shaky",
    "cookies",
-   "times",
-   "lead",
    "best",
-   "privacy"
+   "lead",
+   "privacy",
+   "times"
   ],
   "events": [
    {
     "date": "15 Dec",
     "text": "Microsoft's ad privacy lead evaluates third-party cookie reliability on 15 Dec.",
+    "cites": []
+   },
+   {
+    "date": "16 Dec",
+    "text": "Microsoft's ad privacy lead explicitly highlights the ongoing unreliability of third-party cookies for digital advertising.",
     "cites": []
    }
   ],
@@ -9212,13 +8709,18 @@
    {
     "date": "2026-12-15",
     "n": 1
+   },
+   {
+    "date": "2026-12-16",
+    "n": 1
    }
   ],
   "dates": [
-   "2026-12-15"
+   "2026-12-15",
+   "2026-12-16"
   ],
   "first_seen": "2026-12-15",
-  "last_seen": "2026-12-15"
+  "last_seen": "2026-12-16"
  },
  {
   "id": "s-2026-12-15-c93",
@@ -9333,26 +8835,31 @@
  },
  {
   "id": "s-2026-12-15-c843",
-  "headline": "Deutsche Bank expects Federal Reserve rate hikes in January and March as inflation persists",
-  "tldr": "Deutsche Bank forecasts Federal Reserve interest rate hikes in January and March.",
+  "headline": "Goldman Sachs shifts Federal Reserve rate hike forecast to January following Williams remarks",
+  "tldr": "Goldman Sachs shifted its Fed rate hike forecast to January 2027 on 16 December 2026.",
   "terms": [
+   "rate_hikes",
+   "hikes",
+   "rate",
+   "signals_rate",
+   "signals",
    "federal_reserve",
-   "reserve_rate",
    "reserve",
    "federal",
-   "rate",
-   "rate_hikes",
-   "january_march",
-   "march_deutsche",
-   "deutsche_bank",
-   "hikes",
-   "deutsche",
-   "march"
+   "williams",
+   "williams_signals",
+   "fed_williams",
+   "york_federal"
   ],
   "events": [
    {
     "date": "15 Dec",
     "text": "Deutsche Bank forecasts Federal Reserve interest rate hikes in January and March.",
+    "cites": []
+   },
+   {
+    "date": "16 Dec",
+    "text": "Goldman Sachs shifted its rate hike forecast to January on 16 December 2026 following Williams' remarks.",
     "cites": []
    }
   ],
@@ -9360,13 +8867,18 @@
    {
     "date": "2026-12-15",
     "n": 6
+   },
+   {
+    "date": "2026-12-16",
+    "n": 9
    }
   ],
   "dates": [
-   "2026-12-15"
+   "2026-12-15",
+   "2026-12-16"
   ],
   "first_seen": "2026-12-15",
-  "last_seen": "2026-12-15"
+  "last_seen": "2026-12-16"
  },
  {
   "id": "s-2026-12-15-c712",
@@ -9518,26 +9030,31 @@
  },
  {
   "id": "s-2026-12-15-c31",
-  "headline": "Nielsen integrates Microsoft Advertising into its Nielsen ONE Ads cross-platform measurement platform on 15 Dec",
-  "tldr": "Nielsen integrates Microsoft Advertising into Nielsen ONE Ads on 15 Dec for cross-platform measurement.",
+  "headline": "Nielsen integrates Microsoft Advertising into Nielsen ONE Ads on 15 Dec",
+  "tldr": "Nielsen adds Microsoft Advertising inventory to Nielsen ONE Ads on 15 Dec.",
   "terms": [
    "nielsen",
-   "microsoft",
    "microsoft_advertising",
-   "cross-platform_measurement",
-   "microsoft_properties",
+   "microsoft",
    "measurement",
+   "cross-platform_measurement",
    "cross-platform",
    "nielsen_integrates",
    "integrates_microsoft",
-   "properties",
-   "advertising_cross-platform",
-   "integrates"
+   "advertising",
+   "nielsen_one",
+   "integrates",
+   "advertising_cross-platform"
   ],
   "events": [
    {
     "date": "15 Dec",
     "text": "Nielsen integrates Microsoft Advertising into Nielsen ONE Ads on 15 Dec for cross-platform measurement.",
+    "cites": []
+   },
+   {
+    "date": "16 Dec",
+    "text": "Nielsen added Microsoft Advertising to Nielsen ONE Ads on 15 Dec for cross-screen metrics.",
     "cites": []
    }
   ],
@@ -9545,13 +9062,18 @@
    {
     "date": "2026-12-15",
     "n": 11
+   },
+   {
+    "date": "2026-12-16",
+    "n": 12
    }
   ],
   "dates": [
-   "2026-12-15"
+   "2026-12-15",
+   "2026-12-16"
   ],
   "first_seen": "2026-12-15",
-  "last_seen": "2026-12-15"
+  "last_seen": "2026-12-16"
  },
  {
   "id": "s-2026-12-15-c198",
@@ -9663,5 +9185,375 @@
   ],
   "first_seen": "2026-12-15",
   "last_seen": "2026-12-15"
+ },
+ {
+  "id": "s-2026-12-16-c5",
+  "headline": "France fines Meta €275m over ad market dominance and verification access restrictions",
+  "tldr": "France fined Meta €275 million on 16 December 2026 for abusing online ad market dominance.",
+  "terms": [
+   "fines_meta",
+   "meta",
+   "france",
+   "france_fines",
+   "fines",
+   "meta_million",
+   "million",
+   "online",
+   "online_advertising",
+   "meta_fined",
+   "fined",
+   "practices"
+  ],
+  "events": [
+   {
+    "date": "16 Dec",
+    "text": "France fined Meta €275 million on 16 December 2026 for abusing online ad market dominance.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-16",
+    "n": 55
+   }
+  ],
+  "dates": [
+   "2026-12-16"
+  ],
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-16"
+ },
+ {
+  "id": "s-2026-12-16-c2",
+  "headline": "New York Times licenses journalism to Google for AI products while suing rivals",
+  "tldr": "The New York Times licenses its journalism to Google for AI products on 16 Dec 2026.",
+  "terms": [
+   "york_times",
+   "times",
+   "york",
+   "google",
+   "deal_google",
+   "content",
+   "times_licenses",
+   "deal",
+   "licenses",
+   "licensing",
+   "licensing_deal",
+   "times_strikes"
+  ],
+  "events": [
+   {
+    "date": "16 Dec",
+    "text": "The New York Times licenses its journalism to Google for AI products on 16 Dec 2026.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-16",
+    "n": 18
+   }
+  ],
+  "dates": [
+   "2026-12-16"
+  ],
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-16"
+ },
+ {
+  "id": "s-2026-12-16-c262",
+  "headline": "OpenAI targets Chinese ad revenue on 16 Dec, altering Asian market competition",
+  "tldr": "OpenAI expands its commercial operations into Chinese advertising on 16 Dec.",
+  "terms": [
+   "advertising_revenue",
+   "revenue",
+   "revenue_quarter",
+   "quarter",
+   "advertising",
+   "meta_revenue",
+   "amazon_advertising",
+   "microsoft_search",
+   "search_advertising",
+   "youtube_advertising",
+   "openai_going",
+   "going_chinese"
+  ],
+  "events": [
+   {
+    "date": "16 Dec",
+    "text": "OpenAI expands its commercial operations into Chinese advertising on 16 Dec.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-16",
+    "n": 2
+   }
+  ],
+  "dates": [
+   "2026-12-16"
+  ],
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-16"
+ },
+ {
+  "id": "s-2026-12-16-c309",
+  "headline": "Bing Search tests sponsored ads with images across multiple positions on 15 Dec",
+  "tldr": "Bing Search tests image-based sponsored ads in multiple page positions on 15 Dec.",
+  "terms": [
+   "bing_search",
+   "search_tests",
+   "tests_sponsored",
+   "sponsored_ads",
+   "ads_images",
+   "images_above",
+   "above_below",
+   "below_right",
+   "right_ads",
+   "ads",
+   "sponsored",
+   "images"
+  ],
+  "events": [
+   {
+    "date": "16 Dec",
+    "text": "Bing Search tests image-based sponsored ads in multiple page positions on 15 Dec.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-16",
+    "n": 1
+   }
+  ],
+  "dates": [
+   "2026-12-16"
+  ],
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-16"
+ },
+ {
+  "id": "s-2026-12-16-c453",
+  "headline": "Google launches Search Profiles worldwide and updates Search Console API on 15 Dec",
+  "tldr": "Google launches Search Profiles globally and updates Search Console API traffic reporting on 15 Dec.",
+  "terms": [
+   "search_console",
+   "google_search",
+   "search",
+   "console",
+   "console_api",
+   "api_now",
+   "now_mode",
+   "mode_overviews",
+   "overviews_traffic",
+   "traffic_pull",
+   "search_profiles",
+   "profiles_worldwide"
+  ],
+  "events": [
+   {
+    "date": "16 Dec",
+    "text": "Google launches Search Profiles globally and updates Search Console API traffic reporting on 15 Dec.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-16",
+    "n": 2
+   }
+  ],
+  "dates": [
+   "2026-12-16"
+  ],
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-16"
+ },
+ {
+  "id": "s-2026-12-16-c22",
+  "headline": "Amazon Ads integrates Triton Digital's Sounder AI platform to secure podcast brand safety",
+  "tldr": "Amazon Ads integrates Triton Digital's Sounder platform on 15 Dec 2026 to add AI-powered podcast brand safety.",
+  "terms": [
+   "brand_safety",
+   "amazon_ads",
+   "triton",
+   "podcast",
+   "ads_expands",
+   "expands_podcast",
+   "podcast_brand",
+   "safety_triton",
+   "triton_deal",
+   "safety",
+   "brand",
+   "amazon"
+  ],
+  "events": [
+   {
+    "date": "16 Dec",
+    "text": "Amazon Ads integrates Triton Digital's Sounder platform on 15 Dec 2026 to add AI-powered podcast brand safety.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-16",
+    "n": 2
+   }
+  ],
+  "dates": [
+   "2026-12-16"
+  ],
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-16"
+ },
+ {
+  "id": "s-2026-12-16-c127",
+  "headline": "Retail media networks expand beyond ecommerce sites to connect advertising across multi-channel environments",
+  "tldr": "Retail media networks expand beyond ecommerce on 14 Dec 2026 to connect advertising across channels.",
+  "terms": [
+   "media_networks",
+   "networks_expanding",
+   "expanding_beyond",
+   "beyond_ecommerce",
+   "ecommerce_connect",
+   "connect_advertising",
+   "advertising_across",
+   "across_channels",
+   "ecommerce",
+   "connect",
+   "retail_media",
+   "networks"
+  ],
+  "events": [
+   {
+    "date": "16 Dec",
+    "text": "Retail media networks expand beyond ecommerce on 14 Dec 2026 to connect advertising across channels.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-16",
+    "n": 1
+   }
+  ],
+  "dates": [
+   "2026-12-16"
+  ],
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-16"
+ },
+ {
+  "id": "s-2026-12-16-c55",
+  "headline": "Michigan sues Meta on 15 Dec 2026 over alleged profits from scam advertisements",
+  "tldr": "Michigan sues Meta on 15 Dec 2026 for allegedly profiting from scam ads, including crypto promotions.",
+  "terms": [
+   "michigan_sues",
+   "sues_meta",
+   "michigan",
+   "sues",
+   "scam",
+   "scam_ads",
+   "meta",
+   "meta_scam",
+   "meta_allegedly",
+   "ads",
+   "allegedly",
+   "allegedly_profiting"
+  ],
+  "events": [
+   {
+    "date": "16 Dec",
+    "text": "Michigan sues Meta on 15 Dec 2026 for allegedly profiting from scam ads, including crypto promotions.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-16",
+    "n": 12
+   }
+  ],
+  "dates": [
+   "2026-12-16"
+  ],
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-16"
+ },
+ {
+  "id": "s-2026-12-16-c338",
+  "headline": "Jefferies raises AppLovin price target to USD 600 as the stock rises past Culper short",
+  "tldr": "Jefferies raises AppLovin stock price target to USD 600 on 15 December 2026.",
+  "terms": [
+   "applovin_stock",
+   "applovin",
+   "stock",
+   "stock_expensive",
+   "expensive_looks",
+   "stock_rose",
+   "rose_culper",
+   "culper_short",
+   "stock_jefferies",
+   "jefferies_raises",
+   "target_usd",
+   "expensive"
+  ],
+  "events": [
+   {
+    "date": "16 Dec",
+    "text": "Jefferies raises AppLovin stock price target to USD 600 on 15 December 2026.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-16",
+    "n": 3
+   }
+  ],
+  "dates": [
+   "2026-12-16"
+  ],
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-16"
+ },
+ {
+  "id": "s-2026-12-16-c442",
+  "headline": "Maharashtra FDA registers cases against Shah Rukh Khan, Ajay Devgn, and Tiger Shroff over Vimal ads",
+  "tldr": "Maharashtra FDA registers cases against Shah Rukh Khan, Ajay Devgn, and Tiger Shroff on 15 December 2026.",
+  "terms": [
+   "ajay_devgn",
+   "devgn_tiger",
+   "tiger_shroff",
+   "ajay",
+   "devgn",
+   "tiger",
+   "fda",
+   "srk_ajay",
+   "shroff",
+   "srk",
+   "vimal_ads",
+   "maharashtra_fda"
+  ],
+  "events": [
+   {
+    "date": "16 Dec",
+    "text": "Maharashtra FDA registers cases against Shah Rukh Khan, Ajay Devgn, and Tiger Shroff on 15 December 2026.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-16",
+    "n": 4
+   }
+  ],
+  "dates": [
+   "2026-12-16"
+  ],
+  "first_seen": "2026-12-16",
+  "last_seen": "2026-12-16"
  }
 ]
