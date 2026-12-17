@@ -156,28 +156,23 @@
  },
  {
   "id": "s-2026-12-01-c32",
-  "headline": "Mizuho initiates The Trade Desk at Underperform with a $12 price target on 16 Dec 2026",
-  "tldr": "Mizuho initiates coverage of The Trade Desk at Underperform with a $12 price target on 16 Dec 2026.",
+  "headline": "Mizuho initiates The Trade Desk at Underperform with a $12 price target on 16 Dec",
+  "tldr": "Mizuho initiated The Trade Desk at Underperform with a $12 price target while the company sunsets Solimar on 17 Dec 2026.",
   "terms": [
+   "trade",
    "trade_desk",
    "desk",
-   "trade",
-   "desk_ttd",
    "mizuho",
-   "stock",
    "price_target",
-   "ttd",
-   "price",
-   "ttd_stock",
    "desk_stock",
-   "mizuho_initiates"
+   "mizuho_initiates",
+   "underperform",
+   "target",
+   "stock",
+   "price",
+   "coverage"
   ],
   "events": [
-   {
-    "date": "3 Dec",
-    "text": "The Trade Desk introduces its free ad measurement platform amid stock price adjustments on 3 December 2026.",
-    "cites": []
-   },
    {
     "date": "6 Dec",
     "text": "Simply Wall St publishes fair valuation analysis driven by YouTube buzz on 6 December 2026.",
@@ -201,6 +196,11 @@
    {
     "date": "17 Dec",
     "text": "Mizuho initiates coverage on The Trade Desk at Underperform with a $12 price target and AppLovin at Outperform on 16 Dec 2026.",
+    "cites": []
+   },
+   {
+    "date": "18 Dec",
+    "text": "Mizuho initiated coverage at Underperform with a $12 target, and Truist adjusted its price target to $17.",
     "cites": []
    }
   ],
@@ -228,6 +228,10 @@
    {
     "date": "2026-12-17",
     "n": 16
+   },
+   {
+    "date": "2026-12-18",
+    "n": 13
    }
   ],
   "dates": [
@@ -238,10 +242,11 @@
    "2026-12-07",
    "2026-12-11",
    "2026-12-16",
-   "2026-12-17"
+   "2026-12-17",
+   "2026-12-18"
   ],
   "first_seen": "2026-12-01",
-  "last_seen": "2026-12-17"
+  "last_seen": "2026-12-18"
  },
  {
   "id": "s-2026-12-02-c34",
@@ -338,44 +343,6 @@
   ],
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-05"
- },
- {
-  "id": "s-2026-12-02-c179",
-  "headline": "The Trade Desk challenges Google, Meta and Amazon over sales attribution on 2 Dec",
-  "tldr": "The Trade Desk challenged Google, Meta and Amazon on 2 Dec over attribution credits for sales.",
-  "terms": [
-   "desk_takes",
-   "takes_google",
-   "google_meta",
-   "meta_amazon",
-   "amazon_gets",
-   "gets_credit",
-   "credit_sale",
-   "trade_desk",
-   "credit",
-   "gets",
-   "takes",
-   "sale"
-  ],
-  "events": [
-   {
-    "date": "3 Dec",
-    "text": "The Trade Desk directly challenged tech giants over sales attribution.",
-    "cites": []
-   }
-  ],
-  "outlets": [
-   {
-    "date": "2026-12-03",
-    "n": 1
-   }
-  ],
-  "dates": [
-   "2026-12-02",
-   "2026-12-03"
-  ],
-  "first_seen": "2026-12-02",
-  "last_seen": "2026-12-03"
  },
  {
   "id": "s-2026-12-02-c517",
@@ -540,43 +507,6 @@
   "last_seen": "2026-12-05"
  },
  {
-  "id": "s-2026-12-03-c335",
-  "headline": "OpenAI expands Dots agents to ChatGPT Plus users worldwide with new subscription tiers",
-  "tldr": "OpenAI expands Dots agents to ChatGPT Plus users worldwide on 2 December 2026.",
-  "terms": [
-   "chatgpt_plus",
-   "plus",
-   "dots",
-   "openai",
-   "dots_agent",
-   "chatgpt",
-   "openai_expands",
-   "expands",
-   "plus_subscribers",
-   "agent",
-   "expands_dots",
-   "subscribers"
-  ],
-  "events": [
-   {
-    "date": "3 Dec",
-    "text": "OpenAI expands Dots agents to ChatGPT Plus users worldwide on 2 December 2026.",
-    "cites": []
-   }
-  ],
-  "outlets": [
-   {
-    "date": "2026-12-03",
-    "n": 5
-   }
-  ],
-  "dates": [
-   "2026-12-03"
-  ],
-  "first_seen": "2026-12-03",
-  "last_seen": "2026-12-03"
- },
- {
   "id": "s-2026-12-03-c643",
   "headline": "Dentsu reports India's ad market will grow 6% to $14.5 billion in 2027",
   "tldr": "Dentsu reported India's ad market will grow 6 percent to $14.5 billion in 2027.",
@@ -622,154 +552,6 @@
   ],
   "first_seen": "2026-12-03",
   "last_seen": "2026-12-04"
- },
- {
-  "id": "s-2026-12-03-c333",
-  "headline": "OpenAI leaves room for ads in dots, its always-on AI assistant on 2 Dec",
-  "tldr": "OpenAI declined to rule out ads in dots, its always-on AI assistant, on 2 Dec.",
-  "terms": [
-   "openai_hasn",
-   "hasn_ruled",
-   "ruled_ads",
-   "ads_dots",
-   "dots_always-on",
-   "always-on_assistant",
-   "hasn",
-   "ruled",
-   "assistant",
-   "always-on",
-   "dots",
-   "openai"
-  ],
-  "events": [
-   {
-    "date": "3 Dec",
-    "text": "OpenAI declined to rule out ads in dots, its always-on AI assistant, on 2 Dec.",
-    "cites": []
-   }
-  ],
-  "outlets": [
-   {
-    "date": "2026-12-03",
-    "n": 2
-   }
-  ],
-  "dates": [
-   "2026-12-03"
-  ],
-  "first_seen": "2026-12-03",
-  "last_seen": "2026-12-03"
- },
- {
-  "id": "s-2026-12-03-c47",
-  "headline": "IAB Tech Lab urges CTV buyers to enforce anti-fraud standards on 3 Dec",
-  "tldr": "The IAB Tech Lab urged CTV buyers on 3 Dec to enforce fraud standards.",
-  "terms": [
-   "iab_tech",
-   "tech_lab",
-   "ctv",
-   "lab",
-   "iab",
-   "check_twice",
-   "twice_iab",
-   "lab_wants",
-   "wants_ctv",
-   "ctv_buyers",
-   "buyers_enforce",
-   "enforce_fraud"
-  ],
-  "events": [
-   {
-    "date": "3 Dec",
-    "text": "The IAB Tech Lab urged CTV buyers on 3 Dec to enforce fraud standards.",
-    "cites": []
-   }
-  ],
-  "outlets": [
-   {
-    "date": "2026-12-03",
-    "n": 2
-   }
-  ],
-  "dates": [
-   "2026-12-03"
-  ],
-  "first_seen": "2026-12-03",
-  "last_seen": "2026-12-03"
- },
- {
-  "id": "s-2026-12-03-c26",
-  "headline": "Basis connects Salesforce and HubSpot CRM data to programmatic campaigns on 3 Dec",
-  "tldr": "Basis connected Salesforce and HubSpot customer lists into programmatic campaigns on 3 Dec.",
-  "terms": [
-   "salesforce_hubspot",
-   "basis",
-   "hubspot",
-   "salesforce",
-   "basis_puts",
-   "puts_salesforce",
-   "hubspot_customer",
-   "customer_lists",
-   "lists_campaigns",
-   "basis_connects",
-   "connects_crm",
-   "crm_data"
-  ],
-  "events": [
-   {
-    "date": "3 Dec",
-    "text": "Basis connected Salesforce and HubSpot customer lists into programmatic campaigns on 3 Dec.",
-    "cites": []
-   }
-  ],
-  "outlets": [
-   {
-    "date": "2026-12-03",
-    "n": 2
-   }
-  ],
-  "dates": [
-   "2026-12-03"
-  ],
-  "first_seen": "2026-12-03",
-  "last_seen": "2026-12-03"
- },
- {
-  "id": "s-2026-12-03-c410",
-  "headline": "Federal Reserve plans to raise interest rates this month and early next year",
-  "tldr": "Reuters reports the Federal Reserve will raise interest rates this month and early next year.",
-  "terms": [
-   "raise_interest",
-   "interest_rates",
-   "fed_raise",
-   "raise",
-   "interest",
-   "rates",
-   "rates_month",
-   "month_again",
-   "again_early",
-   "early_next",
-   "again",
-   "month"
-  ],
-  "events": [
-   {
-    "date": "3 Dec",
-    "text": "Reuters reports the Federal Reserve will raise interest rates this month and early next year.",
-    "cites": []
-   }
-  ],
-  "outlets": [
-   {
-    "date": "2026-12-03",
-    "n": 4
-   }
-  ],
-  "dates": [
-   "2026-12-03"
-  ],
-  "first_seen": "2026-12-03",
-  "last_seen": "2026-12-03"
  },
  {
   "id": "s-2026-12-03-c419",
@@ -884,43 +666,6 @@
   ],
   "first_seen": "2026-12-03",
   "last_seen": "2026-12-06"
- },
- {
-  "id": "s-2026-12-03-c473",
-  "headline": "FTC and New York sue to block Cintas from buying UniFirst for $5.5 billion",
-  "tldr": "The FTC and states sued on 2 December 2026 to block Cintas from buying UniFirst for $5.5 billion.",
-  "terms": [
-   "cintas",
-   "unifirst",
-   "block_cintas",
-   "$5.5_billion",
-   "billion",
-   "$5.5",
-   "block",
-   "york_joins",
-   "joins_lawsuit",
-   "lawsuit_block",
-   "cintas_billion",
-   "billion_purchase"
-  ],
-  "events": [
-   {
-    "date": "3 Dec",
-    "text": "The FTC and states sued on 2 December 2026 to block Cintas from buying UniFirst for $5.5 billion.",
-    "cites": []
-   }
-  ],
-  "outlets": [
-   {
-    "date": "2026-12-03",
-    "n": 3
-   }
-  ],
-  "dates": [
-   "2026-12-03"
-  ],
-  "first_seen": "2026-12-03",
-  "last_seen": "2026-12-03"
  },
  {
   "id": "s-2026-12-04-c116",
@@ -4444,21 +4189,21 @@
  },
  {
   "id": "s-2026-12-09-c659",
-  "headline": "Federal Reserve raises benchmark interest rate to 4.25% as Donald Trump demands cuts",
-  "tldr": "The Federal Reserve raises the benchmark interest rate to 4.25% on 10 Dec 2026.",
+  "headline": "Federal Reserve raises benchmark interest rate to 4.25% on 10 Dec, signals two hikes",
+  "tldr": "The Federal Reserve raises the benchmark interest rate to 4.25% on 10 Dec 2026 and signals two more hikes for 2027.",
   "terms": [
    "interest_rates",
    "rates",
    "interest",
-   "forecast",
-   "rates_forecast",
-   "reserve_raises",
    "raises_interest",
+   "rising_interest",
+   "fed_raises",
+   "rising",
+   "rates_high",
+   "high_think",
    "federal_reserve",
-   "forecast_rates",
-   "reserve",
-   "raise_interest",
-   "federal"
+   "raises",
+   "mean"
   ],
   "events": [
    {
@@ -4485,6 +4230,11 @@
     "date": "16 Dec",
     "text": "The Federal Reserve implements a 0.25 percentage point rate increase to 4.25% and signals additional tightening.",
     "cites": []
+   },
+   {
+    "date": "18 Dec",
+    "text": "The central bank executes the 25 basis point hike and issues guidance pointing toward further tightening through 2027.",
+    "cites": []
    }
   ],
   "outlets": [
@@ -4507,6 +4257,10 @@
    {
     "date": "2026-12-16",
     "n": 10
+   },
+   {
+    "date": "2026-12-18",
+    "n": 6
    }
   ],
   "dates": [
@@ -4514,10 +4268,11 @@
    "2026-12-11",
    "2026-12-14",
    "2026-12-15",
-   "2026-12-16"
+   "2026-12-16",
+   "2026-12-18"
   ],
   "first_seen": "2026-12-09",
-  "last_seen": "2026-12-16"
+  "last_seen": "2026-12-18"
  },
  {
   "id": "s-2026-12-09-c69",
@@ -8628,21 +8383,21 @@
  },
  {
   "id": "s-2026-12-15-c31",
-  "headline": "Nielsen integrates Microsoft Advertising into Nielsen ONE Ads on 15 Dec for cross-platform measurement",
-  "tldr": "Nielsen integrated Microsoft Advertising into its Nielsen ONE Ads platform on 15 Dec for cross-platform measurement.",
+  "headline": "Nielsen integrates Microsoft Advertising into Nielsen ONE Ads on 15 Dec for measurement",
+  "tldr": "Nielsen integrated Microsoft Advertising into Nielsen ONE Ads on 15 December 2026 for cross-platform measurement.",
   "terms": [
    "nielsen",
-   "microsoft_advertising",
    "nielsen_integrates",
    "integrates_microsoft",
+   "microsoft_advertising",
    "integrates",
-   "microsoft",
    "nielsen_one",
    "one_ads",
-   "measurement",
+   "microsoft",
    "advertising",
    "one",
-   "ads"
+   "advertising_expand",
+   "expand_cross-media"
   ],
   "events": [
    {
@@ -8659,6 +8414,11 @@
     "date": "17 Dec",
     "text": "Nielsen added Microsoft Advertising to Nielsen ONE Ads on 15 Dec for cross-screen metrics.",
     "cites": []
+   },
+   {
+    "date": "18 Dec",
+    "text": "Nielsen added Microsoft Advertising into Nielsen ONE Ads for cross-screen measurement metrics.",
+    "cites": []
    }
   ],
   "outlets": [
@@ -8673,15 +8433,20 @@
    {
     "date": "2026-12-17",
     "n": 5
+   },
+   {
+    "date": "2026-12-18",
+    "n": 3
    }
   ],
   "dates": [
    "2026-12-15",
    "2026-12-16",
-   "2026-12-17"
+   "2026-12-17",
+   "2026-12-18"
   ],
   "first_seen": "2026-12-15",
-  "last_seen": "2026-12-17"
+  "last_seen": "2026-12-18"
  },
  {
   "id": "s-2026-12-15-c198",
@@ -8796,21 +8561,21 @@
  },
  {
   "id": "s-2026-12-16-c5",
-  "headline": "France fines Meta €275 million for restricting independent ad verification access",
-  "tldr": "France fined Meta €275 million on 16 December 2026 for ad market abuse.",
+  "headline": "France fines Meta €275 million on 16 Dec for restricting independent ad verification access",
+  "tldr": "France fines Meta €275 million on 16 December 2026 for abusing online ad market dominance.",
   "terms": [
-   "france",
-   "fines_meta",
-   "meta",
    "france_fines",
+   "fines_meta",
+   "france",
    "fines",
-   "practices",
+   "meta",
    "meta_275m",
+   "275m_verification",
+   "verification_check",
    "million",
    "meta_million",
-   "advertising_practices",
-   "online",
-   "275m"
+   "million_discriminatory",
+   "discriminatory_digital"
   ],
   "events": [
    {
@@ -8822,6 +8587,11 @@
     "date": "17 Dec",
     "text": "France fined Meta €275 million on 16 December 2026 for ad market abuse.",
     "cites": []
+   },
+   {
+    "date": "18 Dec",
+    "text": "France issues a €275 million financial penalty against Meta for blocking independent verification access.",
+    "cites": []
    }
   ],
   "outlets": [
@@ -8832,32 +8602,37 @@
    {
     "date": "2026-12-17",
     "n": 18
+   },
+   {
+    "date": "2026-12-18",
+    "n": 3
    }
   ],
   "dates": [
    "2026-12-16",
-   "2026-12-17"
+   "2026-12-17",
+   "2026-12-18"
   ],
   "first_seen": "2026-12-16",
-  "last_seen": "2026-12-17"
+  "last_seen": "2026-12-18"
  },
  {
   "id": "s-2026-12-16-c2",
-  "headline": "The New York Times signs multi-year AI content licensing agreement with Google",
-  "tldr": "The New York Times signed a multi-year AI content licensing agreement with Google on 16 December 2026.",
+  "headline": "The New York Times signs multi-year AI content licensing agreement with Google on 16 Dec",
+  "tldr": "The New York Times signs a multi-year AI content licensing and model training deal with Google on 16 Dec 2026.",
   "terms": [
    "york_times",
-   "times",
    "york",
-   "google",
-   "deal_google",
-   "deal",
-   "content",
-   "times_licenses",
-   "licensing_deal",
-   "licenses",
+   "times",
    "licensing",
-   "journalism"
+   "deal_york",
+   "licensing_deal",
+   "google",
+   "deal",
+   "signs",
+   "google_secures",
+   "secures_content",
+   "content_licensing"
   ],
   "events": [
    {
@@ -8869,6 +8644,11 @@
     "date": "17 Dec",
     "text": "The New York Times signed a multi-year AI content licensing agreement with Google on 16 December 2026.",
     "cites": []
+   },
+   {
+    "date": "18 Dec",
+    "text": "The New York Times formalizes a direct commercial partnership with Google covering model training data and AI product integration.",
+    "cites": []
    }
   ],
   "outlets": [
@@ -8879,14 +8659,19 @@
    {
     "date": "2026-12-17",
     "n": 17
+   },
+   {
+    "date": "2026-12-18",
+    "n": 4
    }
   ],
   "dates": [
    "2026-12-16",
-   "2026-12-17"
+   "2026-12-17",
+   "2026-12-18"
   ],
   "first_seen": "2026-12-16",
-  "last_seen": "2026-12-17"
+  "last_seen": "2026-12-18"
  },
  {
   "id": "s-2026-12-16-c262",
@@ -9085,21 +8870,21 @@
  },
  {
   "id": "s-2026-12-16-c55",
-  "headline": "Michigan sues Meta over $16 billion in scam ads and 15 billion daily occurrences",
-  "tldr": "Michigan sued Meta on 15 December 2026 over $16 billion in scam ad profits.",
+  "headline": "Michigan sues Meta over $16 billion in scam ad profits and 15 billion occurrences",
+  "tldr": "Michigan sues Meta on 15 December 2026 over $16 billion in scam ad profits and 15 billion daily occurrences.",
   "terms": [
+   "scam_ads",
    "michigan_sues",
    "sues_meta",
-   "michigan",
-   "sues",
    "scam",
-   "scam_ads",
    "meta",
+   "sues",
+   "michigan",
    "ads",
    "facebook_instagram",
-   "profits",
-   "facebook",
-   "meta_alleging"
+   "meta_alleging",
+   "meta_scam",
+   "meta_slammed"
   ],
   "events": [
    {
@@ -9111,6 +8896,11 @@
     "date": "17 Dec",
     "text": "Michigan points to Meta's AI ad tools helping scammers reach victims in the 15 December 2026 filing.",
     "cites": []
+   },
+   {
+    "date": "18 Dec",
+    "text": "Michigan files a formal state lawsuit attaching specific financial figures and daily volume metrics to Meta's scam ad practices.",
+    "cites": []
    }
   ],
   "outlets": [
@@ -9121,14 +8911,19 @@
    {
     "date": "2026-12-17",
     "n": 19
+   },
+   {
+    "date": "2026-12-18",
+    "n": 8
    }
   ],
   "dates": [
    "2026-12-16",
-   "2026-12-17"
+   "2026-12-17",
+   "2026-12-18"
   ],
   "first_seen": "2026-12-16",
-  "last_seen": "2026-12-17"
+  "last_seen": "2026-12-18"
  },
  {
   "id": "s-2026-12-16-c338",
@@ -9206,11 +9001,11 @@
  },
  {
   "id": "s-2026-12-17-c89",
-  "headline": "AppLovin makes $1.5 billion binding cash offer to acquire Criteo at $27.50 per share",
-  "tldr": "AppLovin offered $1.5 billion in cash to acquire Criteo on 16 December 2026.",
+  "headline": "AppLovin makes a $1.5 billion binding cash offer to acquire Criteo at $27.50 per share",
+  "tldr": "AppLovin offered $1.5 billion in cash to acquire Criteo at $27.50 per share on 16 December 2026.",
   "terms": [
-   "applovin",
    "criteo",
+   "applovin",
    "$1.5_billion",
    "$1.5",
    "acquire_criteo",
@@ -9218,14 +9013,19 @@
    "acquire",
    "offer",
    "applovin_makes",
+   "$27.50_share",
    "criteo_$1.5",
-   "binding",
-   "$27.50_share"
+   "binding"
   ],
   "events": [
    {
     "date": "17 Dec",
     "text": "AppLovin offered $1.5 billion in cash to acquire Criteo on 16 December 2026.",
+    "cites": []
+   },
+   {
+    "date": "18 Dec",
+    "text": "AppLovin submitted a binding cash offer of $1.5 billion at $27.50 per share for Criteo.",
     "cites": []
    }
   ],
@@ -9233,13 +9033,18 @@
    {
     "date": "2026-12-17",
     "n": 60
+   },
+   {
+    "date": "2026-12-18",
+    "n": 60
    }
   ],
   "dates": [
-   "2026-12-17"
+   "2026-12-17",
+   "2026-12-18"
   ],
   "first_seen": "2026-12-17",
-  "last_seen": "2026-12-17"
+  "last_seen": "2026-12-18"
  },
  {
   "id": "s-2026-12-17-c603",
@@ -9280,26 +9085,31 @@
  },
  {
   "id": "s-2026-12-17-c660",
-  "headline": "Google settles FTC case for $1 billion and permits schools to disable AI search",
-  "tldr": "Google will pay $1 billion and let schools turn off AI search in an FTC settlement.",
+  "headline": "Google pays $1 billion in an FTC settlement and permits schools to disable AI search",
+  "tldr": "Google agreed to pay $1 billion and let schools turn off AI search in an FTC settlement.",
   "terms": [
-   "ftc_settlement",
    "schools",
-   "let_schools",
-   "google",
    "settlement",
+   "google",
+   "let_schools",
+   "ftc_settlement",
    "ftc",
    "let",
-   "google_let",
+   "turn_off",
    "search",
-   "google_pay",
-   "pay_billion",
-   "pay"
+   "off",
+   "billion",
+   "billion_ftc"
   ],
   "events": [
    {
     "date": "17 Dec",
     "text": "Google will pay $1 billion and let schools turn off AI search in an FTC settlement.",
+    "cites": []
+   },
+   {
+    "date": "18 Dec",
+    "text": "Google agreed to a $1 billion FTC settlement that requires disabling AI search features for schools upon request.",
     "cites": []
    }
   ],
@@ -9307,13 +9117,18 @@
    {
     "date": "2026-12-17",
     "n": 20
+   },
+   {
+    "date": "2026-12-18",
+    "n": 30
    }
   ],
   "dates": [
-   "2026-12-17"
+   "2026-12-17",
+   "2026-12-18"
   ],
   "first_seen": "2026-12-17",
-  "last_seen": "2026-12-17"
+  "last_seen": "2026-12-18"
  },
  {
   "id": "s-2026-12-17-c611",
@@ -9758,5 +9573,227 @@
   ],
   "first_seen": "2026-12-17",
   "last_seen": "2026-12-17"
+ },
+ {
+  "id": "s-2026-12-18-c474",
+  "headline": "European Union fines TikTok €1.91 billion over addictive design features under the Digital Services Act",
+  "tldr": "The European Union fined TikTok €1.91 billion on 17 December 2026 over addictive design features.",
+  "terms": [
+   "addictive_design",
+   "tiktok",
+   "addictive",
+   "design",
+   "fines_tiktok",
+   "billion",
+   "fines",
+   "billion_fine",
+   "billion_addictive",
+   "tiktok_1.91",
+   "1.91_billion",
+   "1.91"
+  ],
+  "events": [
+   {
+    "date": "18 Dec",
+    "text": "The European Union fined TikTok €1.91 billion on 17 December 2026 over addictive design features.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-18",
+    "n": 13
+   }
+  ],
+  "dates": [
+   "2026-12-18"
+  ],
+  "first_seen": "2026-12-18",
+  "last_seen": "2026-12-18"
+ },
+ {
+  "id": "s-2026-12-18-c559",
+  "headline": "Google places ads inside AI search answers in Brazil and Mexico markets",
+  "tldr": "Google placed ads inside AI search answers in Brazil and Mexico on 17 December 2026.",
+  "terms": [
+   "brazil_mexico",
+   "mexico",
+   "brazil",
+   "google_brings",
+   "brings_ads",
+   "ads_mode",
+   "mode_overviews",
+   "overviews_brazil",
+   "google_puts",
+   "puts_ads",
+   "ads_inside",
+   "inside_search"
+  ],
+  "events": [
+   {
+    "date": "18 Dec",
+    "text": "Google placed ads inside AI search answers in Brazil and Mexico on 17 December 2026.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-18",
+    "n": 2
+   }
+  ],
+  "dates": [
+   "2026-12-18"
+  ],
+  "first_seen": "2026-12-18",
+  "last_seen": "2026-12-18"
+ },
+ {
+  "id": "s-2026-12-18-c310",
+  "headline": "OpenAI hires Meta executive Nitin Nair to lead ChatGPT Ads partnerships in India",
+  "tldr": "OpenAI hired Nitin Nair from Meta to lead agency partnerships for ChatGPT Ads in India on 17 December 2026.",
+  "terms": [
+   "nitin_nair",
+   "nitin",
+   "nair",
+   "chatgpt_ads",
+   "agency_partnerships",
+   "partnerships_chatgpt",
+   "ads_india",
+   "partnerships",
+   "nair_lead",
+   "lead_agency",
+   "chatgpt",
+   "openai"
+  ],
+  "events": [
+   {
+    "date": "18 Dec",
+    "text": "OpenAI hired Nitin Nair from Meta to lead agency partnerships for ChatGPT Ads in India on 17 December 2026.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-18",
+    "n": 5
+   }
+  ],
+  "dates": [
+   "2026-12-18"
+  ],
+  "first_seen": "2026-12-18",
+  "last_seen": "2026-12-18"
+ },
+ {
+  "id": "s-2026-12-18-c323",
+  "headline": "Amazon rebuilds nine conversion tracking API calls in Ads API version one",
+  "tldr": "Amazon rebuilds nine conversion tracking API calls for Ads API v1 on 17 Dec 2026.",
+  "terms": [
+   "api",
+   "events_api",
+   "amazon",
+   "events",
+   "amazon_events",
+   "api_gives",
+   "gives_advertisers",
+   "advertisers_sales",
+   "amazon_help",
+   "help_pages",
+   "pages_drop",
+   "drop_conversions"
+  ],
+  "events": [
+   {
+    "date": "18 Dec",
+    "text": "Amazon rebuilds nine conversion tracking API calls for Ads API v1 on 17 Dec 2026.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-18",
+    "n": 1
+   }
+  ],
+  "dates": [
+   "2026-12-18"
+  ],
+  "first_seen": "2026-12-18",
+  "last_seen": "2026-12-18"
+ },
+ {
+  "id": "s-2026-12-18-c574",
+  "headline": "Salesforce rebuilds Marketing Cloud for the artificial intelligence era using past acquisitions",
+  "tldr": "Salesforce rebuilds Marketing Cloud for the AI era on 17 Dec 2026.",
+  "terms": [
+   "marketing_cloud",
+   "salesforce",
+   "salesforce_rebuilds",
+   "rebuilds_marketing",
+   "cloud_era",
+   "cloud",
+   "rebuilds",
+   "era",
+   "marketing",
+   "salesforce_puts",
+   "puts_acquisitions",
+   "acquisitions_work"
+  ],
+  "events": [
+   {
+    "date": "18 Dec",
+    "text": "Salesforce rebuilds Marketing Cloud for the AI era on 17 Dec 2026.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-18",
+    "n": 3
+   }
+  ],
+  "dates": [
+   "2026-12-18"
+  ],
+  "first_seen": "2026-12-18",
+  "last_seen": "2026-12-18"
+ },
+ {
+  "id": "s-2026-12-18-c516",
+  "headline": "Google tells publishers losing Discover traffic that they must adapt to changes",
+  "tldr": "Google tells publishers losing Discover traffic to adapt on 17 Dec 2026.",
+  "terms": [
+   "google_discover",
+   "discover_traffic",
+   "discover",
+   "adapt",
+   "traffic",
+   "google",
+   "traffic_losses",
+   "losses_need",
+   "need_adapt",
+   "google_publishers",
+   "publishers_losing",
+   "losing_google"
+  ],
+  "events": [
+   {
+    "date": "18 Dec",
+    "text": "Google tells publishers losing Discover traffic to adapt on 17 Dec 2026.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-18",
+    "n": 2
+   }
+  ],
+  "dates": [
+   "2026-12-18"
+  ],
+  "first_seen": "2026-12-18",
+  "last_seen": "2026-12-18"
  }
 ]
