@@ -7519,26 +7519,31 @@
  },
  {
   "id": "s-2026-12-14-c519",
-  "headline": "Supreme Court expands Video Privacy Protection Act scope and defines consumer status.",
-  "tldr": "The Supreme Court expands the Video Privacy Protection Act scope and defines consumer status.",
+  "headline": "Supreme Court broadens Video Privacy Protection Act scope to cover digital customers",
+  "tldr": "The Supreme Court broadened the Video Privacy Protection Act to apply broadly to customers on 17 December 2026.",
   "terms": [
+   "video_privacy",
+   "privacy_protection",
+   "protection_act",
    "supreme_court",
    "supreme",
    "court",
+   "court_broadens",
+   "broadens_video",
+   "video",
    "privacy",
-   "u.s_supreme",
-   "court_defined",
-   "defined_consumer",
-   "consumer_privacy",
-   "court_expands",
-   "expands_video",
-   "video_privacy",
-   "protection_act"
+   "act",
+   "protection"
   ],
   "events": [
    {
     "date": "14 Dec",
     "text": "The Supreme Court expands the Video Privacy Protection Act scope and defines consumer status.",
+    "cites": []
+   },
+   {
+    "date": "17 Dec",
+    "text": "Legal analyses detail the broad application to digital customers in December 2026 reports.",
     "cites": []
    }
   ],
@@ -7546,13 +7551,18 @@
    {
     "date": "2026-12-14",
     "n": 2
+   },
+   {
+    "date": "2026-12-17",
+    "n": 2
    }
   ],
   "dates": [
-   "2026-12-14"
+   "2026-12-14",
+   "2026-12-17"
   ],
   "first_seen": "2026-12-14",
-  "last_seen": "2026-12-14"
+  "last_seen": "2026-12-17"
  },
  {
   "id": "s-2026-12-14-c9",
@@ -8416,18 +8426,18 @@
   "headline": "Goldman Sachs shifts Federal Reserve rate hike forecast to January following Williams remarks",
   "tldr": "Goldman Sachs shifted its Fed rate hike forecast to January 2027 on 16 December 2026.",
   "terms": [
-   "rate_hikes",
-   "hikes",
-   "rate",
-   "signals_rate",
-   "signals",
    "federal_reserve",
    "reserve",
+   "rate_hikes",
    "federal",
-   "williams",
-   "williams_signals",
-   "fed_williams",
-   "york_federal"
+   "hikes",
+   "rate",
+   "interest_rate",
+   "interest",
+   "york_federal",
+   "reserve_president",
+   "president_forecasts",
+   "forecasts_rate"
   ],
   "events": [
    {
@@ -8439,6 +8449,11 @@
     "date": "16 Dec",
     "text": "Goldman Sachs shifted its rate hike forecast to January on 16 December 2026 following Williams' remarks.",
     "cites": []
+   },
+   {
+    "date": "17 Dec",
+    "text": "Goldman Sachs shifted its rate hike forecast to January 2027 following Williams' remarks.",
+    "cites": []
    }
   ],
   "outlets": [
@@ -8449,14 +8464,19 @@
    {
     "date": "2026-12-16",
     "n": 9
+   },
+   {
+    "date": "2026-12-17",
+    "n": 5
    }
   ],
   "dates": [
    "2026-12-15",
-   "2026-12-16"
+   "2026-12-16",
+   "2026-12-17"
   ],
   "first_seen": "2026-12-15",
-  "last_seen": "2026-12-16"
+  "last_seen": "2026-12-17"
  },
  {
   "id": "s-2026-12-15-c712",
@@ -8776,21 +8796,21 @@
  },
  {
   "id": "s-2026-12-16-c5",
-  "headline": "France fines Meta €275 million for restricting ad verification access",
+  "headline": "France fines Meta €275 million for restricting independent ad verification access",
   "tldr": "France fined Meta €275 million on 16 December 2026 for ad market abuse.",
   "terms": [
+   "france",
    "fines_meta",
    "meta",
-   "france",
    "france_fines",
    "fines",
+   "practices",
+   "meta_275m",
    "million",
    "meta_million",
-   "meta_fined",
+   "advertising_practices",
    "online",
-   "online_advertising",
-   "fined",
-   "practices"
+   "275m"
   ],
   "events": [
    {
@@ -8800,7 +8820,7 @@
    },
    {
     "date": "17 Dec",
-    "text": "The fine is confirmed as a penalty for blocking independent ad checkers.",
+    "text": "France fined Meta €275 million on 16 December 2026 for ad market abuse.",
     "cites": []
    }
   ],
@@ -8811,7 +8831,7 @@
    },
    {
     "date": "2026-12-17",
-    "n": 56
+    "n": 18
    }
   ],
   "dates": [
@@ -8823,7 +8843,7 @@
  },
  {
   "id": "s-2026-12-16-c2",
-  "headline": "The New York Times signs multi-year AI licensing deal with Google while suing OpenAI",
+  "headline": "The New York Times signs multi-year AI content licensing agreement with Google",
   "tldr": "The New York Times signed a multi-year AI content licensing agreement with Google on 16 December 2026.",
   "terms": [
    "york_times",
@@ -8831,12 +8851,12 @@
    "york",
    "google",
    "deal_google",
+   "deal",
    "content",
    "times_licenses",
-   "deal",
-   "licensing",
    "licensing_deal",
    "licenses",
+   "licensing",
    "journalism"
   ],
   "events": [
@@ -8847,7 +8867,7 @@
    },
    {
     "date": "17 Dec",
-    "text": "Reports confirm the agreement is a multi-year partnership covering model training and product integration.",
+    "text": "The New York Times signed a multi-year AI content licensing agreement with Google on 16 December 2026.",
     "cites": []
    }
   ],
@@ -8858,7 +8878,7 @@
    },
    {
     "date": "2026-12-17",
-    "n": 20
+    "n": 17
    }
   ],
   "dates": [
@@ -8981,21 +9001,21 @@
  },
  {
   "id": "s-2026-12-16-c22",
-  "headline": "DoubleVerify expands podcast brand suitability controls across AdsWizz, SiriusXM Media, Audacy and Spotify on 16 Dec 2026",
-  "tldr": "DoubleVerify expands podcast brand suitability controls across AdsWizz, SiriusXM Media, Audacy and Spotify on 16 Dec 2026.",
+  "headline": "DoubleVerify adds podcast brand suitability controls across four platforms on 16 Dec 2026",
+  "tldr": "DoubleVerify launched podcast brand suitability controls for AdsWizz, SiriusXM Media, Audacy, and Spotify on 16 Dec 2026.",
   "terms": [
+   "suitability",
+   "podcast",
+   "suitability_controls",
    "expands_podcast",
    "podcast_brand",
-   "podcast",
    "brand_suitability",
+   "doubleverify",
+   "controls",
    "expands",
-   "brand",
-   "suitability",
-   "suitability_across",
-   "across_major",
-   "major_platforms",
-   "across",
-   "ads_expands"
+   "doubleverify_holdings",
+   "holdings_adds",
+   "adds_podcast"
   ],
   "events": [
    {
@@ -9005,7 +9025,7 @@
    },
    {
     "date": "17 Dec",
-    "text": "DoubleVerify adds podcast brand suitability controls across AdsWizz, SiriusXM Media, Audacy and Spotify on 16 Dec 2026.",
+    "text": "Expansion now covers four major audio platforms as of 16 Dec 2026.",
     "cites": []
    }
   ],
@@ -9016,7 +9036,7 @@
    },
    {
     "date": "2026-12-17",
-    "n": 2
+    "n": 3
    }
   ],
   "dates": [
@@ -9065,8 +9085,8 @@
  },
  {
   "id": "s-2026-12-16-c55",
-  "headline": "Michigan sues Meta over $16 billion in scam ads, citing 15 billion daily occurrences",
-  "tldr": "Michigan sued Meta on 15 December 2026 over alleged profits from 15 billion daily scam ads.",
+  "headline": "Michigan sues Meta over $16 billion in scam ads and 15 billion daily occurrences",
+  "tldr": "Michigan sued Meta on 15 December 2026 over $16 billion in scam ad profits.",
   "terms": [
    "michigan_sues",
    "sues_meta",
@@ -9076,10 +9096,10 @@
    "scam_ads",
    "meta",
    "ads",
+   "facebook_instagram",
    "profits",
-   "meta_alleging",
-   "meta_scam",
-   "facebook_instagram"
+   "facebook",
+   "meta_alleging"
   ],
   "events": [
    {
@@ -9089,7 +9109,7 @@
    },
    {
     "date": "17 Dec",
-    "text": "The lawsuit specifies that Meta accumulates $16 billion in scam ad revenue and faces 15 billion suspected scam ads daily.",
+    "text": "Michigan points to Meta's AI ad tools helping scammers reach victims in the 15 December 2026 filing.",
     "cites": []
    }
   ],
@@ -9100,7 +9120,7 @@
    },
    {
     "date": "2026-12-17",
-    "n": 21
+    "n": 19
    }
   ],
   "dates": [
@@ -9186,21 +9206,21 @@
  },
  {
   "id": "s-2026-12-17-c89",
-  "headline": "AppLovin makes $1.5 billion binding cash offer to acquire Criteo",
+  "headline": "AppLovin makes $1.5 billion binding cash offer to acquire Criteo at $27.50 per share",
   "tldr": "AppLovin offered $1.5 billion in cash to acquire Criteo on 16 December 2026.",
   "terms": [
    "applovin",
    "criteo",
    "$1.5_billion",
-   "acquire_criteo",
    "$1.5",
-   "acquire",
-   "$27.50_share",
+   "acquire_criteo",
    "billion",
+   "acquire",
    "offer",
+   "applovin_makes",
+   "criteo_$1.5",
    "binding",
-   "$27.50",
-   "share"
+   "$27.50_share"
   ],
   "events": [
    {
@@ -9212,7 +9232,7 @@
   "outlets": [
    {
     "date": "2026-12-17",
-    "n": 45
+    "n": 60
    }
   ],
   "dates": [
@@ -9260,33 +9280,33 @@
  },
  {
   "id": "s-2026-12-17-c660",
-  "headline": "Google settles FTC case for $1 billion, allows schools to disable AI search",
-  "tldr": "Google will pay $1 billion and allow schools to turn off AI search in an FTC settlement.",
+  "headline": "Google settles FTC case for $1 billion and permits schools to disable AI search",
+  "tldr": "Google will pay $1 billion and let schools turn off AI search in an FTC settlement.",
   "terms": [
-   "schools",
-   "ftc",
-   "google",
    "ftc_settlement",
+   "schools",
    "let_schools",
-   "search",
+   "google",
    "settlement",
+   "ftc",
    "let",
    "google_let",
-   "billion_ftc",
-   "opt",
-   "$1b"
+   "search",
+   "google_pay",
+   "pay_billion",
+   "pay"
   ],
   "events": [
    {
     "date": "17 Dec",
-    "text": "Google will pay $1 billion and allow schools to turn off AI search in an FTC settlement.",
+    "text": "Google will pay $1 billion and let schools turn off AI search in an FTC settlement.",
     "cites": []
    }
   ],
   "outlets": [
    {
     "date": "2026-12-17",
-    "n": 19
+    "n": 20
    }
   ],
   "dates": [
@@ -9372,7 +9392,7 @@
  {
   "id": "s-2026-12-17-c109",
   "headline": "Dollar General expands retail media ads to offsite screens near stores on 16 Dec",
-  "tldr": "Dollar General expanded retail media advertising beyond in-store locations to offsite screens near stores on 16 Dec.",
+  "tldr": "Dollar General expands retail media ads to offsite screens near stores on 16 Dec.",
   "terms": [
    "dollar_general",
    "general",
@@ -9390,7 +9410,7 @@
   "events": [
    {
     "date": "17 Dec",
-    "text": "Dollar General expanded retail media advertising beyond in-store locations to offsite screens near stores on 16 Dec.",
+    "text": "Dollar General expands retail media ads to offsite screens near stores on 16 Dec.",
     "cites": []
    }
   ],
@@ -9445,18 +9465,18 @@
  },
  {
   "id": "s-2026-12-17-c244",
-  "headline": "Global streaming subscription revenue surpasses traditional pay TV for the first time in 2026",
+  "headline": "Global streaming subscription revenue surpasses traditional pay TV for first time in 2026",
   "tldr": "Global streaming subscription revenue surpasses traditional pay TV for the first time in 2026.",
   "terms": [
    "subscription_revenue",
    "subscription",
    "streaming",
    "pay",
+   "revenue",
    "streamlined_streaming",
    "streaming_overtakes",
    "overtakes_pay",
    "pay_subscription",
-   "revenue",
    "global_streaming",
    "streaming_subscription",
    "revenue_surpass"
@@ -9482,21 +9502,21 @@
  },
  {
   "id": "s-2026-12-17-c871",
-  "headline": "Mettle Capital launches a $335 million debut fund to back Indian AI startups on 16 Dec 2026",
+  "headline": "Mettle Capital launches a $335 million debut fund to back Indian AI startups",
   "tldr": "Mettle Capital launches a $335 million debut fund to back Indian AI startups on 16 Dec 2026.",
   "terms": [
    "mettle_capital",
    "mettle",
    "fund",
    "capital",
+   "debut_fund",
+   "debut",
    "startups",
    "$335_million",
-   "indian_startups",
-   "debut_fund",
-   "$335",
    "$335m",
-   "fund_back",
-   "debut"
+   "indian_startups",
+   "$335",
+   "fund_back"
   ],
   "events": [
    {
@@ -9508,7 +9528,229 @@
   "outlets": [
    {
     "date": "2026-12-17",
-    "n": 9
+    "n": 10
+   }
+  ],
+  "dates": [
+   "2026-12-17"
+  ],
+  "first_seen": "2026-12-17",
+  "last_seen": "2026-12-17"
+ },
+ {
+  "id": "s-2026-12-17-c212",
+  "headline": "Walmart opens stores to ChatGPT and Gemini while Amazon blocks AI shopping agents",
+  "tldr": "Walmart CEO John Furner integrated ChatGPT, Gemini, and Meta's Muse into retail stores on 16 December 2026.",
+  "terms": [
+   "ceo_john",
+   "john_furner",
+   "furner",
+   "john",
+   "walmart",
+   "ceo",
+   "agents",
+   "walmart_ceo",
+   "furner_agents",
+   "agents_reshape",
+   "reshape_retail",
+   "retail_advertising"
+  ],
+  "events": [
+   {
+    "date": "17 Dec",
+    "text": "Walmart CEO John Furner integrated ChatGPT, Gemini, and Meta's Muse into retail stores on 16 December 2026.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-17",
+    "n": 2
+   }
+  ],
+  "dates": [
+   "2026-12-17"
+  ],
+  "first_seen": "2026-12-17",
+  "last_seen": "2026-12-17"
+ },
+ {
+  "id": "s-2026-12-17-c188",
+  "headline": "Mizuho predicts Trade Desk revenue will fall in 2027 after quarterly decline",
+  "tldr": "Mizuho forecasts Trade Desk revenue will fall in 2027 following its first quarterly decline.",
+  "terms": [
+   "desk_see",
+   "see_revenue",
+   "revenue_fall",
+   "fall_mizuho",
+   "mizuho_firm",
+   "firm_first",
+   "first_quarterly",
+   "quarterly_decline",
+   "decline_since",
+   "since_ipo",
+   "ipo_mounting",
+   "mounting_competitive"
+  ],
+  "events": [
+   {
+    "date": "17 Dec",
+    "text": "Mizuho forecasts Trade Desk revenue will fall in 2027 following its first quarterly decline.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-17",
+    "n": 1
+   }
+  ],
+  "dates": [
+   "2026-12-17"
+  ],
+  "first_seen": "2026-12-17",
+  "last_seen": "2026-12-17"
+ },
+ {
+  "id": "s-2026-12-17-c0",
+  "headline": "DOJ and FTC initiate review of U.S. horizontal merger guidelines by 16 Dec 2026",
+  "tldr": "The DOJ and FTC announced a formal review of U.S. horizontal merger guidelines on 16 Dec 2026.",
+  "terms": [
+   "merger_guidelines",
+   "guidelines",
+   "merger",
+   "guidelines_learnings",
+   "learnings_implications",
+   "learnings",
+   "implications",
+   "antitrust_alert",
+   "alert_doj",
+   "doj_ftc",
+   "ftc_review",
+   "review_u.s"
+  ],
+  "events": [
+   {
+    "date": "17 Dec",
+    "text": "The DOJ and FTC announced a formal review of U.S. horizontal merger guidelines on 16 Dec 2026.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-17",
+    "n": 2
+   }
+  ],
+  "dates": [
+   "2026-12-17"
+  ],
+  "first_seen": "2026-12-17",
+  "last_seen": "2026-12-17"
+ },
+ {
+  "id": "s-2026-12-17-c161",
+  "headline": "Google expands retail media and AI integration strategy as of 17 Dec 2026",
+  "tldr": "Google announced a 2026 push into retail media, AI shopping agents, and unified ad buying.",
+  "terms": [
+   "retail_media",
+   "retail",
+   "media",
+   "media_entering",
+   "entering_differentiation",
+   "differentiation_era",
+   "google_push",
+   "push_retail",
+   "media_unified",
+   "unified_buying",
+   "entering",
+   "differentiation"
+  ],
+  "events": [
+   {
+    "date": "17 Dec",
+    "text": "Google announced a 2026 push into retail media, AI shopping agents, and unified ad buying.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-17",
+    "n": 4
+   }
+  ],
+  "dates": [
+   "2026-12-17"
+  ],
+  "first_seen": "2026-12-17",
+  "last_seen": "2026-12-17"
+ },
+ {
+  "id": "s-2026-12-17-c122",
+  "headline": "Sam’s Club launches in-store video ads and Meta retargeting on 16 Dec 2026",
+  "tldr": "Sam's Club Connect added in-store video showcases and Meta retargeting capabilities on 16 Dec 2026.",
+  "terms": [
+   "sam_club",
+   "sam",
+   "club",
+   "club_debuts",
+   "debuts_in-store",
+   "meta_retargeting",
+   "debuts",
+   "in-store",
+   "retargeting",
+   "in-store_units",
+   "units_meta",
+   "units"
+  ],
+  "events": [
+   {
+    "date": "17 Dec",
+    "text": "Sam's Club Connect added in-store video showcases and Meta retargeting capabilities on 16 Dec 2026.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-17",
+    "n": 6
+   }
+  ],
+  "dates": [
+   "2026-12-17"
+  ],
+  "first_seen": "2026-12-17",
+  "last_seen": "2026-12-17"
+ },
+ {
+  "id": "s-2026-12-17-c40",
+  "headline": "Trade Desk shares jump 7% on YouTube report disputed by Google's Dan Taylor",
+  "tldr": "Trade Desk shares jump 7% on 15 Dec 2026 following a YouTube report disputed by Google's Dan Taylor.",
+  "terms": [
+   "shares_jump",
+   "jump_youtube",
+   "youtube_google",
+   "google_dan",
+   "dan_taylor",
+   "taylor_disputes",
+   "desk_shares",
+   "dan",
+   "taylor",
+   "disputes",
+   "jump",
+   "trade_desk"
+  ],
+  "events": [
+   {
+    "date": "17 Dec",
+    "text": "Trade Desk shares jump 7% on 15 Dec 2026 following a YouTube report disputed by Google's Dan Taylor.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-17",
+    "n": 1
    }
   ],
   "dates": [
