@@ -4189,21 +4189,21 @@
  },
  {
   "id": "s-2026-12-09-c659",
-  "headline": "Federal Reserve raises benchmark interest rate to 4.25% on 10 Dec, signals two hikes",
-  "tldr": "The Federal Reserve raises the benchmark interest rate to 4.25% on 10 Dec 2026 and signals two more hikes for 2027.",
+  "headline": "Federal Reserve raises benchmark interest rate to 4.25% on 10 Dec and signals two hikes",
+  "tldr": "The Federal Reserve raises the benchmark interest rate to 4.25% on 10 Dec 2026.",
   "terms": [
    "interest_rates",
    "rates",
    "interest",
-   "raises_interest",
    "rising_interest",
-   "fed_raises",
+   "raises_interest",
+   "bank_england",
    "rising",
-   "rates_high",
-   "high_think",
-   "federal_reserve",
-   "raises",
-   "mean"
+   "markets",
+   "england",
+   "england_surprises",
+   "surprises_markets",
+   "fed_raises"
   ],
   "events": [
    {
@@ -4233,7 +4233,7 @@
    },
    {
     "date": "18 Dec",
-    "text": "The central bank executes the 25 basis point hike and issues guidance pointing toward further tightening through 2027.",
+    "text": "The Bank of England keeps interest rates unchanged at 4% on 17 Dec 2026, diverging from the Federal Reserve.",
     "cites": []
    }
   ],
@@ -4260,7 +4260,7 @@
    },
    {
     "date": "2026-12-18",
-    "n": 6
+    "n": 10
    }
   ],
   "dates": [
@@ -8561,21 +8561,21 @@
  },
  {
   "id": "s-2026-12-16-c5",
-  "headline": "France fines Meta €275 million on 16 Dec for restricting independent ad verification access",
-  "tldr": "France fines Meta €275 million on 16 December 2026 for abusing online ad market dominance.",
+  "headline": "France fines Meta €275 million on 16 Dec for ad market dominance abuse",
+  "tldr": "France fines Meta €275 million on 16 Dec 2026 over ad verification practices.",
   "terms": [
    "france_fines",
    "fines_meta",
    "france",
    "fines",
-   "meta",
    "meta_275m",
    "275m_verification",
    "verification_check",
-   "million",
+   "meta",
    "meta_million",
    "million_discriminatory",
-   "discriminatory_digital"
+   "discriminatory_digital",
+   "advertising_practices"
   ],
   "events": [
    {
@@ -8590,7 +8590,7 @@
    },
    {
     "date": "18 Dec",
-    "text": "France issues a €275 million financial penalty against Meta for blocking independent verification access.",
+    "text": "France issues a formal €275 million financial penalty against Meta.",
     "cites": []
    }
   ],
@@ -8605,7 +8605,7 @@
    },
    {
     "date": "2026-12-18",
-    "n": 3
+    "n": 2
    }
   ],
   "dates": [
@@ -8874,17 +8874,17 @@
   "tldr": "Michigan sues Meta on 15 December 2026 over $16 billion in scam ad profits and 15 billion daily occurrences.",
   "terms": [
    "scam_ads",
+   "scam",
    "michigan_sues",
    "sues_meta",
-   "scam",
    "meta",
-   "sues",
    "michigan",
+   "sues",
    "ads",
-   "facebook_instagram",
-   "meta_alleging",
    "meta_scam",
-   "meta_slammed"
+   "meta_slammed",
+   "slammed_scam",
+   "slammed"
   ],
   "events": [
    {
@@ -8899,7 +8899,7 @@
    },
    {
     "date": "18 Dec",
-    "text": "Michigan files a formal state lawsuit attaching specific financial figures and daily volume metrics to Meta's scam ad practices.",
+    "text": "Michigan sues Meta on 15 December 2026 over $16 billion in scam ad profits and 15 billion daily occurrences.",
     "cites": []
    }
   ],
@@ -9004,18 +9004,18 @@
   "headline": "AppLovin makes a $1.5 billion binding cash offer to acquire Criteo at $27.50 per share",
   "tldr": "AppLovin offered $1.5 billion in cash to acquire Criteo at $27.50 per share on 16 December 2026.",
   "terms": [
-   "criteo",
-   "applovin",
    "$1.5_billion",
+   "applovin",
+   "criteo",
    "$1.5",
-   "acquire_criteo",
    "billion",
-   "acquire",
-   "offer",
    "applovin_makes",
-   "$27.50_share",
-   "criteo_$1.5",
-   "binding"
+   "offer",
+   "makes",
+   "buy_criteo",
+   "acquire_criteo",
+   "applovin_offers",
+   "criteo_$1.5"
   ],
   "events": [
    {
@@ -9025,7 +9025,7 @@
    },
    {
     "date": "18 Dec",
-    "text": "AppLovin submitted a binding cash offer of $1.5 billion at $27.50 per share for Criteo.",
+    "text": "AppLovin's proposed $1.5 billion Criteo deal continues to draw focus on independent ad tech consolidation.",
     "cites": []
    }
   ],
@@ -9036,7 +9036,7 @@
    },
    {
     "date": "2026-12-18",
-    "n": 60
+    "n": 34
    }
   ],
   "dates": [
@@ -9085,21 +9085,21 @@
  },
  {
   "id": "s-2026-12-17-c660",
-  "headline": "Google pays $1 billion in an FTC settlement and permits schools to disable AI search",
+  "headline": "Google agrees to a $1 billion FTC settlement and permits schools to disable AI search",
   "tldr": "Google agreed to pay $1 billion and let schools turn off AI search in an FTC settlement.",
   "terms": [
    "schools",
-   "settlement",
-   "google",
    "let_schools",
    "ftc_settlement",
-   "ftc",
+   "settlement",
+   "google",
    "let",
+   "google_let",
    "turn_off",
-   "search",
+   "ftc",
    "off",
-   "billion",
-   "billion_ftc"
+   "schools_turn",
+   "search"
   ],
   "events": [
    {
@@ -9109,7 +9109,7 @@
    },
    {
     "date": "18 Dec",
-    "text": "Google agreed to a $1 billion FTC settlement that requires disabling AI search features for schools upon request.",
+    "text": "Google agreed to pay $1 billion and let schools turn off AI search in an FTC settlement.",
     "cites": []
    }
   ],
@@ -9120,7 +9120,7 @@
    },
    {
     "date": "2026-12-18",
-    "n": 30
+    "n": 25
    }
   ],
   "dates": [
@@ -9582,14 +9582,14 @@
    "addictive_design",
    "tiktok",
    "addictive",
-   "design",
    "fines_tiktok",
-   "billion",
+   "design",
    "fines",
-   "billion_fine",
+   "billion",
    "billion_addictive",
    "tiktok_1.91",
    "1.91_billion",
+   "billion_fine",
    "1.91"
   ],
   "events": [
@@ -9602,7 +9602,7 @@
   "outlets": [
    {
     "date": "2026-12-18",
-    "n": 13
+    "n": 11
    }
   ],
   "dates": [
@@ -9724,26 +9724,26 @@
  },
  {
   "id": "s-2026-12-18-c574",
-  "headline": "Salesforce rebuilds Marketing Cloud for the artificial intelligence era using past acquisitions",
-  "tldr": "Salesforce rebuilds Marketing Cloud for the AI era on 17 Dec 2026.",
+  "headline": "Salesforce rebuilds Marketing Cloud for the artificial intelligence era on 17 Dec 2026",
+  "tldr": "Salesforce rebuilds Marketing Cloud for the artificial intelligence era using past acquisitions on 17 Dec 2026.",
   "terms": [
    "marketing_cloud",
+   "cloud",
+   "amazon_marketing",
+   "marketing",
+   "amazon",
    "salesforce",
    "salesforce_rebuilds",
    "rebuilds_marketing",
    "cloud_era",
-   "cloud",
-   "rebuilds",
-   "era",
-   "marketing",
-   "salesforce_puts",
-   "puts_acquisitions",
-   "acquisitions_work"
+   "cloud_memory",
+   "memory_stretches",
+   "stretches_months"
   ],
   "events": [
    {
     "date": "18 Dec",
-    "text": "Salesforce rebuilds Marketing Cloud for the AI era on 17 Dec 2026.",
+    "text": "Salesforce rebuilds Marketing Cloud for the artificial intelligence era using past acquisitions on 17 Dec 2026.",
     "cites": []
    }
   ],
@@ -9761,13 +9761,13 @@
  },
  {
   "id": "s-2026-12-18-c516",
-  "headline": "Google tells publishers losing Discover traffic that they must adapt to changes",
-  "tldr": "Google tells publishers losing Discover traffic to adapt on 17 Dec 2026.",
+  "headline": "Google tells publishers losing Discover traffic to adapt as referral patterns shift",
+  "tldr": "Google tells publishers losing Google Discover traffic that they must adapt on 17 Dec 2026.",
   "terms": [
    "google_discover",
    "discover_traffic",
-   "discover",
    "adapt",
+   "discover",
    "traffic",
    "google",
    "traffic_losses",
@@ -9780,7 +9780,377 @@
   "events": [
    {
     "date": "18 Dec",
-    "text": "Google tells publishers losing Discover traffic to adapt on 17 Dec 2026.",
+    "text": "Google tells publishers losing Google Discover traffic that they must adapt on 17 Dec 2026.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-18",
+    "n": 2
+   }
+  ],
+  "dates": [
+   "2026-12-18"
+  ],
+  "first_seen": "2026-12-18",
+  "last_seen": "2026-12-18"
+ },
+ {
+  "id": "s-2026-12-18-c462",
+  "headline": "Newsweek files proposed class action against OpenAI over AI training content",
+  "tldr": "Newsweek files a proposed class action against OpenAI on 17 Dec 2026 over AI training.",
+  "terms": [
+   "class_action",
+   "action_against",
+   "class",
+   "action",
+   "newsweek_files",
+   "against_openai",
+   "openai_training",
+   "against",
+   "newsweek",
+   "putative_securities",
+   "training",
+   "fraud_class"
+  ],
+  "events": [
+   {
+    "date": "18 Dec",
+    "text": "Newsweek files a proposed class action against OpenAI on 17 Dec 2026 over AI training.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-18",
+    "n": 3
+   }
+  ],
+  "dates": [
+   "2026-12-18"
+  ],
+  "first_seen": "2026-12-18",
+  "last_seen": "2026-12-18"
+ },
+ {
+  "id": "s-2026-12-18-c560",
+  "headline": "Google restricts desktop search results for logged-out users in new rollout",
+  "tldr": "Google restricts desktop search results for logged-out users on 17 Dec 2026.",
+  "terms": [
+   "google_restricts",
+   "search_results",
+   "restricts",
+   "results",
+   "users",
+   "restricts_search",
+   "results_users",
+   "users_aren",
+   "aren_signed",
+   "search",
+   "restricts_many",
+   "many_search"
+  ],
+  "events": [
+   {
+    "date": "18 Dec",
+    "text": "Google restricts desktop search results for logged-out users on 17 Dec 2026.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-18",
+    "n": 2
+   }
+  ],
+  "dates": [
+   "2026-12-18"
+  ],
+  "first_seen": "2026-12-18",
+  "last_seen": "2026-12-18"
+ },
+ {
+  "id": "s-2026-12-18-c519",
+  "headline": "YouTube features in 30% of Google AI Overviews according to Scrunch study",
+  "tldr": "Scrunch finds YouTube cited in 30% of Google AI Overviews on 17 Dec 2026.",
+  "terms": [
+   "youtube_cited",
+   "cited",
+   "finds",
+   "youtube",
+   "cited_30%",
+   "30%_google",
+   "overviews_scrunch",
+   "scrunch_finds",
+   "google_overviews",
+   "cited_any",
+   "any_other",
+   "other_domain"
+  ],
+  "events": [
+   {
+    "date": "18 Dec",
+    "text": "Scrunch finds YouTube cited in 30% of Google AI Overviews on 17 Dec 2026.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-18",
+    "n": 2
+   }
+  ],
+  "dates": [
+   "2026-12-18"
+  ],
+  "first_seen": "2026-12-18",
+  "last_seen": "2026-12-18"
+ },
+ {
+  "id": "s-2026-12-18-c26",
+  "headline": "Connected TV goes mainstream as advertisers rethink media budgets in 2026",
+  "tldr": "Exchange4Media reports Connected TV goes mainstream as advertisers rethink media budgets on 18 Dec 2026.",
+  "terms": [
+   "2026inreview_ctv",
+   "ctv_goes",
+   "goes_mainstream",
+   "mainstream_advertisers",
+   "advertisers_rethink",
+   "rethink_media",
+   "media_budgets",
+   "mainstream",
+   "rethink",
+   "2026inreview",
+   "budgets",
+   "goes"
+  ],
+  "events": [
+   {
+    "date": "18 Dec",
+    "text": "Exchange4Media reports Connected TV goes mainstream as advertisers rethink media budgets on 18 Dec 2026.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-18",
+    "n": 1
+   }
+  ],
+  "dates": [
+   "2026-12-18"
+  ],
+  "first_seen": "2026-12-18",
+  "last_seen": "2026-12-18"
+ },
+ {
+  "id": "s-2026-12-18-c236",
+  "headline": "Google combines retail media and artificial intelligence into one buy in 2026",
+  "tldr": "Google launches an ad push bringing retail media and artificial intelligence into one buy on 17 Dec 2026.",
+  "terms": [
+   "google_push",
+   "push_brings",
+   "brings_retail",
+   "media_one",
+   "one_buy",
+   "retail_media",
+   "brings",
+   "push",
+   "one",
+   "retail",
+   "buy",
+   "media"
+  ],
+  "events": [
+   {
+    "date": "18 Dec",
+    "text": "Google launches an ad push bringing retail media and artificial intelligence into one buy on 17 Dec 2026.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-18",
+    "n": 1
+   }
+  ],
+  "dates": [
+   "2026-12-18"
+  ],
+  "first_seen": "2026-12-18",
+  "last_seen": "2026-12-18"
+ },
+ {
+  "id": "s-2026-12-18-c198",
+  "headline": "Amazon tests creator audiences with Kai Cenat while Walmart tests tools with P&G",
+  "tldr": "Amazon tests creator audiences with Kai Cenat and Walmart tests creator tools with P&G on 17 Dec 2026.",
+  "terms": [
+   "tests_creator",
+   "walmart_tests",
+   "tests",
+   "creator",
+   "walmart",
+   "creator_advertising",
+   "advertising_tool",
+   "creator_ads",
+   "win_spending",
+   "ads_win",
+   "amazon_kai",
+   "kai_cenat"
+  ],
+  "events": [
+   {
+    "date": "18 Dec",
+    "text": "Amazon tests creator audiences with Kai Cenat and Walmart tests creator tools with P&G on 17 Dec 2026.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-18",
+    "n": 3
+   }
+  ],
+  "dates": [
+   "2026-12-18"
+  ],
+  "first_seen": "2026-12-18",
+  "last_seen": "2026-12-18"
+ },
+ {
+  "id": "s-2026-12-18-c704",
+  "headline": "US stocks surge as Nasdaq leaps more than 4% on artificial intelligence optimism",
+  "tldr": "The Nasdaq leaps more than 4% as technology stocks surge on 17 Dec 2026.",
+  "terms": [
+   "stocks_surge",
+   "surge",
+   "surge_nasdaq",
+   "tech_powers",
+   "powers_rally",
+   "stocks",
+   "powers",
+   "nasdaq_leaps",
+   "leaps_tech",
+   "tech",
+   "rally",
+   "leaps"
+  ],
+  "events": [
+   {
+    "date": "18 Dec",
+    "text": "The Nasdaq leaps more than 4% as technology stocks surge on 17 Dec 2026.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-18",
+    "n": 6
+   }
+  ],
+  "dates": [
+   "2026-12-18"
+  ],
+  "first_seen": "2026-12-18",
+  "last_seen": "2026-12-18"
+ },
+ {
+  "id": "s-2026-12-18-c321",
+  "headline": "PubMatic and Magnite stocks hit new 52-week highs on 17 Dec 2026",
+  "tldr": "PubMatic stock hits a 52-week high at $23.50 on 17 Dec 2026.",
+  "terms": [
+   "52-week_high",
+   "52-week",
+   "stock_hits",
+   "hits_52-week",
+   "high",
+   "magnite",
+   "magnite_nasdaq",
+   "nasdaq_mgni",
+   "hits",
+   "stock",
+   "mgni",
+   "magnite_stock"
+  ],
+  "events": [
+   {
+    "date": "18 Dec",
+    "text": "PubMatic stock hits a 52-week high at $23.50 on 17 Dec 2026.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-18",
+    "n": 2
+   }
+  ],
+  "dates": [
+   "2026-12-18"
+  ],
+  "first_seen": "2026-12-18",
+  "last_seen": "2026-12-18"
+ },
+ {
+  "id": "s-2026-12-18-c776",
+  "headline": "Gold rebounds 1.3% from a two-week low as the dollar slips on 17 Dec",
+  "tldr": "BigGo Finance reported gold rose 1.3% from a two-week low on 17 Dec as the dollar slipped.",
+  "terms": [
+   "two-week_low",
+   "two-week",
+   "low",
+   "gold",
+   "low_dollar",
+   "fed",
+   "gold_rebounds",
+   "outlook",
+   "dollar",
+   "rebounds_two-week",
+   "low_markets",
+   "rebounds"
+  ],
+  "events": [
+   {
+    "date": "18 Dec",
+    "text": "BigGo Finance reported gold rose 1.3% from a two-week low on 17 Dec as the dollar slipped.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-18",
+    "n": 6
+   }
+  ],
+  "dates": [
+   "2026-12-18"
+  ],
+  "first_seen": "2026-12-18",
+  "last_seen": "2026-12-18"
+ },
+ {
+  "id": "s-2026-12-18-c72",
+  "headline": "MEPs grill the European Commission over spyware hidden in online ads on 17 Dec",
+  "tldr": "Euronews reported MEPs grilled the Commission on 17 Dec over spyware hidden in online ads.",
+  "terms": [
+   "online_ads",
+   "spyware",
+   "meps_grill",
+   "grill_commission",
+   "commission_spyware",
+   "spyware_hidden",
+   "hidden_online",
+   "commission",
+   "online",
+   "meps",
+   "grill",
+   "hidden"
+  ],
+  "events": [
+   {
+    "date": "18 Dec",
+    "text": "Euronews reported MEPs grilled the Commission on 17 Dec over spyware hidden in online ads.",
     "cites": []
    }
   ],
