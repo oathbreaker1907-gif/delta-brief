@@ -5336,21 +5336,21 @@
  },
  {
   "id": "s-2026-12-11-c700",
-  "headline": "Tech stocks rally as the Nasdaq and S&P 500 rebound following Micron earnings on 18 Dec 2026",
-  "tldr": "Micron shares fell 8 percent while the S&P 500 extended its rebound on 18 Dec 2026.",
+  "headline": "Stocks surge as the S&P 500 reclaims 7,300 despite Micron earnings sell-off on 18 Dec",
+  "tldr": "The S&P 500 reclaims 7,300 on 18 Dec 2026 while Micron shares drop 8 percent.",
   "terms": [
    "stock_market",
-   "market",
    "stock",
+   "market",
    "market_dec",
    "dec",
-   "rally",
    "micron",
-   "rebound",
-   "best_stock",
-   "market_apps",
-   "apps_beginners",
-   "beginners_india"
+   "rally",
+   "dow",
+   "rises",
+   "market_dow",
+   "micron_earnings",
+   "dec_apple"
   ],
   "events": [
    {
@@ -5370,7 +5370,7 @@
    },
    {
     "date": "19 Dec",
-    "text": "Micron shares dropped 8 percent while cybersecurity stocks climbed to extend the S&P 500 market rebound.",
+    "text": "The S&P 500 reclaims 7,300 on 18 Dec 2026 while Micron shares drop 8 percent.",
     "cites": []
    }
   ],
@@ -9052,21 +9052,21 @@
  },
  {
   "id": "s-2026-12-18-c474",
-  "headline": "European Union fines TikTok €1.91 billion over addictive design features under the DSA",
+  "headline": "European Union fines TikTok 1.91 billion euros over addictive design features under DSA",
   "tldr": "The European Union fines TikTok €1.91 billion on 17 December 2026 over addictive design features.",
   "terms": [
    "addictive_design",
-   "tiktok",
    "addictive",
-   "fines_tiktok",
    "design",
-   "fines",
-   "billion",
+   "tiktok",
    "billion_addictive",
    "tiktok_billion",
-   "billion_fine",
-   "tiktok_1.91",
-   "fine"
+   "fines_tiktok",
+   "billion",
+   "fine",
+   "fines",
+   "regulators_fine",
+   "fine_tiktok"
   ],
   "events": [
    {
@@ -9076,7 +9076,7 @@
    },
    {
     "date": "19 Dec",
-    "text": "The European Union fines TikTok €1.91 billion on 17 December 2026 over addictive design features.",
+    "text": "The fine amount is established at €1.91 billion under EU regulatory enforcement.",
     "cites": []
    }
   ],
@@ -9087,7 +9087,7 @@
    },
    {
     "date": "2026-12-19",
-    "n": 14
+    "n": 4
    }
   ],
   "dates": [
@@ -9425,8 +9425,8 @@
  },
  {
   "id": "s-2026-12-18-c26",
-  "headline": "Exchange4Media reports Connected TV goes mainstream as advertisers rethink media budgets on 18 Dec 2026",
-  "tldr": "Exchange4Media reports Connected TV goes mainstream as advertisers rethink media budgets on 18 Dec 2026.",
+  "headline": "Exchange4Media reports Connected TV reaches mainstream adoption as brands restructure budgets",
+  "tldr": "Exchange4Media reports Connected TV reaches mainstream adoption as brands restructure budgets.",
   "terms": [
    "2026inreview_ctv",
    "ctv_goes",
@@ -9437,9 +9437,9 @@
    "media_budgets",
    "mainstream",
    "rethink",
+   "ctv",
    "goes",
-   "2026inreview",
-   "ctv"
+   "2026inreview"
   ],
   "events": [
    {
@@ -9449,7 +9449,7 @@
    },
    {
     "date": "19 Dec",
-    "text": "Exchange4Media records Connected TV reaching mainstream adoption status as brands restructure budgets.",
+    "text": "Exchange4Media confirms mainstream adoption and active budget restructuring by advertisers.",
     "cites": []
    }
   ],
@@ -9741,8 +9741,8 @@
  },
  {
   "id": "s-2026-12-19-c811",
-  "headline": "New York Fed President John Williams says AI demand shock likely requires higher interest rates",
-  "tldr": "New York Fed President John Williams states on 18 December 2026 that AI investment drives inflation and higher interest rates.",
+  "headline": "New York Fed President John Williams states AI investment drives inflation and higher interest rates",
+  "tldr": "New York Fed President John Williams stated on 18 December 2026 that AI investment drives higher interest rates.",
   "terms": [
    "williams",
    "fed_williams",
@@ -9760,7 +9760,7 @@
   "events": [
    {
     "date": "19 Dec",
-    "text": "New York Fed President John Williams states on 18 December 2026 that AI investment drives inflation and higher interest rates.",
+    "text": "New York Fed President John Williams stated on 18 December 2026 that AI investment drives higher interest rates.",
     "cites": []
    }
   ],
@@ -9815,33 +9815,33 @@
  },
  {
   "id": "s-2026-12-19-c835",
-  "headline": "Bank of Japan raises interest rates to 1.5 percent on 18 Dec, a 31-year high",
-  "tldr": "Bank of Japan raises interest rates to a 31-year high of 1.5% on 18 Dec 2026.",
+  "headline": "Bank of Japan raises interest rates to 1.5 percent while Fed and BOE adjust policy",
+  "tldr": "The Bank of Japan raises interest rates to 1.5% on 18 Dec 2026, reaching a 31-year high.",
   "terms": [
+   "interest_rates",
+   "raises_interest",
+   "interest",
+   "rates",
+   "bank",
+   "raises",
+   "fed_raises",
+   "fed",
    "rates_31-year",
    "31-year_high",
    "japan_raises",
-   "bank_japan",
-   "bank",
-   "31-year",
-   "interest_rates",
-   "japan",
-   "rates",
-   "high_1.5%",
-   "high",
-   "raises_interest"
+   "bank_england"
   ],
   "events": [
    {
     "date": "19 Dec",
-    "text": "Bank of Japan raises interest rates to a 31-year high of 1.5% on 18 Dec 2026.",
+    "text": "The Bank of Japan raises interest rates to 1.5% on 18 Dec 2026, reaching a 31-year high.",
     "cites": []
    }
   ],
   "outlets": [
    {
     "date": "2026-12-19",
-    "n": 4
+    "n": 9
    }
   ],
   "dates": [
@@ -9889,8 +9889,8 @@
  },
  {
   "id": "s-2026-12-19-c3",
-  "headline": "DoorDash Agrees to Acquire Instacart for $17B to Consolidate Retail Media",
-  "tldr": "DoorDash acquires Instacart for $17B to consolidate retail media on 29 Oct 2026.",
+  "headline": "DoorDash acquires Instacart for $17B as Dollar General expands retail media networks",
+  "tldr": "DoorDash acquires Instacart for $17B on 29 Oct 2026 while Dollar General expands off-site ads.",
   "terms": [
    "retail_media",
    "retail",
@@ -9908,14 +9908,14 @@
   "events": [
    {
     "date": "19 Dec",
-    "text": "DoorDash acquires Instacart for $17B to consolidate retail media on 29 Oct 2026.",
+    "text": "DoorDash acquires Instacart for $17B on 29 Oct 2026 while Dollar General expands off-site ads.",
     "cites": []
    }
   ],
   "outlets": [
    {
     "date": "2026-12-19",
-    "n": 8
+    "n": 6
    }
   ],
   "dates": [
@@ -9963,8 +9963,8 @@
  },
  {
   "id": "s-2026-12-19-c948",
-  "headline": "The Reserve Bank of India MPC minutes reveal five members backed a 50 bps rate hike on 18 Dec 2026",
-  "tldr": "The Reserve Bank of India MPC minutes show five members backed a 50 bps hike on 18 Dec 2026.",
+  "headline": "Reserve Bank of India MPC minutes reveal five members backed a 50 bps rate hike",
+  "tldr": "Five Reserve Bank of India MPC members backed a 50 bps rate hike on 18 December 2026.",
   "terms": [
    "rbi_mpc",
    "mpc_minutes",
@@ -9982,7 +9982,192 @@
   "events": [
    {
     "date": "19 Dec",
-    "text": "The Reserve Bank of India MPC minutes show five members backed a 50 bps hike on 18 Dec 2026.",
+    "text": "Five Reserve Bank of India MPC members backed a 50 bps rate hike on 18 December 2026.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-19",
+    "n": 11
+   }
+  ],
+  "dates": [
+   "2026-12-19"
+  ],
+  "first_seen": "2026-12-19",
+  "last_seen": "2026-12-19"
+ },
+ {
+  "id": "s-2026-12-19-c60",
+  "headline": "Wedbush downgrades Criteo to Neutral while HSBC raises AppLovin target to $528",
+  "tldr": "Wedbush downgrades Criteo to Neutral and raises its price target to $27.50 on 18 Dec 2026.",
+  "terms": [
+   "criteo_s.a",
+   "wedbush_downgrades",
+   "downgrades_criteo",
+   "criteo",
+   "s.a",
+   "crto",
+   "downgrades",
+   "neutral",
+   "wedbush",
+   "crto_ibta",
+   "ibta_criteo",
+   "s.a_ibotta"
+  ],
+  "events": [
+   {
+    "date": "19 Dec",
+    "text": "Wedbush downgrades Criteo to Neutral and raises its price target to $27.50 on 18 Dec 2026.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-19",
+    "n": 4
+   }
+  ],
+  "dates": [
+   "2026-12-19"
+  ],
+  "first_seen": "2026-12-19",
+  "last_seen": "2026-12-19"
+ },
+ {
+  "id": "s-2026-12-19-c331",
+  "headline": "AppLovin offers $2.75 billion in cash to acquire Criteo at $27.50 per share",
+  "tldr": "AppLovin offers $27.50 a share in cash to acquire Criteo in a deal valued around $1.5 billion.",
+  "terms": [
+   "$27.50_share",
+   "share_cash",
+   "$27.50",
+   "cash",
+   "share",
+   "criteo",
+   "app_acquire",
+   "acquire_criteo",
+   "criteo_$27.50",
+   "offers_$27.50",
+   "cash_buy",
+   "applovin_offers"
+  ],
+  "events": [
+   {
+    "date": "19 Dec",
+    "text": "AppLovin offers $27.50 a share in cash to acquire Criteo in a deal valued around $1.5 billion.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-19",
+    "n": 10
+   }
+  ],
+  "dates": [
+   "2026-12-19"
+  ],
+  "first_seen": "2026-12-19",
+  "last_seen": "2026-12-19"
+ },
+ {
+  "id": "s-2026-12-19-c237",
+  "headline": "Meta uses Muse AI chat conversations to personalize Facebook and Instagram ads",
+  "tldr": "Meta updates its ad system to use Muse AI chat conversations for Facebook and Instagram ad personalization.",
+  "terms": [
+   "facebook_instagram",
+   "use_muse",
+   "muse",
+   "facebook",
+   "use",
+   "meta",
+   "instagram",
+   "muse_chats",
+   "meta_use",
+   "ads_facebook",
+   "chats",
+   "conversations"
+  ],
+  "events": [
+   {
+    "date": "19 Dec",
+    "text": "Meta updates its ad system to use Muse AI chat conversations for Facebook and Instagram ad personalization.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-19",
+    "n": 10
+   }
+  ],
+  "dates": [
+   "2026-12-19"
+  ],
+  "first_seen": "2026-12-19",
+  "last_seen": "2026-12-19"
+ },
+ {
+  "id": "s-2026-12-19-c560",
+  "headline": "India IT secretary sets May 2027 deadline for Digital Personal Data Protection compliance",
+  "tldr": "India IT secretary confirmed on 18 December 2026 that Digital Personal Data Protection compliance has no extensions beyond May 2027.",
+  "terms": [
+   "data_protection",
+   "protection",
+   "data",
+   "digital_personal",
+   "personal_data",
+   "enact_data",
+   "protection_law",
+   "digital",
+   "personal",
+   "industry_responds",
+   "responds_data",
+   "protection_rules"
+  ],
+  "events": [
+   {
+    "date": "19 Dec",
+    "text": "India IT secretary confirmed on 18 December 2026 that Digital Personal Data Protection compliance has no extensions beyond May 2027.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-19",
+    "n": 6
+   }
+  ],
+  "dates": [
+   "2026-12-19"
+  ],
+  "first_seen": "2026-12-19",
+  "last_seen": "2026-12-19"
+ },
+ {
+  "id": "s-2026-12-19-c451",
+  "headline": "OpenAI launches ChatGPT for Marketing to automate campaign creation and management",
+  "tldr": "OpenAI launched ChatGPT for Marketing on 18 December 2026 with Supermetrics as a launch partner.",
+  "terms": [
+   "openai_connects",
+   "connects_marketing",
+   "tools_chatgpt",
+   "chatgpt_brand",
+   "brand_files",
+   "files_budget",
+   "budget_changes",
+   "marketing_tools",
+   "connects",
+   "budget",
+   "tools",
+   "files"
+  ],
+  "events": [
+   {
+    "date": "19 Dec",
+    "text": "OpenAI launched ChatGPT for Marketing on 18 December 2026 with Supermetrics as a launch partner.",
     "cites": []
    }
   ],
@@ -9999,34 +10184,182 @@
   "last_seen": "2026-12-19"
  },
  {
-  "id": "s-2026-12-19-c60",
-  "headline": "Wedbush downgrades Criteo to Neutral and raises its price target to $27.5 on 18 Dec 2026",
-  "tldr": "Wedbush downgraded Criteo to Neutral and raised its price target to $27.5 on 18 Dec 2026.",
+  "id": "s-2026-12-19-c262",
+  "headline": "FourWeekMBA reports Amazon advertising generates 42% of seller fees while AI agents bypass ads",
+  "tldr": "FourWeekMBA states Amazon ads equal 42 percent of seller fees as AI agents skip ads.",
   "terms": [
-   "criteo_s.a",
-   "s.a",
-   "crto",
-   "criteo",
-   "wedbush_downgrades",
-   "downgrades_criteo",
-   "downgrades",
-   "neutral",
-   "wedbush",
-   "crto_ibta",
-   "ibta_criteo",
-   "s.a_ibotta"
+   "ads_equal",
+   "equal_42%",
+   "42%_seller",
+   "seller_fees",
+   "fees_agents",
+   "agents_skip",
+   "skip_ads",
+   "ads",
+   "amazon_ads",
+   "equal",
+   "seller",
+   "42%"
   ],
   "events": [
    {
     "date": "19 Dec",
-    "text": "Wedbush downgraded Criteo to Neutral and raised its price target to $27.5 on 18 Dec 2026.",
+    "text": "FourWeekMBA states Amazon ads equal 42 percent of seller fees as AI agents skip ads.",
     "cites": []
    }
   ],
   "outlets": [
    {
     "date": "2026-12-19",
-    "n": 4
+    "n": 1
+   }
+  ],
+  "dates": [
+   "2026-12-19"
+  ],
+  "first_seen": "2026-12-19",
+  "last_seen": "2026-12-19"
+ },
+ {
+  "id": "s-2026-12-19-c298",
+  "headline": "Google launches December core update and targets scrapers on search results page four",
+  "tldr": "Google releases a December core update and targets scrapers on search results page four.",
+  "terms": [
+   "core",
+   "search_buzz",
+   "buzz_video",
+   "video_recap",
+   "recap_google",
+   "december_core",
+   "core_surprise",
+   "surprise_preannounced",
+   "preannounced_january",
+   "january_core",
+   "core_google",
+   "google_hits"
+  ],
+  "events": [
+   {
+    "date": "19 Dec",
+    "text": "Google releases a December core update and targets scrapers on search results page four.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-19",
+    "n": 1
+   }
+  ],
+  "dates": [
+   "2026-12-19"
+  ],
+  "first_seen": "2026-12-19",
+  "last_seen": "2026-12-19"
+ },
+ {
+  "id": "s-2026-12-19-c424",
+  "headline": "Google Ad Manager introduces lookalike ad scoring to help publishers block unwanted listings",
+  "tldr": "Google Ad Manager introduces lookalike ad scores on 17 Dec 2026 to help publishers block replica placements.",
+  "terms": [
+   "manager_scores",
+   "scores_lookalike",
+   "lookalike_ads",
+   "ads_help",
+   "help_publishers",
+   "publishers_block",
+   "google_manager",
+   "lookalike",
+   "scores",
+   "publishers",
+   "manager",
+   "block"
+  ],
+  "events": [
+   {
+    "date": "19 Dec",
+    "text": "Google Ad Manager introduces lookalike ad scores on 17 Dec 2026 to help publishers block replica placements.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-19",
+    "n": 1
+   }
+  ],
+  "dates": [
+   "2026-12-19"
+  ],
+  "first_seen": "2026-12-19",
+  "last_seen": "2026-12-19"
+ },
+ {
+  "id": "s-2026-12-19-c240",
+  "headline": "Meta advertising growth remains central to its AI strategy as funding push tests $648.82",
+  "tldr": "Meta advertising growth powers its AI funding push while analysts eye $648.82.",
+  "terms": [
+   "meta_stock",
+   "stock_forecast",
+   "forecast",
+   "forecast_advertising",
+   "advertising_growth",
+   "growth_holds",
+   "holds_key",
+   "key_strategy",
+   "forecast_funding",
+   "funding_push",
+   "push_puts",
+   "puts_$648.82"
+  ],
+  "events": [
+   {
+    "date": "19 Dec",
+    "text": "Meta advertising growth powers its AI funding push while analysts eye $648.82.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-19",
+    "n": 2
+   }
+  ],
+  "dates": [
+   "2026-12-19"
+  ],
+  "first_seen": "2026-12-19",
+  "last_seen": "2026-12-19"
+ },
+ {
+  "id": "s-2026-12-19-c462",
+  "headline": "OpenAI launches the Skydive desktop agent for Windows and a paid watch app",
+  "tldr": "OpenAI released the Skydive desktop agent for Windows and a paid ChatGPT watch app on 18 Dec 2026.",
+  "terms": [
+   "openai_brings",
+   "chatgpt_apple",
+   "apple_watch",
+   "chatgpt",
+   "brings",
+   "agent",
+   "apple",
+   "watch",
+   "watch_openai",
+   "brings_dots",
+   "dots_agent",
+   "brings_chatgpt"
+  ],
+  "events": [
+   {
+    "date": "19 Dec",
+    "text": "OpenAI released the Skydive desktop agent for Windows and a paid ChatGPT watch app on 18 Dec 2026.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-19",
+    "n": 3
    }
   ],
   "dates": [
