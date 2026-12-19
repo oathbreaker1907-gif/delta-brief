@@ -5336,21 +5336,21 @@
  },
  {
   "id": "s-2026-12-11-c700",
-  "headline": "Stocks surge as the S&P 500 reclaims 7,300 despite Micron earnings sell-off on 18 Dec",
-  "tldr": "The S&P 500 reclaims 7,300 on 18 Dec 2026 while Micron shares drop 8 percent.",
+  "headline": "S&P 500 reclaims 7,300 on 18 Dec 2026 as tech stocks surge",
+  "tldr": "S&P 500 reclaims 7,300 on 18 Dec 2026 while Micron shares drop 8 percent.",
   "terms": [
    "stock_market",
-   "stock",
    "market",
    "market_dec",
+   "stock",
    "dec",
-   "micron",
    "rally",
-   "dow",
-   "rises",
-   "market_dow",
-   "micron_earnings",
-   "dec_apple"
+   "best_stock",
+   "market_apps",
+   "apps_beginners",
+   "beginners_india",
+   "forbes_daily",
+   "daily_tech"
   ],
   "events": [
    {
@@ -5370,7 +5370,7 @@
    },
    {
     "date": "19 Dec",
-    "text": "The S&P 500 reclaims 7,300 on 18 Dec 2026 while Micron shares drop 8 percent.",
+    "text": "S&P 500 reclaims 7,300 on 18 Dec 2026 while Micron shares drop 8 percent.",
     "cites": []
    }
   ],
@@ -5389,7 +5389,7 @@
    },
    {
     "date": "2026-12-19",
-    "n": 7
+    "n": 4
    }
   ],
   "dates": [
@@ -8468,20 +8468,20 @@
  {
   "id": "s-2026-12-17-c89",
   "headline": "AppLovin pursues a $1.5 billion cash acquisition of Criteo at $27.50 per share",
-  "tldr": "AppLovin offers $1.5 billion in cash to acquire Criteo at $27.50 per share on 16 December 2026.",
+  "tldr": "AppLovin offers $1.5 billion in cash to acquire Criteo at $27.50 per share.",
   "terms": [
-   "criteo_deal",
-   "criteo",
-   "deal",
-   "applovin",
    "applovin_app",
+   "app_stock",
+   "applovin",
+   "app",
+   "criteo_deal",
    "$1.5_billion",
+   "criteo",
    "$1.5",
-   "app_jumps",
-   "jumps_proposed",
-   "proposed_criteo",
+   "deal",
+   "stock",
    "billion",
-   "app"
+   "app_jumps"
   ],
   "events": [
    {
@@ -8496,7 +8496,7 @@
    },
    {
     "date": "19 Dec",
-    "text": "Bank of America raises AppLovin's stock price target to $455 while analysts evaluate the advertising base expansion.",
+    "text": "Bank of America raises AppLovin's stock price target to $455 amid ongoing deal evaluation.",
     "cites": []
    }
   ],
@@ -8511,7 +8511,7 @@
    },
    {
     "date": "2026-12-19",
-    "n": 4
+    "n": 3
    }
   ],
   "dates": [
@@ -9754,18 +9754,18 @@
   "headline": "New York Fed President John Williams states AI investment drives higher interest rates",
   "tldr": "New York Fed President John Williams stated on 18 December 2026 that AI investment drives higher interest rates.",
   "terms": [
-   "williams",
    "fed_williams",
-   "fed",
-   "rates",
    "higher",
+   "williams",
+   "rates",
+   "interest_rates",
+   "higher_interest",
    "likely",
-   "williams_rates",
+   "fed",
    "rates_likely",
    "likely_move",
    "move_higher",
-   "interest_rates",
-   "john_williams"
+   "interest"
   ],
   "events": [
    {
@@ -9777,7 +9777,7 @@
   "outlets": [
    {
     "date": "2026-12-19",
-    "n": 7
+    "n": 6
    }
   ],
   "dates": [
@@ -9826,32 +9826,32 @@
  {
   "id": "s-2026-12-19-c835",
   "headline": "Bank of Japan raises interest rates to 1.5 percent on 18 Dec 2026",
-  "tldr": "The Bank of Japan raised interest rates to 1.5% on 18 Dec 2026, reaching a 31-year high.",
+  "tldr": "Bank of Japan raised its interest rate to 1.5 percent on 18 Dec 2026.",
   "terms": [
-   "bank",
    "interest_rates",
+   "bank",
    "interest",
    "rates",
    "rates_31-year",
    "31-year_high",
-   "bank_england",
    "japan_raises",
-   "bank_japan",
-   "31-year",
-   "england",
-   "high"
+   "raises_interest",
+   "bank_england",
+   "edges_higher",
+   "higher_bank",
+   "bank_japan"
   ],
   "events": [
    {
     "date": "19 Dec",
-    "text": "The Bank of Japan raised interest rates to 1.5% on 18 Dec 2026, reaching a 31-year high.",
+    "text": "Bank of Japan raised its interest rate to 1.5 percent on 18 Dec 2026.",
     "cites": []
    }
   ],
   "outlets": [
    {
     "date": "2026-12-19",
-    "n": 7
+    "n": 4
    }
   ],
   "dates": [
@@ -9862,8 +9862,8 @@
  },
  {
   "id": "s-2026-12-19-c158",
-  "headline": "State Regulators Intensify Privacy Enforcement Against Cookies and Opt-Out Mechanics",
-  "tldr": "State regulators target opt-out mechanics and cookies in four resolutions on 18 Dec 2026.",
+  "headline": "State regulators adopt four resolutions targeting opt-out mechanics and cookies on 18 Dec 2026",
+  "tldr": "State regulators targeted opt-out mechanics and cookies in four resolutions on 18 Dec 2026.",
   "terms": [
    "privacy",
    "state_regulators",
@@ -9881,7 +9881,7 @@
   "events": [
    {
     "date": "19 Dec",
-    "text": "State regulators target opt-out mechanics and cookies in four resolutions on 18 Dec 2026.",
+    "text": "State regulators targeted opt-out mechanics and cookies in four resolutions on 18 Dec 2026.",
     "cites": []
    }
   ],
@@ -9937,32 +9937,32 @@
  {
   "id": "s-2026-12-19-c277",
   "headline": "Amazon Ads launches WhatsApp-based Ads Coach for Indian sellers on 18 Dec 2026",
-  "tldr": "Amazon Ads launches WhatsApp-based Ads Coach for Indian sellers on 18 Dec 2026.",
+  "tldr": "Amazon Ads launched WhatsApp-based Ads Coach for Indian sellers on 18 Dec 2026.",
   "terms": [
    "ads_coach",
    "coach",
-   "sellers",
    "ads",
+   "sellers",
+   "whatsapp-based_ads",
+   "amazon_ads",
+   "amazon",
+   "whatsapp-based",
    "launches",
    "amazon_launches",
    "launches_ads",
-   "coach_whatsapp",
-   "whatsapp_sellers",
-   "sellers_india",
-   "ads_launches",
-   "launches_whatsapp-based"
+   "coach_whatsapp"
   ],
   "events": [
    {
     "date": "19 Dec",
-    "text": "Amazon Ads launches WhatsApp-based Ads Coach for Indian sellers on 18 Dec 2026.",
+    "text": "Amazon Ads launched WhatsApp-based Ads Coach for Indian sellers on 18 Dec 2026.",
     "cites": []
    }
   ],
   "outlets": [
    {
     "date": "2026-12-19",
-    "n": 2
+    "n": 3
    }
   ],
   "dates": [
@@ -9973,33 +9973,33 @@
  },
  {
   "id": "s-2026-12-19-c948",
-  "headline": "Reserve Bank of India MPC minutes reveal five members backed a 50 bps rate hike",
-  "tldr": "Five Reserve Bank of India MPC members backed a 50 bps rate hike on 18 December 2026.",
+  "headline": "Reserve Bank of India MPC minutes reveal five members voted for a 50 bps rate hike",
+  "tldr": "Reserve Bank of India MPC minutes show five members voted for a 50 bps rate hike on 18 December 2026.",
   "terms": [
    "rbi_mpc",
-   "mpc_minutes",
    "mpc",
-   "minutes",
-   "rbi",
    "hike",
-   "members",
-   "broadening",
+   "rate_hike",
+   "mpc_minutes",
+   "rbi",
+   "minutes",
    "inflation",
-   "broadening_inflation",
+   "50-bps_rate",
+   "members",
    "rate",
-   "inflation_risks"
+   "50-bps"
   ],
   "events": [
    {
     "date": "19 Dec",
-    "text": "Five Reserve Bank of India MPC members backed a 50 bps rate hike on 18 December 2026.",
+    "text": "Reserve Bank of India MPC minutes show five members voted for a 50 bps rate hike on 18 December 2026.",
     "cites": []
    }
   ],
   "outlets": [
    {
     "date": "2026-12-19",
-    "n": 11
+    "n": 8
    }
   ],
   "dates": [
@@ -10084,33 +10084,33 @@
  },
  {
   "id": "s-2026-12-19-c237",
-  "headline": "Meta uses Muse AI chat conversations to personalize Facebook and Instagram ads",
-  "tldr": "Meta updates its ad system to use Muse AI chat conversations for Facebook and Instagram ad personalization.",
+  "headline": "Meta enables Muse AI chat personalization for Facebook and Instagram ads by 31 March",
+  "tldr": "Meta uses Muse AI chat conversations to personalize Facebook and Instagram ads by 31 March.",
   "terms": [
-   "facebook_instagram",
-   "use_muse",
    "muse",
-   "facebook",
-   "use",
    "meta",
+   "facebook_instagram",
+   "facebook",
+   "meta_muse",
+   "use_muse",
    "instagram",
-   "muse_chats",
    "meta_use",
-   "ads_facebook",
-   "chats",
-   "conversations"
+   "use",
+   "ads",
+   "instagram_ads",
+   "muse_chats"
   ],
   "events": [
    {
     "date": "19 Dec",
-    "text": "Meta updates its ad system to use Muse AI chat conversations for Facebook and Instagram ad personalization.",
+    "text": "Meta uses Muse AI chat conversations to personalize Facebook and Instagram ads by 31 March.",
     "cites": []
    }
   ],
   "outlets": [
    {
     "date": "2026-12-19",
-    "n": 10
+    "n": 24
    }
   ],
   "dates": [
@@ -10158,7 +10158,7 @@
  },
  {
   "id": "s-2026-12-19-c451",
-  "headline": "OpenAI launches ChatGPT for Marketing on 18 Dec 2026 with Supermetrics as partner",
+  "headline": "OpenAI launches ChatGPT for Marketing on 18 Dec 2026 with Supermetrics partnership",
   "tldr": "OpenAI launched ChatGPT for Marketing on 18 Dec 2026 with Supermetrics as a launch partner.",
   "terms": [
    "openai_connects",
@@ -10195,7 +10195,7 @@
  },
  {
   "id": "s-2026-12-19-c262",
-  "headline": "FourWeekMBA reports Amazon advertising generates 42% of seller fees while AI agents bypass ads",
+  "headline": "FourWeekMBA reports Amazon advertising generates 42% of seller fees as AI agents skip ads",
   "tldr": "FourWeekMBA states Amazon ads equal 42 percent of seller fees as AI agents skip ads.",
   "terms": [
    "ads_equal",
@@ -10205,8 +10205,8 @@
    "fees_agents",
    "agents_skip",
    "skip_ads",
-   "ads",
    "amazon_ads",
+   "ads",
    "equal",
    "seller",
    "42%"
@@ -10529,7 +10529,7 @@
  {
   "id": "s-2026-12-19-c345",
   "headline": "OpenAI launches ChatGPT for Marketing with integrations across advertising and analytics platforms",
-  "tldr": "OpenAI launches ChatGPT for Marketing on 18 Dec 2026 to automate campaigns.",
+  "tldr": "OpenAI launched ChatGPT for Marketing on 18 December 2026 with integrations across 48 advertising and analytics tools.",
   "terms": [
    "openai_launches",
    "launches_chatgpt",
@@ -10547,14 +10547,14 @@
   "events": [
    {
     "date": "19 Dec",
-    "text": "OpenAI launches ChatGPT for Marketing on 18 Dec 2026 to automate campaigns.",
+    "text": "OpenAI launched ChatGPT for Marketing on 18 December 2026 with integrations across 48 advertising and analytics tools.",
     "cites": []
    }
   ],
   "outlets": [
    {
     "date": "2026-12-19",
-    "n": 5
+    "n": 7
    }
   ],
   "dates": [
@@ -10602,33 +10602,33 @@
  },
  {
   "id": "s-2026-12-19-c152",
-  "headline": "Trade Desk retires Solimar and launches Kokai platform amid valuation questions",
-  "tldr": "Trade Desk retires Solimar as Kokai takes over, while valuation questions persist.",
+  "headline": "Trade Desk retires Solimar and launches Kokai platform as valuation questions return",
+  "tldr": "Trade Desk retires Solimar and launches Kokai while valuation questions persist.",
   "terms": [
+   "trade",
    "desk_ttd",
    "trade_desk",
    "ttd",
    "desk",
-   "trade",
+   "ttd_stock",
+   "stock_forecasts",
    "ttd_5.7%",
    "5.7%_value",
    "value_$83.93",
    "$83.93_$15.50",
-   "stock_looks",
-   "looks_cheap",
-   "cheap_85%"
+   "forecasts"
   ],
   "events": [
    {
     "date": "19 Dec",
-    "text": "Trade Desk retires Solimar as Kokai takes over, while valuation questions persist.",
+    "text": "Trade Desk retires Solimar and launches Kokai while valuation questions persist.",
     "cites": []
    }
   ],
   "outlets": [
    {
     "date": "2026-12-19",
-    "n": 3
+    "n": 4
    }
   ],
   "dates": [
@@ -10639,8 +10639,8 @@
  },
  {
   "id": "s-2026-12-19-c254",
-  "headline": "AppLovin Criteo deal could accelerate consumer advertising opportunity, UBS says",
-  "tldr": "AppLovin's Criteo deal accelerates consumer advertising, according to UBS on 18 Dec 2026.",
+  "headline": "AppLovin Criteo deal accelerates consumer advertising, UBS says on 18 Dec 2026",
+  "tldr": "AppLovin Criteo deal accelerates consumer advertising, according to UBS on 18 Dec 2026.",
   "terms": [
    "applovin_criteo",
    "deal_accelerate",
@@ -10658,7 +10658,7 @@
   "events": [
    {
     "date": "19 Dec",
-    "text": "AppLovin's Criteo deal accelerates consumer advertising, according to UBS on 18 Dec 2026.",
+    "text": "AppLovin Criteo deal accelerates consumer advertising, according to UBS on 18 Dec 2026.",
     "cites": []
    }
   ],
@@ -10714,32 +10714,254 @@
  {
   "id": "s-2026-12-19-c789",
   "headline": "RBI Governor Sanjay Malhotra rules out rate cuts on 18 Dec 2026 amid inflation",
-  "tldr": "RBI Governor Sanjay Malhotra ruled out rate cuts on 18 Dec 2026, citing inflation above 4%.",
+  "tldr": "RBI Governor Sanjay Malhotra ruled out rate cuts on 18 Dec 2026, citing inflation above 4 percent.",
   "terms": [
    "off_table",
    "preset_path",
-   "rate_cuts",
-   "path",
    "preset",
    "table_now",
    "now_preset",
    "table",
-   "rbi",
-   "cuts",
-   "malhotra",
-   "off"
+   "path",
+   "off",
+   "cuts_off",
+   "rate_cuts",
+   "rate",
+   "rbi"
   ],
   "events": [
    {
     "date": "19 Dec",
-    "text": "RBI Governor Sanjay Malhotra ruled out rate cuts on 18 Dec 2026, citing inflation above 4%.",
+    "text": "RBI Governor Sanjay Malhotra ruled out rate cuts on 18 Dec 2026, citing inflation above 4 percent.",
     "cites": []
    }
   ],
   "outlets": [
    {
     "date": "2026-12-19",
-    "n": 12
+    "n": 5
+   }
+  ],
+  "dates": [
+   "2026-12-19"
+  ],
+  "first_seen": "2026-12-19",
+  "last_seen": "2026-12-19"
+ },
+ {
+  "id": "s-2026-12-19-c14",
+  "headline": "FTC and DOJ subject reverse acquihires in AI talent wars to antitrust review",
+  "tldr": "The FTC and DOJ declare that reverse acquihires require formal antitrust review.",
+  "terms": [
+   "reverse_acquihires",
+   "ftc_doj",
+   "acquihires",
+   "doj",
+   "reverse",
+   "doj_target",
+   "target_reverse",
+   "acquihires_talent",
+   "talent_wars",
+   "ftc",
+   "doj_reverse",
+   "acquihires_need"
+  ],
+  "events": [
+   {
+    "date": "19 Dec",
+    "text": "The FTC and DOJ declare that reverse acquihires require formal antitrust review.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-19",
+    "n": 3
+   }
+  ],
+  "dates": [
+   "2026-12-19"
+  ],
+  "first_seen": "2026-12-19",
+  "last_seen": "2026-12-19"
+ },
+ {
+  "id": "s-2026-12-19-c308",
+  "headline": "Criteo receives a binding all-cash takeover offer to reset commerce-media platform",
+  "tldr": "Criteo faces a binding all-cash takeover offer that resets its market positioning.",
+  "terms": [
+   "cash_takeover",
+   "criteo_crto",
+   "takeover",
+   "crto",
+   "cash",
+   "criteo",
+   "crto_faces",
+   "faces_binding",
+   "binding_all",
+   "all_cash",
+   "takeover_offer",
+   "offer_reset"
+  ],
+  "events": [
+   {
+    "date": "19 Dec",
+    "text": "Criteo faces a binding all-cash takeover offer that resets its market positioning.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-19",
+    "n": 2
+   }
+  ],
+  "dates": [
+   "2026-12-19"
+  ],
+  "first_seen": "2026-12-19",
+  "last_seen": "2026-12-19"
+ },
+ {
+  "id": "s-2026-12-19-c446",
+  "headline": "NCPCR proposes age-based social media and online gaming restrictions for children in India",
+  "tldr": "NCPCR proposed age-based safeguards and restrictions for children on social media and gaming platforms on 19 December 2026.",
+  "terms": [
+   "social_media",
+   "social",
+   "gaming",
+   "media",
+   "children",
+   "ncpcr",
+   "media_online",
+   "online_gaming",
+   "media_gaming",
+   "ncpcr_proposes",
+   "draft_guidelines",
+   "safeguards"
+  ],
+  "events": [
+   {
+    "date": "19 Dec",
+    "text": "NCPCR proposed age-based safeguards and restrictions for children on social media and gaming platforms on 19 December 2026.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-19",
+    "n": 5
+   }
+  ],
+  "dates": [
+   "2026-12-19"
+  ],
+  "first_seen": "2026-12-19",
+  "last_seen": "2026-12-19"
+ },
+ {
+  "id": "s-2026-12-19-c476",
+  "headline": "OpenAI launches Skydive computer control on Windows and macOS with free weekly minutes",
+  "tldr": "OpenAI launched Skydive computer control for Windows and macOS with up to 60 free weekly minutes.",
+  "terms": [
+   "skydive",
+   "openai_brings",
+   "brings",
+   "chatgpt_skydive",
+   "windows",
+   "openai",
+   "chatgpt",
+   "control",
+   "brings_chatgpt",
+   "computer_control",
+   "brings_skydive",
+   "computer"
+  ],
+  "events": [
+   {
+    "date": "19 Dec",
+    "text": "OpenAI launched Skydive computer control for Windows and macOS with up to 60 free weekly minutes.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-19",
+    "n": 6
+   }
+  ],
+  "dates": [
+   "2026-12-19"
+  ],
+  "first_seen": "2026-12-19",
+  "last_seen": "2026-12-19"
+ },
+ {
+  "id": "s-2026-12-19-c121",
+  "headline": "OpenAI targets marketing departments with ChatGPT for Marketing launch on 18 Dec 2026",
+  "tldr": "OpenAI launched ChatGPT for Marketing on 18 Dec 2026 to target corporate marketing departments.",
+  "terms": [
+   "marketing_openai",
+   "openai_makes",
+   "makes_direct",
+   "direct_play",
+   "play_marketing",
+   "marketing_department",
+   "marketing",
+   "direct",
+   "department",
+   "chatgpt_marketing",
+   "makes",
+   "play"
+  ],
+  "events": [
+   {
+    "date": "19 Dec",
+    "text": "OpenAI launched ChatGPT for Marketing on 18 Dec 2026 to target corporate marketing departments.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-19",
+    "n": 1
+   }
+  ],
+  "dates": [
+   "2026-12-19"
+  ],
+  "first_seen": "2026-12-19",
+  "last_seen": "2026-12-19"
+ },
+ {
+  "id": "s-2026-12-19-c229",
+  "headline": "OpenAI enters marketing with ChatGPT while Anthropic exposes $390 army ads",
+  "tldr": "OpenAI expands ChatGPT into marketing while Anthropic exposes $390 army job ads on 19 Dec 2026.",
+  "terms": [
+   "job_ads",
+   "$390",
+   "army",
+   "anthropic",
+   "job",
+   "$390_job",
+   "ads_drew",
+   "drew_leads",
+   "leads_russia",
+   "russia_army",
+   "army_anthropic",
+   "anthropic_finds"
+  ],
+  "events": [
+   {
+    "date": "19 Dec",
+    "text": "OpenAI expands ChatGPT into marketing while Anthropic exposes $390 army job ads on 19 Dec 2026.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-19",
+    "n": 1
    }
   ],
   "dates": [
