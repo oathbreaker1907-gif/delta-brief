@@ -249,102 +249,6 @@
   "last_seen": "2026-12-18"
  },
  {
-  "id": "s-2026-12-02-c34",
-  "headline": "Koddi acquires Subjective on 4 Dec to integrate shopping data into streaming TV ads",
-  "tldr": "Koddi buys Subjective to boost connected TV advertising with shopping data on 4 Dec 2026.",
-  "terms": [
-   "koddi_buys",
-   "buys_subjective",
-   "koddi",
-   "subjective",
-   "buys",
-   "subjective_boost",
-   "boost_connected",
-   "connected_advertising",
-   "subjective_bring",
-   "bring_shopping",
-   "shopping_data",
-   "data_streaming"
-  ],
-  "events": [
-   {
-    "date": "5 Dec",
-    "text": "Koddi acquires Subjective to bring shopping data into streaming TV ads.",
-    "cites": []
-   }
-  ],
-  "outlets": [
-   {
-    "date": "2026-12-05",
-    "n": 2
-   }
-  ],
-  "dates": [
-   "2026-12-02",
-   "2026-12-05"
-  ],
-  "first_seen": "2026-12-02",
-  "last_seen": "2026-12-05"
- },
- {
-  "id": "s-2026-12-02-c253",
-  "headline": "Google adds AI search click data and query groups to Search Console on 3 Dec",
-  "tldr": "Google added AI search click data, CTR metrics, and query groups to Search Console on 3 Dec.",
-  "terms": [
-   "search_console",
-   "console",
-   "click",
-   "search",
-   "google_overview",
-   "overview_click",
-   "data_search",
-   "console_reporting",
-   "reporting_changes",
-   "click_data",
-   "google",
-   "click_metrics"
-  ],
-  "events": [
-   {
-    "date": "3 Dec",
-    "text": "Google added specific AI click data, CTR metrics, and query groups to Search Console.",
-    "cites": []
-   },
-   {
-    "date": "4 Dec",
-    "text": "Google expands Search Console reporting to isolate click data from AI Overviews and AI Mode.",
-    "cites": []
-   },
-   {
-    "date": "5 Dec",
-    "text": "Geo News and lohud.com detailed the new AI click metrics and Search Console reporting changes.",
-    "cites": []
-   }
-  ],
-  "outlets": [
-   {
-    "date": "2026-12-03",
-    "n": 13
-   },
-   {
-    "date": "2026-12-04",
-    "n": 3
-   },
-   {
-    "date": "2026-12-05",
-    "n": 2
-   }
-  ],
-  "dates": [
-   "2026-12-02",
-   "2026-12-03",
-   "2026-12-04",
-   "2026-12-05"
-  ],
-  "first_seen": "2026-12-02",
-  "last_seen": "2026-12-05"
- },
- {
   "id": "s-2026-12-02-c517",
   "headline": "S&P 500 slips 1.02 percent and Nasdaq drops 1.49 percent as Nvidia and Tesla sink",
   "tldr": "Nasdaq dropped 1.49 percent and the S&P 500 slipped 1.02 percent as Nvidia and Tesla sank.",
@@ -391,120 +295,6 @@
   ],
   "first_seen": "2026-12-02",
   "last_seen": "2026-12-08"
- },
- {
-  "id": "s-2026-12-03-c332",
-  "headline": "Salesforce and OpenAI launch ChatGPTforce on 2 Dec 2026 to add voice CRM workflows.",
-  "tldr": "Salesforce and OpenAI launched ChatGPTforce on 2 Dec 2026 for voice-controlled CRM workflows inside ChatGPT.",
-  "terms": [
-   "salesforce_openai",
-   "salesforce",
-   "crm",
-   "chatgptforce",
-   "openai",
-   "bring_crm",
-   "crm_workflows",
-   "workflows",
-   "chatgpt",
-   "bring",
-   "workflows_chatgpt",
-   "crm_chatgpt"
-  ],
-  "events": [
-   {
-    "date": "3 Dec",
-    "text": "Salesforce and OpenAI launched ChatGPTforce for voice-enabled CRM workflows on 2 Dec 2026.",
-    "cites": []
-   },
-   {
-    "date": "4 Dec",
-    "text": "Salesforce and OpenAI launched ChatGPTforce for voice-enabled CRM workflows on 2 Dec 2026.",
-    "cites": []
-   },
-   {
-    "date": "5 Dec",
-    "text": "Salesforce and OpenAI expanded their partnership to deploy AI agents called dots for enterprise tasks.",
-    "cites": []
-   }
-  ],
-  "outlets": [
-   {
-    "date": "2026-12-03",
-    "n": 9
-   },
-   {
-    "date": "2026-12-04",
-    "n": 6
-   },
-   {
-    "date": "2026-12-05",
-    "n": 7
-   }
-  ],
-  "dates": [
-   "2026-12-03",
-   "2026-12-04",
-   "2026-12-05"
-  ],
-  "first_seen": "2026-12-03",
-  "last_seen": "2026-12-05"
- },
- {
-  "id": "s-2026-12-03-c318",
-  "headline": "Business Insider cuts 25 percent of workforce on 2 Dec as AI search traffic declines",
-  "tldr": "Business Insider cut 25 percent of its workforce on 2 Dec 2026 due to traffic declines.",
-  "terms": [
-   "business_insider",
-   "insider_cut",
-   "insider",
-   "25%_staff",
-   "cut_25%",
-   "staff",
-   "cut",
-   "traffic",
-   "25%",
-   "business",
-   "staff_hits",
-   "hits_web"
-  ],
-  "events": [
-   {
-    "date": "3 Dec",
-    "text": "Business Insider cut 25% of its workforce on 2 Dec 2026 due to AI search traffic declines.",
-    "cites": []
-   },
-   {
-    "date": "4 Dec",
-    "text": "Business Insider cut 25% of its workforce on 2 Dec 2026 due to AI search traffic declines.",
-    "cites": []
-   },
-   {
-    "date": "5 Dec",
-    "text": "Business Insider executes a 25% staff reduction and pivots strategy toward premium content.",
-    "cites": []
-   }
-  ],
-  "outlets": [
-   {
-    "date": "2026-12-03",
-    "n": 6
-   },
-   {
-    "date": "2026-12-04",
-    "n": 7
-   },
-   {
-    "date": "2026-12-05",
-    "n": 5
-   }
-  ],
-  "dates": [
-   "2026-12-03",
-   "2026-12-04",
-   "2026-12-05"
-  ],
-  "first_seen": "2026-12-03",
-  "last_seen": "2026-12-05"
  },
  {
   "id": "s-2026-12-03-c419",
@@ -698,100 +488,6 @@
   "last_seen": "2026-12-11"
  },
  {
-  "id": "s-2026-12-04-c329",
-  "headline": "OpenAI moves ChatGPT advertising closer to performance marketing through a new Salesforce partnership.",
-  "tldr": "OpenAI expanded ChatGPT advertising toward performance marketing via Salesforce on 4 Dec 2026.",
-  "terms": [
-   "takes_chatgpt",
-   "chatgpt_advertising",
-   "advertising_closer",
-   "closer",
-   "partnership",
-   "takes",
-   "chatgpt",
-   "salesforce-openai_partnership",
-   "partnership_takes",
-   "closer_performance-led",
-   "performance-led_targeting",
-   "openai_takes"
-  ],
-  "events": [
-   {
-    "date": "4 Dec",
-    "text": "OpenAI expanded ChatGPT advertising toward performance marketing via Salesforce on 4 Dec 2026.",
-    "cites": []
-   },
-   {
-    "date": "5 Dec",
-    "text": "OpenAI expanded ChatGPT advertising toward performance marketing via Salesforce on 4 Dec 2026.",
-    "cites": []
-   }
-  ],
-  "outlets": [
-   {
-    "date": "2026-12-04",
-    "n": 1
-   },
-   {
-    "date": "2026-12-05",
-    "n": 2
-   }
-  ],
-  "dates": [
-   "2026-12-04",
-   "2026-12-05"
-  ],
-  "first_seen": "2026-12-04",
-  "last_seen": "2026-12-05"
- },
- {
-  "id": "s-2026-12-04-c57",
-  "headline": "AppLovin generates $1.4 billion in Q3 free cash flow as The Trade Desk revenue falls",
-  "tldr": "AppLovin generated $1.4 billion in Q3 free cash flow while The Trade Desk revenue fell 0.5 percent.",
-  "terms": [
-   "free_cash",
-   "flow_trade",
-   "cash_flow",
-   "cash",
-   "flow",
-   "free",
-   "trade_desk",
-   "reported_$1.4",
-   "$1.4_billion",
-   "billion_free",
-   "desk_revenue",
-   "revenue_fell"
-  ],
-  "events": [
-   {
-    "date": "4 Dec",
-    "text": "AppLovin reported $1.4 billion in Q3 free cash flow while The Trade Desk revenue fell 0.5 percent.",
-    "cites": []
-   },
-   {
-    "date": "5 Dec",
-    "text": "AppLovin reported $1.4 billion in Q3 free cash flow while The Trade Desk revenue fell 0.5 percent.",
-    "cites": []
-   }
-  ],
-  "outlets": [
-   {
-    "date": "2026-12-04",
-    "n": 2
-   },
-   {
-    "date": "2026-12-05",
-    "n": 2
-   }
-  ],
-  "dates": [
-   "2026-12-04",
-   "2026-12-05"
-  ],
-  "first_seen": "2026-12-04",
-  "last_seen": "2026-12-05"
- },
- {
   "id": "s-2026-12-04-c338",
   "headline": "OpenAI hits $50 billion annualized revenue as growth misses internal targets by 20 percent",
   "tldr": "OpenAI hit $50 billion in annualized revenue while missing internal growth targets by 20 percent.",
@@ -971,342 +667,6 @@
   ],
   "first_seen": "2026-12-04",
   "last_seen": "2026-12-07"
- },
- {
-  "id": "s-2026-12-04-c398",
-  "headline": "OpenAI misses year-end revenue target by 20 percent as GPT-6.2 demand disappoints",
-  "tldr": "OpenAI falls 20 percent short of its year-end revenue target with annualized revenue stalling at $50 billion on 4 Dec 2026.",
-  "terms": [
-   "year-end_revenue",
-   "revenue_target",
-   "target",
-   "disappoints",
-   "year-end",
-   "revenue",
-   "short",
-   "openai",
-   "missing_year-end",
-   "target_model",
-   "model_disappoints",
-   "falls"
-  ],
-  "events": [
-   {
-    "date": "4 Dec",
-    "text": "OpenAI falls 20 percent short of its year-end revenue target as demand for GPT-6.2 cools.",
-    "cites": []
-   },
-   {
-    "date": "5 Dec",
-    "text": "Annualized revenue stalls at $50 billion, exposing a gap against internal forecasts.",
-    "cites": []
-   }
-  ],
-  "outlets": [
-   {
-    "date": "2026-12-04",
-    "n": 13
-   },
-   {
-    "date": "2026-12-05",
-    "n": 14
-   }
-  ],
-  "dates": [
-   "2026-12-04",
-   "2026-12-05"
-  ],
-  "first_seen": "2026-12-04",
-  "last_seen": "2026-12-05"
- },
- {
-  "id": "s-2026-12-04-c27",
-  "headline": "Türkiye imposes interim measures against Google's AI search features on 3 Dec 2026",
-  "tldr": "Legal 500 reported Türkiye's interim measures against Google's AI search on 3 Dec 2026.",
-  "terms": [
-   "search",
-   "search_becomes",
-   "becomes_answer",
-   "answer_rkiye",
-   "rkiye_interim",
-   "interim_measures",
-   "measures_against",
-   "against_google",
-   "google_ai-powered",
-   "ai-powered_search",
-   "answer",
-   "rkiye"
-  ],
-  "events": [
-   {
-    "date": "4 Dec",
-    "text": "Legal 500 reported Türkiye's interim measures against Google's AI search on 3 Dec 2026.",
-    "cites": []
-   },
-   {
-    "date": "5 Dec",
-    "text": "Legal 500 published details regarding Türkiye's interim measures against Google's AI search features on 3 Dec 2026.",
-    "cites": []
-   }
-  ],
-  "outlets": [
-   {
-    "date": "2026-12-04",
-    "n": 1
-   },
-   {
-    "date": "2026-12-05",
-    "n": 1
-   }
-  ],
-  "dates": [
-   "2026-12-04",
-   "2026-12-05"
-  ],
-  "first_seen": "2026-12-04",
-  "last_seen": "2026-12-05"
- },
- {
-  "id": "s-2026-12-04-c395",
-  "headline": "OpenAI hits a $3B ChatGPT Ads run rate as overall revenue stalls on 4 Dec 2026",
-  "tldr": "OpenAI reached a $3B ChatGPT Ads run rate on 4 Dec 2026.",
-  "terms": [
-   "ads_hit",
-   "hit_$3b",
-   "$3b_run",
-   "rate_openai",
-   "openai_growth",
-   "growth_stalls",
-   "run_rate",
-   "chatgpt_ads",
-   "$3b",
-   "run",
-   "stalls",
-   "hit"
-  ],
-  "events": [
-   {
-    "date": "4 Dec",
-    "text": "OpenAI reached a $3B ChatGPT Ads run rate on 4 Dec 2026.",
-    "cites": []
-   },
-   {
-    "date": "5 Dec",
-    "text": "OpenAI reported a $3B ad run rate while overall revenue growth stalled below fourth-quarter targets.",
-    "cites": []
-   }
-  ],
-  "outlets": [
-   {
-    "date": "2026-12-04",
-    "n": 2
-   },
-   {
-    "date": "2026-12-05",
-    "n": 2
-   }
-  ],
-  "dates": [
-   "2026-12-04",
-   "2026-12-05"
-  ],
-  "first_seen": "2026-12-04",
-  "last_seen": "2026-12-05"
- },
- {
-  "id": "s-2026-12-04-c412",
-  "headline": "Nasdaq falls 1 percent on 4 Dec as OpenAI revenue miss rattles AI stocks",
-  "tldr": "The Nasdaq falls 1 percent on 4 Dec 2026 as OpenAI revenue concerns spark artificial intelligence stock selloffs.",
-  "terms": [
-   "hit_tech",
-   "hit",
-   "concerns_hit",
-   "tech_stocks",
-   "revenue_concerns",
-   "nasdaq",
-   "stocks",
-   "concerns",
-   "tech",
-   "openai_revenue",
-   "falls",
-   "falls_openai"
-  ],
-  "events": [
-   {
-    "date": "4 Dec",
-    "text": "Nasdaq fell 1 percent on 4 December 2026 after reports revealed OpenAI missed internal revenue targets.",
-    "cites": []
-   },
-   {
-    "date": "5 Dec",
-    "text": "Nasdaq futures slide as investors reprice artificial intelligence sector valuations.",
-    "cites": []
-   }
-  ],
-  "outlets": [
-   {
-    "date": "2026-12-04",
-    "n": 7
-   },
-   {
-    "date": "2026-12-05",
-    "n": 14
-   }
-  ],
-  "dates": [
-   "2026-12-04",
-   "2026-12-05"
-  ],
-  "first_seen": "2026-12-04",
-  "last_seen": "2026-12-05"
- },
- {
-  "id": "s-2026-12-05-c532",
-  "headline": "Google gives publishers global access to AI search data as Apple strikes Siri deals on 3 Dec 2026",
-  "tldr": "Google gave publishers global AI search data access and Apple signed Siri publisher deals on 3 Dec 2026.",
-  "terms": [
-   "digest_google",
-   "google_gives",
-   "gives_publishers",
-   "publishers_global",
-   "global_access",
-   "access_search",
-   "search_data",
-   "data_apple",
-   "apple_strikes",
-   "strikes_publisher",
-   "publisher_deals",
-   "deals_power"
-  ],
-  "events": [
-   {
-    "date": "5 Dec",
-    "text": "Google gave publishers global AI search data access and Apple signed Siri publisher deals on 3 Dec 2026.",
-    "cites": []
-   }
-  ],
-  "outlets": [
-   {
-    "date": "2026-12-05",
-    "n": 1
-   }
-  ],
-  "dates": [
-   "2026-12-05"
-  ],
-  "first_seen": "2026-12-05",
-  "last_seen": "2026-12-05"
- },
- {
-  "id": "s-2026-12-05-c55",
-  "headline": "Google removes Shopping ads in Italy on 15 Dec while Brussels targets Meta on scams",
-  "tldr": "Google removes Shopping ads in Italy on 15 Dec as Brussels targets Meta over scam ads on 4 Dec 2026.",
-  "terms": [
-   "ads",
-   "ads_italy",
-   "shopping_ads",
-   "italy",
-   "google",
-   "ads_google",
-   "shopping",
-   "google_temporarily",
-   "temporarily_remove",
-   "remove_shopping",
-   "ads_key",
-   "key_differences"
-  ],
-  "events": [
-   {
-    "date": "5 Dec",
-    "text": "Google removes Shopping ads in Italy on 15 Dec as Brussels targets Meta over scam ads on 4 Dec 2026.",
-    "cites": []
-   }
-  ],
-  "outlets": [
-   {
-    "date": "2026-12-05",
-    "n": 4
-   }
-  ],
-  "dates": [
-   "2026-12-05"
-  ],
-  "first_seen": "2026-12-05",
-  "last_seen": "2026-12-05"
- },
- {
-  "id": "s-2026-12-05-c209",
-  "headline": "Netflix and Amazon compete for advertising dollars as the streaming battle enters its profit era",
-  "tldr": "FXStreet reported Netflix and Amazon compete for advertising dollars on 4 Dec 2026.",
-  "terms": [
-   "streaming_battle",
-   "battle_enters",
-   "enters_profit",
-   "profit_era",
-   "era_netflix",
-   "netflix_amazon",
-   "amazon_compete",
-   "compete_advertising",
-   "advertising_dollars",
-   "compete",
-   "dollars",
-   "battle"
-  ],
-  "events": [
-   {
-    "date": "5 Dec",
-    "text": "FXStreet reported Netflix and Amazon compete for advertising dollars on 4 Dec 2026.",
-    "cites": []
-   }
-  ],
-  "outlets": [
-   {
-    "date": "2026-12-05",
-    "n": 1
-   }
-  ],
-  "dates": [
-   "2026-12-05"
-  ],
-  "first_seen": "2026-12-05",
-  "last_seen": "2026-12-05"
- },
- {
-  "id": "s-2026-12-05-c443",
-  "headline": "OpenAI reported revenue rose from $1.6 billion in 2023 to about $50 billion",
-  "tldr": "OpenAI reported revenue rose from $1.6 billion in 2023 to about $50 billion.",
-  "terms": [
-   "openai_reported",
-   "reported_revenue",
-   "reported",
-   "revenue_rose",
-   "rose_$1.6b",
-   "$1.6b_$50b",
-   "$1.6b",
-   "revenue",
-   "revenue_shortfall",
-   "shortfall_threatens",
-   "threatens_tech",
-   "stock_gains"
-  ],
-  "events": [
-   {
-    "date": "5 Dec",
-    "text": "OpenAI reported revenue rose from $1.6 billion in 2023 to about $50 billion.",
-    "cites": []
-   }
-  ],
-  "outlets": [
-   {
-    "date": "2026-12-05",
-    "n": 2
-   }
-  ],
-  "dates": [
-   "2026-12-05"
-  ],
-  "first_seen": "2026-12-05",
-  "last_seen": "2026-12-05"
  },
  {
   "id": "s-2026-12-05-c455",
@@ -1527,43 +887,6 @@
   "last_seen": "2026-12-06"
  },
  {
-  "id": "s-2026-12-05-c113",
-  "headline": "Google YouTube plans could help revive The Trade Desk growth, according to TipRanks.",
-  "tldr": "TipRanks reported on 4 Dec 2026 that Google's YouTube plans could revive The Trade Desk growth.",
-  "terms": [
-   "google_youtube",
-   "plans_help",
-   "help_revive",
-   "revive_trade",
-   "desk_growth",
-   "youtube_plans",
-   "revive",
-   "plans",
-   "trade_desk",
-   "help",
-   "desk",
-   "trade"
-  ],
-  "events": [
-   {
-    "date": "5 Dec",
-    "text": "TipRanks reported on 4 Dec 2026 that Google's YouTube plans could revive The Trade Desk growth.",
-    "cites": []
-   }
-  ],
-  "outlets": [
-   {
-    "date": "2026-12-05",
-    "n": 1
-   }
-  ],
-  "dates": [
-   "2026-12-05"
-  ],
-  "first_seen": "2026-12-05",
-  "last_seen": "2026-12-05"
- },
- {
   "id": "s-2026-12-05-c208",
   "headline": "Amazon drops A&E from its streaming TV ad publisher list on 4 Dec 2026",
   "tldr": "Amazon drops A&E from its publisher list for streaming TV ads on 4 Dec 2026.",
@@ -1608,43 +931,6 @@
   ],
   "first_seen": "2026-12-05",
   "last_seen": "2026-12-06"
- },
- {
-  "id": "s-2026-12-05-c695",
-  "headline": "Wall Street faces a test as the Fed interest rate outlook impacts US stock market rebounds.",
-  "tldr": "The Federal Reserve interest rate outlook tests US stocks amid payrolls data and upcoming policy updates.",
-  "terms": [
-   "fed_interest",
-   "interest_rate",
-   "rate_outlook",
-   "outlook_set",
-   "set_test",
-   "fed",
-   "interest",
-   "rebound",
-   "test",
-   "set",
-   "rate",
-   "outlook"
-  ],
-  "events": [
-   {
-    "date": "5 Dec",
-    "text": "The Federal Reserve interest rate outlook tests US stocks amid payrolls data and upcoming policy updates.",
-    "cites": []
-   }
-  ],
-  "outlets": [
-   {
-    "date": "2026-12-05",
-    "n": 4
-   }
-  ],
-  "dates": [
-   "2026-12-05"
-  ],
-  "first_seen": "2026-12-05",
-  "last_seen": "2026-12-05"
  },
  {
   "id": "s-2026-12-05-c686",
@@ -1714,43 +1000,6 @@
   "last_seen": "2026-12-08"
  },
  {
-  "id": "s-2026-12-05-c702",
-  "headline": "President Trump says Fed Chair Kevin Warsh called him to praise the U.S. economy",
-  "tldr": "President Trump says Fed Chair Kevin Warsh called him days before a rate decision to praise the economy.",
-  "terms": [
-   "fed_chair",
-   "trump",
-   "trump_fed",
-   "economy",
-   "warsh",
-   "fed",
-   "chair",
-   "interest_rates",
-   "lower_interest",
-   "lower",
-   "rates",
-   "chair_warsh"
-  ],
-  "events": [
-   {
-    "date": "5 Dec",
-    "text": "President Trump says Fed Chair Kevin Warsh called him days before a rate decision to praise the economy.",
-    "cites": []
-   }
-  ],
-  "outlets": [
-   {
-    "date": "2026-12-05",
-    "n": 11
-   }
-  ],
-  "dates": [
-   "2026-12-05"
-  ],
-  "first_seen": "2026-12-05",
-  "last_seen": "2026-12-05"
- },
- {
   "id": "s-2026-12-05-c379",
   "headline": "OpenAI Tells Employees To Prioritize Revenue Over User Growth Ahead Of IPO",
   "tldr": "OpenAI tells employees to prioritize revenue over user growth ahead of its IPO.",
@@ -1796,43 +1045,6 @@
   ],
   "first_seen": "2026-12-05",
   "last_seen": "2026-12-07"
- },
- {
-  "id": "s-2026-12-05-c51",
-  "headline": "IAA Ghana relaunches to demand stronger advertising regulation and expand its membership base",
-  "tldr": "IAA Ghana relaunches to seek stronger advertising regulation and expand membership beyond traditional agencies.",
-  "terms": [
-   "iaa_ghana",
-   "iaa",
-   "ghana",
-   "seeks",
-   "ghana_seeks",
-   "seeks_expand",
-   "expand_membership",
-   "membership_beyond",
-   "beyond_advertising",
-   "advertising_agencies",
-   "ghana_relaunch",
-   "relaunch_advertising"
-  ],
-  "events": [
-   {
-    "date": "5 Dec",
-    "text": "IAA Ghana relaunches to seek stronger advertising regulation and expand membership beyond traditional agencies.",
-    "cites": []
-   }
-  ],
-  "outlets": [
-   {
-    "date": "2026-12-05",
-    "n": 2
-   }
-  ],
-  "dates": [
-   "2026-12-05"
-  ],
-  "first_seen": "2026-12-05",
-  "last_seen": "2026-12-05"
  },
  {
   "id": "s-2026-12-06-c357",
@@ -8472,16 +7684,16 @@
   "terms": [
    "applovin_app",
    "app_stock",
-   "applovin",
    "app",
+   "applovin",
    "criteo_deal",
+   "stock",
    "$1.5_billion",
    "criteo",
    "$1.5",
    "deal",
-   "stock",
-   "billion",
-   "app_jumps"
+   "stock_quote",
+   "quote_price"
   ],
   "events": [
    {
@@ -8498,6 +7710,11 @@
     "date": "19 Dec",
     "text": "Bank of America raises AppLovin's stock price target to $455 amid ongoing deal evaluation.",
     "cites": []
+   },
+   {
+    "date": "20 Dec",
+    "text": "Bank of America raises AppLovin stock price target to $455 amid ongoing deal evaluation.",
+    "cites": []
    }
   ],
   "outlets": [
@@ -8512,15 +7729,20 @@
    {
     "date": "2026-12-19",
     "n": 3
+   },
+   {
+    "date": "2026-12-20",
+    "n": 4
    }
   ],
   "dates": [
    "2026-12-17",
    "2026-12-18",
-   "2026-12-19"
+   "2026-12-19",
+   "2026-12-20"
   ],
   "first_seen": "2026-12-17",
-  "last_seen": "2026-12-19"
+  "last_seen": "2026-12-20"
  },
  {
   "id": "s-2026-12-17-c603",
@@ -9754,22 +8976,27 @@
   "headline": "New York Fed President John Williams states AI investment drives higher interest rates",
   "tldr": "New York Fed President John Williams stated on 18 December 2026 that AI investment drives higher interest rates.",
   "terms": [
+   "williams",
    "fed_williams",
    "higher",
-   "williams",
    "rates",
-   "interest_rates",
-   "higher_interest",
-   "likely",
    "fed",
+   "likely",
+   "williams_rates",
    "rates_likely",
    "likely_move",
    "move_higher",
-   "interest"
+   "interest_rates",
+   "john_williams"
   ],
   "events": [
    {
     "date": "19 Dec",
+    "text": "New York Fed President John Williams stated on 18 December 2026 that AI investment drives higher interest rates.",
+    "cites": []
+   },
+   {
+    "date": "20 Dec",
     "text": "New York Fed President John Williams stated on 18 December 2026 that AI investment drives higher interest rates.",
     "cites": []
    }
@@ -9778,13 +9005,18 @@
    {
     "date": "2026-12-19",
     "n": 6
+   },
+   {
+    "date": "2026-12-20",
+    "n": 7
    }
   ],
   "dates": [
-   "2026-12-19"
+   "2026-12-19",
+   "2026-12-20"
   ],
   "first_seen": "2026-12-19",
-  "last_seen": "2026-12-19"
+  "last_seen": "2026-12-20"
  },
  {
   "id": "s-2026-12-19-c292",
@@ -9941,8 +9173,8 @@
   "terms": [
    "ads_coach",
    "coach",
-   "ads",
    "sellers",
+   "ads",
    "whatsapp-based_ads",
    "amazon_ads",
    "amazon",
@@ -9957,24 +9189,34 @@
     "date": "19 Dec",
     "text": "Amazon Ads launched WhatsApp-based Ads Coach for Indian sellers on 18 Dec 2026.",
     "cites": []
+   },
+   {
+    "date": "20 Dec",
+    "text": "Amazon Ads launched WhatsApp-based Ads Coach for Indian sellers on 18 Dec 2026.",
+    "cites": []
    }
   ],
   "outlets": [
    {
     "date": "2026-12-19",
     "n": 3
+   },
+   {
+    "date": "2026-12-20",
+    "n": 3
    }
   ],
   "dates": [
-   "2026-12-19"
+   "2026-12-19",
+   "2026-12-20"
   ],
   "first_seen": "2026-12-19",
-  "last_seen": "2026-12-19"
+  "last_seen": "2026-12-20"
  },
  {
   "id": "s-2026-12-19-c948",
   "headline": "Reserve Bank of India MPC minutes reveal five members voted for a 50 bps rate hike",
-  "tldr": "Reserve Bank of India MPC minutes show five members voted for a 50 bps rate hike on 18 December 2026.",
+  "tldr": "Reserve Bank of India MPC minutes show a 5-1 vote for a 50 bps rate hike on 18 Dec 2026.",
   "terms": [
    "rbi_mpc",
    "mpc",
@@ -9987,12 +9229,17 @@
    "50-bps_rate",
    "members",
    "rate",
-   "50-bps"
+   "members_voted"
   ],
   "events": [
    {
     "date": "19 Dec",
     "text": "Reserve Bank of India MPC minutes show five members voted for a 50 bps rate hike on 18 December 2026.",
+    "cites": []
+   },
+   {
+    "date": "20 Dec",
+    "text": "MPC minutes reveal dissenting votes and detailed inflation projections.",
     "cites": []
    }
   ],
@@ -10000,13 +9247,18 @@
    {
     "date": "2026-12-19",
     "n": 8
+   },
+   {
+    "date": "2026-12-20",
+    "n": 8
    }
   ],
   "dates": [
-   "2026-12-19"
+   "2026-12-19",
+   "2026-12-20"
   ],
   "first_seen": "2026-12-19",
-  "last_seen": "2026-12-19"
+  "last_seen": "2026-12-20"
  },
  {
   "id": "s-2026-12-19-c60",
@@ -10091,18 +9343,23 @@
    "meta",
    "facebook_instagram",
    "facebook",
-   "meta_muse",
-   "use_muse",
    "instagram",
+   "use_muse",
    "meta_use",
-   "use",
-   "ads",
+   "meta_muse",
    "instagram_ads",
-   "muse_chats"
+   "muse_chats",
+   "ads",
+   "use"
   ],
   "events": [
    {
     "date": "19 Dec",
+    "text": "Meta uses Muse AI chat conversations to personalize Facebook and Instagram ads by 31 March.",
+    "cites": []
+   },
+   {
+    "date": "20 Dec",
     "text": "Meta uses Muse AI chat conversations to personalize Facebook and Instagram ads by 31 March.",
     "cites": []
    }
@@ -10111,13 +9368,18 @@
    {
     "date": "2026-12-19",
     "n": 24
+   },
+   {
+    "date": "2026-12-20",
+    "n": 20
    }
   ],
   "dates": [
-   "2026-12-19"
+   "2026-12-19",
+   "2026-12-20"
   ],
   "first_seen": "2026-12-19",
-  "last_seen": "2026-12-19"
+  "last_seen": "2026-12-20"
  },
  {
   "id": "s-2026-12-19-c560",
@@ -10602,8 +9864,8 @@
  },
  {
   "id": "s-2026-12-19-c152",
-  "headline": "Trade Desk retires Solimar and launches Kokai platform as valuation questions return",
-  "tldr": "Trade Desk retires Solimar and launches Kokai while valuation questions persist.",
+  "headline": "The Trade Desk retires Solimar and launches Kokai platform as valuation questions return",
+  "tldr": "The Trade Desk retires Solimar and launches Kokai while valuation questions persist.",
   "terms": [
    "trade",
    "desk_ttd",
@@ -10623,19 +9885,29 @@
     "date": "19 Dec",
     "text": "Trade Desk retires Solimar and launches Kokai while valuation questions persist.",
     "cites": []
+   },
+   {
+    "date": "20 Dec",
+    "text": "Yahoo Finance reports valuation questions return alongside the Solimar retirement and Kokai rollout.",
+    "cites": []
    }
   ],
   "outlets": [
    {
     "date": "2026-12-19",
     "n": 4
+   },
+   {
+    "date": "2026-12-20",
+    "n": 4
    }
   ],
   "dates": [
-   "2026-12-19"
+   "2026-12-19",
+   "2026-12-20"
   ],
   "first_seen": "2026-12-19",
-  "last_seen": "2026-12-19"
+  "last_seen": "2026-12-20"
  },
  {
   "id": "s-2026-12-19-c254",
@@ -10681,8 +9953,8 @@
   "terms": [
    "supermetrics_joins",
    "joins_chatgpt",
-   "chatgpt_marketing",
    "supermetrics",
+   "chatgpt_marketing",
    "joins",
    "chatgpt",
    "marketing",
@@ -10697,24 +9969,34 @@
     "date": "19 Dec",
     "text": "Supermetrics joins ChatGPT for Marketing as a launch partner on 18 Dec 2026.",
     "cites": []
+   },
+   {
+    "date": "20 Dec",
+    "text": "Supermetrics joins ChatGPT for Marketing as a launch partner on 18 Dec 2026.",
+    "cites": []
    }
   ],
   "outlets": [
    {
     "date": "2026-12-19",
     "n": 2
+   },
+   {
+    "date": "2026-12-20",
+    "n": 2
    }
   ],
   "dates": [
-   "2026-12-19"
+   "2026-12-19",
+   "2026-12-20"
   ],
   "first_seen": "2026-12-19",
-  "last_seen": "2026-12-19"
+  "last_seen": "2026-12-20"
  },
  {
   "id": "s-2026-12-19-c789",
-  "headline": "RBI Governor Sanjay Malhotra rules out rate cuts on 18 Dec 2026 amid inflation",
-  "tldr": "RBI Governor Sanjay Malhotra ruled out rate cuts on 18 Dec 2026, citing inflation above 4 percent.",
+  "headline": "RBI Governor Sanjay Malhotra rules out rate cuts as inflation exceeds 4 percent",
+  "tldr": "RBI Governor Sanjay Malhotra ruled out rate cuts on 18 Dec 2026 due to inflation.",
   "terms": [
    "off_table",
    "preset_path",
@@ -10734,19 +10016,29 @@
     "date": "19 Dec",
     "text": "RBI Governor Sanjay Malhotra ruled out rate cuts on 18 Dec 2026, citing inflation above 4 percent.",
     "cites": []
+   },
+   {
+    "date": "20 Dec",
+    "text": "RBI Governor Sanjay Malhotra confirmed on 18 Dec 2026 that monetary policy follows no preset path.",
+    "cites": []
    }
   ],
   "outlets": [
    {
     "date": "2026-12-19",
     "n": 5
+   },
+   {
+    "date": "2026-12-20",
+    "n": 5
    }
   ],
   "dates": [
-   "2026-12-19"
+   "2026-12-19",
+   "2026-12-20"
   ],
   "first_seen": "2026-12-19",
-  "last_seen": "2026-12-19"
+  "last_seen": "2026-12-20"
  },
  {
   "id": "s-2026-12-19-c14",
@@ -10758,11 +10050,11 @@
    "acquihires",
    "doj",
    "reverse",
+   "ftc",
    "doj_target",
    "target_reverse",
    "acquihires_talent",
    "talent_wars",
-   "ftc",
    "doj_reverse",
    "acquihires_need"
   ],
@@ -10771,19 +10063,29 @@
     "date": "19 Dec",
     "text": "The FTC and DOJ declare that reverse acquihires require formal antitrust review.",
     "cites": []
+   },
+   {
+    "date": "20 Dec",
+    "text": "Federal agencies formalize antitrust scrutiny for tech deals combining employee hiring and technology licensing.",
+    "cites": []
    }
   ],
   "outlets": [
    {
     "date": "2026-12-19",
     "n": 3
+   },
+   {
+    "date": "2026-12-20",
+    "n": 3
    }
   ],
   "dates": [
-   "2026-12-19"
+   "2026-12-19",
+   "2026-12-20"
   ],
   "first_seen": "2026-12-19",
-  "last_seen": "2026-12-19"
+  "last_seen": "2026-12-20"
  },
  {
   "id": "s-2026-12-19-c308",
@@ -10935,8 +10237,8 @@
  },
  {
   "id": "s-2026-12-19-c229",
-  "headline": "OpenAI enters marketing with ChatGPT while Anthropic exposes $390 army ads",
-  "tldr": "OpenAI expands ChatGPT into marketing while Anthropic exposes $390 army job ads on 19 Dec 2026.",
+  "headline": "OpenAI enters marketing with ChatGPT while Anthropic exposes $390 army job ads",
+  "tldr": "OpenAI expands ChatGPT into marketing and Anthropic exposes $390 army job ads on 19 December 2026.",
   "terms": [
    "job_ads",
    "$390",
@@ -10956,18 +10258,324 @@
     "date": "19 Dec",
     "text": "OpenAI expands ChatGPT into marketing while Anthropic exposes $390 army job ads on 19 Dec 2026.",
     "cites": []
+   },
+   {
+    "date": "20 Dec",
+    "text": "OpenAI enters marketing applications and Anthropic publishes specific military ad spend metrics.",
+    "cites": []
    }
   ],
   "outlets": [
    {
     "date": "2026-12-19",
     "n": 1
+   },
+   {
+    "date": "2026-12-20",
+    "n": 1
    }
   ],
   "dates": [
-   "2026-12-19"
+   "2026-12-19",
+   "2026-12-20"
   ],
   "first_seen": "2026-12-19",
-  "last_seen": "2026-12-19"
+  "last_seen": "2026-12-20"
+ },
+ {
+  "id": "s-2026-12-20-c702",
+  "headline": "Donald Trump criticizes Fed Chair Kevin Warsh over interest rate hikes as Bank of England holds at 4%",
+  "tldr": "Donald Trump criticized Fed Chair Kevin Warsh over interest rate hikes while the Bank of England held rates at 4%.",
+  "terms": [
+   "chair_kevin",
+   "fed_chair",
+   "kevin_warsh",
+   "chair",
+   "kevin",
+   "warsh",
+   "trump",
+   "trump_lashes",
+   "lashes_hand-picked",
+   "hand-picked_fed",
+   "warsh_fumes",
+   "fumes_interest"
+  ],
+  "events": [
+   {
+    "date": "20 Dec",
+    "text": "Donald Trump criticized Fed Chair Kevin Warsh over interest rate hikes while the Bank of England held rates at 4%.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-20",
+    "n": 4
+   }
+  ],
+  "dates": [
+   "2026-12-20"
+  ],
+  "first_seen": "2026-12-20",
+  "last_seen": "2026-12-20"
+ },
+ {
+  "id": "s-2026-12-20-c467",
+  "headline": "OpenAI launches ChatGPT for Marketing with 48 app connectors ahead of IPO",
+  "tldr": "OpenAI launched ChatGPT for Marketing on 18 Dec 2026 with 48 app connectors to automate campaign tasks.",
+  "terms": [
+   "chatgpt_marketing",
+   "introduces_chatgpt",
+   "openai_introduces",
+   "chatgpt",
+   "marketing",
+   "introduces",
+   "openai",
+   "marketing_plugs",
+   "plugs_tools",
+   "tools_adobe",
+   "marketing_app",
+   "app_connectors"
+  ],
+  "events": [
+   {
+    "date": "20 Dec",
+    "text": "OpenAI launched ChatGPT for Marketing on 18 Dec 2026 with 48 app connectors to automate campaign tasks.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-20",
+    "n": 9
+   }
+  ],
+  "dates": [
+   "2026-12-20"
+  ],
+  "first_seen": "2026-12-20",
+  "last_seen": "2026-12-20"
+ },
+ {
+  "id": "s-2026-12-20-c692",
+  "headline": "Trump states he wants to fire Fed rate-hike hawk Lisa Cook",
+  "tldr": "Donald Trump stated on 19 Dec 2026 that he wants to fire Federal Reserve Governor Lisa Cook.",
+  "terms": [
+   "cook",
+   "trump",
+   "lisa_cook",
+   "fed",
+   "trump_wants",
+   "wants_fed",
+   "cook_hassett",
+   "lisa",
+   "fed_cook",
+   "wants",
+   "fed_governor",
+   "governor_lisa"
+  ],
+  "events": [
+   {
+    "date": "20 Dec",
+    "text": "Donald Trump stated on 19 Dec 2026 that he wants to fire Federal Reserve Governor Lisa Cook.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-20",
+    "n": 5
+   }
+  ],
+  "dates": [
+   "2026-12-20"
+  ],
+  "first_seen": "2026-12-20",
+  "last_seen": "2026-12-20"
+ },
+ {
+  "id": "s-2026-12-20-c262",
+  "headline": "Meta rolls out Muse Interests across apps to target ads",
+  "tldr": "Meta launched Muse Interests on 19 Dec 2026 to share user preferences across apps for ad targeting.",
+  "terms": [
+   "across_apps",
+   "apps",
+   "share",
+   "share_muse",
+   "data_across",
+   "apps_improve",
+   "improve_targeting",
+   "across",
+   "muse_data",
+   "muse",
+   "improve",
+   "meta"
+  ],
+  "events": [
+   {
+    "date": "20 Dec",
+    "text": "Meta launched Muse Interests on 19 Dec 2026 to share user preferences across apps for ad targeting.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-20",
+    "n": 3
+   }
+  ],
+  "dates": [
+   "2026-12-20"
+  ],
+  "first_seen": "2026-12-20",
+  "last_seen": "2026-12-20"
+ },
+ {
+  "id": "s-2026-12-20-c235",
+  "headline": "Amazon ad API reviews ads before they exist and forgets them in an hour",
+  "tldr": "Amazon's ad API now reviews ads before they exist, then forgets in an hour.",
+  "terms": [
+   "api_now",
+   "amazon_api",
+   "api",
+   "now_reviews",
+   "reviews_ads",
+   "ads_exist",
+   "exist_forgets",
+   "forgets_hour",
+   "amazon",
+   "now",
+   "now_finds",
+   "finds_products"
+  ],
+  "events": [
+   {
+    "date": "20 Dec",
+    "text": "Amazon's ad API now reviews ads before they exist, then forgets in an hour.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-20",
+    "n": 1
+   }
+  ],
+  "dates": [
+   "2026-12-20"
+  ],
+  "first_seen": "2026-12-20",
+  "last_seen": "2026-12-20"
+ },
+ {
+  "id": "s-2026-12-20-c301",
+  "headline": "Google raises Local Services Ads costs as conversion rates improve across ad formats",
+  "tldr": "Google increases Local Services Ads costs as conversion rates improve in December 2026.",
+  "terms": [
+   "google_ads",
+   "google",
+   "costs",
+   "ads",
+   "costs_google",
+   "ads_rise",
+   "rise_conversions",
+   "conversions_improve",
+   "google_local",
+   "local_services",
+   "services_ads",
+   "ads_costs"
+  ],
+  "events": [
+   {
+    "date": "20 Dec",
+    "text": "Google increases Local Services Ads costs as conversion rates improve in December 2026.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-20",
+    "n": 2
+   }
+  ],
+  "dates": [
+   "2026-12-20"
+  ],
+  "first_seen": "2026-12-20",
+  "last_seen": "2026-12-20"
+ },
+ {
+  "id": "s-2026-12-20-c637",
+  "headline": "US stock indices rally led by Nvidia gains despite Micron earnings sell-off on 18 Dec 2026",
+  "tldr": "Nvidia jumps 12% and lifts the Nasdaq 4.1% on 18 Dec 2026 despite Micron's earnings sell-off.",
+  "terms": [
+   "stock_market",
+   "market_rally",
+   "micron_earnings",
+   "rally",
+   "market",
+   "earnings",
+   "stock",
+   "micron",
+   "earnings_test",
+   "test_tech-fueled",
+   "tech-fueled_stock",
+   "rally_nvidia"
+  ],
+  "events": [
+   {
+    "date": "20 Dec",
+    "text": "Nvidia jumps 12% and lifts the Nasdaq 4.1% on 18 Dec 2026 despite Micron's earnings sell-off.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-20",
+    "n": 3
+   }
+  ],
+  "dates": [
+   "2026-12-20"
+  ],
+  "first_seen": "2026-12-20",
+  "last_seen": "2026-12-20"
+ },
+ {
+  "id": "s-2026-12-20-c323",
+  "headline": "Bank of America raises AppLovin price target to $455 after Criteo transaction",
+  "tldr": "Bank of America raises AppLovin's price target to $455 on 18 December 2026 following a Criteo transaction.",
+  "terms": [
+   "target_raised",
+   "stock_price",
+   "applovin_stock",
+   "target",
+   "price_target",
+   "bofa",
+   "stock",
+   "raised",
+   "price",
+   "stock_bofa",
+   "bofa_raises",
+   "raises_target"
+  ],
+  "events": [
+   {
+    "date": "20 Dec",
+    "text": "Bank of America raises AppLovin's price target to $455 on 18 December 2026 following a Criteo transaction.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-20",
+    "n": 2
+   }
+  ],
+  "dates": [
+   "2026-12-20"
+  ],
+  "first_seen": "2026-12-20",
+  "last_seen": "2026-12-20"
  }
 ]
