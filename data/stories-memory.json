@@ -8467,21 +8467,21 @@
  },
  {
   "id": "s-2026-12-17-c89",
-  "headline": "AppLovin makes a $1.5 billion cash offer to acquire Criteo at $27.50 a share",
+  "headline": "AppLovin pursues a $1.5 billion cash acquisition of Criteo at $27.50 per share",
   "tldr": "AppLovin offers $1.5 billion in cash to acquire Criteo at $27.50 per share on 16 December 2026.",
   "terms": [
-   "criteo",
-   "$1.5_billion",
    "criteo_deal",
-   "applovin",
-   "$1.5",
+   "criteo",
    "deal",
-   "billion",
-   "billion_criteo",
-   "applovin_criteo",
+   "applovin",
    "applovin_app",
-   "offer",
-   "accelerate"
+   "$1.5_billion",
+   "$1.5",
+   "app_jumps",
+   "jumps_proposed",
+   "proposed_criteo",
+   "billion",
+   "app"
   ],
   "events": [
    {
@@ -8496,7 +8496,7 @@
    },
    {
     "date": "19 Dec",
-    "text": "Analysts from HSBC, Morgan Stanley, and Oppenheimer lift target prices and weigh in on the strategic rationale for the deal.",
+    "text": "Bank of America raises AppLovin's stock price target to $455 while analysts evaluate the advertising base expansion.",
     "cites": []
    }
   ],
@@ -8511,7 +8511,7 @@
    },
    {
     "date": "2026-12-19",
-    "n": 16
+    "n": 4
    }
   ],
   "dates": [
@@ -8561,21 +8561,21 @@
  },
  {
   "id": "s-2026-12-17-c660",
-  "headline": "Google agrees to a $1 billion FTC settlement and permits schools to disable AI search",
-  "tldr": "Google agreed to pay $1 billion and let schools turn off AI search in an FTC settlement.",
+  "headline": "Google settles FTC probe for $1 billion and permits schools to disable AI search",
+  "tldr": "Google agrees to a $1 billion FTC settlement and lets schools disable AI search features on 18 December 2026.",
   "terms": [
-   "schools",
-   "let_schools",
-   "ftc_settlement",
-   "settlement",
-   "google",
-   "let",
    "google_let",
    "turn_off",
-   "ftc",
+   "let",
+   "turn",
    "off",
    "schools_turn",
-   "search"
+   "off_features",
+   "features_following",
+   "following_billion",
+   "billion_settlement",
+   "let_schools",
+   "google"
   ],
   "events": [
    {
@@ -8587,6 +8587,11 @@
     "date": "18 Dec",
     "text": "Google agreed to pay $1 billion and let schools turn off AI search in an FTC settlement.",
     "cites": []
+   },
+   {
+    "date": "19 Dec",
+    "text": "Google launches a specific educational search version without AI features while advocacy groups demand wider opt-out controls.",
+    "cites": []
    }
   ],
   "outlets": [
@@ -8597,14 +8602,19 @@
    {
     "date": "2026-12-18",
     "n": 25
+   },
+   {
+    "date": "2026-12-19",
+    "n": 4
    }
   ],
   "dates": [
    "2026-12-17",
-   "2026-12-18"
+   "2026-12-18",
+   "2026-12-19"
   ],
   "first_seen": "2026-12-17",
-  "last_seen": "2026-12-18"
+  "last_seen": "2026-12-19"
  },
  {
   "id": "s-2026-12-17-c611",
@@ -9741,13 +9751,13 @@
  },
  {
   "id": "s-2026-12-19-c811",
-  "headline": "New York Fed President John Williams states AI investment drives inflation and higher interest rates",
+  "headline": "New York Fed President John Williams states AI investment drives higher interest rates",
   "tldr": "New York Fed President John Williams stated on 18 December 2026 that AI investment drives higher interest rates.",
   "terms": [
    "williams",
    "fed_williams",
-   "rates",
    "fed",
+   "rates",
    "higher",
    "likely",
    "williams_rates",
@@ -9815,33 +9825,33 @@
  },
  {
   "id": "s-2026-12-19-c835",
-  "headline": "Bank of Japan raises interest rates to 1.5 percent while Fed and BOE adjust policy",
-  "tldr": "The Bank of Japan raises interest rates to 1.5% on 18 Dec 2026, reaching a 31-year high.",
+  "headline": "Bank of Japan raises interest rates to 1.5 percent on 18 Dec 2026",
+  "tldr": "The Bank of Japan raised interest rates to 1.5% on 18 Dec 2026, reaching a 31-year high.",
   "terms": [
+   "bank",
    "interest_rates",
-   "raises_interest",
    "interest",
    "rates",
-   "bank",
-   "raises",
-   "fed_raises",
-   "fed",
    "rates_31-year",
    "31-year_high",
+   "bank_england",
    "japan_raises",
-   "bank_england"
+   "bank_japan",
+   "31-year",
+   "england",
+   "high"
   ],
   "events": [
    {
     "date": "19 Dec",
-    "text": "The Bank of Japan raises interest rates to 1.5% on 18 Dec 2026, reaching a 31-year high.",
+    "text": "The Bank of Japan raised interest rates to 1.5% on 18 Dec 2026, reaching a 31-year high.",
     "cites": []
    }
   ],
   "outlets": [
    {
     "date": "2026-12-19",
-    "n": 9
+    "n": 7
    }
   ],
   "dates": [
@@ -9889,8 +9899,8 @@
  },
  {
   "id": "s-2026-12-19-c3",
-  "headline": "DoorDash acquires Instacart for $17B as Dollar General expands retail media networks",
-  "tldr": "DoorDash acquires Instacart for $17B on 29 Oct 2026 while Dollar General expands off-site ads.",
+  "headline": "Dollar General expands retail media to off-site advertising as consolidation continues",
+  "tldr": "Dollar General expands retail media to off-site advertising on 18 Dec 2026.",
   "terms": [
    "retail_media",
    "retail",
@@ -9902,20 +9912,20 @@
    "key_account",
    "account_manager",
    "manager_retail",
-   "media_wasn",
-   "wasn_focus"
+   "surfside",
+   "advertising"
   ],
   "events": [
    {
     "date": "19 Dec",
-    "text": "DoorDash acquires Instacart for $17B on 29 Oct 2026 while Dollar General expands off-site ads.",
+    "text": "Dollar General expands retail media to off-site advertising on 18 Dec 2026.",
     "cites": []
    }
   ],
   "outlets": [
    {
     "date": "2026-12-19",
-    "n": 6
+    "n": 4
    }
   ],
   "dates": [
@@ -10000,33 +10010,33 @@
  },
  {
   "id": "s-2026-12-19-c60",
-  "headline": "Wedbush downgrades Criteo to Neutral while HSBC raises AppLovin target to $528",
-  "tldr": "Wedbush downgrades Criteo to Neutral and raises its price target to $27.50 on 18 Dec 2026.",
+  "headline": "Wedbush downgrades Criteo to Neutral and raises its price target to $27.50",
+  "tldr": "Wedbush downgraded Criteo to Neutral and raised its price target to $27.50 on 18 Dec 2026.",
   "terms": [
-   "criteo_s.a",
+   "price_target",
+   "wedbush",
    "wedbush_downgrades",
    "downgrades_criteo",
+   "target",
    "criteo",
-   "s.a",
-   "crto",
+   "downgraded",
+   "price",
    "downgrades",
    "neutral",
-   "wedbush",
-   "crto_ibta",
-   "ibta_criteo",
-   "s.a_ibotta"
+   "criteo_downgraded",
+   "downgraded_wedbush"
   ],
   "events": [
    {
     "date": "19 Dec",
-    "text": "Wedbush downgrades Criteo to Neutral and raises its price target to $27.50 on 18 Dec 2026.",
+    "text": "Wedbush downgraded Criteo to Neutral and raised its price target to $27.50 on 18 Dec 2026.",
     "cites": []
    }
   ],
   "outlets": [
    {
     "date": "2026-12-19",
-    "n": 4
+    "n": 3
    }
   ],
   "dates": [
@@ -10148,8 +10158,8 @@
  },
  {
   "id": "s-2026-12-19-c451",
-  "headline": "OpenAI launches ChatGPT for Marketing to automate campaign creation and management",
-  "tldr": "OpenAI launched ChatGPT for Marketing on 18 December 2026 with Supermetrics as a launch partner.",
+  "headline": "OpenAI launches ChatGPT for Marketing on 18 Dec 2026 with Supermetrics as partner",
+  "tldr": "OpenAI launched ChatGPT for Marketing on 18 Dec 2026 with Supermetrics as a launch partner.",
   "terms": [
    "openai_connects",
    "connects_marketing",
@@ -10160,21 +10170,21 @@
    "budget_changes",
    "marketing_tools",
    "connects",
-   "budget",
    "tools",
-   "files"
+   "files",
+   "changes"
   ],
   "events": [
    {
     "date": "19 Dec",
-    "text": "OpenAI launched ChatGPT for Marketing on 18 December 2026 with Supermetrics as a launch partner.",
+    "text": "OpenAI launched ChatGPT for Marketing on 18 Dec 2026 with Supermetrics as a launch partner.",
     "cites": []
    }
   ],
   "outlets": [
    {
     "date": "2026-12-19",
-    "n": 7
+    "n": 1
    }
   ],
   "dates": [
@@ -10360,6 +10370,376 @@
    {
     "date": "2026-12-19",
     "n": 3
+   }
+  ],
+  "dates": [
+   "2026-12-19"
+  ],
+  "first_seen": "2026-12-19",
+  "last_seen": "2026-12-19"
+ },
+ {
+  "id": "s-2026-12-19-c221",
+  "headline": "Meta launches Muse AI data sharing to power Facebook and Instagram ad targeting",
+  "tldr": "Meta deploys its Muse AI agent to share chat preference summaries with Facebook and Instagram ad systems on 19 December 2026.",
+  "terms": [
+   "meta_muse",
+   "muse",
+   "meta",
+   "muse_interests",
+   "interests",
+   "share",
+   "agent_small",
+   "small_business",
+   "interests_personalization",
+   "personalization_works",
+   "muse_agent",
+   "muse_share"
+  ],
+  "events": [
+   {
+    "date": "19 Dec",
+    "text": "Meta deploys its Muse AI agent to share chat preference summaries with Facebook and Instagram ad systems on 19 December 2026.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-19",
+    "n": 16
+   }
+  ],
+  "dates": [
+   "2026-12-19"
+  ],
+  "first_seen": "2026-12-19",
+  "last_seen": "2026-12-19"
+ },
+ {
+  "id": "s-2026-12-19-c339",
+  "headline": "Google pushed Gemini to children despite internal safety warnings, alleges FTC complaint",
+  "tldr": "An FTC complaint alleges Google pushed Gemini to children despite internal safety warnings on 18 December 2026.",
+  "terms": [
+   "google_pushed",
+   "pushed_gemini",
+   "gemini_children",
+   "children_despite",
+   "despite_internal",
+   "internal_safety",
+   "safety_warnings",
+   "warnings_alleges",
+   "alleges_ftc",
+   "ftc_complaint",
+   "warnings",
+   "alleges"
+  ],
+  "events": [
+   {
+    "date": "19 Dec",
+    "text": "An FTC complaint alleges Google pushed Gemini to children despite internal safety warnings on 18 December 2026.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-19",
+    "n": 1
+   }
+  ],
+  "dates": [
+   "2026-12-19"
+  ],
+  "first_seen": "2026-12-19",
+  "last_seen": "2026-12-19"
+ },
+ {
+  "id": "s-2026-12-19-c43",
+  "headline": "FTC and DOJ tighten antitrust scrutiny on reverse acquihires combining hiring and tech licensing",
+  "tldr": "FTC and DOJ issue a policy statement requiring antitrust review for reverse acquihires.",
+  "terms": [
+   "doj_tighten",
+   "tighten_antitrust",
+   "antitrust_scrutiny",
+   "scrutiny_tech",
+   "tech_deals",
+   "deals_combining",
+   "combining_employee",
+   "employee_hiring",
+   "hiring_technology",
+   "technology_licensing",
+   "ftc_doj",
+   "tighten"
+  ],
+  "events": [
+   {
+    "date": "19 Dec",
+    "text": "FTC and DOJ issue a policy statement requiring antitrust review for reverse acquihires.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-19",
+    "n": 3
+   }
+  ],
+  "dates": [
+   "2026-12-19"
+  ],
+  "first_seen": "2026-12-19",
+  "last_seen": "2026-12-19"
+ },
+ {
+  "id": "s-2026-12-19-c256",
+  "headline": "HSBC raises AppLovin target price to $528 following Criteo acquisition plans",
+  "tldr": "HSBC raises AppLovin target price to $528 after Criteo acquisition news.",
+  "terms": [
+   "hsbc_applovin",
+   "applovin_acquisition",
+   "criteo_expected",
+   "expected_disruptive",
+   "disruptive_impact",
+   "impact_e-commerce",
+   "e-commerce_advertising",
+   "advertising_expansion",
+   "expansion_target",
+   "price_raised",
+   "raised_significantly",
+   "significantly_$528"
+  ],
+  "events": [
+   {
+    "date": "19 Dec",
+    "text": "HSBC raises AppLovin target price to $528 after Criteo acquisition news.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-19",
+    "n": 1
+   }
+  ],
+  "dates": [
+   "2026-12-19"
+  ],
+  "first_seen": "2026-12-19",
+  "last_seen": "2026-12-19"
+ },
+ {
+  "id": "s-2026-12-19-c345",
+  "headline": "OpenAI launches ChatGPT for Marketing with integrations across advertising and analytics platforms",
+  "tldr": "OpenAI launches ChatGPT for Marketing on 18 Dec 2026 to automate campaigns.",
+  "terms": [
+   "openai_launches",
+   "launches_chatgpt",
+   "chatgpt_marketing",
+   "launches",
+   "marketing_automate",
+   "automate_campaign",
+   "campaign_creation",
+   "creation_management",
+   "marketing_integrations",
+   "integrations_across",
+   "across_advertising",
+   "advertising_analytics"
+  ],
+  "events": [
+   {
+    "date": "19 Dec",
+    "text": "OpenAI launches ChatGPT for Marketing on 18 Dec 2026 to automate campaigns.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-19",
+    "n": 5
+   }
+  ],
+  "dates": [
+   "2026-12-19"
+  ],
+  "first_seen": "2026-12-19",
+  "last_seen": "2026-12-19"
+ },
+ {
+  "id": "s-2026-12-19-c589",
+  "headline": "Amazon says FTC dark patterns charges violate the First Amendment in 13 Jun filing",
+  "tldr": "Amazon files a First Amendment defense against FTC dark patterns charges on 13 Jun 2024.",
+  "terms": [
+   "dark_patterns",
+   "dark",
+   "patterns",
+   "ftc_brings",
+   "brings_dark",
+   "patterns_light",
+   "ftc",
+   "ftc_dark",
+   "patterns_charges",
+   "charges_violate",
+   "violate_first",
+   "first_amendment"
+  ],
+  "events": [
+   {
+    "date": "19 Dec",
+    "text": "Amazon files a First Amendment defense against FTC dark patterns charges on 13 Jun 2024.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-19",
+    "n": 2
+   }
+  ],
+  "dates": [
+   "2026-12-19"
+  ],
+  "first_seen": "2026-12-19",
+  "last_seen": "2026-12-19"
+ },
+ {
+  "id": "s-2026-12-19-c152",
+  "headline": "Trade Desk retires Solimar and launches Kokai platform amid valuation questions",
+  "tldr": "Trade Desk retires Solimar as Kokai takes over, while valuation questions persist.",
+  "terms": [
+   "desk_ttd",
+   "trade_desk",
+   "ttd",
+   "desk",
+   "trade",
+   "ttd_5.7%",
+   "5.7%_value",
+   "value_$83.93",
+   "$83.93_$15.50",
+   "stock_looks",
+   "looks_cheap",
+   "cheap_85%"
+  ],
+  "events": [
+   {
+    "date": "19 Dec",
+    "text": "Trade Desk retires Solimar as Kokai takes over, while valuation questions persist.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-19",
+    "n": 3
+   }
+  ],
+  "dates": [
+   "2026-12-19"
+  ],
+  "first_seen": "2026-12-19",
+  "last_seen": "2026-12-19"
+ },
+ {
+  "id": "s-2026-12-19-c254",
+  "headline": "AppLovin Criteo deal could accelerate consumer advertising opportunity, UBS says",
+  "tldr": "AppLovin's Criteo deal accelerates consumer advertising, according to UBS on 18 Dec 2026.",
+  "terms": [
+   "applovin_criteo",
+   "deal_accelerate",
+   "accelerate_consumer",
+   "consumer_advertising",
+   "advertising_opportunity",
+   "opportunity_ubs",
+   "criteo_deal",
+   "ubs",
+   "accelerate",
+   "opportunity",
+   "deal",
+   "consumer"
+  ],
+  "events": [
+   {
+    "date": "19 Dec",
+    "text": "AppLovin's Criteo deal accelerates consumer advertising, according to UBS on 18 Dec 2026.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-19",
+    "n": 1
+   }
+  ],
+  "dates": [
+   "2026-12-19"
+  ],
+  "first_seen": "2026-12-19",
+  "last_seen": "2026-12-19"
+ },
+ {
+  "id": "s-2026-12-19-c475",
+  "headline": "Supermetrics joins ChatGPT for Marketing as a launch partner on 18 Dec 2026",
+  "tldr": "Supermetrics joins ChatGPT for Marketing as a launch partner on 18 Dec 2026.",
+  "terms": [
+   "supermetrics_joins",
+   "joins_chatgpt",
+   "chatgpt_marketing",
+   "supermetrics",
+   "joins",
+   "chatgpt",
+   "marketing",
+   "marketing_launch",
+   "partner_bringing",
+   "bringing_campaign",
+   "campaign_analysis",
+   "analysis_execution"
+  ],
+  "events": [
+   {
+    "date": "19 Dec",
+    "text": "Supermetrics joins ChatGPT for Marketing as a launch partner on 18 Dec 2026.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-19",
+    "n": 2
+   }
+  ],
+  "dates": [
+   "2026-12-19"
+  ],
+  "first_seen": "2026-12-19",
+  "last_seen": "2026-12-19"
+ },
+ {
+  "id": "s-2026-12-19-c789",
+  "headline": "RBI Governor Sanjay Malhotra rules out rate cuts on 18 Dec 2026 amid inflation",
+  "tldr": "RBI Governor Sanjay Malhotra ruled out rate cuts on 18 Dec 2026, citing inflation above 4%.",
+  "terms": [
+   "off_table",
+   "preset_path",
+   "rate_cuts",
+   "path",
+   "preset",
+   "table_now",
+   "now_preset",
+   "table",
+   "rbi",
+   "cuts",
+   "malhotra",
+   "off"
+  ],
+  "events": [
+   {
+    "date": "19 Dec",
+    "text": "RBI Governor Sanjay Malhotra ruled out rate cuts on 18 Dec 2026, citing inflation above 4%.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-19",
+    "n": 12
    }
   ],
   "dates": [
