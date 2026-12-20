@@ -1,82 +1,5 @@
 [
  {
-  "id": "s-2026-11-30-c464",
-  "headline": "US Federal Reserve set to raise interest rates on 9 Dec",
-  "tldr": "The US Federal Reserve prepares to raise interest rates on 9 Dec despite weak jobs data.",
-  "terms": [
-   "rate_hike",
-   "fed_rate",
-   "hike",
-   "fed",
-   "jobs",
-   "rate",
-   "jobs_unlikely",
-   "unlikely_derail",
-   "derail_fed",
-   "hike_seen",
-   "seen_next",
-   "next_two"
-  ],
-  "events": [
-   {
-    "date": "6 Dec",
-    "text": "Global financial markets price in the confirmed 9 Dec Federal Reserve rate hike despite disappointing November jobs data.",
-    "cites": []
-   }
-  ],
-  "outlets": [
-   {
-    "date": "2026-12-06",
-    "n": 8
-   }
-  ],
-  "dates": [
-   "2026-11-30",
-   "2026-12-02",
-   "2026-12-06"
-  ],
-  "first_seen": "2026-11-30",
-  "last_seen": "2026-12-06"
- },
- {
-  "id": "s-2026-12-01-c31",
-  "headline": "Google shares AI Search click data with UK publishers via Search Console",
-  "tldr": "Google begins sharing AI Search click data with UK publishers through Search Console.",
-  "terms": [
-   "search_console",
-   "console",
-   "console_traffic",
-   "traffic_features",
-   "google_search",
-   "search",
-   "google",
-   "features",
-   "click_metrics",
-   "metrics_explained",
-   "explained_search",
-   "console_data"
-  ],
-  "events": [
-   {
-    "date": "6 Dec",
-    "text": "Google begins sharing AI Search click data with UK publishers via Search Console.",
-    "cites": []
-   }
-  ],
-  "outlets": [
-   {
-    "date": "2026-12-06",
-    "n": 3
-   }
-  ],
-  "dates": [
-   "2026-12-01",
-   "2026-12-06"
-  ],
-  "first_seen": "2026-12-01",
-  "last_seen": "2026-12-06"
- },
- {
   "id": "s-2026-12-01-c719",
   "headline": "Reserve Bank of India raises repo rate by 50 basis points to 6%",
   "tldr": "The Reserve Bank of India raised the repo rate by 50 basis points to 6 percent on 4 December 2026.",
@@ -354,63 +277,6 @@
   "last_seen": "2026-12-08"
  },
  {
-  "id": "s-2026-12-03-c694",
-  "headline": "The Reserve Bank of India raised its repo rate by 50 basis points to 6 percent on 5 Dec",
-  "tldr": "The Reserve Bank of India raised the repo rate by 50 basis points to 6 percent on 5 Dec 2026.",
-  "terms": [
-   "rbi_monetary",
-   "monetary_policy",
-   "monetary",
-   "policy",
-   "quote_rbi",
-   "rbi",
-   "quote",
-   "policy_commitee",
-   "december",
-   "commitee",
-   "policy_committee",
-   "policy_december"
-  ],
-  "events": [
-   {
-    "date": "3 Dec",
-    "text": "Sensex surged 685 points ahead of the Reserve Bank of India policy outcome.",
-    "cites": []
-   },
-   {
-    "date": "4 Dec",
-    "text": "The RBI policy decision is now public, triggering an 800-point gain in the Sensex.",
-    "cites": []
-   },
-   {
-    "date": "6 Dec",
-    "text": "The Reserve Bank of India implemented a 50 basis point rate hike to 6 percent.",
-    "cites": []
-   }
-  ],
-  "outlets": [
-   {
-    "date": "2026-12-03",
-    "n": 7
-   },
-   {
-    "date": "2026-12-04",
-    "n": 20
-   },
-   {
-    "date": "2026-12-06",
-    "n": 10
-   }
-  ],
-  "dates": [
-   "2026-12-03",
-   "2026-12-04",
-   "2026-12-06"
-  ],
-  "first_seen": "2026-12-03",
-  "last_seen": "2026-12-06"
- },
- {
   "id": "s-2026-12-04-c539",
   "headline": "The European Union finalizes AWS and Azure gatekeeper designations under the Digital Markets Act.",
   "tldr": "The European Union designated Amazon Web Services and Microsoft Azure as DMA gatekeepers on 9 Dec 2026.",
@@ -543,63 +409,6 @@
   ],
   "first_seen": "2026-12-04",
   "last_seen": "2026-12-08"
- },
- {
-  "id": "s-2026-12-04-c88",
-  "headline": "The European Commission warned Meta over scam ads on 4 Dec with a 6 percent fine threat",
-  "tldr": "The European Commission warned Meta on 4 Dec 2026 over scam ads, threatening a 6 percent turnover fine.",
-  "terms": [
-   "scam_ads",
-   "scam",
-   "facebook_instagram",
-   "meta",
-   "instagram",
-   "ads",
-   "facebook",
-   "ads_facebook",
-   "meta_scam",
-   "failed",
-   "meta_failed",
-   "failed_curb"
-  ],
-  "events": [
-   {
-    "date": "4 Dec",
-    "text": "The European Commission warns Meta on 4 Dec that it fails to curb scam ads on Facebook and Instagram.",
-    "cites": []
-   },
-   {
-    "date": "5 Dec",
-    "text": "The European Commission escalates enforcement with a potential 6 percent turnover penalty.",
-    "cites": []
-   },
-   {
-    "date": "6 Dec",
-    "text": "The European Commission issued a formal warning and a 6 percent turnover penalty threat against Meta.",
-    "cites": []
-   }
-  ],
-  "outlets": [
-   {
-    "date": "2026-12-04",
-    "n": 42
-   },
-   {
-    "date": "2026-12-05",
-    "n": 11
-   },
-   {
-    "date": "2026-12-06",
-    "n": 6
-   }
-  ],
-  "dates": [
-   "2026-12-04",
-   "2026-12-05",
-   "2026-12-06"
-  ],
-  "first_seen": "2026-12-04",
-  "last_seen": "2026-12-06"
  },
  {
   "id": "s-2026-12-04-c48",
@@ -746,53 +555,6 @@
   "last_seen": "2026-12-10"
  },
  {
-  "id": "s-2026-12-05-c574",
-  "headline": "Meta opens European WhatsApp group chats to third-party apps with a 20-person cap",
-  "tldr": "Wisevoter reported that Meta opened WhatsApp group chats to third-party apps in Europe.",
-  "terms": [
-   "group_chats",
-   "chats",
-   "whatsapp",
-   "group",
-   "whatsapp_group",
-   "third-party",
-   "whatsapp_opens",
-   "opens_group",
-   "chats_third-party",
-   "opens",
-   "apps",
-   "europe"
-  ],
-  "events": [
-   {
-    "date": "5 Dec",
-    "text": "WhatsApp enabled third-party group chats in Europe, starting with app Balsio under a 20-person limit.",
-    "cites": []
-   },
-   {
-    "date": "6 Dec",
-    "text": "Meta enabled third-party group chats starting with app Balsio under a 20-person limit.",
-    "cites": []
-   }
-  ],
-  "outlets": [
-   {
-    "date": "2026-12-05",
-    "n": 16
-   },
-   {
-    "date": "2026-12-06",
-    "n": 20
-   }
-  ],
-  "dates": [
-   "2026-12-05",
-   "2026-12-06"
-  ],
-  "first_seen": "2026-12-05",
-  "last_seen": "2026-12-06"
- },
- {
   "id": "s-2026-12-05-c40",
   "headline": "Researchers report US banks shared hashed Social Security numbers with Reddit and X",
   "tldr": "Researchers reported on 7 Dec 2026 that US banks shared hashed Social Security numbers with Reddit and X.",
@@ -838,99 +600,6 @@
   ],
   "first_seen": "2026-12-05",
   "last_seen": "2026-12-07"
- },
- {
-  "id": "s-2026-12-05-c33",
-  "headline": "The Trade Desk Stock Rallies on Investor Hopes of Access to YouTube's $11B Ad Business",
-  "tldr": "The Trade Desk stock rallied on 4 Dec 2026 on speculation regarding YouTube's $11B ad business.",
-  "terms": [
-   "desk_rallies",
-   "rallies_hopes",
-   "hopes_access",
-   "access_youtube",
-   "youtube_$11b",
-   "$11b_business",
-   "$11b",
-   "rallies",
-   "hopes",
-   "access",
-   "trade_desk",
-   "business"
-  ],
-  "events": [
-   {
-    "date": "5 Dec",
-    "text": "The Trade Desk stock rallied on 4 Dec 2026 on speculation regarding YouTube's $11B ad business.",
-    "cites": []
-   },
-   {
-    "date": "6 Dec",
-    "text": "The Trade Desk stock rallied on 4 Dec 2026 on investor hopes of securing access to YouTube's ad inventory.",
-    "cites": []
-   }
-  ],
-  "outlets": [
-   {
-    "date": "2026-12-05",
-    "n": 2
-   },
-   {
-    "date": "2026-12-06",
-    "n": 2
-   }
-  ],
-  "dates": [
-   "2026-12-05",
-   "2026-12-06"
-  ],
-  "first_seen": "2026-12-05",
-  "last_seen": "2026-12-06"
- },
- {
-  "id": "s-2026-12-05-c208",
-  "headline": "Amazon drops A&E from its streaming TV ad publisher list on 4 Dec 2026",
-  "tldr": "Amazon drops A&E from its publisher list for streaming TV ads on 4 Dec 2026.",
-  "terms": [
-   "amazon_drops",
-   "drops_publisher",
-   "publisher_list",
-   "list_streaming",
-   "streaming_ads",
-   "publisher",
-   "list",
-   "streaming",
-   "drops",
-   "amazon",
-   "ads"
-  ],
-  "events": [
-   {
-    "date": "5 Dec",
-    "text": "Amazon dropped A&E from the publisher list for its streaming TV ads on 4 Dec 2026.",
-    "cites": []
-   },
-   {
-    "date": "6 Dec",
-    "text": "Amazon drops A&E from its streaming TV ad publisher list on 4 Dec 2026.",
-    "cites": []
-   }
-  ],
-  "outlets": [
-   {
-    "date": "2026-12-05",
-    "n": 1
-   },
-   {
-    "date": "2026-12-06",
-    "n": 1
-   }
-  ],
-  "dates": [
-   "2026-12-05",
-   "2026-12-06"
-  ],
-  "first_seen": "2026-12-05",
-  "last_seen": "2026-12-06"
  },
  {
   "id": "s-2026-12-05-c686",
@@ -1047,339 +716,6 @@
   "last_seen": "2026-12-07"
  },
  {
-  "id": "s-2026-12-06-c357",
-  "headline": "OpenAI annualized revenue stalls at $50 billion amid target misses",
-  "tldr": "OpenAI reports annualized revenue stalling near $50 billion, missing targets by 20 percent.",
-  "terms": [
-   "openai_annualized",
-   "annualized_revenue",
-   "revenue_reportedly",
-   "$50b",
-   "reportedly",
-   "annualized",
-   "reportedly_hovers",
-   "hovers_$50b",
-   "revenue",
-   "hovers",
-   "openai",
-   "reportedly_reached"
-  ],
-  "events": [
-   {
-    "date": "6 Dec",
-    "text": "OpenAI reports annualized revenue stalling near $50 billion, missing targets by 20 percent.",
-    "cites": []
-   }
-  ],
-  "outlets": [
-   {
-    "date": "2026-12-06",
-    "n": 6
-   }
-  ],
-  "dates": [
-   "2026-12-06"
-  ],
-  "first_seen": "2026-12-06",
-  "last_seen": "2026-12-06"
- },
- {
-  "id": "s-2026-12-06-c539",
-  "headline": "Nasdaq Drops 586 Points as OpenAI Revenue Shortfall Triggers Tech Stock Selloff",
-  "tldr": "Nasdaq dropped 586 points on 4 Dec 2026 as OpenAI revenue shortfall fears triggered tech stock selloffs.",
-  "terms": [
-   "stock_market",
-   "market_openai",
-   "tech_stocks",
-   "stock",
-   "market",
-   "tech",
-   "openai",
-   "stocks",
-   "openai_big",
-   "big_whiff",
-   "whiff_rattles",
-   "rattles_tech"
-  ],
-  "events": [
-   {
-    "date": "6 Dec",
-    "text": "Nasdaq dropped 586 points on 4 Dec 2026 as OpenAI revenue shortfall fears triggered tech stock selloffs.",
-    "cites": []
-   }
-  ],
-  "outlets": [
-   {
-    "date": "2026-12-06",
-    "n": 9
-   }
-  ],
-  "dates": [
-   "2026-12-06"
-  ],
-  "first_seen": "2026-12-06",
-  "last_seen": "2026-12-06"
- },
- {
-  "id": "s-2026-12-06-c9",
-  "headline": "IAB Europe guide flags retail media tax as brands pay to stay on shelves",
-  "tldr": "IAB Europe flags retail media tax concerns in a guidance document published on 5 December 2026.",
-  "terms": [
-   "pay_stay",
-   "stay_shelf",
-   "shelf_iab",
-   "europe_guide",
-   "guide_flags",
-   "flags_retail",
-   "media_tax",
-   "iab_europe",
-   "retail_media",
-   "shelf",
-   "pay",
-   "stay"
-  ],
-  "events": [
-   {
-    "date": "6 Dec",
-    "text": "IAB Europe flags retail media tax concerns in a guidance document published on 5 December 2026.",
-    "cites": []
-   }
-  ],
-  "outlets": [
-   {
-    "date": "2026-12-06",
-    "n": 1
-   }
-  ],
-  "dates": [
-   "2026-12-06"
-  ],
-  "first_seen": "2026-12-06",
-  "last_seen": "2026-12-06"
- },
- {
-  "id": "s-2026-12-06-c362",
-  "headline": "Alphabet Shares Fall on OpenAI Revenue Miss and Reported YouTube Ad Shift",
-  "tldr": "Alphabet shares fell on 4 Dec 2026 following reports of an OpenAI revenue miss and YouTube ad shifts.",
-  "terms": [
-   "openai_revenue",
-   "fall_openai",
-   "fall",
-   "revenue",
-   "openai",
-   "stocks_fall",
-   "shares_fall",
-   "chip_stocks",
-   "stocks",
-   "chip",
-   "infrastructure_chip",
-   "shares"
-  ],
-  "events": [
-   {
-    "date": "6 Dec",
-    "text": "Alphabet shares fell on 4 Dec 2026 following reports of an OpenAI revenue miss and YouTube ad shifts.",
-    "cites": []
-   }
-  ],
-  "outlets": [
-   {
-    "date": "2026-12-06",
-    "n": 4
-   }
-  ],
-  "dates": [
-   "2026-12-06"
-  ],
-  "first_seen": "2026-12-06",
-  "last_seen": "2026-12-06"
- },
- {
-  "id": "s-2026-12-06-c373",
-  "headline": "OpenAI keeps ChatGPT free while pushing subscriptions and ads ahead of its 2027 IPO",
-  "tldr": "OpenAI retains ChatGPT's free tier while prioritizing subscriptions and ads ahead of its IPO.",
-  "terms": [
-   "chatgpt_free",
-   "free_tier",
-   "tier_stay",
-   "stay_openai",
-   "openai_push",
-   "push_subscriptions",
-   "subscriptions_ads",
-   "ads_revenue",
-   "revenue_takes",
-   "takes_priority",
-   "priority_ahead",
-   "ahead_ipo"
-  ],
-  "events": [
-   {
-    "date": "6 Dec",
-    "text": "OpenAI retains ChatGPT's free tier while prioritizing subscriptions and ads ahead of its IPO.",
-    "cites": []
-   }
-  ],
-  "outlets": [
-   {
-    "date": "2026-12-06",
-    "n": 1
-   }
-  ],
-  "dates": [
-   "2026-12-06"
-  ],
-  "first_seen": "2026-12-06",
-  "last_seen": "2026-12-06"
- },
- {
-  "id": "s-2026-12-06-c340",
-  "headline": "Google adds setting to exclude sites from AI search without affecting regular search",
-  "tldr": "Google adds a setting to exclude sites from AI search without affecting regular search.",
-  "terms": [
-   "search",
-   "adds_setting",
-   "setting_exclude",
-   "exclude_sites",
-   "sites_search",
-   "search_effect",
-   "effect_regular",
-   "regular_search",
-   "google_adds",
-   "setting",
-   "exclude",
-   "regular"
-  ],
-  "events": [
-   {
-    "date": "6 Dec",
-    "text": "Google adds a setting to exclude sites from AI search without affecting regular search.",
-    "cites": []
-   }
-  ],
-  "outlets": [
-   {
-    "date": "2026-12-06",
-    "n": 1
-   }
-  ],
-  "dates": [
-   "2026-12-06"
-  ],
-  "first_seen": "2026-12-06",
-  "last_seen": "2026-12-06"
- },
- {
-  "id": "s-2026-12-06-c75",
-  "headline": "PubMatic stock surges 30 percent in three months as Trade Desk rally lifts ad tech",
-  "tldr": "GuruFocus reported that PubMatic stock surged 30 percent in three months.",
-  "terms": [
-   "pubm_stock",
-   "pubmatic_pubm",
-   "pubm",
-   "pubmatic",
-   "stock_trade",
-   "desk_rally",
-   "rally_lifts",
-   "lifts_tech",
-   "surges_30%",
-   "30%_months",
-   "months_significantly",
-   "significantly_overvalued"
-  ],
-  "events": [
-   {
-    "date": "6 Dec",
-    "text": "GuruFocus reported that PubMatic stock surged 30 percent in three months.",
-    "cites": []
-   }
-  ],
-  "outlets": [
-   {
-    "date": "2026-12-06",
-    "n": 1
-   }
-  ],
-  "dates": [
-   "2026-12-06"
-  ],
-  "first_seen": "2026-12-06",
-  "last_seen": "2026-12-06"
- },
- {
-  "id": "s-2026-12-06-c25",
-  "headline": "Google explores opening YouTube ad sales to Yahoo and The Trade Desk",
-  "tldr": "Google considers opening YouTube ad sales to external platforms including Yahoo and The Trade Desk.",
-  "terms": [
-   "open_sales",
-   "youtube_open",
-   "open",
-   "sales",
-   "sales_external",
-   "external_platforms",
-   "youtube",
-   "external",
-   "sales_yahoo",
-   "yahoo_trade",
-   "desk_slowing",
-   "slowing_growth"
-  ],
-  "events": [
-   {
-    "date": "6 Dec",
-    "text": "Google considers opening YouTube ad sales to external platforms including Yahoo and The Trade Desk.",
-    "cites": []
-   }
-  ],
-  "outlets": [
-   {
-    "date": "2026-12-06",
-    "n": 4
-   }
-  ],
-  "dates": [
-   "2026-12-06"
-  ],
-  "first_seen": "2026-12-06",
-  "last_seen": "2026-12-06"
- },
- {
-  "id": "s-2026-12-06-c2",
-  "headline": "EU antitrust chief Ribera backed a digital tax on 5 Dec to raise $6.45 billion annually",
-  "tldr": "EU antitrust chief Ribera backed a digital tax on 5 Dec 2026 to raise $6.45 billion annually.",
-  "terms": [
-   "antitrust_chief",
-   "digital_tax",
-   "antitrust",
-   "chief",
-   "tax",
-   "chief_ribera",
-   "ribera_calls",
-   "calls_big",
-   "big_tech",
-   "tech_digital",
-   "tax_peanuts",
-   "digital"
-  ],
-  "events": [
-   {
-    "date": "6 Dec",
-    "text": "EU antitrust chief Ribera backed a digital tax on 5 Dec 2026 to raise $6.45 billion annually.",
-    "cites": []
-   }
-  ],
-  "outlets": [
-   {
-    "date": "2026-12-06",
-    "n": 2
-   }
-  ],
-  "dates": [
-   "2026-12-06"
-  ],
-  "first_seen": "2026-12-06",
-  "last_seen": "2026-12-06"
- },
- {
   "id": "s-2026-12-06-c223",
   "headline": "Google shares AI Search click data with UK publishers starting 5 December",
   "tldr": "Google begins sharing AI Search click data with UK publishers on 5 December 2026.",
@@ -1425,112 +761,6 @@
   ],
   "first_seen": "2026-12-06",
   "last_seen": "2026-12-07"
- },
- {
-  "id": "s-2026-12-06-c138",
-  "headline": "Meta reports 26 percent year-over-year ad revenue growth in fourth quarter report",
-  "tldr": "Meta's ad revenue grew 26% year over year in December 2026.",
-  "terms": [
-   "meta_revenue",
-   "revenue_grew",
-   "grew_26%",
-   "grew",
-   "26%",
-   "meta",
-   "revenue"
-  ],
-  "events": [
-   {
-    "date": "6 Dec",
-    "text": "Meta's ad revenue grew 26% year over year in December 2026.",
-    "cites": []
-   }
-  ],
-  "outlets": [
-   {
-    "date": "2026-12-06",
-    "n": 1
-   }
-  ],
-  "dates": [
-   "2026-12-06"
-  ],
-  "first_seen": "2026-12-06",
-  "last_seen": "2026-12-06"
- },
- {
-  "id": "s-2026-12-06-c132",
-  "headline": "ITV urges advertisers to avoid Meta ads and align budgets with its content",
-  "tldr": "ITV tells advertisers on 5 Dec 2026 to avoid Meta ads and align with ITV content.",
-  "terms": [
-   "itv_don",
-   "don_waste",
-   "waste_money",
-   "money_meta",
-   "ads_align",
-   "align_content",
-   "meta_ads",
-   "itv",
-   "waste",
-   "align",
-   "content",
-   "don"
-  ],
-  "events": [
-   {
-    "date": "6 Dec",
-    "text": "ITV tells advertisers on 5 Dec 2026 to avoid Meta ads and align with ITV content.",
-    "cites": []
-   }
-  ],
-  "outlets": [
-   {
-    "date": "2026-12-06",
-    "n": 1
-   }
-  ],
-  "dates": [
-   "2026-12-06"
-  ],
-  "first_seen": "2026-12-06",
-  "last_seen": "2026-12-06"
- },
- {
-  "id": "s-2026-12-06-c91",
-  "headline": "Teads cuts 17% of its workforce as debt and falling revenue deepen crisis",
-  "tldr": "Teads cuts 17 percent of its workforce on 5 December 2026 amid debt and revenue declines.",
-  "terms": [
-   "teads_cuts",
-   "cuts_17%",
-   "17%_workforce",
-   "workforce_debt",
-   "debt_declining",
-   "declining_revenue",
-   "revenue_deepen",
-   "deepen_crisis",
-   "teads",
-   "17%",
-   "workforce",
-   "crisis"
-  ],
-  "events": [
-   {
-    "date": "6 Dec",
-    "text": "Teads cuts 17 percent of its workforce on 5 December 2026 amid debt and revenue declines.",
-    "cites": []
-   }
-  ],
-  "outlets": [
-   {
-    "date": "2026-12-06",
-    "n": 1
-   }
-  ],
-  "dates": [
-   "2026-12-06"
-  ],
-  "first_seen": "2026-12-06",
-  "last_seen": "2026-12-06"
  },
  {
   "id": "s-2026-12-06-c492",
@@ -2837,8 +2067,8 @@
  },
  {
   "id": "s-2026-12-09-c659",
-  "headline": "Federal Reserve raises benchmark interest rate to 4.25% on 10 Dec and signals two hikes",
-  "tldr": "Federal Reserve raises interest rates to 4.25% on 10 Dec and signals two more hikes in 2027.",
+  "headline": "Federal Reserve raises benchmark interest rate to 4.25% and signals two hikes",
+  "tldr": "The Federal Reserve raises interest rates by 25 basis points to 4.25% on 10 Dec and signals two hikes in 2027 [1].",
   "terms": [
    "raises_interest",
    "interest_rates",
@@ -2848,17 +2078,12 @@
    "interest",
    "fed_raises",
    "federal_reserve",
-   "rates_again",
    "reserve",
+   "rates_again",
    "federal",
    "fed"
   ],
   "events": [
-   {
-    "date": "11 Dec",
-    "text": "The Federal Reserve raised the benchmark interest rate to 4.25% on 10 Dec 2026 and signaled two more hikes for 2027.",
-    "cites": []
-   },
    {
     "date": "14 Dec",
     "text": "The Federal Reserve raised the benchmark interest rate to 4.25% on 10 Dec 2026 and signaled two more hikes for 2027.",
@@ -2883,13 +2108,14 @@
     "date": "20 Dec",
     "text": "Federal Reserve officials confirm two additional rate hikes for 2027 following the December increase.",
     "cites": []
+   },
+   {
+    "date": "21 Dec",
+    "text": "Federal Reserve officials confirm two additional interest rate increases for 2027 following the December hike.",
+    "cites": []
    }
   ],
   "outlets": [
-   {
-    "date": "2026-12-09",
-    "n": 42
-   },
    {
     "date": "2026-12-11",
     "n": 27
@@ -2913,6 +2139,10 @@
    {
     "date": "2026-12-20",
     "n": 4
+   },
+   {
+    "date": "2026-12-21",
+    "n": 4
    }
   ],
   "dates": [
@@ -2922,10 +2152,11 @@
    "2026-12-15",
    "2026-12-16",
    "2026-12-18",
-   "2026-12-20"
+   "2026-12-20",
+   "2026-12-21"
   ],
   "first_seen": "2026-12-09",
-  "last_seen": "2026-12-20"
+  "last_seen": "2026-12-21"
  },
  {
   "id": "s-2026-12-09-c69",
@@ -9341,21 +8572,21 @@
  },
  {
   "id": "s-2026-12-19-c237",
-  "headline": "Meta connects Muse AI chats to Facebook and Instagram ads by 31 March",
-  "tldr": "Meta connects Muse AI chats to Facebook and Instagram ads by 31 March.",
+  "headline": "Meta connects Muse AI chats to Facebook and Instagram ad targeting by 31 March",
+  "tldr": "Meta connects Muse AI chats to Facebook and Instagram ad targeting by 31 March.",
   "terms": [
-   "facebook_instagram",
-   "muse",
-   "instagram",
-   "meta_use",
-   "instagram_ads",
-   "meta",
-   "use_muse",
-   "facebook",
-   "ads",
    "muse_chats",
-   "use",
-   "chats"
+   "chats",
+   "muse",
+   "meta",
+   "instagram",
+   "use_muse",
+   "meta_use",
+   "ads",
+   "facebook_instagram",
+   "facebook",
+   "instagram_ads",
+   "use"
   ],
   "events": [
    {
@@ -9367,6 +8598,11 @@
     "date": "20 Dec",
     "text": "Meta sets 31 March as the deadline to use Muse AI chats for ad personalization by default.",
     "cites": []
+   },
+   {
+    "date": "21 Dec",
+    "text": "Meta sets 31 March as the deadline to activate the Muse AI interests connector by default.",
+    "cites": []
    }
   ],
   "outlets": [
@@ -9377,14 +8613,19 @@
    {
     "date": "2026-12-20",
     "n": 24
+   },
+   {
+    "date": "2026-12-21",
+    "n": 13
    }
   ],
   "dates": [
    "2026-12-19",
-   "2026-12-20"
+   "2026-12-20",
+   "2026-12-21"
   ],
   "first_seen": "2026-12-19",
-  "last_seen": "2026-12-20"
+  "last_seen": "2026-12-21"
  },
  {
   "id": "s-2026-12-19-c560",
@@ -9648,25 +8889,30 @@
  {
   "id": "s-2026-12-19-c221",
   "headline": "Meta launches Muse AI data sharing to power Facebook and Instagram ad targeting",
-  "tldr": "Meta deploys its Muse AI agent to share chat preference summaries with Facebook and Instagram ad systems on 19 December 2026.",
+  "tldr": "Meta deploys its Muse AI agent to share chat preference summaries with ad systems on 19 December 2026.",
   "terms": [
+   "share_chat",
    "meta_muse",
-   "muse",
-   "meta",
-   "muse_interests",
-   "interests",
+   "chat",
    "share",
-   "agent_small",
-   "small_business",
-   "interests_personalization",
-   "personalization_works",
-   "muse_agent",
-   "muse_share"
+   "interests",
+   "muse_share",
+   "chat_interests",
+   "interests_facebook",
+   "facebook_ads",
+   "muse",
+   "connector_share",
+   "chat_summaries"
   ],
   "events": [
    {
     "date": "19 Dec",
     "text": "Meta deploys its Muse AI agent to share chat preference summaries with Facebook and Instagram ad systems on 19 December 2026.",
+    "cites": []
+   },
+   {
+    "date": "21 Dec",
+    "text": "Meta activates the Muse Interests Connector to transmit chat summaries directly into ad infrastructure.",
     "cites": []
    }
   ],
@@ -9674,13 +8920,18 @@
    {
     "date": "2026-12-19",
     "n": 16
+   },
+   {
+    "date": "2026-12-21",
+    "n": 2
    }
   ],
   "dates": [
-   "2026-12-19"
+   "2026-12-19",
+   "2026-12-21"
   ],
   "first_seen": "2026-12-19",
-  "last_seen": "2026-12-19"
+  "last_seen": "2026-12-21"
  },
  {
   "id": "s-2026-12-19-c339",
@@ -9870,20 +9121,20 @@
  {
   "id": "s-2026-12-19-c152",
   "headline": "The Trade Desk sets Solimar shutdown as Kokai becomes its only platform by 2027",
-  "tldr": "The Trade Desk sets Solimar shutdown as Kokai becomes its only platform by 2027.",
+  "tldr": "The Trade Desk sets Solimar shutdown as Kokai becomes its only platform by 2027 [1].",
   "terms": [
    "desk_ttd",
    "trade_desk",
    "desk",
    "ttd",
    "trade",
-   "solimar",
-   "kokai",
    "convert_trade",
    "ttd_australian",
    "australian_dollar",
    "dollar_aud",
-   "ttd_retires"
+   "ttd_sets",
+   "sets_solimar",
+   "solimar_shutdown"
   ],
   "events": [
    {
@@ -9895,6 +9146,11 @@
     "date": "20 Dec",
     "text": "The Trade Desk establishes a hard shutdown date for Solimar to make Kokai its sole platform.",
     "cites": []
+   },
+   {
+    "date": "21 Dec",
+    "text": "The Trade Desk establishes a definitive 2027 shutdown timeline for Solimar.",
+    "cites": []
    }
   ],
   "outlets": [
@@ -9905,14 +9161,19 @@
    {
     "date": "2026-12-20",
     "n": 3
+   },
+   {
+    "date": "2026-12-21",
+    "n": 2
    }
   ],
   "dates": [
    "2026-12-19",
-   "2026-12-20"
+   "2026-12-20",
+   "2026-12-21"
   ],
   "first_seen": "2026-12-19",
-  "last_seen": "2026-12-20"
+  "last_seen": "2026-12-21"
  },
  {
   "id": "s-2026-12-19-c254",
@@ -10326,26 +9587,31 @@
  },
  {
   "id": "s-2026-12-20-c467",
-  "headline": "OpenAI launches ChatGPT for Marketing on 18 Dec with 48 app connectors ahead of IPO",
+  "headline": "OpenAI launches ChatGPT for Marketing with 48 app connectors on 18 Dec 2026",
   "tldr": "OpenAI launched ChatGPT for Marketing on 18 Dec 2026 with 48 app connectors.",
   "terms": [
    "chatgpt_marketing",
-   "marketing",
-   "chatgpt",
-   "openai",
-   "launches_chatgpt",
    "openai_launches",
+   "chatgpt",
    "launches",
-   "introduces_chatgpt",
-   "openai_introduces",
+   "openai",
+   "marketing",
+   "launches_chatgpt",
    "supermetrics_joins",
    "joins_chatgpt",
-   "introduces"
+   "marketing_beyond",
+   "beyond_enterprise",
+   "supermetrics"
   ],
   "events": [
    {
     "date": "20 Dec",
     "text": "OpenAI launched ChatGPT for Marketing on 18 Dec 2026 with 48 app connectors.",
+    "cites": []
+   },
+   {
+    "date": "21 Dec",
+    "text": "OpenAI expanded ChatGPT capabilities into marketing workflows.",
     "cites": []
    }
   ],
@@ -10353,36 +9619,46 @@
    {
     "date": "2026-12-20",
     "n": 9
+   },
+   {
+    "date": "2026-12-21",
+    "n": 6
    }
   ],
   "dates": [
-   "2026-12-20"
+   "2026-12-20",
+   "2026-12-21"
   ],
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-20"
+  "last_seen": "2026-12-21"
  },
  {
   "id": "s-2026-12-20-c692",
-  "headline": "Donald Trump states on 19 Dec he wants to fire Fed rate-hike hawk Lisa Cook",
+  "headline": "Donald Trump demands the dismissal of Federal Reserve Governor Lisa Cook on 19 Dec",
   "tldr": "Donald Trump stated on 19 Dec 2026 that he wants to fire Fed Governor Lisa Cook.",
   "terms": [
    "lisa_cook",
-   "trump",
    "lisa",
    "cook",
    "fire_lisa",
-   "fed_governor",
-   "governor_lisa",
-   "trump_renews",
-   "fed",
-   "renews",
+   "trump",
    "fire",
-   "governor"
+   "fed",
+   "trump_like",
+   "like_fire",
+   "cook_fed",
+   "fed_rate-hike",
+   "rate-hike_hawk"
   ],
   "events": [
    {
     "date": "20 Dec",
     "text": "Donald Trump stated on 19 Dec 2026 that he wants to fire Fed Governor Lisa Cook.",
+    "cites": []
+   },
+   {
+    "date": "21 Dec",
+    "text": "Donald Trump renewed calls on 20 Dec 2026 to fire Lisa Cook and demanded the US have the world's lowest interest rates.",
     "cites": []
    }
   ],
@@ -10390,13 +9666,18 @@
    {
     "date": "2026-12-20",
     "n": 4
+   },
+   {
+    "date": "2026-12-21",
+    "n": 3
    }
   ],
   "dates": [
-   "2026-12-20"
+   "2026-12-20",
+   "2026-12-21"
   ],
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-20"
+  "last_seen": "2026-12-21"
  },
  {
   "id": "s-2026-12-20-c262",
@@ -10474,25 +9755,30 @@
  },
  {
   "id": "s-2026-12-20-c301",
-  "headline": "Google raises Local Services Ads costs as conversion rates improve across ad formats",
-  "tldr": "Google increases Local Services Ads costs as conversion rates improve in December 2026.",
+  "headline": "Google raises Local Services Ads costs as ad format conversion rates rise",
+  "tldr": "Google increases Local Services Ads costs as conversion rates improve.",
   "terms": [
-   "google_ads",
    "google",
-   "costs",
-   "ads",
-   "costs_google",
-   "ads_rise",
-   "rise_conversions",
-   "conversions_improve",
    "google_local",
    "local_services",
    "services_ads",
-   "ads_costs"
+   "ads_costs",
+   "costs_ranking",
+   "ranking_move",
+   "move_google",
+   "google_ads",
+   "ads",
+   "ranking",
+   "local"
   ],
   "events": [
    {
     "date": "20 Dec",
+    "text": "Google increases Local Services Ads costs as conversion rates improve in December 2026.",
+    "cites": []
+   },
+   {
+    "date": "21 Dec",
     "text": "Google increases Local Services Ads costs as conversion rates improve in December 2026.",
     "cites": []
    }
@@ -10501,13 +9787,18 @@
    {
     "date": "2026-12-20",
     "n": 2
+   },
+   {
+    "date": "2026-12-21",
+    "n": 1
    }
   ],
   "dates": [
-   "2026-12-20"
+   "2026-12-20",
+   "2026-12-21"
   ],
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-20"
+  "last_seen": "2026-12-21"
  },
  {
   "id": "s-2026-12-20-c637",
@@ -10804,5 +10095,298 @@
   ],
   "first_seen": "2026-12-20",
   "last_seen": "2026-12-20"
+ },
+ {
+  "id": "s-2026-12-21-c195",
+  "headline": "Meta launches Interests feature to tailor advertisements across applications on 20 Dec",
+  "tldr": "Meta launched Interests on 20 Dec 2026 to tailor ads across applications.",
+  "terms": [
+   "meta_launches",
+   "launches_interests",
+   "interests_tailor",
+   "tailor_ads",
+   "ads_across",
+   "across_apps",
+   "tailor",
+   "across",
+   "apps",
+   "interests",
+   "launches",
+   "meta"
+  ],
+  "events": [
+   {
+    "date": "21 Dec",
+    "text": "Meta launched Interests on 20 Dec 2026 to tailor ads across applications.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-21",
+    "n": 1
+   }
+  ],
+  "dates": [
+   "2026-12-21"
+  ],
+  "first_seen": "2026-12-21",
+  "last_seen": "2026-12-21"
+ },
+ {
+  "id": "s-2026-12-21-c428",
+  "headline": "US Senate blocks Trump FTC nominee Mufarrige on 20 Dec in push for bipartisanship",
+  "tldr": "The US Senate blocked Trump FTC nominee Mufarrige on 20 Dec 2026.",
+  "terms": [
+   "senate_blocks",
+   "blocks_trump",
+   "ftc_nominee",
+   "nominee_push",
+   "trump_ftc",
+   "blocks",
+   "nominee",
+   "senate",
+   "push",
+   "ftc",
+   "trump",
+   "push_bipartisanship"
+  ],
+  "events": [
+   {
+    "date": "21 Dec",
+    "text": "The US Senate blocked Trump FTC nominee Mufarrige on 20 Dec 2026.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-21",
+    "n": 2
+   }
+  ],
+  "dates": [
+   "2026-12-21"
+  ],
+  "first_seen": "2026-12-21",
+  "last_seen": "2026-12-21"
+ },
+ {
+  "id": "s-2026-12-21-c343",
+  "headline": "Broadcom backs OpenAI custom chip funding for Jalapeño AI project",
+  "tldr": "Broadcom agrees to backstop OpenAI's Jalapeño AI chip funding.",
+  "terms": [
+   "broadcom",
+   "backstop",
+   "funding",
+   "chip",
+   "broadcom_backstop",
+   "backstop_openai",
+   "openai_jalape",
+   "jalape_chip",
+   "chip_funding",
+   "openai",
+   "broadcom_agrees",
+   "agrees_backstop"
+  ],
+  "events": [
+   {
+    "date": "21 Dec",
+    "text": "Broadcom agrees to backstop OpenAI's Jalapeño AI chip funding.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-21",
+    "n": 1
+   }
+  ],
+  "dates": [
+   "2026-12-21"
+  ],
+  "first_seen": "2026-12-21",
+  "last_seen": "2026-12-21"
+ },
+ {
+  "id": "s-2026-12-21-c293",
+  "headline": "Social media claims half of new UK ad money as BBC advertising remains banned",
+  "tldr": "Social media takes half of new ad money while Britain keeps ads off the BBC.",
+  "terms": [
+   "media_takes",
+   "takes_half",
+   "half_money",
+   "money_britain",
+   "britain_keeps",
+   "keeps_ads",
+   "off_bbc",
+   "ads_off",
+   "keeps",
+   "half",
+   "britain",
+   "bbc"
+  ],
+  "events": [
+   {
+    "date": "21 Dec",
+    "text": "Social media takes half of new ad money while Britain keeps ads off the BBC.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-21",
+    "n": 1
+   }
+  ],
+  "dates": [
+   "2026-12-21"
+  ],
+  "first_seen": "2026-12-21",
+  "last_seen": "2026-12-21"
+ },
+ {
+  "id": "s-2026-12-21-c152",
+  "headline": "Magnite reports double-digit year-over-year revenue growth in December 2026",
+  "tldr": "Magnite reports double-digit year-over-year revenue growth.",
+  "terms": [
+   "magnite_revenue",
+   "revenue_rose",
+   "rose_double",
+   "double_digits",
+   "rose",
+   "digits",
+   "double",
+   "revenue",
+   "magnite"
+  ],
+  "events": [
+   {
+    "date": "21 Dec",
+    "text": "Magnite reports double-digit year-over-year revenue growth.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-21",
+    "n": 1
+   }
+  ],
+  "dates": [
+   "2026-12-21"
+  ],
+  "first_seen": "2026-12-21",
+  "last_seen": "2026-12-21"
+ },
+ {
+  "id": "s-2026-12-21-c36",
+  "headline": "Google launches Gemini Helium and Hydrogen models on 19 Dec to target cheaper coding",
+  "tldr": "Google launched Gemini Helium as a leaner model alongside Hydrogen on 19 Dec 2026.",
+  "terms": [
+   "gemini_helium",
+   "helium",
+   "gemini",
+   "google",
+   "google_gemini",
+   "helium_targets",
+   "targets_faster",
+   "faster_cheaper",
+   "cheaper_coding",
+   "google_launches",
+   "launches_gemini",
+   "helium_leaner"
+  ],
+  "events": [
+   {
+    "date": "21 Dec",
+    "text": "Google launched Gemini Helium as a leaner model alongside Hydrogen on 19 Dec 2026.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-21",
+    "n": 2
+   }
+  ],
+  "dates": [
+   "2026-12-21"
+  ],
+  "first_seen": "2026-12-21",
+  "last_seen": "2026-12-21"
+ },
+ {
+  "id": "s-2026-12-21-c19",
+  "headline": "Media stock revenue trends highlight comparative performance for Magnite and Pinterest on 19 Dec",
+  "tldr": "Financial publishers analyzed revenue trends for Magnite and Pinterest on 19 Dec 2026.",
+  "terms": [
+   "magnite_pinterest",
+   "pinterest_here",
+   "revenue_trends",
+   "trends_tell",
+   "tell_investors",
+   "pinterest",
+   "tell",
+   "trends",
+   "here",
+   "magnite",
+   "here_media",
+   "media_stock"
+  ],
+  "events": [
+   {
+    "date": "21 Dec",
+    "text": "Financial publishers analyzed revenue trends for Magnite and Pinterest on 19 Dec 2026.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-21",
+    "n": 2
+   }
+  ],
+  "dates": [
+   "2026-12-21"
+  ],
+  "first_seen": "2026-12-21",
+  "last_seen": "2026-12-21"
+ },
+ {
+  "id": "s-2026-12-21-c332",
+  "headline": "OpenAI claims proof of the Birch and Swinnerton-Dyer rank conjecture on 20 Dec",
+  "tldr": "OpenAI claimed a proof of the Birch and Swinnerton-Dyer conjecture on 20 Dec 2026.",
+  "terms": [
+   "birch_swinnerton-dyer",
+   "birch",
+   "swinnerton-dyer",
+   "conjecture",
+   "proof",
+   "openai_birch",
+   "swinnerton-dyer_conjecture",
+   "conjecture_proof",
+   "openai",
+   "claims_proof",
+   "proof_birch",
+   "swinnerton-dyer_rank"
+  ],
+  "events": [
+   {
+    "date": "21 Dec",
+    "text": "OpenAI claimed a proof of the Birch and Swinnerton-Dyer conjecture on 20 Dec 2026.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-21",
+    "n": 2
+   }
+  ],
+  "dates": [
+   "2026-12-21"
+  ],
+  "first_seen": "2026-12-21",
+  "last_seen": "2026-12-21"
  }
 ]
