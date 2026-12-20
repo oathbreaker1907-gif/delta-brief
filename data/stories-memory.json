@@ -2838,27 +2838,22 @@
  {
   "id": "s-2026-12-09-c659",
   "headline": "Federal Reserve raises benchmark interest rate to 4.25% on 10 Dec and signals two hikes",
-  "tldr": "The Federal Reserve raises the benchmark interest rate to 4.25% on 10 Dec 2026.",
+  "tldr": "Federal Reserve raises interest rates to 4.25% on 10 Dec and signals two more hikes in 2027.",
   "terms": [
-   "interest_rates",
-   "rates",
-   "interest",
-   "rising_interest",
    "raises_interest",
-   "bank_england",
-   "rising",
-   "markets",
-   "england",
-   "england_surprises",
-   "surprises_markets",
-   "fed_raises"
+   "interest_rates",
+   "raises",
+   "rates",
+   "reserve_raises",
+   "interest",
+   "fed_raises",
+   "federal_reserve",
+   "rates_again",
+   "reserve",
+   "federal",
+   "fed"
   ],
   "events": [
-   {
-    "date": "9 Dec",
-    "text": "The Federal Reserve faces expectations to raise interest rates while Donald Trump pushes for cuts.",
-    "cites": []
-   },
    {
     "date": "11 Dec",
     "text": "The Federal Reserve raised the benchmark interest rate to 4.25% on 10 Dec 2026 and signaled two more hikes for 2027.",
@@ -2882,6 +2877,11 @@
    {
     "date": "18 Dec",
     "text": "The Bank of England keeps interest rates unchanged at 4% on 17 Dec 2026, diverging from the Federal Reserve.",
+    "cites": []
+   },
+   {
+    "date": "20 Dec",
+    "text": "Federal Reserve officials confirm two additional rate hikes for 2027 following the December increase.",
     "cites": []
    }
   ],
@@ -2909,6 +2909,10 @@
    {
     "date": "2026-12-18",
     "n": 10
+   },
+   {
+    "date": "2026-12-20",
+    "n": 4
    }
   ],
   "dates": [
@@ -2917,10 +2921,11 @@
    "2026-12-14",
    "2026-12-15",
    "2026-12-16",
-   "2026-12-18"
+   "2026-12-18",
+   "2026-12-20"
   ],
   "first_seen": "2026-12-09",
-  "last_seen": "2026-12-18"
+  "last_seen": "2026-12-20"
  },
  {
   "id": "s-2026-12-09-c69",
@@ -9168,21 +9173,21 @@
  },
  {
   "id": "s-2026-12-19-c277",
-  "headline": "Amazon Ads launches WhatsApp-based Ads Coach for Indian sellers on 18 Dec 2026",
+  "headline": "Amazon Ads launches WhatsApp-based Ads Coach on 18 Dec for Indian sellers",
   "tldr": "Amazon Ads launched WhatsApp-based Ads Coach for Indian sellers on 18 Dec 2026.",
   "terms": [
-   "ads_coach",
-   "coach",
-   "sellers",
-   "ads",
+   "ads_introduces",
+   "introduces_whatsapp-based",
    "whatsapp-based_ads",
+   "ads_coach",
+   "coach_simplify",
+   "simplify_advertising",
+   "advertising_sellers",
    "amazon_ads",
-   "amazon",
+   "ads",
    "whatsapp-based",
-   "launches",
-   "amazon_launches",
-   "launches_ads",
-   "coach_whatsapp"
+   "coach",
+   "simplify"
   ],
   "events": [
    {
@@ -9192,7 +9197,7 @@
    },
    {
     "date": "20 Dec",
-    "text": "Amazon Ads launched WhatsApp-based Ads Coach for Indian sellers on 18 Dec 2026.",
+    "text": "Amazon maintains the rollout of its WhatsApp messaging tool for merchant onboarding in India.",
     "cites": []
    }
   ],
@@ -9203,7 +9208,7 @@
    },
    {
     "date": "2026-12-20",
-    "n": 3
+    "n": 1
    }
   ],
   "dates": [
@@ -9336,21 +9341,21 @@
  },
  {
   "id": "s-2026-12-19-c237",
-  "headline": "Meta enables Muse AI chat personalization for Facebook and Instagram ads by 31 March",
-  "tldr": "Meta uses Muse AI chat conversations to personalize Facebook and Instagram ads by 31 March.",
+  "headline": "Meta connects Muse AI chats to Facebook and Instagram ads by 31 March",
+  "tldr": "Meta connects Muse AI chats to Facebook and Instagram ads by 31 March.",
   "terms": [
-   "muse",
-   "meta",
    "facebook_instagram",
-   "facebook",
+   "muse",
    "instagram",
-   "use_muse",
    "meta_use",
-   "meta_muse",
    "instagram_ads",
-   "muse_chats",
+   "meta",
+   "use_muse",
+   "facebook",
    "ads",
-   "use"
+   "muse_chats",
+   "use",
+   "chats"
   ],
   "events": [
    {
@@ -9360,7 +9365,7 @@
    },
    {
     "date": "20 Dec",
-    "text": "Meta uses Muse AI chat conversations to personalize Facebook and Instagram ads by 31 March.",
+    "text": "Meta sets 31 March as the deadline to use Muse AI chats for ad personalization by default.",
     "cites": []
    }
   ],
@@ -9371,7 +9376,7 @@
    },
    {
     "date": "2026-12-20",
-    "n": 20
+    "n": 24
    }
   ],
   "dates": [
@@ -9864,21 +9869,21 @@
  },
  {
   "id": "s-2026-12-19-c152",
-  "headline": "The Trade Desk retires Solimar and launches Kokai platform as valuation questions return",
-  "tldr": "The Trade Desk retires Solimar and launches Kokai while valuation questions persist.",
+  "headline": "The Trade Desk sets Solimar shutdown as Kokai becomes its only platform by 2027",
+  "tldr": "The Trade Desk sets Solimar shutdown as Kokai becomes its only platform by 2027.",
   "terms": [
-   "trade",
    "desk_ttd",
    "trade_desk",
-   "ttd",
    "desk",
-   "ttd_stock",
-   "stock_forecasts",
-   "ttd_5.7%",
-   "5.7%_value",
-   "value_$83.93",
-   "$83.93_$15.50",
-   "forecasts"
+   "ttd",
+   "trade",
+   "solimar",
+   "kokai",
+   "convert_trade",
+   "ttd_australian",
+   "australian_dollar",
+   "dollar_aud",
+   "ttd_retires"
   ],
   "events": [
    {
@@ -9888,7 +9893,7 @@
    },
    {
     "date": "20 Dec",
-    "text": "Yahoo Finance reports valuation questions return alongside the Solimar retirement and Kokai rollout.",
+    "text": "The Trade Desk establishes a hard shutdown date for Solimar to make Kokai its sole platform.",
     "cites": []
    }
   ],
@@ -9899,7 +9904,7 @@
    },
    {
     "date": "2026-12-20",
-    "n": 4
+    "n": 3
    }
   ],
   "dates": [
@@ -10042,21 +10047,21 @@
  },
  {
   "id": "s-2026-12-19-c14",
-  "headline": "FTC and DOJ subject reverse acquihires in AI talent wars to antitrust review",
-  "tldr": "The FTC and DOJ declare that reverse acquihires require formal antitrust review.",
+  "headline": "FTC and DOJ subject reverse acquihires in AI talent wars to formal antitrust review",
+  "tldr": "FTC and DOJ subject reverse acquihires to formal antitrust review.",
   "terms": [
-   "reverse_acquihires",
-   "ftc_doj",
-   "acquihires",
-   "doj",
-   "reverse",
-   "ftc",
-   "doj_target",
-   "target_reverse",
-   "acquihires_talent",
-   "talent_wars",
    "doj_reverse",
-   "acquihires_need"
+   "reverse_acquihires",
+   "acquihires_need",
+   "need_through",
+   "through_antitrust",
+   "antitrust_review",
+   "ftc_doj",
+   "reverse",
+   "acquihires",
+   "antitrust",
+   "doj",
+   "need"
   ],
   "events": [
    {
@@ -10066,7 +10071,7 @@
    },
    {
     "date": "20 Dec",
-    "text": "Federal agencies formalize antitrust scrutiny for tech deals combining employee hiring and technology licensing.",
+    "text": "FTC and DOJ mandate formal antitrust reviews for all reverse acquihires.",
     "cites": []
    }
   ],
@@ -10077,7 +10082,7 @@
    },
    {
     "date": "2026-12-20",
-    "n": 3
+    "n": 1
    }
   ],
   "dates": [
@@ -10321,26 +10326,26 @@
  },
  {
   "id": "s-2026-12-20-c467",
-  "headline": "OpenAI launches ChatGPT for Marketing with 48 app connectors ahead of IPO",
-  "tldr": "OpenAI launched ChatGPT for Marketing on 18 Dec 2026 with 48 app connectors to automate campaign tasks.",
+  "headline": "OpenAI launches ChatGPT for Marketing on 18 Dec with 48 app connectors ahead of IPO",
+  "tldr": "OpenAI launched ChatGPT for Marketing on 18 Dec 2026 with 48 app connectors.",
   "terms": [
    "chatgpt_marketing",
+   "marketing",
+   "chatgpt",
+   "openai",
+   "launches_chatgpt",
+   "openai_launches",
+   "launches",
    "introduces_chatgpt",
    "openai_introduces",
-   "chatgpt",
-   "marketing",
-   "introduces",
-   "openai",
-   "marketing_plugs",
-   "plugs_tools",
-   "tools_adobe",
-   "marketing_app",
-   "app_connectors"
+   "supermetrics_joins",
+   "joins_chatgpt",
+   "introduces"
   ],
   "events": [
    {
     "date": "20 Dec",
-    "text": "OpenAI launched ChatGPT for Marketing on 18 Dec 2026 with 48 app connectors to automate campaign tasks.",
+    "text": "OpenAI launched ChatGPT for Marketing on 18 Dec 2026 with 48 app connectors.",
     "cites": []
    }
   ],
@@ -10358,33 +10363,33 @@
  },
  {
   "id": "s-2026-12-20-c692",
-  "headline": "Trump states he wants to fire Fed rate-hike hawk Lisa Cook",
-  "tldr": "Donald Trump stated on 19 Dec 2026 that he wants to fire Federal Reserve Governor Lisa Cook.",
+  "headline": "Donald Trump states on 19 Dec he wants to fire Fed rate-hike hawk Lisa Cook",
+  "tldr": "Donald Trump stated on 19 Dec 2026 that he wants to fire Fed Governor Lisa Cook.",
   "terms": [
-   "cook",
-   "trump",
    "lisa_cook",
-   "fed",
-   "trump_wants",
-   "wants_fed",
-   "cook_hassett",
+   "trump",
    "lisa",
-   "fed_cook",
-   "wants",
+   "cook",
+   "fire_lisa",
    "fed_governor",
-   "governor_lisa"
+   "governor_lisa",
+   "trump_renews",
+   "fed",
+   "renews",
+   "fire",
+   "governor"
   ],
   "events": [
    {
     "date": "20 Dec",
-    "text": "Donald Trump stated on 19 Dec 2026 that he wants to fire Federal Reserve Governor Lisa Cook.",
+    "text": "Donald Trump stated on 19 Dec 2026 that he wants to fire Fed Governor Lisa Cook.",
     "cites": []
    }
   ],
   "outlets": [
    {
     "date": "2026-12-20",
-    "n": 5
+    "n": 4
    }
   ],
   "dates": [
@@ -10570,6 +10575,228 @@
    {
     "date": "2026-12-20",
     "n": 2
+   }
+  ],
+  "dates": [
+   "2026-12-20"
+  ],
+  "first_seen": "2026-12-20",
+  "last_seen": "2026-12-20"
+ },
+ {
+  "id": "s-2026-12-20-c35",
+  "headline": "Amazon lets advertisers train custom AI on ad data for 30 days at a time",
+  "tldr": "Amazon lets advertisers train custom AI models on its ad data in 30-day blocks.",
+  "terms": [
+   "amazon_lets",
+   "lets_advertisers",
+   "advertisers_train",
+   "train_own",
+   "own_data",
+   "train",
+   "lets",
+   "advertisers",
+   "own",
+   "amazon",
+   "data",
+   "data_time"
+  ],
+  "events": [
+   {
+    "date": "20 Dec",
+    "text": "Amazon lets advertisers train custom AI models on its ad data in 30-day blocks.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-20",
+    "n": 2
+   }
+  ],
+  "dates": [
+   "2026-12-20"
+  ],
+  "first_seen": "2026-12-20",
+  "last_seen": "2026-12-20"
+ },
+ {
+  "id": "s-2026-12-20-c510",
+  "headline": "SBI Research says Reserve Bank of India will hold interest rates until Union Budget 2027-28",
+  "tldr": "SBI Research reports the Reserve Bank of India will hold rates steady until Union Budget 2027-28.",
+  "terms": [
+   "sbi_research",
+   "hold_rates",
+   "budget",
+   "hold",
+   "budget_shift",
+   "neutral_sbi",
+   "sbi",
+   "research",
+   "rates",
+   "rbi_likely",
+   "likely_hold",
+   "until"
+  ],
+  "events": [
+   {
+    "date": "20 Dec",
+    "text": "SBI Research reports the Reserve Bank of India will hold rates steady until Union Budget 2027-28.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-20",
+    "n": 5
+   }
+  ],
+  "dates": [
+   "2026-12-20"
+  ],
+  "first_seen": "2026-12-20",
+  "last_seen": "2026-12-20"
+ },
+ {
+  "id": "s-2026-12-20-c20",
+  "headline": "PubMatic executives sell shares worth over $1.3 million on 19 Dec",
+  "tldr": "PubMatic President of Engineering Mukul Kumar and CEO Rajeev Goel sold company shares on 19 Dec.",
+  "terms": [
+   "pubmatic",
+   "president_engineering",
+   "kumar",
+   "mukul_kumar",
+   "sells",
+   "engineering",
+   "mukul",
+   "president",
+   "kumar_sells",
+   "stock_investing.com",
+   "executive",
+   "investing.com"
+  ],
+  "events": [
+   {
+    "date": "20 Dec",
+    "text": "PubMatic President of Engineering Mukul Kumar and CEO Rajeev Goel sold company shares on 19 Dec.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-20",
+    "n": 7
+   }
+  ],
+  "dates": [
+   "2026-12-20"
+  ],
+  "first_seen": "2026-12-20",
+  "last_seen": "2026-12-20"
+ },
+ {
+  "id": "s-2026-12-20-c172",
+  "headline": "Meta loses UK bid to tie safety fines to local revenue",
+  "tldr": "Meta lost its legal bid to tie UK safety fines and fees to UK revenue on 19 Dec.",
+  "terms": [
+   "meta_loses",
+   "loses_bid",
+   "bid_tie",
+   "tie_safety",
+   "safety_fines",
+   "fines_fees",
+   "fees_revenue",
+   "tie",
+   "fines",
+   "loses",
+   "bid",
+   "safety"
+  ],
+  "events": [
+   {
+    "date": "20 Dec",
+    "text": "Meta lost its legal bid to tie UK safety fines and fees to UK revenue on 19 Dec.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-20",
+    "n": 1
+   }
+  ],
+  "dates": [
+   "2026-12-20"
+  ],
+  "first_seen": "2026-12-20",
+  "last_seen": "2026-12-20"
+ },
+ {
+  "id": "s-2026-12-20-c387",
+  "headline": "Marvell Technology stock faces a new Federal Trade Commission review hurdle",
+  "tldr": "Marvell Technology stock faced a new FTC review hurdle on 19 Dec.",
+  "terms": [
+   "marvell_technology",
+   "stock_price",
+   "price_quote",
+   "quote_history",
+   "technology",
+   "stock",
+   "marvell",
+   "quote",
+   "history",
+   "price",
+   "technology_mrvl",
+   "mrvl_stock"
+  ],
+  "events": [
+   {
+    "date": "20 Dec",
+    "text": "Marvell Technology stock faced a new FTC review hurdle on 19 Dec.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-20",
+    "n": 2
+   }
+  ],
+  "dates": [
+   "2026-12-20"
+  ],
+  "first_seen": "2026-12-20",
+  "last_seen": "2026-12-20"
+ },
+ {
+  "id": "s-2026-12-20-c282",
+  "headline": "Renfe suffers a cyberattack resulting in passenger data theft and fraud risks",
+  "tldr": "Renfe suffered a cyberattack involving passenger data theft and fraud risks on 19 Dec.",
+  "terms": [
+   "renfe",
+   "theft",
+   "renfe_cyberattack",
+   "data_theft",
+   "data",
+   "cyberattack",
+   "cyberattack_theft",
+   "theft_customer",
+   "customer_data",
+   "cyberattack_passenger",
+   "passenger_data",
+   "theft_fraud"
+  ],
+  "events": [
+   {
+    "date": "20 Dec",
+    "text": "Renfe suffered a cyberattack involving passenger data theft and fraud risks on 19 Dec.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-20",
+    "n": 3
    }
   ],
   "dates": [
