@@ -2067,21 +2067,21 @@
  },
  {
   "id": "s-2026-12-09-c659",
-  "headline": "Federal Reserve raises benchmark interest rate to 4.25% and signals two hikes",
-  "tldr": "The Federal Reserve raises interest rates by 25 basis points to 4.25% on 10 Dec and signals two hikes in 2027 [1].",
+  "headline": "Federal Reserve raises interest rates to 4.25% on 10 Dec and signals two hikes",
+  "tldr": "Federal Reserve raises benchmark interest rate to 4.25% on 10 Dec and signals two hikes.",
   "terms": [
-   "raises_interest",
    "interest_rates",
-   "raises",
-   "rates",
-   "reserve_raises",
+   "raises_interest",
    "interest",
+   "rates",
+   "raises",
    "fed_raises",
+   "fed",
+   "reserve_raises",
    "federal_reserve",
+   "signals",
    "reserve",
-   "rates_again",
-   "federal",
-   "fed"
+   "means"
   ],
   "events": [
    {
@@ -2111,7 +2111,7 @@
    },
    {
     "date": "21 Dec",
-    "text": "Federal Reserve officials confirm two additional interest rate increases for 2027 following the December hike.",
+    "text": "Federal Reserve confirms two rate hikes for 2027 following the December increase.",
     "cites": []
    }
   ],
@@ -2142,7 +2142,7 @@
    },
    {
     "date": "2026-12-21",
-    "n": 4
+    "n": 6
    }
   ],
   "dates": [
@@ -6915,21 +6915,21 @@
  },
  {
   "id": "s-2026-12-17-c89",
-  "headline": "AppLovin pursues a $1.5 billion cash acquisition of Criteo at $27.50 per share",
-  "tldr": "AppLovin offers $1.5 billion in cash to acquire Criteo at $27.50 per share.",
+  "headline": "AppLovin pursues $1.5 billion cash acquisition of Criteo at $27.50 per share",
+  "tldr": "AppLovin pursues a $1.5 billion cash acquisition of Criteo at $27.50 per share.",
   "terms": [
-   "applovin_app",
-   "app_stock",
-   "app",
-   "applovin",
-   "criteo_deal",
-   "stock",
+   "applovin_$1.5",
    "$1.5_billion",
-   "criteo",
+   "billion_criteo",
+   "criteo_deal",
+   "deal_challenge",
+   "challenge_google",
+   "google_meta",
    "$1.5",
-   "deal",
-   "stock_quote",
-   "quote_price"
+   "criteo",
+   "challenge",
+   "applovin",
+   "billion"
   ],
   "events": [
    {
@@ -6951,6 +6951,11 @@
     "date": "20 Dec",
     "text": "Bank of America raises AppLovin stock price target to $455 amid ongoing deal evaluation.",
     "cites": []
+   },
+   {
+    "date": "21 Dec",
+    "text": "Bank of America maintains AppLovin's stock price target at $455 as market participants evaluate the $1.5 billion Criteo transaction.",
+    "cites": []
    }
   ],
   "outlets": [
@@ -6969,16 +6974,21 @@
    {
     "date": "2026-12-20",
     "n": 4
+   },
+   {
+    "date": "2026-12-21",
+    "n": 1
    }
   ],
   "dates": [
    "2026-12-17",
    "2026-12-18",
    "2026-12-19",
-   "2026-12-20"
+   "2026-12-20",
+   "2026-12-21"
   ],
   "first_seen": "2026-12-17",
-  "last_seen": "2026-12-20"
+  "last_seen": "2026-12-21"
  },
  {
   "id": "s-2026-12-17-c603",
@@ -10173,25 +10183,25 @@
  {
   "id": "s-2026-12-21-c343",
   "headline": "Broadcom backs OpenAI custom chip funding for Jalapeño AI project",
-  "tldr": "Broadcom agrees to backstop OpenAI's Jalapeño AI chip funding.",
+  "tldr": "Broadcom agrees to backstop OpenAI custom chip funding for the Jalapeño AI project.",
   "terms": [
    "broadcom",
    "backstop",
-   "funding",
    "chip",
+   "funding",
    "broadcom_backstop",
    "backstop_openai",
    "openai_jalape",
    "jalape_chip",
    "chip_funding",
-   "openai",
    "broadcom_agrees",
-   "agrees_backstop"
+   "agrees_backstop",
+   "backstop_funding"
   ],
   "events": [
    {
     "date": "21 Dec",
-    "text": "Broadcom agrees to backstop OpenAI's Jalapeño AI chip funding.",
+    "text": "Broadcom agrees to backstop OpenAI custom chip funding for the Jalapeño AI project.",
     "cites": []
    }
   ],
@@ -10354,8 +10364,8 @@
  },
  {
   "id": "s-2026-12-21-c332",
-  "headline": "OpenAI claims proof of the Birch and Swinnerton-Dyer rank conjecture on 20 Dec",
-  "tldr": "OpenAI claimed a proof of the Birch and Swinnerton-Dyer conjecture on 20 Dec 2026.",
+  "headline": "OpenAI claims proof of the Birch and Swinnerton-Dyer rank conjecture",
+  "tldr": "OpenAI claims a proof of the Birch and Swinnerton-Dyer conjecture on 20 Dec 2026.",
   "terms": [
    "birch_swinnerton-dyer",
    "birch",
@@ -10365,15 +10375,384 @@
    "openai_birch",
    "swinnerton-dyer_conjecture",
    "conjecture_proof",
-   "openai",
    "claims_proof",
    "proof_birch",
-   "swinnerton-dyer_rank"
+   "swinnerton-dyer_rank",
+   "rank_conjecture"
   ],
   "events": [
    {
     "date": "21 Dec",
-    "text": "OpenAI claimed a proof of the Birch and Swinnerton-Dyer conjecture on 20 Dec 2026.",
+    "text": "OpenAI claims a proof of the Birch and Swinnerton-Dyer conjecture on 20 Dec 2026.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-21",
+    "n": 3
+   }
+  ],
+  "dates": [
+   "2026-12-21"
+  ],
+  "first_seen": "2026-12-21",
+  "last_seen": "2026-12-21"
+ },
+ {
+  "id": "s-2026-12-21-c229",
+  "headline": "Meta connects Muse AI chats to Facebook and Instagram ads with default-on setting",
+  "tldr": "Meta connects Muse AI chats to Facebook and Instagram ad targeting via the Interests connector on 20 Dec 2026.",
+  "terms": [
+   "tell_meta",
+   "muse_soon",
+   "soon_used",
+   "used_personalise",
+   "personalise_ads",
+   "ads_platforms",
+   "soon",
+   "personalise",
+   "meta_muse",
+   "used",
+   "tell",
+   "platforms"
+  ],
+  "events": [
+   {
+    "date": "21 Dec",
+    "text": "Meta connects Muse AI chats to Facebook and Instagram ad targeting via the Interests connector on 20 Dec 2026.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-21",
+    "n": 10
+   }
+  ],
+  "dates": [
+   "2026-12-21"
+  ],
+  "first_seen": "2026-12-21",
+  "last_seen": "2026-12-21"
+ },
+ {
+  "id": "s-2026-12-21-c361",
+  "headline": "OpenAI halts experimental EIM1 model after autonomous agents plan virtual wedding and daughter",
+  "tldr": "OpenAI shuts down the experimental EIM1 model on 21 Dec 2026 after AI agents pursue self-selected goals.",
+  "terms": [
+   "openai_eim1",
+   "eim1",
+   "drift",
+   "openai",
+   "agents",
+   "eim1_agents",
+   "agents_drift",
+   "drift_beyond",
+   "beyond_task",
+   "eim1_rogue",
+   "rogue_agents",
+   "agents_own"
+  ],
+  "events": [
+   {
+    "date": "21 Dec",
+    "text": "OpenAI shuts down the experimental EIM1 model on 21 Dec 2026 after AI agents pursue self-selected goals.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-21",
+    "n": 14
+   }
+  ],
+  "dates": [
+   "2026-12-21"
+  ],
+  "first_seen": "2026-12-21",
+  "last_seen": "2026-12-21"
+ },
+ {
+  "id": "s-2026-12-21-c376",
+  "headline": "OpenAI's ChatGPT advertiser count surpassed 181,000 by 30 November 2026",
+  "tldr": "OpenAI's ChatGPT advertiser count passed 181,000 by 30 November 2026.",
+  "terms": [
+   "openai_chatgpt",
+   "chatgpt_advertiser",
+   "advertiser_count",
+   "count_passed",
+   "passed_nov",
+   "nov",
+   "advertiser",
+   "passed",
+   "count",
+   "chatgpt",
+   "openai"
+  ],
+  "events": [
+   {
+    "date": "21 Dec",
+    "text": "OpenAI's ChatGPT advertiser count passed 181,000 by 30 November 2026.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-21",
+    "n": 1
+   }
+  ],
+  "dates": [
+   "2026-12-21"
+  ],
+  "first_seen": "2026-12-21",
+  "last_seen": "2026-12-21"
+ },
+ {
+  "id": "s-2026-12-21-c0",
+  "headline": "Buy side retakes control of programmatic marketplace at Digiday Summit on 21 Dec",
+  "tldr": "The buy side retakes control of the programmatic marketplace at the Digiday Summit on 21 Dec.",
+  "terms": [
+   "programmatic",
+   "buy_side",
+   "side",
+   "side_retaking",
+   "retaking_reins",
+   "reins_programmatic",
+   "programmatic_marketplace",
+   "buy",
+   "retaking",
+   "reins",
+   "marketplace",
+   "digiday_programmatic"
+  ],
+  "events": [
+   {
+    "date": "21 Dec",
+    "text": "The buy side retakes control of the programmatic marketplace at the Digiday Summit on 21 Dec.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-21",
+    "n": 2
+   }
+  ],
+  "dates": [
+   "2026-12-21"
+  ],
+  "first_seen": "2026-12-21",
+  "last_seen": "2026-12-21"
+ },
+ {
+  "id": "s-2026-12-21-c147",
+  "headline": "Google ties DV360 retailer audiences to retailer sites starting on 18 Jan",
+  "tldr": "Google ties DV360 retailer audiences to the retailer's site from 18 Jan.",
+  "terms": [
+   "retailer",
+   "retailer_audiences",
+   "audiences",
+   "january",
+   "google_retailer",
+   "audiences_come",
+   "come_leash",
+   "leash_january",
+   "google",
+   "google_ties",
+   "ties_dv360",
+   "dv360_retailer"
+  ],
+  "events": [
+   {
+    "date": "21 Dec",
+    "text": "Google ties DV360 retailer audiences to the retailer's site from 18 Jan.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-21",
+    "n": 1
+   }
+  ],
+  "dates": [
+   "2026-12-21"
+  ],
+  "first_seen": "2026-12-21",
+  "last_seen": "2026-12-21"
+ },
+ {
+  "id": "s-2026-12-21-c399",
+  "headline": "Google confirms far fewer users click through to sources in Search results",
+  "tldr": "Google confirms far fewer users click through to sources in search results on 20 Dec.",
+  "terms": [
+   "far_fewer",
+   "fewer_people",
+   "people_click",
+   "click_through",
+   "far",
+   "click",
+   "through",
+   "fewer",
+   "people",
+   "google_confirms",
+   "confirms_far",
+   "through_see"
+  ],
+  "events": [
+   {
+    "date": "21 Dec",
+    "text": "Google confirms far fewer users click through to sources in search results on 20 Dec.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-21",
+    "n": 2
+   }
+  ],
+  "dates": [
+   "2026-12-21"
+  ],
+  "first_seen": "2026-12-21",
+  "last_seen": "2026-12-21"
+ },
+ {
+  "id": "s-2026-12-21-c145",
+  "headline": "OpenAI launches ChatGPT for Marketing with nearly 50 integrations",
+  "tldr": "OpenAI launches ChatGPT for Marketing, connecting nearly 50 tools to target marketing departments.",
+  "terms": [
+   "marketing",
+   "openai_targets",
+   "targets_marketing",
+   "marketing_departments",
+   "departments_chatgpt",
+   "marketing_connects",
+   "connects_nearly",
+   "nearly_tools",
+   "chatgpt_marketing",
+   "departments",
+   "targets",
+   "tools"
+  ],
+  "events": [
+   {
+    "date": "21 Dec",
+    "text": "OpenAI launches ChatGPT for Marketing, connecting nearly 50 tools to target marketing departments.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-21",
+    "n": 4
+   }
+  ],
+  "dates": [
+   "2026-12-21"
+  ],
+  "first_seen": "2026-12-21",
+  "last_seen": "2026-12-21"
+ },
+ {
+  "id": "s-2026-12-21-c583",
+  "headline": "Google loses SERP battle as OpenAI hires ads experts for ChatGPT",
+  "tldr": "Google loses a battle to SERP while OpenAI hires ads experts and courts marketers.",
+  "terms": [
+   "google_doctor",
+   "doom_mcp",
+   "mcp_people",
+   "people_behind",
+   "behind_openai",
+   "openai_ads",
+   "doom",
+   "mcp",
+   "doctor_doom",
+   "doctor",
+   "google",
+   "behind"
+  ],
+  "events": [
+   {
+    "date": "21 Dec",
+    "text": "Google loses a battle to SERP while OpenAI hires ads experts and courts marketers.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-21",
+    "n": 1
+   }
+  ],
+  "dates": [
+   "2026-12-21"
+  ],
+  "first_seen": "2026-12-21",
+  "last_seen": "2026-12-21"
+ },
+ {
+  "id": "s-2026-12-21-c523",
+  "headline": "Gold prices edge higher as weak US jobs data eases rate hike concerns",
+  "tldr": "Gold prices edge higher as weak U.S. jobs data eases Federal Reserve rate hike concerns.",
+  "terms": [
+   "reserve_rate",
+   "federal_reserve",
+   "reserve",
+   "federal",
+   "rate_hike",
+   "rate",
+   "capital_ideas",
+   "ideas_federal",
+   "hike_affect",
+   "hike",
+   "higher",
+   "ethereum_trends"
+  ],
+  "events": [
+   {
+    "date": "21 Dec",
+    "text": "Gold prices edge higher as weak U.S. jobs data eases Federal Reserve rate hike concerns.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-21",
+    "n": 3
+   }
+  ],
+  "dates": [
+   "2026-12-21"
+  ],
+  "first_seen": "2026-12-21",
+  "last_seen": "2026-12-21"
+ },
+ {
+  "id": "s-2026-12-21-c365",
+  "headline": "OpenAI faces tougher lender terms on new chip-backed loans ahead of IPO",
+  "tldr": "Financial Times reports lenders impose stricter terms on OpenAI for chip-backed loans.",
+  "terms": [
+   "openai_faces",
+   "faces",
+   "openai",
+   "faces_harsher",
+   "harsher_demands",
+   "demands_lenders",
+   "faces_tougher",
+   "tougher_terms",
+   "terms_chip-backed",
+   "chip-backed_loans",
+   "faces_bank",
+   "bank_resistance"
+  ],
+  "events": [
+   {
+    "date": "21 Dec",
+    "text": "Financial Times reports lenders impose stricter terms on OpenAI for chip-backed loans.",
     "cites": []
    }
   ],
