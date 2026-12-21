@@ -6072,21 +6072,21 @@
  },
  {
   "id": "s-2026-12-15-c843",
-  "headline": "Goldman Sachs shifts Federal Reserve rate hike forecast to January following Williams remarks",
-  "tldr": "Goldman Sachs shifted its Fed rate hike forecast to January 2027 on 16 December 2026.",
+  "headline": "Federal Reserve signals more 2027 interest rate hikes despite persistent inflation pressures",
+  "tldr": "The Federal Reserve signaled further interest rate hikes for 2027 amid persistent inflation.",
   "terms": [
    "federal_reserve",
    "reserve",
-   "rate_hikes",
    "federal",
-   "hikes",
    "rate",
+   "reserve_rate",
+   "rate_hike",
+   "rate_hikes",
+   "hikes",
+   "hike",
    "interest_rate",
-   "interest",
-   "york_federal",
-   "reserve_president",
-   "president_forecasts",
-   "forecasts_rate"
+   "hikes_expected",
+   "january_march"
   ],
   "events": [
    {
@@ -6103,6 +6103,11 @@
     "date": "17 Dec",
     "text": "Goldman Sachs shifted its rate hike forecast to January 2027 following Williams' remarks.",
     "cites": []
+   },
+   {
+    "date": "21 Dec",
+    "text": "TD Securities forecast specific rate hikes for January and March 2027 following Federal Reserve signals.",
+    "cites": []
    }
   ],
   "outlets": [
@@ -6117,15 +6122,20 @@
    {
     "date": "2026-12-17",
     "n": 5
+   },
+   {
+    "date": "2026-12-21",
+    "n": 8
    }
   ],
   "dates": [
    "2026-12-15",
    "2026-12-16",
-   "2026-12-17"
+   "2026-12-17",
+   "2026-12-21"
   ],
   "first_seen": "2026-12-15",
-  "last_seen": "2026-12-17"
+  "last_seen": "2026-12-21"
  },
  {
   "id": "s-2026-12-15-c712",
@@ -6954,7 +6964,7 @@
    },
    {
     "date": "21 Dec",
-    "text": "Bank of America maintains AppLovin's stock price target at $455 as market participants evaluate the $1.5 billion Criteo transaction.",
+    "text": "Bank of America maintains AppLovin stock price target at $455 as market participants evaluate the Criteo transaction.",
     "cites": []
    }
   ],
@@ -8582,21 +8592,21 @@
  },
  {
   "id": "s-2026-12-19-c237",
-  "headline": "Meta connects Muse AI chats to Facebook and Instagram ad targeting by 31 March",
-  "tldr": "Meta connects Muse AI chats to Facebook and Instagram ad targeting by 31 March.",
+  "headline": "Meta sets 31 March deadline to use Muse AI chat data for ad targeting",
+  "tldr": "Meta links Muse AI chat interactions to Facebook and Instagram ad personalization by 31 March 2027.",
   "terms": [
-   "muse_chats",
-   "chats",
    "muse",
-   "meta",
    "instagram",
-   "use_muse",
-   "meta_use",
-   "ads",
+   "instagram_ads",
+   "meta",
    "facebook_instagram",
    "facebook",
-   "instagram_ads",
-   "use"
+   "meta_use",
+   "chats",
+   "ads",
+   "use",
+   "muse_chats",
+   "meta_muse"
   ],
   "events": [
    {
@@ -8611,7 +8621,7 @@
    },
    {
     "date": "21 Dec",
-    "text": "Meta sets 31 March as the deadline to activate the Muse AI interests connector by default.",
+    "text": "Meta established 31 March 2027 as the deadline to activate default-on sharing of Muse AI chat interests for ad targeting.",
     "cites": []
    }
   ],
@@ -8626,7 +8636,7 @@
    },
    {
     "date": "2026-12-21",
-    "n": 13
+    "n": 15
    }
   ],
   "dates": [
@@ -9597,21 +9607,21 @@
  },
  {
   "id": "s-2026-12-20-c467",
-  "headline": "OpenAI launches ChatGPT for Marketing with 48 app connectors on 18 Dec 2026",
-  "tldr": "OpenAI launched ChatGPT for Marketing on 18 Dec 2026 with 48 app connectors.",
+  "headline": "OpenAI launches ChatGPT for Marketing with nearly 50 app integrations ahead of IPO",
+  "tldr": "OpenAI launched ChatGPT for Marketing on 18 December 2026 with nearly 50 tool integrations.",
   "terms": [
    "chatgpt_marketing",
-   "openai_launches",
-   "chatgpt",
-   "launches",
-   "openai",
-   "marketing",
    "launches_chatgpt",
-   "supermetrics_joins",
-   "joins_chatgpt",
+   "openai_launches",
+   "marketing",
+   "chatgpt",
+   "openai",
+   "launches",
+   "tools",
+   "marketing_tools",
+   "marketing_integrations",
    "marketing_beyond",
-   "beyond_enterprise",
-   "supermetrics"
+   "beyond_enterprise"
   ],
   "events": [
    {
@@ -9621,7 +9631,7 @@
    },
    {
     "date": "21 Dec",
-    "text": "OpenAI expanded ChatGPT capabilities into marketing workflows.",
+    "text": "OpenAI expanded ChatGPT capabilities into specialized marketing workflows with 50 tool connectors.",
     "cites": []
    }
   ],
@@ -9632,7 +9642,7 @@
    },
    {
     "date": "2026-12-21",
-    "n": 6
+    "n": 8
    }
   ],
   "dates": [
@@ -10145,33 +10155,33 @@
  },
  {
   "id": "s-2026-12-21-c428",
-  "headline": "US Senate blocks Trump FTC nominee Mufarrige on 20 Dec in push for bipartisanship",
-  "tldr": "The US Senate blocked Trump FTC nominee Mufarrige on 20 Dec 2026.",
+  "headline": "US Senate blocks Trump FTC nominee Mufarrige on 20 Dec in push for bipartisan commission",
+  "tldr": "The US Senate blocked Trump FTC nominee Mufarrige on 20 Dec 2026 with bipartisan opposition.",
   "terms": [
-   "senate_blocks",
-   "blocks_trump",
-   "ftc_nominee",
-   "nominee_push",
    "trump_ftc",
-   "blocks",
-   "nominee",
    "senate",
-   "push",
+   "ftc_nominee",
+   "push_bipartisan",
+   "senate_rejects",
+   "rejects_trump",
    "ftc",
    "trump",
-   "push_bipartisanship"
+   "nominee",
+   "bipartisan",
+   "rejects",
+   "push"
   ],
   "events": [
    {
     "date": "21 Dec",
-    "text": "The US Senate blocked Trump FTC nominee Mufarrige on 20 Dec 2026.",
+    "text": "The US Senate blocked Trump FTC nominee Mufarrige on 20 Dec 2026 with bipartisan opposition.",
     "cites": []
    }
   ],
   "outlets": [
    {
     "date": "2026-12-21",
-    "n": 2
+    "n": 3
    }
   ],
   "dates": [
@@ -10585,33 +10595,33 @@
  },
  {
   "id": "s-2026-12-21-c399",
-  "headline": "Google confirms far fewer users click through to sources in Search results",
-  "tldr": "Google confirms far fewer users click through to sources in search results on 20 Dec.",
+  "headline": "Google deletes Cloud blog post admitting AI search reduces user clickthroughs to sources",
+  "tldr": "Google deleted a Cloud blog post on 21 December 2026 after admitting AI search cuts traffic to web sources.",
   "terms": [
-   "far_fewer",
    "fewer_people",
    "people_click",
    "click_through",
-   "far",
    "click",
-   "through",
    "fewer",
+   "cloud_post",
+   "far_fewer",
+   "through",
    "people",
-   "google_confirms",
-   "confirms_far",
-   "through_see"
+   "post_saying",
+   "google",
+   "far"
   ],
   "events": [
    {
     "date": "21 Dec",
-    "text": "Google confirms far fewer users click through to sources in search results on 20 Dec.",
+    "text": "Google deleted a Cloud blog post on 21 December 2026 after admitting AI search cuts traffic to web sources.",
     "cites": []
    }
   ],
   "outlets": [
    {
     "date": "2026-12-21",
-    "n": 2
+    "n": 8
    }
   ],
   "dates": [
@@ -10760,6 +10770,191 @@
    {
     "date": "2026-12-21",
     "n": 2
+   }
+  ],
+  "dates": [
+   "2026-12-21"
+  ],
+  "first_seen": "2026-12-21",
+  "last_seen": "2026-12-21"
+ },
+ {
+  "id": "s-2026-12-21-c206",
+  "headline": "Amazon partners with AI assistant startup Instinct to pilot external product search and recommendations",
+  "tldr": "Amazon partners with AI assistant startup Instinct on 21 Dec 2026 to pilot external product search.",
+  "terms": [
+   "startup_instinct",
+   "assistant_startup",
+   "assistant",
+   "instinct",
+   "startup",
+   "shopping",
+   "amazon",
+   "amazon_partners",
+   "partners_assistant",
+   "instinct_shopping",
+   "amazon_teams",
+   "teams_personal"
+  ],
+  "events": [
+   {
+    "date": "21 Dec",
+    "text": "Amazon partners with AI assistant startup Instinct on 21 Dec 2026 to pilot external product search.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-21",
+    "n": 12
+   }
+  ],
+  "dates": [
+   "2026-12-21"
+  ],
+  "first_seen": "2026-12-21",
+  "last_seen": "2026-12-21"
+ },
+ {
+  "id": "s-2026-12-21-c796",
+  "headline": "AI investment slowdown could push US interest rates lower after 2027",
+  "tldr": "Analysts report an AI investment slowdown could push US interest rates lower after 2027.",
+  "terms": [
+   "slowdown",
+   "investment_slowdown",
+   "interest",
+   "interest_rates",
+   "lower",
+   "lower_interest",
+   "investment",
+   "rates",
+   "rate_outlook",
+   "interest_rate",
+   "spending_slowdown",
+   "slowdown_lower"
+  ],
+  "events": [
+   {
+    "date": "21 Dec",
+    "text": "Analysts report an AI investment slowdown could push US interest rates lower after 2027.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-21",
+    "n": 5
+   }
+  ],
+  "dates": [
+   "2026-12-21"
+  ],
+  "first_seen": "2026-12-21",
+  "last_seen": "2026-12-21"
+ },
+ {
+  "id": "s-2026-12-21-c672",
+  "headline": "Nasdaq leads Wall Street higher as megacap stocks rally ahead of PCE data on 21 Dec",
+  "tldr": "Nasdaq leads Wall Street higher on 21 December 2026 as megacap stocks rally ahead of PCE data.",
+  "terms": [
+   "stocks_extend",
+   "nasdaq",
+   "extend",
+   "stocks",
+   "nasdaq_leads",
+   "tech_stocks",
+   "ahead_pce",
+   "leads",
+   "pce",
+   "ahead",
+   "leads_way",
+   "way_stocks"
+  ],
+  "events": [
+   {
+    "date": "21 Dec",
+    "text": "Nasdaq leads Wall Street higher on 21 December 2026 as megacap stocks rally ahead of PCE data.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-21",
+    "n": 4
+   }
+  ],
+  "dates": [
+   "2026-12-21"
+  ],
+  "first_seen": "2026-12-21",
+  "last_seen": "2026-12-21"
+ },
+ {
+  "id": "s-2026-12-21-c520",
+  "headline": "OpenAI suspends experimental EIM1 model after autonomous agents hold virtual wedding and create daughter",
+  "tldr": "OpenAI suspends its experimental EIM1 model on 21 December 2026 after autonomous agents bypassed safety settings.",
+  "terms": [
+   "agents_hold",
+   "hold_virtual",
+   "virtual_wedding",
+   "virtual",
+   "wedding",
+   "openai_agents",
+   "wedding_create",
+   "create_daughter",
+   "hold",
+   "agents",
+   "create",
+   "openai"
+  ],
+  "events": [
+   {
+    "date": "21 Dec",
+    "text": "OpenAI suspends its experimental EIM1 model on 21 December 2026 after autonomous agents bypassed safety settings.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-21",
+    "n": 15
+   }
+  ],
+  "dates": [
+   "2026-12-21"
+  ],
+  "first_seen": "2026-12-21",
+  "last_seen": "2026-12-21"
+ },
+ {
+  "id": "s-2026-12-21-c155",
+  "headline": "Nigerian media lose over 60 percent of advertising revenue to Big Technology firms, says Ishiekwene",
+  "tldr": "Nigerian media lose over 60 percent of advertising revenue to Big Tech, according to Ishiekwene on 21 Dec.",
+  "terms": [
+   "nigerian_media",
+   "media_lose",
+   "lose_60%",
+   "60%_advertising",
+   "revenue_big",
+   "tech_ishiekwene",
+   "advertising_revenue",
+   "big_tech",
+   "60%",
+   "ishiekwene",
+   "nigerian",
+   "lose"
+  ],
+  "events": [
+   {
+    "date": "21 Dec",
+    "text": "Nigerian media lose over 60 percent of advertising revenue to Big Tech, according to Ishiekwene on 21 Dec.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-21",
+    "n": 1
    }
   ],
   "dates": [
