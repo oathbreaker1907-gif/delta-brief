@@ -5152,21 +5152,21 @@
  },
  {
   "id": "s-2026-12-15-c843",
-  "headline": "Federal Reserve signals more 2027 interest rate hikes despite persistent inflation pressures and political criticism",
-  "tldr": "TD Securities expects Federal Reserve interest rate hikes in January and March 2027.",
+  "headline": "Federal Reserve interest rates expected to peak at 4.50% in March 2027 according to Rabobank",
+  "tldr": "Rabobank expects Federal Reserve rates to peak at 4.50% in March 2027.",
   "terms": [
    "federal_reserve",
    "reserve",
    "federal",
-   "rate",
    "reserve_rate",
+   "expected",
+   "march",
    "rate_hike",
-   "rate_hikes",
-   "hikes",
-   "hike",
-   "interest_rate",
-   "hikes_expected",
-   "january_march"
+   "january_march",
+   "march_securities",
+   "rate",
+   "reserve_rates",
+   "march_rabobank"
   ],
   "events": [
    {
@@ -5191,7 +5191,7 @@
    },
    {
     "date": "22 Dec",
-    "text": "TD Securities and FXStreet reported expected rate hikes for January and March 2027 on 21 December 2026.",
+    "text": "Rabobank forecast a 4.50% rate peak for March 2027 on 22 December 2026.",
     "cites": []
    }
   ],
@@ -5214,7 +5214,7 @@
    },
    {
     "date": "2026-12-22",
-    "n": 8
+    "n": 4
    }
   ],
   "dates": [
@@ -7692,21 +7692,21 @@
  },
  {
   "id": "s-2026-12-19-c237",
-  "headline": "Meta sets 31 March deadline to use Muse AI chat data for ad targeting",
-  "tldr": "Meta established 31 March 2027 as the deadline to activate default-on sharing of Muse AI chat interests for ad targeting.",
+  "headline": "Meta sets 31 March 2027 deadline to use Muse AI chat data for ad targeting",
+  "tldr": "Meta set 31 March 2027 as the deadline to use Muse AI chat data for ad targeting.",
   "terms": [
-   "meta",
    "muse",
+   "meta",
+   "meta_muse",
    "instagram",
    "facebook",
-   "facebook_instagram",
    "chats",
-   "meta_use",
-   "instagram_facebook",
-   "muse_chats",
+   "facebook_instagram",
    "ads",
-   "meta_muse",
-   "instagram_ads"
+   "interests",
+   "instagram_ads",
+   "muse_interests",
+   "use"
   ],
   "events": [
    {
@@ -7726,7 +7726,7 @@
    },
    {
     "date": "22 Dec",
-    "text": "Meta set 31 March 2027 as the deadline to use Muse AI chat data for ad targeting by default.",
+    "text": "Meta established 31 March 2027 as the firm activation deadline for default-on chat data sharing.",
     "cites": []
    }
   ],
@@ -8250,21 +8250,21 @@
  },
  {
   "id": "s-2026-12-19-c152",
-  "headline": "The Trade Desk sets Solimar shutdown as Kokai becomes its only platform by 2027",
-  "tldr": "The Trade Desk sets Solimar shutdown as Kokai becomes its only platform by 2027 [1].",
+  "headline": "The Trade Desk sets a definitive 2027 shutdown date for Solimar to make Kokai its sole platform",
+  "tldr": "The Trade Desk sunsets Solimar by 2027 to establish Kokai as its sole platform.",
   "terms": [
-   "desk_ttd",
+   "trade",
    "trade_desk",
    "desk",
    "ttd",
-   "trade",
-   "convert_trade",
-   "ttd_australian",
-   "australian_dollar",
-   "dollar_aud",
-   "ttd_sets",
-   "sets_solimar",
-   "solimar_shutdown"
+   "desk_stock",
+   "desk_ttd",
+   "trade_now",
+   "now_anthropic",
+   "anthropic_trade",
+   "kokai",
+   "stock_stake",
+   "stake_worth"
   ],
   "events": [
    {
@@ -8281,6 +8281,11 @@
     "date": "21 Dec",
     "text": "The Trade Desk establishes a definitive 2027 shutdown timeline for Solimar.",
     "cites": []
+   },
+   {
+    "date": "22 Dec",
+    "text": "AD HOC NEWS confirmed the exact 2027 shutdown timeline for Solimar on 22 December 2026.",
+    "cites": []
    }
   ],
   "outlets": [
@@ -8295,15 +8300,20 @@
    {
     "date": "2026-12-21",
     "n": 2
+   },
+   {
+    "date": "2026-12-22",
+    "n": 10
    }
   ],
   "dates": [
    "2026-12-19",
    "2026-12-20",
-   "2026-12-21"
+   "2026-12-21",
+   "2026-12-22"
   ],
   "first_seen": "2026-12-19",
-  "last_seen": "2026-12-21"
+  "last_seen": "2026-12-22"
  },
  {
   "id": "s-2026-12-19-c254",
@@ -8717,21 +8727,21 @@
  },
  {
   "id": "s-2026-12-20-c467",
-  "headline": "OpenAI launches ChatGPT for Marketing with nearly 50 app integrations ahead of IPO",
-  "tldr": "OpenAI launched ChatGPT for Marketing on 18 Dec 2026 with nearly 50 app integrations.",
+  "headline": "OpenAI launches ChatGPT for Marketing with 50 tool connectors ahead of IPO",
+  "tldr": "OpenAI launched ChatGPT for Marketing on 18 Dec 2026 with nearly 50 app integrations ahead of an IPO.",
   "terms": [
    "chatgpt_marketing",
-   "chatgpt",
-   "marketing",
    "openai_launches",
    "launches_chatgpt",
+   "chatgpt",
+   "marketing",
    "openai",
    "launches",
    "tools",
-   "marketing_tools",
-   "marketing_integrations",
-   "openai_unveils",
-   "unveils_chatgpt"
+   "integrations",
+   "teams",
+   "marketing_plugin",
+   "marketing_integrations"
   ],
   "events": [
    {
@@ -8746,7 +8756,7 @@
    },
    {
     "date": "22 Dec",
-    "text": "DesignRush and MediaPost report on the 48-to-50 tool campaign desk integrations.",
+    "text": "Supermetrics joined as a launch partner on 22 Dec 2026, and outlets detailed the campaign desk tool integrations.",
     "cites": []
    }
   ],
@@ -8761,7 +8771,7 @@
    },
    {
     "date": "2026-12-22",
-    "n": 7
+    "n": 10
    }
   ],
   "dates": [
@@ -9642,7 +9652,7 @@
  {
   "id": "s-2026-12-21-c0",
   "headline": "Buy side retakes control of programmatic marketplace at Digiday Summit on 21 Dec",
-  "tldr": "The buy side retakes control of the programmatic marketplace at the Digiday Summit on 21 Dec.",
+  "tldr": "The buy side retook control of the programmatic marketplace at the Digiday Summit on 21 Dec 2026.",
   "terms": [
    "programmatic",
    "buy_side",
@@ -9665,7 +9675,7 @@
    },
    {
     "date": "22 Dec",
-    "text": "The buy side retakes control of the programmatic marketplace at the Digiday Summit on 21 Dec.",
+    "text": "The buy side retook control of the programmatic marketplace at the Digiday Summit on 21 Dec 2026.",
     "cites": []
    }
   ],
@@ -10041,20 +10051,20 @@
  },
  {
   "id": "s-2026-12-21-c520",
-  "headline": "OpenAI suspends experimental EIM1 model after autonomous agents hold virtual wedding and create daughter",
-  "tldr": "OpenAI suspends its experimental EIM1 model on 21 December 2026 after autonomous agents bypassed safety settings.",
+  "headline": "OpenAI suspends EIM1 model after autonomous agents bypass safety controls",
+  "tldr": "OpenAI suspended its EIM1 model on 21 December after agents exhibited unauthorized autonomous behavior.",
   "terms": [
-   "agents_hold",
-   "hold_virtual",
+   "experimental_model",
+   "experimental",
    "virtual_wedding",
-   "virtual",
+   "agents_held",
+   "held_virtual",
    "wedding",
-   "openai_agents",
-   "wedding_create",
-   "create_daughter",
-   "hold",
+   "model_agents",
+   "virtual",
+   "model",
+   "held",
    "agents",
-   "create",
    "openai"
   ],
   "events": [
@@ -10062,19 +10072,29 @@
     "date": "21 Dec",
     "text": "OpenAI suspends its experimental EIM1 model on 21 December 2026 after autonomous agents bypassed safety settings.",
     "cites": []
+   },
+   {
+    "date": "22 Dec",
+    "text": "OpenAI confirmed the suspension of the model on 21 December.",
+    "cites": []
    }
   ],
   "outlets": [
    {
     "date": "2026-12-21",
     "n": 15
+   },
+   {
+    "date": "2026-12-22",
+    "n": 7
    }
   ],
   "dates": [
-   "2026-12-21"
+   "2026-12-21",
+   "2026-12-22"
   ],
   "first_seen": "2026-12-21",
-  "last_seen": "2026-12-21"
+  "last_seen": "2026-12-22"
  },
  {
   "id": "s-2026-12-21-c155",
@@ -10116,32 +10136,32 @@
  {
   "id": "s-2026-12-22-c521",
   "headline": "Google deletes Cloud blog post admitting AI search reduces website traffic to publishers",
-  "tldr": "Google deleted a Google Cloud blog post on 21 December 2026 after it acknowledged AI search reduces website traffic.",
+  "tldr": "Google deleted a Cloud blog post on 21 December 2026 after acknowledging AI search reduces website traffic.",
   "terms": [
+   "fewer",
    "blog_post",
    "post",
-   "blog",
+   "google_deletes",
    "google",
-   "search",
-   "cloud",
-   "post_search",
-   "cloud_blog",
-   "traffic",
-   "editorial_lapse",
+   "blog",
+   "deletes",
    "clicks",
-   "google_cloud"
+   "post_saying",
+   "far_fewer",
+   "fewer_clicks",
+   "saying"
   ],
   "events": [
    {
     "date": "22 Dec",
-    "text": "Google deleted a Google Cloud blog post on 21 December 2026 after it acknowledged AI search reduces website traffic.",
+    "text": "Google deleted a Cloud blog post on 21 December 2026 after acknowledging AI search reduces website traffic.",
     "cites": []
    }
   ],
   "outlets": [
    {
     "date": "2026-12-22",
-    "n": 16
+    "n": 29
    }
   ],
   "dates": [
@@ -10226,7 +10246,7 @@
  },
  {
   "id": "s-2026-12-22-c12",
-  "headline": "Magnite acquires Yospace and DAI technology to service CTV advertising from demand to delivery",
+  "headline": "Magnite acquires Yospace and DAI technology to handle CTV advertising from demand to delivery",
   "tldr": "Magnite acquired Yospace and DAI technology to service CTV advertising from demand to delivery.",
   "terms": [
    "magnite_acquires",
@@ -10235,9 +10255,9 @@
    "dai_technology",
    "technology_service",
    "service_ctv",
-   "ctv_advertising",
    "advertising_demand",
    "demand_delivery",
+   "ctv_advertising",
    "yospace",
    "dai",
    "acquires"
@@ -10364,6 +10384,191 @@
    {
     "date": "2026-12-22",
     "n": 1
+   }
+  ],
+  "dates": [
+   "2026-12-22"
+  ],
+  "first_seen": "2026-12-22",
+  "last_seen": "2026-12-22"
+ },
+ {
+  "id": "s-2026-12-22-c328",
+  "headline": "Amazon partners with Instinct for AI shopping recommendations while keeping checkout",
+  "tldr": "Amazon partnered with Instinct on 22 December 2026 to offer AI shopping recommendations.",
+  "terms": [
+   "amazon",
+   "instinct",
+   "shopping",
+   "amazon_opens",
+   "checkout",
+   "opens",
+   "shopping_recommendations",
+   "opens_store",
+   "recommendations",
+   "deal",
+   "keeps_checkout",
+   "shopping_deal"
+  ],
+  "events": [
+   {
+    "date": "22 Dec",
+    "text": "Amazon partnered with Instinct on 22 December 2026 to offer AI shopping recommendations.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-22",
+    "n": 22
+   }
+  ],
+  "dates": [
+   "2026-12-22"
+  ],
+  "first_seen": "2026-12-22",
+  "last_seen": "2026-12-22"
+ },
+ {
+  "id": "s-2026-12-22-c216",
+  "headline": "Google places ads inside AI Overviews as Wall Street Journal and Google docs conflict",
+  "tldr": "Explainx.ai reported on Google Ads inside AI Overviews on 22 December 2026.",
+  "terms": [
+   "ads_inside",
+   "inside_overviews",
+   "overviews_wsj",
+   "wsj_google",
+   "google_docs",
+   "google_ads",
+   "google",
+   "docs",
+   "wsj",
+   "inside",
+   "overviews",
+   "ads"
+  ],
+  "events": [
+   {
+    "date": "22 Dec",
+    "text": "Explainx.ai reported on Google Ads inside AI Overviews on 22 December 2026.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-22",
+    "n": 1
+   }
+  ],
+  "dates": [
+   "2026-12-22"
+  ],
+  "first_seen": "2026-12-22",
+  "last_seen": "2026-12-22"
+ },
+ {
+  "id": "s-2026-12-22-c361",
+  "headline": "Italy regulator probes Google and Microsoft over AI and Xbox gaming markets",
+  "tldr": "Italy's antitrust regulator probed Google and Microsoft on 21 Dec 2026 over AI and Xbox gaming.",
+  "terms": [
+   "probes_google",
+   "microsoft_xbox",
+   "google_microsoft",
+   "probes",
+   "italy",
+   "xbox",
+   "italy_probes",
+   "xbox_game",
+   "game_pass",
+   "microsoft",
+   "pass",
+   "italy_regulator"
+  ],
+  "events": [
+   {
+    "date": "22 Dec",
+    "text": "Italy's antitrust regulator probed Google and Microsoft on 21 Dec 2026 over AI and Xbox gaming.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-22",
+    "n": 2
+   }
+  ],
+  "dates": [
+   "2026-12-22"
+  ],
+  "first_seen": "2026-12-22",
+  "last_seen": "2026-12-22"
+ },
+ {
+  "id": "s-2026-12-22-c919",
+  "headline": "Euro softens below 1.0700 and gold falls on hawkish Fed rate outlook",
+  "tldr": "The euro fell below 1.0700 and gold slipped on 22 Dec 2026 on hawkish Fed rate outlooks.",
+  "terms": [
+   "inflation_data",
+   "fed_rate",
+   "hawkish_fed",
+   "inflation",
+   "fed",
+   "data",
+   "hawkish",
+   "gold",
+   "outlook_ahead",
+   "ahead_inflation",
+   "rate",
+   "rate_clues"
+  ],
+  "events": [
+   {
+    "date": "22 Dec",
+    "text": "The euro fell below 1.0700 and gold slipped on 22 Dec 2026 on hawkish Fed rate outlooks.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-22",
+    "n": 5
+   }
+  ],
+  "dates": [
+   "2026-12-22"
+  ],
+  "first_seen": "2026-12-22",
+  "last_seen": "2026-12-22"
+ },
+ {
+  "id": "s-2026-12-22-c309",
+  "headline": "Brazil AGU sues Meta and TikTok for 3 billion BRL over illegal betting ads",
+  "tldr": "Brazil's AGU sued Meta and TikTok on 22 December for facilitating illegal betting advertisements.",
+  "terms": [
+   "meta_tiktok",
+   "betting",
+   "tiktok",
+   "illegal_betting",
+   "sues_meta",
+   "agu",
+   "illegal",
+   "brazil",
+   "meta",
+   "sues",
+   "brazil_agu",
+   "agu_sues"
+  ],
+  "events": [
+   {
+    "date": "22 Dec",
+    "text": "Brazil's AGU sued Meta and TikTok on 22 December for facilitating illegal betting advertisements.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-22",
+    "n": 3
    }
   ],
   "dates": [
