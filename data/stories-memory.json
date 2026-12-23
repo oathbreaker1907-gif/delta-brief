@@ -306,21 +306,21 @@
  },
  {
   "id": "s-2026-12-09-c659",
-  "headline": "Rabobank expects Federal Reserve interest rates to peak at 4.50% in March 2027",
-  "tldr": "Rabobank projects Federal Reserve interest rates will peak at 4.50% in March 2027.",
+  "headline": "Federal Reserve raises interest rates by 25 basis points and signals two more hikes",
+  "tldr": "The Federal Reserve raises interest rates by 25 basis points on December 22, 2026, signaling two more hikes in 2027.",
   "terms": [
-   "federal_reserve",
-   "reserve",
-   "federal",
-   "rates",
    "interest_rates",
-   "reserve_raises",
-   "raises_interest",
-   "reserve_rates",
-   "march_rabobank",
+   "rates",
    "interest",
-   "4.50%",
-   "rabobank"
+   "raises_interest",
+   "federal_reserve",
+   "reserve_raises",
+   "reserve",
+   "lower_interest",
+   "federal",
+   "trump",
+   "trump_urges",
+   "rates_boost"
   ],
   "events": [
    {
@@ -350,7 +350,7 @@
    },
    {
     "date": "23 Dec",
-    "text": "Rabobank projects Federal Reserve interest rates will peak at 4.50% in March 2027.",
+    "text": "The Federal Reserve executes a 25 basis point hike and commits to two additional rate increases through 2027.",
     "cites": []
    }
   ],
@@ -381,7 +381,7 @@
    },
    {
     "date": "2026-12-23",
-    "n": 4
+    "n": 6
    }
   ],
   "dates": [
@@ -6867,21 +6867,21 @@
  },
  {
   "id": "s-2026-12-19-c237",
-  "headline": "Meta establishes 31 March 2027 deadline to activate default-on Muse AI chat ad targeting",
-  "tldr": "Meta set 31 March 2027 as the deadline to use Muse AI chat data for ad targeting by default.",
+  "headline": "Meta sets 31 March 2027 deadline to use Muse AI chat data for ad targeting",
+  "tldr": "Meta set a 31 March 2027 deadline to activate default-on Muse AI chat data sharing for ad targeting.",
   "terms": [
-   "muse",
-   "meta_muse",
-   "meta",
    "instagram",
-   "chats",
-   "ads",
    "facebook",
-   "instagram_ads",
+   "muse",
+   "meta",
    "facebook_instagram",
-   "use",
-   "interests",
-   "muse_interests"
+   "meta_muse",
+   "chats",
+   "muse_interests",
+   "instagram_ads",
+   "ads",
+   "instagram_facebook",
+   "use_muse"
   ],
   "events": [
    {
@@ -6906,7 +6906,7 @@
    },
    {
     "date": "23 Dec",
-    "text": "Meta set a definitive 31 March 2027 deadline for activating default-on chat data sharing for ad delivery.",
+    "text": "Meta established 31 March 2027 as the firm activation deadline for default-on chat data sharing.",
     "cites": []
    }
   ],
@@ -6929,7 +6929,7 @@
    },
    {
     "date": "2026-12-23",
-    "n": 13
+    "n": 6
    }
   ],
   "dates": [
@@ -7922,8 +7922,8 @@
  },
  {
   "id": "s-2026-12-20-c467",
-  "headline": "OpenAI launches ChatGPT for Marketing with 50 tool connectors ahead of IPO",
-  "tldr": "OpenAI launched ChatGPT for Marketing on 18 Dec 2026 with 50 tool connectors.",
+  "headline": "OpenAI launches ChatGPT for Marketing with 50 tool connectors on 18 Dec 2026",
+  "tldr": "OpenAI launched ChatGPT for Marketing on 18 Dec 2026 with 50 tool connectors for enterprise users.",
   "terms": [
    "chatgpt_marketing",
    "openai_launches",
@@ -7933,10 +7933,10 @@
    "marketing",
    "launches",
    "marketing_teams",
+   "openai_unveils",
    "unveils_chatgpt",
    "marketing_ahead",
-   "ahead_ipo",
-   "openai_unveils"
+   "ahead_ipo"
   ],
   "events": [
    {
@@ -7956,7 +7956,7 @@
    },
    {
     "date": "23 Dec",
-    "text": "Supermetrics joined as a launch partner on 22 Dec 2026.",
+    "text": "OpenAI launched ChatGPT for Marketing on 18 Dec 2026 with 50 tool connectors for enterprise users.",
     "cites": []
    }
   ],
@@ -9350,21 +9350,21 @@
  },
  {
   "id": "s-2026-12-22-c521",
-  "headline": "Google deletes Cloud blog post admitting AI search reduces publisher website traffic",
-  "tldr": "Google deleted a blog post on 21 December 2026 after acknowledging that AI search reduces website traffic.",
+  "headline": "Google deletes blog post on 21 December 2026 admitting AI search reduces publisher website traffic",
+  "tldr": "Google deleted a blog post on 21 December 2026 after admitting AI search reduces website traffic.",
   "terms": [
    "google",
-   "search",
    "post",
-   "blog_post",
-   "blog",
-   "traffic",
+   "search",
+   "clicks",
    "fewer",
    "google_admits",
-   "clicks",
+   "blog_post",
    "admits_search",
+   "websites",
    "deletes",
-   "admits"
+   "google_deletes",
+   "blog"
   ],
   "events": [
    {
@@ -9374,7 +9374,7 @@
    },
    {
     "date": "23 Dec",
-    "text": "Google deleted the specific admission regarding traffic declines and blamed an editorial error.",
+    "text": "Google deleted the specific blog post and blamed an editorial error for the public disclosure.",
     "cites": []
    }
   ],
@@ -9385,7 +9385,7 @@
    },
    {
     "date": "2026-12-23",
-    "n": 34
+    "n": 36
    }
   ],
   "dates": [
@@ -9629,21 +9629,21 @@
  },
  {
   "id": "s-2026-12-22-c328",
-  "headline": "Amazon partners with Instinct on 22 December 2026 to offer AI shopping recommendations",
-  "tldr": "Amazon partners with Instinct on 22 December 2026 to offer AI shopping recommendations.",
+  "headline": "Amazon opens its product catalog on 22 December 2026 to AI assistant Instinct",
+  "tldr": "Amazon partnered with Instinct on 22 December 2026 to offer AI shopping recommendations.",
   "terms": [
    "instinct",
-   "amazon",
-   "amazon_instinct",
    "amazon_opens",
    "instinct_deal",
+   "amazon",
    "opens",
-   "instinct_partner",
-   "partner_shopping",
    "deal",
    "opens_agents",
    "agents_instinct",
-   "opens_product"
+   "opens_product",
+   "product_catalog",
+   "catalog_assistant",
+   "assistant_instinct"
   ],
   "events": [
    {
@@ -9653,7 +9653,7 @@
    },
    {
     "date": "23 Dec",
-    "text": "The Decoder, Semafor, ContentGrip, and Briefs Finance reported the catalog integration and checkout split on 21-22 December 2026.",
+    "text": "Amazon partnered with Instinct on 22 December 2026 to offer AI shopping recommendations.",
     "cites": []
    }
   ],
@@ -9664,7 +9664,7 @@
    },
    {
     "date": "2026-12-23",
-    "n": 4
+    "n": 3
    }
   ],
   "dates": [
@@ -9871,11 +9871,11 @@
  },
  {
   "id": "s-2026-12-23-c0",
-  "headline": "Judge rules AI competitors may use syndicated Google search results for summaries",
-  "tldr": "A judge rules AI rivals can use syndicated Google search results for summaries on 22 December 2026.",
+  "headline": "Judge rules AI rivals can use syndicated Google search results for summaries",
+  "tldr": "A judge ruled on 22 Dec 2026 that AI rivals can use syndicated Google search results.",
   "terms": [
-   "search_results",
    "google_search",
+   "search_results",
    "rivals",
    "results",
    "rivals_discard",
@@ -9890,7 +9890,7 @@
   "events": [
    {
     "date": "23 Dec",
-    "text": "A judge rules AI rivals can use syndicated Google search results for summaries on 22 December 2026.",
+    "text": "A judge ruled on 22 Dec 2026 that AI rivals can use syndicated Google search results.",
     "cites": []
    }
   ],
@@ -10019,33 +10019,33 @@
  },
  {
   "id": "s-2026-12-23-c623",
-  "headline": "The FTC sues Roblox and CEO David Baszucki over child safety and privacy failures",
-  "tldr": "The FTC sues Roblox and CEO David Baszucki on 22 Dec over child safety claims.",
+  "headline": "FTC sues Roblox and CEO David Baszucki over child safety and privacy failures",
+  "tldr": "The FTC sued Roblox and CEO David Baszucki on 22 Dec 2026 over child safety claims.",
   "terms": [
    "child_safety",
    "roblox",
    "child",
-   "safety",
    "ftc",
+   "safety",
    "ftc_sues",
    "sues_roblox",
    "sues",
-   "parents_child",
-   "parents",
    "roblox_ceo",
-   "roblox_child"
+   "roblox_child",
+   "claims",
+   "safety_claims"
   ],
   "events": [
    {
     "date": "23 Dec",
-    "text": "The FTC sues Roblox and CEO David Baszucki on 22 Dec over child safety claims.",
+    "text": "The FTC sued Roblox and CEO David Baszucki on 22 Dec 2026 over child safety claims.",
     "cites": []
    }
   ],
   "outlets": [
    {
     "date": "2026-12-23",
-    "n": 21
+    "n": 22
    }
   ],
   "dates": [
@@ -10267,6 +10267,301 @@
    {
     "date": "2026-12-23",
     "n": 2
+   }
+  ],
+  "dates": [
+   "2026-12-23"
+  ],
+  "first_seen": "2026-12-23",
+  "last_seen": "2026-12-23"
+ },
+ {
+  "id": "s-2026-12-23-c317",
+  "headline": "AppLovin offers $1.5 billion on 22 December 2026 to acquire French adtech firm Criteo",
+  "tldr": "AppLovin offered about $1.5 billion on 22 December 2026 to acquire French adtech firm Criteo.",
+  "terms": [
+   "$1.5_billion",
+   "$1.5",
+   "billion",
+   "criteo",
+   "applovin",
+   "applovin_acquire",
+   "acquire_criteo",
+   "criteo_$1.5",
+   "billion_all-cash",
+   "all-cash_deal",
+   "applovin_offers",
+   "offers_$1.5"
+  ],
+  "events": [
+   {
+    "date": "23 Dec",
+    "text": "AppLovin offered about $1.5 billion on 22 December 2026 to acquire French adtech firm Criteo.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-23",
+    "n": 2
+   }
+  ],
+  "dates": [
+   "2026-12-23"
+  ],
+  "first_seen": "2026-12-23",
+  "last_seen": "2026-12-23"
+ },
+ {
+  "id": "s-2026-12-23-c313",
+  "headline": "Google, Meta, and Amazon compete on 22 December 2026 to secure ad budgets using AI",
+  "tldr": "Google, Meta, and Amazon competed on 22 December 2026 to secure ad budgets using AI tools.",
+  "terms": [
+   "google_meta",
+   "meta_amazon",
+   "amazon_secure",
+   "secure_next",
+   "next_budget",
+   "secure",
+   "budget",
+   "next",
+   "amazon",
+   "meta",
+   "google"
+  ],
+  "events": [
+   {
+    "date": "23 Dec",
+    "text": "Google, Meta, and Amazon competed on 22 December 2026 to secure ad budgets using AI tools.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-23",
+    "n": 1
+   }
+  ],
+  "dates": [
+   "2026-12-23"
+  ],
+  "first_seen": "2026-12-23",
+  "last_seen": "2026-12-23"
+ },
+ {
+  "id": "s-2026-12-23-c54",
+  "headline": "OpenAI ad growth stalls as Apple integrates Global Privacy Control into Safari",
+  "tldr": "OpenAI ad growth stalled as Apple integrated Global Privacy Control into Safari on 22 Dec 2026.",
+  "terms": [
+   "global_privacy",
+   "privacy_control",
+   "safari",
+   "control",
+   "global",
+   "privacy",
+   "wtf_global",
+   "control_apple",
+   "apple_build",
+   "build_safari",
+   "openai_growth",
+   "growth_stalls"
+  ],
+  "events": [
+   {
+    "date": "23 Dec",
+    "text": "OpenAI ad growth stalled as Apple integrated Global Privacy Control into Safari on 22 Dec 2026.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-23",
+    "n": 2
+   }
+  ],
+  "dates": [
+   "2026-12-23"
+  ],
+  "first_seen": "2026-12-23",
+  "last_seen": "2026-12-23"
+ },
+ {
+  "id": "s-2026-12-23-c757",
+  "headline": "U.S. consumer confidence drops 10 points in December as inflation and rate fears rise",
+  "tldr": "Consumer confidence dropped 10 points in December due to inflation and interest rate concerns.",
+  "terms": [
+   "consumer_confidence",
+   "confidence",
+   "consumer",
+   "inflation",
+   "u.s_consumer",
+   "december",
+   "rate_fears",
+   "persistent",
+   "u.s",
+   "sharply",
+   "confidence_slumps",
+   "slumps_post-election"
+  ],
+  "events": [
+   {
+    "date": "23 Dec",
+    "text": "Consumer confidence dropped 10 points in December due to inflation and interest rate concerns.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-23",
+    "n": 8
+   }
+  ],
+  "dates": [
+   "2026-12-23"
+  ],
+  "first_seen": "2026-12-23",
+  "last_seen": "2026-12-23"
+ },
+ {
+  "id": "s-2026-12-23-c158",
+  "headline": "Walmart expands its Connect ad network into Sam's Club, global markets, and streaming TV",
+  "tldr": "Walmart expands Walmart Connect into Sam's Club, international markets, and streaming TV on December 22, 2026.",
+  "terms": [
+   "sam_club",
+   "club",
+   "connect",
+   "sam",
+   "walmart",
+   "walmart_connect",
+   "connect_international",
+   "international_sam",
+   "club_expand",
+   "expand_search",
+   "search_display",
+   "wmt_expands"
+  ],
+  "events": [
+   {
+    "date": "23 Dec",
+    "text": "Walmart expands Walmart Connect into Sam's Club, international markets, and streaming TV on December 22, 2026.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-23",
+    "n": 2
+   }
+  ],
+  "dates": [
+   "2026-12-23"
+  ],
+  "first_seen": "2026-12-23",
+  "last_seen": "2026-12-23"
+ },
+ {
+  "id": "s-2026-12-23-c748",
+  "headline": "Traders price in further Federal Reserve rate hikes as November PCE data tests market outlook",
+  "tldr": "Traders price in 2027 Fed rate hikes ahead of the November PCE report on December 23, 2026.",
+  "terms": [
+   "fed_rate",
+   "rate_hikes",
+   "rate",
+   "fed",
+   "hikes",
+   "traders_bet",
+   "bet_further",
+   "further_fed",
+   "november_pce",
+   "pce_tests",
+   "tests_fed",
+   "rate_outlook"
+  ],
+  "events": [
+   {
+    "date": "23 Dec",
+    "text": "Traders price in 2027 Fed rate hikes ahead of the November PCE report on December 23, 2026.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-23",
+    "n": 5
+   }
+  ],
+  "dates": [
+   "2026-12-23"
+  ],
+  "first_seen": "2026-12-23",
+  "last_seen": "2026-12-23"
+ },
+ {
+  "id": "s-2026-12-23-c221",
+  "headline": "Industry analysis argues Criteo was built for a retail media bubble rather than long-term survival",
+  "tldr": "The Drum publishes an analysis on December 22, 2026, stating Criteo was built for a retail media bubble.",
+  "terms": [
+   "rip_retail",
+   "media_1.0",
+   "1.0_criteo",
+   "criteo_built",
+   "built_bubble",
+   "bubble_outlast",
+   "rip",
+   "1.0",
+   "bubble",
+   "outlast",
+   "retail_media",
+   "built"
+  ],
+  "events": [
+   {
+    "date": "23 Dec",
+    "text": "The Drum publishes an analysis on December 22, 2026, stating Criteo was built for a retail media bubble.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-23",
+    "n": 1
+   }
+  ],
+  "dates": [
+   "2026-12-23"
+  ],
+  "first_seen": "2026-12-23",
+  "last_seen": "2026-12-23"
+ },
+ {
+  "id": "s-2026-12-23-c133",
+  "headline": "India projects 29.5 lakh direct jobs for the media and entertainment sector in FY27",
+  "tldr": "India's Ministry of Information and Broadcasting projects 29.5 lakh direct jobs in the media and entertainment sector for FY27.",
+  "terms": [
+   "29.5_lakh",
+   "29.5",
+   "sector",
+   "sector_projected",
+   "lakh",
+   "fy27",
+   "lakh_direct",
+   "projected",
+   "direct_jobs",
+   "jobs_fy27",
+   "media_entertainment",
+   "entertainment_sector"
+  ],
+  "events": [
+   {
+    "date": "23 Dec",
+    "text": "India's Ministry of Information and Broadcasting projects 29.5 lakh direct jobs in the media and entertainment sector for FY27.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-23",
+    "n": 6
    }
   ],
   "dates": [
