@@ -306,28 +306,23 @@
  },
  {
   "id": "s-2026-12-09-c659",
-  "headline": "Federal Reserve raises interest rates to 4.25% on 10 Dec and signals two hikes",
-  "tldr": "Federal Reserve raises benchmark interest rate to 4.25% on 10 Dec and signals two hikes.",
+  "headline": "Rabobank expects Federal Reserve interest rates to peak at 4.50% in March 2027",
+  "tldr": "Rabobank projects Federal Reserve interest rates will peak at 4.50% in March 2027.",
   "terms": [
-   "interest_rates",
-   "raises_interest",
-   "interest",
-   "rates",
-   "raises",
-   "fed_raises",
-   "fed",
-   "reserve_raises",
    "federal_reserve",
-   "signals",
    "reserve",
-   "means"
+   "federal",
+   "rates",
+   "interest_rates",
+   "reserve_raises",
+   "raises_interest",
+   "reserve_rates",
+   "march_rabobank",
+   "interest",
+   "4.50%",
+   "rabobank"
   ],
   "events": [
-   {
-    "date": "14 Dec",
-    "text": "The Federal Reserve raised the benchmark interest rate to 4.25% on 10 Dec 2026 and signaled two more hikes for 2027.",
-    "cites": []
-   },
    {
     "date": "15 Dec",
     "text": "Stifel warns higher interest rates could drive the S&P 500 down to 7,000 in 2027.",
@@ -352,13 +347,14 @@
     "date": "21 Dec",
     "text": "Federal Reserve confirms two rate hikes for 2027 following the December increase.",
     "cites": []
+   },
+   {
+    "date": "23 Dec",
+    "text": "Rabobank projects Federal Reserve interest rates will peak at 4.50% in March 2027.",
+    "cites": []
    }
   ],
   "outlets": [
-   {
-    "date": "2026-12-11",
-    "n": 27
-   },
    {
     "date": "2026-12-14",
     "n": 4
@@ -382,6 +378,10 @@
    {
     "date": "2026-12-21",
     "n": 6
+   },
+   {
+    "date": "2026-12-23",
+    "n": 4
    }
   ],
   "dates": [
@@ -392,10 +392,11 @@
    "2026-12-16",
    "2026-12-18",
    "2026-12-20",
-   "2026-12-21"
+   "2026-12-21",
+   "2026-12-23"
   ],
   "first_seen": "2026-12-09",
-  "last_seen": "2026-12-21"
+  "last_seen": "2026-12-23"
  },
  {
   "id": "s-2026-12-09-c69",
@@ -7434,8 +7435,8 @@
  },
  {
   "id": "s-2026-12-19-c152",
-  "headline": "The Trade Desk trades at $15.20 while setting a definitive 2027 shutdown date for Solimar",
-  "tldr": "AD HOC NEWS confirmed on 22 Dec 2026 that The Trade Desk set a 2027 Solimar shutdown date.",
+  "headline": "The Trade Desk sunsets Solimar for Kokai transition as shares trade at $15.20",
+  "tldr": "AD HOC NEWS confirmed on 22 Dec 2026 that The Trade Desk sunsets Solimar for its Kokai transition.",
   "terms": [
    "trade",
    "trade_desk",
@@ -7446,9 +7447,9 @@
    "stock",
    "desk_stock",
    "stock_forecasts",
-   "story",
    "desk_market",
-   "nasdaq_ttd"
+   "nasdaq_ttd",
+   "price_$15.2"
   ],
   "events": [
    {
@@ -7921,21 +7922,21 @@
  },
  {
   "id": "s-2026-12-20-c467",
-  "headline": "OpenAI launches ChatGPT for Marketing with 50 connectors and Supermetrics ahead of IPO",
+  "headline": "OpenAI launches ChatGPT for Marketing with 50 tool connectors ahead of IPO",
   "tldr": "OpenAI launched ChatGPT for Marketing on 18 Dec 2026 with 50 tool connectors.",
   "terms": [
    "chatgpt_marketing",
    "openai_launches",
    "launches_chatgpt",
-   "chatgpt",
    "openai",
+   "chatgpt",
    "marketing",
    "launches",
-   "marketing_plugin",
-   "tools",
-   "marketing_tools",
    "marketing_teams",
-   "plugin"
+   "unveils_chatgpt",
+   "marketing_ahead",
+   "ahead_ipo",
+   "openai_unveils"
   ],
   "events": [
    {
@@ -7955,7 +7956,7 @@
    },
    {
     "date": "23 Dec",
-    "text": "Supermetrics joined as a launch partner on 22 Dec 2026 alongside ongoing IPO preparation reporting.",
+    "text": "Supermetrics joined as a launch partner on 22 Dec 2026.",
     "cites": []
    }
   ],
@@ -7974,7 +7975,7 @@
    },
    {
     "date": "2026-12-23",
-    "n": 6
+    "n": 3
    }
   ],
   "dates": [
@@ -9349,8 +9350,8 @@
  },
  {
   "id": "s-2026-12-22-c521",
-  "headline": "Google deletes Cloud blog post admitting AI search reduces website traffic to publishers",
-  "tldr": "Google deleted a Cloud blog post on 21 December 2026 after admitting AI search sends fewer clicks to publishers.",
+  "headline": "Google deletes Cloud blog post admitting AI search reduces publisher website traffic",
+  "tldr": "Google deleted a blog post on 21 December 2026 after acknowledging that AI search reduces website traffic.",
   "terms": [
    "google",
    "search",
@@ -9358,12 +9359,12 @@
    "blog_post",
    "blog",
    "traffic",
-   "admits_search",
-   "google_admits",
    "fewer",
+   "google_admits",
    "clicks",
-   "admits",
-   "deletes"
+   "admits_search",
+   "deletes",
+   "admits"
   ],
   "events": [
    {
@@ -9373,7 +9374,7 @@
    },
    {
     "date": "23 Dec",
-    "text": "Google removed the blog post admitting traffic declines and attributed it to an editorial error.",
+    "text": "Google deleted the specific admission regarding traffic declines and blamed an editorial error.",
     "cites": []
    }
   ],
@@ -9384,7 +9385,7 @@
    },
    {
     "date": "2026-12-23",
-    "n": 31
+    "n": 34
    }
   ],
   "dates": [
@@ -9628,26 +9629,31 @@
  },
  {
   "id": "s-2026-12-22-c328",
-  "headline": "Amazon partners with Instinct for AI shopping recommendations while keeping checkout",
-  "tldr": "Amazon partnered with Instinct on 22 December 2026 to offer AI shopping recommendations.",
+  "headline": "Amazon partners with Instinct on 22 December 2026 to offer AI shopping recommendations",
+  "tldr": "Amazon partners with Instinct on 22 December 2026 to offer AI shopping recommendations.",
   "terms": [
-   "amazon",
    "instinct",
-   "shopping",
+   "amazon",
+   "amazon_instinct",
    "amazon_opens",
-   "checkout",
+   "instinct_deal",
    "opens",
-   "shopping_recommendations",
-   "opens_store",
-   "recommendations",
+   "instinct_partner",
+   "partner_shopping",
    "deal",
-   "keeps_checkout",
-   "shopping_deal"
+   "opens_agents",
+   "agents_instinct",
+   "opens_product"
   ],
   "events": [
    {
     "date": "22 Dec",
     "text": "Amazon partnered with Instinct on 22 December 2026 to offer AI shopping recommendations.",
+    "cites": []
+   },
+   {
+    "date": "23 Dec",
+    "text": "The Decoder, Semafor, ContentGrip, and Briefs Finance reported the catalog integration and checkout split on 21-22 December 2026.",
     "cites": []
    }
   ],
@@ -9655,13 +9661,18 @@
    {
     "date": "2026-12-22",
     "n": 22
+   },
+   {
+    "date": "2026-12-23",
+    "n": 4
    }
   ],
   "dates": [
-   "2026-12-22"
+   "2026-12-22",
+   "2026-12-23"
   ],
   "first_seen": "2026-12-22",
-  "last_seen": "2026-12-22"
+  "last_seen": "2026-12-23"
  },
  {
   "id": "s-2026-12-22-c216",
@@ -9823,8 +9834,8 @@
  },
  {
   "id": "s-2026-12-23-c86",
-  "headline": "OpenAI reports 300x advertiser growth for ChatGPT Ads while U.S. adoption stalls",
-  "tldr": "OpenAI grows ChatGPT Ads advertisers 300x while U.S. adoption stalls.",
+  "headline": "OpenAI grows ChatGPT Ads advertisers 300x while U.S. adoption stalls",
+  "tldr": "OpenAI grows ChatGPT Ads advertisers 300x while U.S. adoption stalls on 22 December 2026.",
   "terms": [
    "ads_advertiser",
    "advertiser_growth",
@@ -9842,7 +9853,7 @@
   "events": [
    {
     "date": "23 Dec",
-    "text": "OpenAI grows ChatGPT Ads advertisers 300x while U.S. adoption stalls.",
+    "text": "OpenAI grows ChatGPT Ads advertisers 300x while U.S. adoption stalls on 22 December 2026.",
     "cites": []
    }
   ],
@@ -9861,7 +9872,7 @@
  {
   "id": "s-2026-12-23-c0",
   "headline": "Judge rules AI competitors may use syndicated Google search results for summaries",
-  "tldr": "A judge rules AI rivals can use syndicated Google search results for summaries.",
+  "tldr": "A judge rules AI rivals can use syndicated Google search results for summaries on 22 December 2026.",
   "terms": [
    "search_results",
    "google_search",
@@ -9879,7 +9890,7 @@
   "events": [
    {
     "date": "23 Dec",
-    "text": "A judge rules AI rivals can use syndicated Google search results for summaries.",
+    "text": "A judge rules AI rivals can use syndicated Google search results for summaries on 22 December 2026.",
     "cites": []
    }
   ],
@@ -10035,6 +10046,227 @@
    {
     "date": "2026-12-23",
     "n": 21
+   }
+  ],
+  "dates": [
+   "2026-12-23"
+  ],
+  "first_seen": "2026-12-23",
+  "last_seen": "2026-12-23"
+ },
+ {
+  "id": "s-2026-12-23-c330",
+  "headline": "AppLovin offers about $1.5 billion to acquire French ad tech firm Criteo",
+  "tldr": "AppLovin offered about $1.5 billion to acquire French ad tech firm Criteo on 22 December 2026.",
+  "terms": [
+   "applovin_offers",
+   "offers_$1.5",
+   "$1.5_billion",
+   "billion_french",
+   "french_adtech",
+   "adtech_firm",
+   "firm_criteo",
+   "$1.5",
+   "adtech",
+   "french",
+   "offers",
+   "firm"
+  ],
+  "events": [
+   {
+    "date": "23 Dec",
+    "text": "AppLovin offered about $1.5 billion to acquire French ad tech firm Criteo on 22 December 2026.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-23",
+    "n": 1
+   }
+  ],
+  "dates": [
+   "2026-12-23"
+  ],
+  "first_seen": "2026-12-23",
+  "last_seen": "2026-12-23"
+ },
+ {
+  "id": "s-2026-12-23-c268",
+  "headline": "Meta plans to use Muse AI chats to target Facebook and Instagram ads",
+  "tldr": "Meta integrates Muse AI chats to power ad targeting across Facebook and Instagram.",
+  "terms": [
+   "muse_chats",
+   "chats",
+   "instagram",
+   "facebook",
+   "muse",
+   "loving_meta",
+   "chats_soon",
+   "soon_influence",
+   "influence_instagram",
+   "instagram_facebook",
+   "facebook_ads",
+   "axios_meta"
+  ],
+  "events": [
+   {
+    "date": "23 Dec",
+    "text": "Meta integrates Muse AI chats to power ad targeting across Facebook and Instagram.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-23",
+    "n": 7
+   }
+  ],
+  "dates": [
+   "2026-12-23"
+  ],
+  "first_seen": "2026-12-23",
+  "last_seen": "2026-12-23"
+ },
+ {
+  "id": "s-2026-12-23-c482",
+  "headline": "OpenAI integrates full-fledged ad agency capabilities into ChatGPT, threatening ad service vendors",
+  "tldr": "OpenAI integrates full-fledged ad agency capabilities into ChatGPT on 23 December 2026.",
+  "terms": [
+   "openai_integrates",
+   "integrates_full-fledged",
+   "full-fledged_agency",
+   "agency_capabilities",
+   "capabilities_chatgpt",
+   "chatgpt_game-changing",
+   "game-changing_advertising",
+   "advertising_innovation",
+   "innovation_leaves",
+   "leaves_all",
+   "all_service",
+   "service_vendors"
+  ],
+  "events": [
+   {
+    "date": "23 Dec",
+    "text": "OpenAI integrates full-fledged ad agency capabilities into ChatGPT on 23 December 2026.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-23",
+    "n": 1
+   }
+  ],
+  "dates": [
+   "2026-12-23"
+  ],
+  "first_seen": "2026-12-23",
+  "last_seen": "2026-12-23"
+ },
+ {
+  "id": "s-2026-12-23-c616",
+  "headline": "Wall Street falls on 22 Dec as tech stocks and Nvidia slide on AI chip rules",
+  "tldr": "Eurasia Business News reported that Wall Street fell on 22 Dec 2026 as tech stocks and Nvidia slid.",
+  "terms": [
+   "tech_stocks",
+   "stocks",
+   "falls",
+   "tech",
+   "extends_rally",
+   "wall_street",
+   "falls_tech",
+   "extends",
+   "street",
+   "wall",
+   "street_extends",
+   "rally"
+  ],
+  "events": [
+   {
+    "date": "23 Dec",
+    "text": "Eurasia Business News reported that Wall Street fell on 22 Dec 2026 as tech stocks and Nvidia slid.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-23",
+    "n": 6
+   }
+  ],
+  "dates": [
+   "2026-12-23"
+  ],
+  "first_seen": "2026-12-23",
+  "last_seen": "2026-12-23"
+ },
+ {
+  "id": "s-2026-12-23-c327",
+  "headline": "Criteo CEO Megan Clarken sells 21,318 shares worth over $564K on 22 Dec",
+  "tldr": "StockTitan reported on 22 Dec 2026 that Criteo CEO Komasinski sold 21,318 shares worth over $564K.",
+  "terms": [
+   "criteo_ceo",
+   "criteo",
+   "shares",
+   "ceo",
+   "ceo_sold",
+   "sold_shares",
+   "shares_worth",
+   "worth_$564k",
+   "ceo_komasinski",
+   "komasinski_sells",
+   "sells_shares",
+   "shares_fund"
+  ],
+  "events": [
+   {
+    "date": "23 Dec",
+    "text": "StockTitan reported on 22 Dec 2026 that Criteo CEO Komasinski sold 21,318 shares worth over $564K.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-23",
+    "n": 2
+   }
+  ],
+  "dates": [
+   "2026-12-23"
+  ],
+  "first_seen": "2026-12-23",
+  "last_seen": "2026-12-23"
+ },
+ {
+  "id": "s-2026-12-23-c301",
+  "headline": "Microsoft Office and ChatGPT integrate shared conversation history on 23 Dec",
+  "tldr": "KarloBag.eu reported on 23 Dec 2026 that ChatGPT and Microsoft Office integrated shared conversation history.",
+  "terms": [
+   "history",
+   "chatgpt_microsoft",
+   "microsoft_office",
+   "office_shared",
+   "shared_conversation",
+   "conversation_history",
+   "shared",
+   "conversation",
+   "office",
+   "microsoft",
+   "chatgpt"
+  ],
+  "events": [
+   {
+    "date": "23 Dec",
+    "text": "KarloBag.eu reported on 23 Dec 2026 that ChatGPT and Microsoft Office integrated shared conversation history.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-23",
+    "n": 2
    }
   ],
   "dates": [
