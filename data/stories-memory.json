@@ -171,83 +171,6 @@
   "last_seen": "2026-12-11"
  },
  {
-  "id": "s-2026-12-05-c455",
-  "headline": "OpenAI reports a $3 billion ChatGPT ad run rate built on Cyber Monday",
-  "tldr": "OpenAI CFO Sarah Friar reported a $3 billion ChatGPT ad run rate on 5 Dec 2026.",
-  "terms": [
-   "run_rate",
-   "cyber_monday",
-   "monday",
-   "rate_came",
-   "came_single",
-   "single_cyber",
-   "run",
-   "cyber",
-   "came",
-   "single",
-   "rate",
-   "billion_run"
-  ],
-  "events": [
-   {
-    "date": "5 Dec",
-    "text": "OpenAI CFO Sarah Friar disclosed a $3 billion ad run rate calculated from Cyber Monday sales.",
-    "cites": []
-   },
-   {
-    "date": "6 Dec",
-    "text": "OpenAI faces growing scrutiny from analysts regarding the methodology of annualizing ad revenue from a single peak shopping day.",
-    "cites": []
-   },
-   {
-    "date": "7 Dec",
-    "text": "Analysts questioned the methodology of annualizing ad revenue from a single peak shopping day.",
-    "cites": []
-   },
-   {
-    "date": "8 Dec",
-    "text": "Analysts questioned the methodology of annualizing ad revenue from a single peak shopping day.",
-    "cites": []
-   },
-   {
-    "date": "10 Dec",
-    "text": "Crypto Briefing reported on 9 Dec 2026 that the ChatGPT ad business hit a $1B run rate in 7 months and $3B on Cyber Monday.",
-    "cites": []
-   }
-  ],
-  "outlets": [
-   {
-    "date": "2026-12-05",
-    "n": 2
-   },
-   {
-    "date": "2026-12-06",
-    "n": 5
-   },
-   {
-    "date": "2026-12-07",
-    "n": 11
-   },
-   {
-    "date": "2026-12-08",
-    "n": 11
-   },
-   {
-    "date": "2026-12-10",
-    "n": 3
-   }
-  ],
-  "dates": [
-   "2026-12-05",
-   "2026-12-06",
-   "2026-12-07",
-   "2026-12-08",
-   "2026-12-10"
-  ],
-  "first_seen": "2026-12-05",
-  "last_seen": "2026-12-10"
- },
- {
   "id": "s-2026-12-07-c297",
   "headline": "Meta expands Muse AI agent integrations for small businesses across multiple regions",
   "tldr": "Meta added seven connectors to its Muse AI agent for small businesses on 11 Dec 2026.",
@@ -513,100 +436,6 @@
   "last_seen": "2026-12-11"
  },
  {
-  "id": "s-2026-12-09-c277",
-  "headline": "Google posts job openings to build native advertising units inside the Gemini app",
-  "tldr": "Google posted job openings on 8 Dec 2026 to build native advertising units inside the Gemini app.",
-  "terms": [
-   "gemini_app",
-   "ads_gemini",
-   "gemini",
-   "app",
-   "ads",
-   "get_ready",
-   "ready_ads",
-   "google_hiring",
-   "hiring_build",
-   "build_ads",
-   "ads_inside",
-   "inside_gemini"
-  ],
-  "events": [
-   {
-    "date": "9 Dec",
-    "text": "Google posts job openings to build native advertising units inside the Gemini app on 8 Dec.",
-    "cites": []
-   },
-   {
-    "date": "10 Dec",
-    "text": "Google posted engineering job openings to construct native advertising units directly inside the Gemini app.",
-    "cites": []
-   }
-  ],
-  "outlets": [
-   {
-    "date": "2026-12-09",
-    "n": 2
-   },
-   {
-    "date": "2026-12-10",
-    "n": 3
-   }
-  ],
-  "dates": [
-   "2026-12-09",
-   "2026-12-10"
-  ],
-  "first_seen": "2026-12-09",
-  "last_seen": "2026-12-10"
- },
- {
-  "id": "s-2026-12-09-c690",
-  "headline": "OpenAI offers up to $300,000 in ad credits on 9 Dec 2026 for ChatGPT Ads",
-  "tldr": "OpenAI offered up to $300,000 in ad credits on 9 Dec 2026 to secure fourth-quarter budgets.",
-  "terms": [
-   "openai_paying",
-   "paying_advertisers",
-   "advertisers_help",
-   "help_chatgpt",
-   "ads_hit",
-   "hit_first",
-   "first_numbers",
-   "chatgpt_ads",
-   "paying",
-   "numbers",
-   "advertisers",
-   "hit"
-  ],
-  "events": [
-   {
-    "date": "9 Dec",
-    "text": "OpenAI offered up to $300,000 in ad credits on 9 Dec 2026 to secure Q4 budgets.",
-    "cites": []
-   },
-   {
-    "date": "10 Dec",
-    "text": "OpenAI offered up to $300,000 in ad credits on 9 Dec 2026 to secure fourth-quarter budgets.",
-    "cites": []
-   }
-  ],
-  "outlets": [
-   {
-    "date": "2026-12-09",
-    "n": 1
-   },
-   {
-    "date": "2026-12-10",
-    "n": 1
-   }
-  ],
-  "dates": [
-   "2026-12-09",
-   "2026-12-10"
-  ],
-  "first_seen": "2026-12-09",
-  "last_seen": "2026-12-10"
- },
- {
   "id": "s-2026-12-09-c195",
   "headline": "Omnicom Media India unifies linear TV and CTV planning on Omni on 9 Dec",
   "tldr": "Omnicom Media India unified linear TV and CTV planning on the Omni platform on 9 Dec.",
@@ -711,117 +540,6 @@
   "last_seen": "2026-12-14"
  },
  {
-  "id": "s-2026-12-10-c276",
-  "headline": "Meta lost an E.U. court challenge over Facebook and Instagram ad data ban",
-  "tldr": "Meta lost a legal challenge at the European Union court over Facebook and Instagram ad data bans.",
-  "terms": [
-   "meta_lost",
-   "facebook_instagram",
-   "lost",
-   "facebook",
-   "instagram",
-   "lost_e.u",
-   "e.u_court",
-   "challenge_facebook",
-   "data_ban",
-   "lost_case",
-   "court_concerning",
-   "concerning_data"
-  ],
-  "events": [
-   {
-    "date": "10 Dec",
-    "text": "Meta lost a legal challenge at the European Union court over Facebook and Instagram ad data bans.",
-    "cites": []
-   }
-  ],
-  "outlets": [
-   {
-    "date": "2026-12-10",
-    "n": 2
-   }
-  ],
-  "dates": [
-   "2026-12-10"
-  ],
-  "first_seen": "2026-12-10",
-  "last_seen": "2026-12-10"
- },
- {
-  "id": "s-2026-12-10-c490",
-  "headline": "Advertisers report low retention rates and product-market fit hurdles for ChatGPT Ads",
-  "tldr": "Startup Daily reported on 9 Dec 2026 that ChatGPT Ads face retention and product-market fit challenges.",
-  "terms": [
-   "chatgpt_ads",
-   "ads_opportunity",
-   "opportunity_seen",
-   "chatgpt",
-   "opportunity",
-   "ads",
-   "seen",
-   "ads_product-market",
-   "product-market_fit",
-   "fit_problem",
-   "many_try",
-   "try_chatgpt"
-  ],
-  "events": [
-   {
-    "date": "10 Dec",
-    "text": "Startup Daily reported on 9 Dec 2026 that ChatGPT Ads face retention and product-market fit challenges.",
-    "cites": []
-   }
-  ],
-  "outlets": [
-   {
-    "date": "2026-12-10",
-    "n": 4
-   }
-  ],
-  "dates": [
-   "2026-12-10"
-  ],
-  "first_seen": "2026-12-10",
-  "last_seen": "2026-12-10"
- },
- {
-  "id": "s-2026-12-10-c84",
-  "headline": "Exchange4Media publishes analysis on 9 Dec 2026 regarding intent ownership in the artificial intelligence era",
-  "tldr": "Exchange4Media published an analysis on 9 Dec 2026 examining intent ownership in the artificial intelligence era.",
-  "terms": [
-   "owned",
-   "google_owned",
-   "owned_search",
-   "search_meta",
-   "meta_owned",
-   "owned_audiences",
-   "audiences_own",
-   "own_intent",
-   "intent_era",
-   "era",
-   "intent",
-   "audiences"
-  ],
-  "events": [
-   {
-    "date": "10 Dec",
-    "text": "Exchange4Media published an analysis on 9 Dec 2026 examining intent ownership in the artificial intelligence era.",
-    "cites": []
-   }
-  ],
-  "outlets": [
-   {
-    "date": "2026-12-10",
-    "n": 1
-   }
-  ],
-  "dates": [
-   "2026-12-10"
-  ],
-  "first_seen": "2026-12-10",
-  "last_seen": "2026-12-10"
- },
- {
   "id": "s-2026-12-10-c103",
   "headline": "Google begins testing discovery ads in AI Search on 9 Dec 2026 to monetize discovery",
   "tldr": "Google began testing discovery ads in AI search on 9 Dec 2026.",
@@ -867,114 +585,6 @@
   ],
   "first_seen": "2026-12-10",
   "last_seen": "2026-12-11"
- },
- {
-  "id": "s-2026-12-10-c244",
-  "headline": "Amazon signs creator Kai Cenat to a multiyear deal worth up to $125 million",
-  "tldr": "Amazon signs streamer Kai Cenat to a multiyear content and ads deal worth up to $125 million on 8 Dec.",
-  "terms": [
-   "kai_cenat",
-   "kai",
-   "cenat",
-   "deal",
-   "amazon",
-   "multiyear",
-   "amazon_kai",
-   "cenat_deal",
-   "creator",
-   "amazon_deal",
-   "signs",
-   "historic"
-  ],
-  "events": [
-   {
-    "date": "10 Dec",
-    "text": "Amazon signs streamer Kai Cenat to a multiyear content and ads deal worth up to $125 million on 8 Dec.",
-    "cites": []
-   }
-  ],
-  "outlets": [
-   {
-    "date": "2026-12-10",
-    "n": 7
-   }
-  ],
-  "dates": [
-   "2026-12-10"
-  ],
-  "first_seen": "2026-12-10",
-  "last_seen": "2026-12-10"
- },
- {
-  "id": "s-2026-12-10-c116",
-  "headline": "Google adds AI labels to Shopping ads and clarifies Italy suspension impacts on Performance Max",
-  "tldr": "Google introduces AI labels to Shopping ads and details Italy PMax suspension rules on 8 Dec.",
-  "terms": [
-   "shopping_ads",
-   "google_shopping",
-   "ads_label",
-   "shopping",
-   "google",
-   "label",
-   "ads",
-   "google_clarifies",
-   "clarifies_italy",
-   "italy_shopping",
-   "ads_suspension",
-   "suspension_impact"
-  ],
-  "events": [
-   {
-    "date": "10 Dec",
-    "text": "Google introduces AI labels to Shopping ads and details Italy PMax suspension rules on 8 Dec.",
-    "cites": []
-   }
-  ],
-  "outlets": [
-   {
-    "date": "2026-12-10",
-    "n": 2
-   }
-  ],
-  "dates": [
-   "2026-12-10"
-  ],
-  "first_seen": "2026-12-10",
-  "last_seen": "2026-12-10"
- },
- {
-  "id": "s-2026-12-10-c247",
-  "headline": "FTC alleges Amazon deceived advertisers in regulatory complaint filed on 1 Sept",
-  "tldr": "The FTC alleges Amazon deceived advertisers in a regulatory action filed on 1 Sept.",
-  "terms": [
-   "amazon_deceived",
-   "deceived_advertisers",
-   "advertisers_ftc",
-   "ftc_alleges",
-   "deceived",
-   "alleges",
-   "advertisers",
-   "ftc",
-   "amazon"
-  ],
-  "events": [
-   {
-    "date": "10 Dec",
-    "text": "The FTC alleges Amazon deceived advertisers in a regulatory action filed on 1 Sept.",
-    "cites": []
-   }
-  ],
-  "outlets": [
-   {
-    "date": "2026-12-10",
-    "n": 1
-   }
-  ],
-  "dates": [
-   "2026-12-10"
-  ],
-  "first_seen": "2026-12-10",
-  "last_seen": "2026-12-10"
  },
  {
   "id": "s-2026-12-11-c125",
@@ -6423,28 +6033,23 @@
  },
  {
   "id": "s-2026-12-19-c237",
-  "headline": "Meta sets 31 March 2027 deadline to activate default-on Muse AI chat data for ad targeting",
-  "tldr": "Meta set a 31 March 2027 deadline to use Muse AI chat data for ad targeting.",
+  "headline": "Meta sets 31 March 2027 deadline to activate default-on Muse AI chat data for ads",
+  "tldr": "Meta set a 31 March 2027 deadline to feed Muse AI chat data into Facebook and Instagram ads.",
   "terms": [
    "facebook",
    "instagram",
-   "muse",
    "facebook_instagram",
    "instagram_ads",
-   "ads",
-   "meta",
-   "instagram_facebook",
-   "personalise_ads",
+   "muse",
    "meta_muse",
    "feed",
-   "interests"
+   "interests",
+   "ads",
+   "meta",
+   "muse_interests",
+   "interests_feed"
   ],
   "events": [
-   {
-    "date": "19 Dec",
-    "text": "Meta uses Muse AI chat conversations to personalize Facebook and Instagram ads by 31 March.",
-    "cites": []
-   },
    {
     "date": "20 Dec",
     "text": "Meta sets 31 March as the deadline to use Muse AI chats for ad personalization by default.",
@@ -6468,6 +6073,11 @@
    {
     "date": "24 Dec",
     "text": "Meta maintained the 31 March 2027 activation deadline for default-on chat data sharing.",
+    "cites": []
+   },
+   {
+    "date": "25 Dec",
+    "text": "Meta confirmed the 31 March 2027 activation date for default-on chat data sharing across social ad inventories.",
     "cites": []
    }
   ],
@@ -6495,6 +6105,10 @@
    {
     "date": "2026-12-24",
     "n": 3
+   },
+   {
+    "date": "2026-12-25",
+    "n": 2
    }
   ],
   "dates": [
@@ -6503,10 +6117,11 @@
    "2026-12-21",
    "2026-12-22",
    "2026-12-23",
-   "2026-12-24"
+   "2026-12-24",
+   "2026-12-25"
   ],
   "first_seen": "2026-12-19",
-  "last_seen": "2026-12-24"
+  "last_seen": "2026-12-25"
  },
  {
   "id": "s-2026-12-19-c560",
@@ -7498,8 +7113,8 @@
  },
  {
   "id": "s-2026-12-20-c467",
-  "headline": "OpenAI launches ChatGPT for Marketing with tool connectors on 18 Dec 2026",
-  "tldr": "OpenAI launched ChatGPT for Marketing with 50 tool connectors on 18 December 2026.",
+  "headline": "OpenAI launches ChatGPT for Marketing with fifty tool connectors and new plugin integration",
+  "tldr": "OpenAI launched ChatGPT for Marketing with 50 tool connectors and a new plugin integration on 24 Dec 2026.",
   "terms": [
    "openai_launches",
    "launches_chatgpt",
@@ -7536,6 +7151,11 @@
     "date": "24 Dec",
     "text": "Emergent reported on 24 December 2026 on the new plugin integration for ChatGPT for Marketing.",
     "cites": []
+   },
+   {
+    "date": "25 Dec",
+    "text": "Emergent detailed the new plugin integration expanding ChatGPT for Marketing across campaign management tools.",
+    "cites": []
    }
   ],
   "outlets": [
@@ -7558,6 +7178,10 @@
    {
     "date": "2026-12-24",
     "n": 1
+   },
+   {
+    "date": "2026-12-25",
+    "n": 1
    }
   ],
   "dates": [
@@ -7565,10 +7189,11 @@
    "2026-12-21",
    "2026-12-22",
    "2026-12-23",
-   "2026-12-24"
+   "2026-12-24",
+   "2026-12-25"
   ],
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-24"
+  "last_seen": "2026-12-25"
  },
  {
   "id": "s-2026-12-20-c692",
@@ -10188,21 +9813,21 @@
  },
  {
   "id": "s-2026-12-23-c133",
-  "headline": "India projects 29.5 lakh direct jobs for media and entertainment sector in FY27",
+  "headline": "India's Ministry of Information and Broadcasting projects 29.5 lakh direct media jobs for FY27",
   "tldr": "India's Ministry of Information and Broadcasting projects 29.5 lakh direct jobs in the media sector for FY27.",
   "terms": [
+   "entertainment_sector",
    "29.5_lakh",
+   "media_entertainment",
+   "india_media",
    "29.5",
-   "fy27",
+   "entertainment",
    "sector",
    "lakh",
    "sector_projected",
-   "projected_employ",
-   "employ_29.5",
-   "india_sector",
-   "fy27_mib",
-   "media_entertainment",
-   "entertainment_sector"
+   "generate_29.5",
+   "lakh_direct",
+   "projected"
   ],
   "events": [
    {
@@ -10214,6 +9839,11 @@
     "date": "24 Dec",
     "text": "India's Ministry of Information and Broadcasting projects 29.5 lakh direct jobs in the media and entertainment sector for FY27 on 23 Dec 2026.",
     "cites": []
+   },
+   {
+    "date": "25 Dec",
+    "text": "India's Ministry of Information and Broadcasting releases a projection of 29.5 lakh direct jobs for FY27.",
+    "cites": []
    }
   ],
   "outlets": [
@@ -10224,14 +9854,19 @@
    {
     "date": "2026-12-24",
     "n": 4
+   },
+   {
+    "date": "2026-12-25",
+    "n": 6
    }
   ],
   "dates": [
    "2026-12-23",
-   "2026-12-24"
+   "2026-12-24",
+   "2026-12-25"
   ],
   "first_seen": "2026-12-23",
-  "last_seen": "2026-12-24"
+  "last_seen": "2026-12-25"
  },
  {
   "id": "s-2026-12-24-c713",
@@ -10531,26 +10166,31 @@
  },
  {
   "id": "s-2026-12-24-c702",
-  "headline": "US President Trump criticizes Federal Reserve interest rate hikes, calling central bank America's biggest problem",
+  "headline": "US President Trump criticizes Federal Reserve rate hikes, calling the central bank America's biggest problem",
   "tldr": "US President Trump criticized Federal Reserve interest rate hikes on 24 December, calling the central bank America's biggest problem.",
   "terms": [
    "biggest_problem",
    "problem",
-   "trump",
    "biggest",
-   "china",
-   "interest",
+   "trump",
    "fed",
+   "china",
    "trump_calls",
-   "interest_rates",
-   "lowest_interest",
+   "problem_china",
+   "interest",
    "calls",
-   "rates"
+   "lowest_interest",
+   "interest_rates"
   ],
   "events": [
    {
     "date": "24 Dec",
     "text": "US President Trump criticized Federal Reserve interest rate hikes on 24 December, calling the central bank America's biggest problem.",
+    "cites": []
+   },
+   {
+    "date": "25 Dec",
+    "text": "US President Trump publicly labels the Federal Reserve America's biggest problem over recent interest rate hikes.",
     "cites": []
    }
   ],
@@ -10558,36 +10198,46 @@
    {
     "date": "2026-12-24",
     "n": 14
+   },
+   {
+    "date": "2026-12-25",
+    "n": 12
    }
   ],
   "dates": [
-   "2026-12-24"
+   "2026-12-24",
+   "2026-12-25"
   ],
   "first_seen": "2026-12-24",
-  "last_seen": "2026-12-24"
+  "last_seen": "2026-12-25"
  },
  {
   "id": "s-2026-12-24-c14",
-  "headline": "LinkedIn expands CTV advertising with Google DSP partnership on 23 Dec 2023",
-  "tldr": "LinkedIn expands CTV advertising using a Google DSP partnership on 23 Dec.",
+  "headline": "LinkedIn expands CTV advertising inventory through a Google DSP partnership announced on 23 Dec",
+  "tldr": "LinkedIn expanded CTV advertising using a Google DSP partnership on 23 Dec 2026.",
   "terms": [
-   "ctv_advertising",
-   "ctv",
-   "advertising_premium",
-   "premium_worth",
-   "worth_investment",
-   "advertising",
    "linkedin_expands",
    "expands_ctv",
+   "ctv_advertising",
    "advertising_google",
    "google_dsp",
    "dsp_partnership",
-   "premium"
+   "linkedin",
+   "partnership",
+   "ctv",
+   "expands",
+   "dsp",
+   "advertising"
   ],
   "events": [
    {
     "date": "24 Dec",
     "text": "LinkedIn expands CTV advertising using a Google DSP partnership on 23 Dec.",
+    "cites": []
+   },
+   {
+    "date": "25 Dec",
+    "text": "LinkedIn integrated with Google DSP to distribute connected TV ad inventory to enterprise marketers.",
     "cites": []
    }
   ],
@@ -10595,13 +10245,18 @@
    {
     "date": "2026-12-24",
     "n": 2
+   },
+   {
+    "date": "2026-12-25",
+    "n": 1
    }
   ],
   "dates": [
-   "2026-12-24"
+   "2026-12-24",
+   "2026-12-25"
   ],
   "first_seen": "2026-12-24",
-  "last_seen": "2026-12-24"
+  "last_seen": "2026-12-25"
  },
  {
   "id": "s-2026-12-24-c544",
@@ -10716,7 +10371,7 @@
  },
  {
   "id": "s-2026-12-24-c30",
-  "headline": "Gracenote strikes its first DSP deal, providing show-level CTV data to Trade Desk",
+  "headline": "Gracenote signs its first DSP deal, supplying show-level CTV data to Trade Desk",
   "tldr": "Gracenote strikes its first DSP deal, providing show-level CTV data to Trade Desk on 27 August 2026.",
   "terms": [
    "gracenote_strikes",
@@ -10728,14 +10383,19 @@
    "show-level_ctv",
    "ctv_data",
    "data_trade",
-   "gracenote",
    "provides",
-   "show-level"
+   "show-level",
+   "trade_desk"
   ],
   "events": [
    {
     "date": "24 Dec",
     "text": "Gracenote strikes its first DSP deal, providing show-level CTV data to Trade Desk on 27 August 2026.",
+    "cites": []
+   },
+   {
+    "date": "25 Dec",
+    "text": "Gracenote executes its first DSP deal, providing show-level CTV data to Trade Desk.",
     "cites": []
    }
   ],
@@ -10743,17 +10403,22 @@
    {
     "date": "2026-12-24",
     "n": 1
+   },
+   {
+    "date": "2026-12-25",
+    "n": 1
    }
   ],
   "dates": [
-   "2026-12-24"
+   "2026-12-24",
+   "2026-12-25"
   ],
   "first_seen": "2026-12-24",
-  "last_seen": "2026-12-24"
+  "last_seen": "2026-12-25"
  },
  {
   "id": "s-2026-12-24-c217",
-  "headline": "US and China extend trade truce to July 2027 as chip bill remains unsigned",
+  "headline": "US and China extend trade truce to July 2027 while chip bill remains unsigned",
   "tldr": "The US and China extend their trade truce to July 10, 2027, with the chip bill unsigned.",
   "terms": [
    "extend_trade",
@@ -10774,19 +10439,29 @@
     "date": "24 Dec",
     "text": "The US and China extend their trade truce to July 10, 2027, with the chip bill unsigned.",
     "cites": []
+   },
+   {
+    "date": "25 Dec",
+    "text": "The US and China formally extend their trade truce to July 10, 2027.",
+    "cites": []
    }
   ],
   "outlets": [
    {
     "date": "2026-12-24",
     "n": 2
+   },
+   {
+    "date": "2026-12-25",
+    "n": 3
    }
   ],
   "dates": [
-   "2026-12-24"
+   "2026-12-24",
+   "2026-12-25"
   ],
   "first_seen": "2026-12-24",
-  "last_seen": "2026-12-24"
+  "last_seen": "2026-12-25"
  },
  {
   "id": "s-2026-12-24-c209",
@@ -10965,5 +10640,338 @@
   ],
   "first_seen": "2026-12-24",
   "last_seen": "2026-12-24"
+ },
+ {
+  "id": "s-2026-12-25-c514",
+  "headline": "Meta staff admitted in internal chats that AI models drive publisher traffic away",
+  "tldr": "Meta employees admitted in an unredacted court filing that AI models drive traffic away from publishers.",
+  "terms": [
+   "hurt_publishers",
+   "meta_staff",
+   "publishers",
+   "knew_answers",
+   "meta",
+   "hurt",
+   "knew",
+   "staff",
+   "answers",
+   "staff_knew",
+   "answers_hurt",
+   "staff_admitted"
+  ],
+  "events": [
+   {
+    "date": "25 Dec",
+    "text": "Meta employees admitted in an unredacted court filing that AI models drive traffic away from publishers.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-25",
+    "n": 3
+   }
+  ],
+  "dates": [
+   "2026-12-25"
+  ],
+  "first_seen": "2026-12-25",
+  "last_seen": "2026-12-25"
+ },
+ {
+  "id": "s-2026-12-25-c507",
+  "headline": "Google apologizes after removing a blog post acknowledging AI search reduces publisher traffic",
+  "tldr": "Google apologized after deleting a blog post that acknowledged AI search reduces publisher traffic.",
+  "terms": [
+   "post_acknowledging",
+   "acknowledging_search",
+   "acknowledging",
+   "post",
+   "traffic",
+   "search",
+   "removes_post",
+   "search_reduces",
+   "reduces_publisher",
+   "google_removes",
+   "google_apologizes",
+   "apologizes_removing"
+  ],
+  "events": [
+   {
+    "date": "25 Dec",
+    "text": "Google apologized after deleting a blog post that acknowledged AI search reduces publisher traffic.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-25",
+    "n": 2
+   }
+  ],
+  "dates": [
+   "2026-12-25"
+  ],
+  "first_seen": "2026-12-25",
+  "last_seen": "2026-12-25"
+ },
+ {
+  "id": "s-2026-12-25-c532",
+  "headline": "Google plans Gemini-powered advertising recommendations within AI Overviews",
+  "tldr": "Google plans to launch AI Overviews ads featuring Gemini notes explaining ad relevance.",
+  "terms": [
+   "google_plans",
+   "gemini",
+   "plans",
+   "plans_advertising",
+   "advertising_recommendations",
+   "recommendations_gemini",
+   "google",
+   "plans_overviews",
+   "overviews_ads",
+   "gemini_note",
+   "note_fit",
+   "ads_gemini"
+  ],
+  "events": [
+   {
+    "date": "25 Dec",
+    "text": "Google plans to launch AI Overviews ads featuring Gemini notes explaining ad relevance.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-25",
+    "n": 2
+   }
+  ],
+  "dates": [
+   "2026-12-25"
+  ],
+  "first_seen": "2026-12-25",
+  "last_seen": "2026-12-25"
+ },
+ {
+  "id": "s-2026-12-25-c509",
+  "headline": "Unsealed court filing reveals Meta staff warned AI models hurt publisher traffic",
+  "tldr": "An unsealed court filing reveals Meta employees warned that AI answers hurt publisher traffic.",
+  "terms": [
+   "filing_shows",
+   "publisher_traffic",
+   "publisher",
+   "filing",
+   "shows",
+   "traffic",
+   "employees_flagged",
+   "flagged_risk",
+   "risk_publisher",
+   "traffic_unsealed",
+   "unsealed_filing",
+   "unredacted_filing"
+  ],
+  "events": [
+   {
+    "date": "25 Dec",
+    "text": "An unsealed court filing reveals Meta employees warned that AI answers hurt publisher traffic.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-25",
+    "n": 2
+   }
+  ],
+  "dates": [
+   "2026-12-25"
+  ],
+  "first_seen": "2026-12-25",
+  "last_seen": "2026-12-25"
+ },
+ {
+  "id": "s-2026-12-25-c522",
+  "headline": "Google deletes Cloud blog post admitting AI answers reduce website traffic and clicks.",
+  "tldr": "Google deleted a Cloud blog post on 23 Dec admitting AI search features reduce website clicks.",
+  "terms": [
+   "google_cloud",
+   "clicks",
+   "google",
+   "cloud",
+   "cloud_cuts",
+   "cuts_website",
+   "website_clicks",
+   "clicks_selling",
+   "selling_fix",
+   "cloud_blog",
+   "blog_answers",
+   "answers_mean"
+  ],
+  "events": [
+   {
+    "date": "25 Dec",
+    "text": "Google deleted a Cloud blog post on 23 Dec admitting AI search features reduce website clicks.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-25",
+    "n": 2
+   }
+  ],
+  "dates": [
+   "2026-12-25"
+  ],
+  "first_seen": "2026-12-25",
+  "last_seen": "2026-12-25"
+ },
+ {
+  "id": "s-2026-12-25-c17",
+  "headline": "Google restricts AI agents on its ad platforms, altering programmatic workflows for agencies.",
+  "tldr": "Google restricted AI agents on its ad platforms on 24 Dec.",
+  "terms": [
+   "google_restricting",
+   "restricting_agents",
+   "agents_platforms",
+   "platforms_mean",
+   "mean_advertisers",
+   "advertisers_agencies",
+   "restricting",
+   "advertisers",
+   "mean",
+   "agencies",
+   "platforms",
+   "agents"
+  ],
+  "events": [
+   {
+    "date": "25 Dec",
+    "text": "Google restricted AI agents on its ad platforms on 24 Dec.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-25",
+    "n": 1
+   }
+  ],
+  "dates": [
+   "2026-12-25"
+  ],
+  "first_seen": "2026-12-25",
+  "last_seen": "2026-12-25"
+ },
+ {
+  "id": "s-2026-12-25-c508",
+  "headline": "Google pays news publishers for content and expands its AI content pilot.",
+  "tldr": "Google expanded an AI content pilot and pays news publishers under deals reported on 23 Dec.",
+  "terms": [
+   "expands_pilot",
+   "pilot",
+   "expands",
+   "openai_expands",
+   "pilot_across",
+   "across_european",
+   "european_markets",
+   "google_pays",
+   "pays_publishers",
+   "publishers_content",
+   "content_expands",
+   "pays"
+  ],
+  "events": [
+   {
+    "date": "25 Dec",
+    "text": "Google expanded an AI content pilot and pays news publishers under deals reported on 23 Dec.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-25",
+    "n": 1
+   }
+  ],
+  "dates": [
+   "2026-12-25"
+  ],
+  "first_seen": "2026-12-25",
+  "last_seen": "2026-12-25"
+ },
+ {
+  "id": "s-2026-12-25-c525",
+  "headline": "Deleted Google blog post exposes rift between AI search claims and publisher reality.",
+  "tldr": "A deleted Google blog post on 23 Dec exposed a rift over AI search traffic impacts.",
+  "terms": [
+   "post_exposed",
+   "exposed_rift",
+   "rift_between",
+   "between_search",
+   "search_claims",
+   "claims_publishers",
+   "publishers_reality",
+   "deleted_blog",
+   "google_deleted",
+   "blog_post",
+   "exposed",
+   "rift"
+  ],
+  "events": [
+   {
+    "date": "25 Dec",
+    "text": "A deleted Google blog post on 23 Dec exposed a rift over AI search traffic impacts.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-25",
+    "n": 1
+   }
+  ],
+  "dates": [
+   "2026-12-25"
+  ],
+  "first_seen": "2026-12-25",
+  "last_seen": "2026-12-25"
+ },
+ {
+  "id": "s-2026-12-25-c719",
+  "headline": "MeitY tells Lok Sabha that DPDP Act bans targeted advertising and tracking for children",
+  "tldr": "MeitY told the Lok Sabha on 24 Dec 2026 that the DPDP Act bars targeted ads and tracking for children.",
+  "terms": [
+   "dpdp_act",
+   "targeted",
+   "lok_sabha",
+   "dpdp",
+   "act_bars",
+   "act",
+   "tracking_targeted",
+   "targeted_ads",
+   "lok",
+   "sabha",
+   "bars",
+   "tracking"
+  ],
+  "events": [
+   {
+    "date": "25 Dec",
+    "text": "MeitY told the Lok Sabha on 24 Dec 2026 that the DPDP Act bars targeted ads and tracking for children.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-25",
+    "n": 3
+   }
+  ],
+  "dates": [
+   "2026-12-25"
+  ],
+  "first_seen": "2026-12-25",
+  "last_seen": "2026-12-25"
  }
 ]
