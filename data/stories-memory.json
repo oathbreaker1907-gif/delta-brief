@@ -6423,21 +6423,21 @@
  },
  {
   "id": "s-2026-12-19-c237",
-  "headline": "Meta sets 31 March 2027 deadline to use Muse AI chat data for ad targeting",
-  "tldr": "Meta set a 31 March 2027 deadline to activate default-on Muse AI chat data sharing for ad targeting.",
+  "headline": "Meta sets 31 March 2027 deadline to activate default-on Muse AI chat data for ad targeting",
+  "tldr": "Meta set a 31 March 2027 deadline to use Muse AI chat data for ad targeting.",
   "terms": [
-   "instagram",
    "facebook",
-   "facebook_instagram",
-   "meta",
+   "instagram",
    "muse",
+   "facebook_instagram",
    "instagram_ads",
-   "meta_facebook",
    "ads",
+   "meta",
    "instagram_facebook",
    "personalise_ads",
    "meta_muse",
-   "takedowns"
+   "feed",
+   "interests"
   ],
   "events": [
    {
@@ -6494,7 +6494,7 @@
    },
    {
     "date": "2026-12-24",
-    "n": 5
+    "n": 3
    }
   ],
   "dates": [
@@ -7498,21 +7498,18 @@
  },
  {
   "id": "s-2026-12-20-c467",
-  "headline": "OpenAI launches ChatGPT for Marketing with 50 tool connectors on 18 Dec 2026",
-  "tldr": "OpenAI launched ChatGPT for Marketing on 18 Dec 2026 with 50 tool connectors for enterprise users.",
+  "headline": "OpenAI launches ChatGPT for Marketing with tool connectors on 18 Dec 2026",
+  "tldr": "OpenAI launched ChatGPT for Marketing with 50 tool connectors on 18 December 2026.",
   "terms": [
-   "chatgpt_marketing",
    "openai_launches",
    "launches_chatgpt",
-   "openai",
+   "chatgpt_marketing",
+   "marketing_plugin",
+   "plugin",
+   "launches",
    "chatgpt",
    "marketing",
-   "launches",
-   "marketing_teams",
-   "openai_unveils",
-   "unveils_chatgpt",
-   "marketing_ahead",
-   "ahead_ipo"
+   "openai"
   ],
   "events": [
    {
@@ -7534,6 +7531,11 @@
     "date": "23 Dec",
     "text": "OpenAI launched ChatGPT for Marketing on 18 Dec 2026 with 50 tool connectors for enterprise users.",
     "cites": []
+   },
+   {
+    "date": "24 Dec",
+    "text": "Emergent reported on 24 December 2026 on the new plugin integration for ChatGPT for Marketing.",
+    "cites": []
    }
   ],
   "outlets": [
@@ -7552,16 +7554,21 @@
    {
     "date": "2026-12-23",
     "n": 3
+   },
+   {
+    "date": "2026-12-24",
+    "n": 1
    }
   ],
   "dates": [
    "2026-12-20",
    "2026-12-21",
    "2026-12-22",
-   "2026-12-23"
+   "2026-12-23",
+   "2026-12-24"
   ],
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "id": "s-2026-12-20-c692",
@@ -8926,21 +8933,21 @@
  },
  {
   "id": "s-2026-12-22-c521",
-  "headline": "Google deletes blog post admitting AI search cuts publisher clicks after publishing",
-  "tldr": "Google deleted a Cloud blog post on 21 December 2026 after admitting AI search reduces publisher traffic.",
+  "headline": "Google deletes a Cloud blog post on 21 December 2026 admitting AI search cuts publisher traffic",
+  "tldr": "Google deleted a Cloud blog post on 21 December 2026 after admitting AI search cuts publisher clicks.",
   "terms": [
    "post",
    "google",
    "blog_post",
    "search",
-   "blog",
    "post_admitting",
-   "post_acknowledging",
-   "traffic",
+   "blog",
    "google_deletes",
+   "post_acknowledging",
    "admitting",
-   "clicks",
-   "deletes"
+   "traffic",
+   "deletes",
+   "clicks"
   ],
   "events": [
    {
@@ -8955,7 +8962,7 @@
    },
    {
     "date": "24 Dec",
-    "text": "Google blamed an editorial lapse on 24 December 2026 for publishing the admission that AI search cuts publisher clicks.",
+    "text": "Google blamed an editorial lapse on 24 December 2026 for publishing the admission that AI search cuts clicks.",
     "cites": []
    }
   ],
@@ -8970,7 +8977,7 @@
    },
    {
     "date": "2026-12-24",
-    "n": 22
+    "n": 18
    }
   ],
   "dates": [
@@ -9736,8 +9743,8 @@
  },
  {
   "id": "s-2026-12-23-c482",
-  "headline": "OpenAI integrates full-fledged ad agency capabilities into ChatGPT, threatening traditional ad service vendors",
-  "tldr": "OpenAI integrates full ad agency capabilities into ChatGPT on 23 December 2026.",
+  "headline": "OpenAI integrates full ad agency capabilities into ChatGPT, threatening traditional vendors",
+  "tldr": "OpenAI integrated full ad agency capabilities into ChatGPT on 23 December 2026.",
   "terms": [
    "openai_integrates",
    "integrates_full-fledged",
@@ -9760,7 +9767,7 @@
    },
    {
     "date": "24 Dec",
-    "text": "OpenAI integrates full-fledged ad agency capabilities into ChatGPT.",
+    "text": "OpenAI integrated full ad agency capabilities into ChatGPT on 23 December 2026.",
     "cites": []
    }
   ],
@@ -10235,14 +10242,14 @@
    "fed_rate",
    "hike",
    "rate",
-   "hike_expectations",
    "fed",
-   "expectations",
-   "data_keeps",
-   "data",
-   "january_fed",
-   "keeps",
-   "hike_bets"
+   "gold",
+   "inflation_data",
+   "hike_bets",
+   "inflation",
+   "hike_expectations",
+   "odds",
+   "data"
   ],
   "events": [
    {
@@ -10254,7 +10261,7 @@
   "outlets": [
    {
     "date": "2026-12-24",
-    "n": 8
+    "n": 14
    }
   ],
   "dates": [
@@ -10524,33 +10531,33 @@
  },
  {
   "id": "s-2026-12-24-c702",
-  "headline": "Trump slams Federal Reserve interest rate hikes, calling central bank biggest US problem",
-  "tldr": "US President Trump criticized Federal Reserve interest rate hikes on 24 December 2026, calling the central bank America's biggest problem.",
+  "headline": "US President Trump criticizes Federal Reserve interest rate hikes, calling central bank America's biggest problem",
+  "tldr": "US President Trump criticized Federal Reserve interest rate hikes on 24 December, calling the central bank America's biggest problem.",
   "terms": [
    "biggest_problem",
    "problem",
    "trump",
    "biggest",
-   "fed",
-   "interest",
    "china",
+   "interest",
+   "fed",
+   "trump_calls",
    "interest_rates",
    "lowest_interest",
-   "rate_hikes",
-   "trump_fed",
-   "problem_china"
+   "calls",
+   "rates"
   ],
   "events": [
    {
     "date": "24 Dec",
-    "text": "US President Trump criticized Federal Reserve interest rate hikes on 24 December 2026, calling the central bank America's biggest problem.",
+    "text": "US President Trump criticized Federal Reserve interest rate hikes on 24 December, calling the central bank America's biggest problem.",
     "cites": []
    }
   ],
   "outlets": [
    {
     "date": "2026-12-24",
-    "n": 13
+    "n": 14
    }
   ],
   "dates": [
@@ -10561,33 +10568,33 @@
  },
  {
   "id": "s-2026-12-24-c14",
-  "headline": "Google restricts AI agents on its ad platforms, changing how advertisers buy inventory",
-  "tldr": "Google restricts AI agents on its ad platforms as of 24 December 2026.",
+  "headline": "LinkedIn expands CTV advertising with Google DSP partnership on 23 Dec 2023",
+  "tldr": "LinkedIn expands CTV advertising using a Google DSP partnership on 23 Dec.",
   "terms": [
-   "google_restricting",
-   "restricting_agents",
-   "agents_platforms",
-   "platforms_mean",
-   "mean_advertisers",
-   "advertisers_agencies",
-   "restricting",
-   "mean",
-   "advertisers",
-   "platforms",
-   "agencies",
-   "agents"
+   "ctv_advertising",
+   "ctv",
+   "advertising_premium",
+   "premium_worth",
+   "worth_investment",
+   "advertising",
+   "linkedin_expands",
+   "expands_ctv",
+   "advertising_google",
+   "google_dsp",
+   "dsp_partnership",
+   "premium"
   ],
   "events": [
    {
     "date": "24 Dec",
-    "text": "Google restricts AI agents on its ad platforms as of 24 December 2026.",
+    "text": "LinkedIn expands CTV advertising using a Google DSP partnership on 23 Dec.",
     "cites": []
    }
   ],
   "outlets": [
    {
     "date": "2026-12-24",
-    "n": 1
+    "n": 2
    }
   ],
   "dates": [
@@ -10599,7 +10606,7 @@
  {
   "id": "s-2026-12-24-c544",
   "headline": "Google tests new AI ad formats as search advertising faces revenue growth pressure",
-  "tldr": "Google tests new AI ad formats on 23 December 2026 amid search advertising pressure.",
+  "tldr": "Google tests new AI ad formats as search advertising faces revenue growth pressure.",
   "terms": [
    "google_tests",
    "tests_formats",
@@ -10611,13 +10618,13 @@
    "mounting",
    "formats",
    "tests",
-   "pressure",
-   "faces"
+   "faces",
+   "pressure"
   ],
   "events": [
    {
     "date": "24 Dec",
-    "text": "Google tests new AI ad formats on 23 December 2026 amid search advertising pressure.",
+    "text": "Google tests new AI ad formats as search advertising faces revenue growth pressure.",
     "cites": []
    }
   ],
@@ -10635,18 +10642,18 @@
  },
  {
   "id": "s-2026-12-24-c490",
-  "headline": "OpenAI CEO calls for US federal AI regulation and safety standards on 24 December",
-  "tldr": "OpenAI CEO calls for US federal AI regulation and safety standards on 24 December 2026.",
+  "headline": "OpenAI CEO calls for US federal AI regulation and safety standards on 24 Dec",
+  "tldr": "OpenAI CEO called for US federal AI regulation and safety standards on 24 December.",
   "terms": [
    "openai_ceo",
    "ceo_calls",
-   "calls",
    "ceo",
+   "regulate",
+   "openai",
+   "calls",
    "calls_u.s",
    "u.s_authorities",
    "authorities_regulate",
-   "openai",
-   "calls_federal",
    "federal_regulation",
    "regulation_safety",
    "safety_standards"
@@ -10654,14 +10661,14 @@
   "events": [
    {
     "date": "24 Dec",
-    "text": "OpenAI CEO calls for US federal AI regulation and safety standards on 24 December 2026.",
+    "text": "OpenAI CEO called for US federal AI regulation and safety standards on 24 December.",
     "cites": []
    }
   ],
   "outlets": [
    {
     "date": "2026-12-24",
-    "n": 2
+    "n": 3
    }
   ],
   "dates": [
@@ -10672,8 +10679,8 @@
  },
  {
   "id": "s-2026-12-24-c155",
-  "headline": "ChatGPT transitions from an AI assistant to an emerging brand advertising platform on 23 Dec",
-  "tldr": "ChatGPT transitions from an AI assistant to an emerging brand advertising platform on 23 Dec 2026.",
+  "headline": "ChatGPT transitions to an emerging brand advertising platform on 23 Dec 2026",
+  "tldr": "ChatGPT transitions into an emerging brand advertising platform on 23 Dec 2026.",
   "terms": [
    "chatgpt_transitions",
    "transitions_assistant",
@@ -10691,7 +10698,7 @@
   "events": [
    {
     "date": "24 Dec",
-    "text": "ChatGPT transitions from an AI assistant to an emerging brand advertising platform on 23 Dec 2026.",
+    "text": "ChatGPT transitions into an emerging brand advertising platform on 23 Dec 2026.",
     "cites": []
    }
   ],
@@ -10746,33 +10753,33 @@
  },
  {
   "id": "s-2026-12-24-c217",
-  "headline": "US and China extend trade truce to July 2027 as President Trump criticizes Fed rate hikes",
-  "tldr": "The US and China extended their trade truce to July 10, 2027, while the chip bill remains unsigned.",
+  "headline": "US and China extend trade truce to July 2027 as chip bill remains unsigned",
+  "tldr": "The US and China extend their trade truce to July 10, 2027, with the chip bill unsigned.",
   "terms": [
    "extend_trade",
    "trade_truce",
    "extend",
    "truce",
-   "china_extend",
-   "trade",
    "china",
-   "july",
+   "trade",
    "trump_administration",
    "administration_china",
    "china_agreed",
-   "agreed_extend"
+   "agreed_extend",
+   "truce_months",
+   "china_extend"
   ],
   "events": [
    {
     "date": "24 Dec",
-    "text": "The US and China extended their trade truce to July 10, 2027, while the chip bill remains unsigned.",
+    "text": "The US and China extend their trade truce to July 10, 2027, with the chip bill unsigned.",
     "cites": []
    }
   ],
   "outlets": [
    {
     "date": "2026-12-24",
-    "n": 3
+    "n": 2
    }
   ],
   "dates": [
@@ -10810,6 +10817,147 @@
    {
     "date": "2026-12-24",
     "n": 1
+   }
+  ],
+  "dates": [
+   "2026-12-24"
+  ],
+  "first_seen": "2026-12-24",
+  "last_seen": "2026-12-24"
+ },
+ {
+  "id": "s-2026-12-24-c227",
+  "headline": "MediaPost reports ChatGPT faces an ad retention challenge on 23 December 2026",
+  "tldr": "MediaPost reported that ChatGPT faces an ad retention challenge on 23 December 2026.",
+  "terms": [
+   "chatgpt_retention",
+   "retention_challenge",
+   "retention",
+   "challenge",
+   "chatgpt"
+  ],
+  "events": [
+   {
+    "date": "24 Dec",
+    "text": "MediaPost reported that ChatGPT faces an ad retention challenge on 23 December 2026.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-24",
+    "n": 2
+   }
+  ],
+  "dates": [
+   "2026-12-24"
+  ],
+  "first_seen": "2026-12-24",
+  "last_seen": "2026-12-24"
+ },
+ {
+  "id": "s-2026-12-24-c631",
+  "headline": "Google faces profitability questions for AI search ads as revenue growth slows on 23 Dec",
+  "tldr": "Google faces profitability questions for AI search ads as revenue growth slows on 23 Dec.",
+  "terms": [
+   "ads_face",
+   "face_profitability",
+   "profitability_questions",
+   "questions_revenue",
+   "revenue_growth",
+   "growth_slows",
+   "search_ads",
+   "google_search",
+   "profitability",
+   "slows",
+   "questions",
+   "revenue"
+  ],
+  "events": [
+   {
+    "date": "24 Dec",
+    "text": "Google faces profitability questions for AI search ads as revenue growth slows on 23 Dec.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-24",
+    "n": 1
+   }
+  ],
+  "dates": [
+   "2026-12-24"
+  ],
+  "first_seen": "2026-12-24",
+  "last_seen": "2026-12-24"
+ },
+ {
+  "id": "s-2026-12-24-c65",
+  "headline": "Magnite buys Yospace on 24 Dec to expand live streaming TV ad technology",
+  "tldr": "Magnite buys Yospace on 24 Dec to expand live streaming TV advertising capabilities.",
+  "terms": [
+   "magnite_buying",
+   "buying_yospace",
+   "yospace_deal",
+   "deal_means",
+   "means_ads",
+   "ads_streaming",
+   "yospace",
+   "buying",
+   "magnite",
+   "means",
+   "streaming",
+   "deal"
+  ],
+  "events": [
+   {
+    "date": "24 Dec",
+    "text": "Magnite buys Yospace on 24 Dec to expand live streaming TV advertising capabilities.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-24",
+    "n": 1
+   }
+  ],
+  "dates": [
+   "2026-12-24"
+  ],
+  "first_seen": "2026-12-24",
+  "last_seen": "2026-12-24"
+ },
+ {
+  "id": "s-2026-12-24-c207",
+  "headline": "John Lewis installs six LED screens at Oxford Street flagship to expand retail media",
+  "tldr": "John Lewis installs six LED screens at its Oxford Street flagship to expand retail media.",
+  "terms": [
+   "screens_oxford",
+   "oxford_street",
+   "john_lewis",
+   "retail_media",
+   "oxford",
+   "john",
+   "lewis",
+   "screens",
+   "street",
+   "retail",
+   "lewis_expands",
+   "expands_retail"
+  ],
+  "events": [
+   {
+    "date": "24 Dec",
+    "text": "John Lewis installs six LED screens at its Oxford Street flagship to expand retail media.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-24",
+    "n": 2
    }
   ],
   "dates": [
