@@ -6428,16 +6428,16 @@
   "terms": [
    "instagram",
    "facebook",
-   "muse",
-   "meta",
    "facebook_instagram",
-   "meta_muse",
-   "chats",
-   "muse_interests",
+   "meta",
+   "muse",
    "instagram_ads",
+   "meta_facebook",
    "ads",
    "instagram_facebook",
-   "use_muse"
+   "personalise_ads",
+   "meta_muse",
+   "takedowns"
   ],
   "events": [
    {
@@ -6464,6 +6464,11 @@
     "date": "23 Dec",
     "text": "Meta established 31 March 2027 as the firm activation deadline for default-on chat data sharing.",
     "cites": []
+   },
+   {
+    "date": "24 Dec",
+    "text": "Meta maintained the 31 March 2027 activation deadline for default-on chat data sharing.",
+    "cites": []
    }
   ],
   "outlets": [
@@ -6486,6 +6491,10 @@
    {
     "date": "2026-12-23",
     "n": 6
+   },
+   {
+    "date": "2026-12-24",
+    "n": 5
    }
   ],
   "dates": [
@@ -6493,10 +6502,11 @@
    "2026-12-20",
    "2026-12-21",
    "2026-12-22",
-   "2026-12-23"
+   "2026-12-23",
+   "2026-12-24"
   ],
   "first_seen": "2026-12-19",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "id": "s-2026-12-19-c560",
@@ -6991,21 +7001,21 @@
  },
  {
   "id": "s-2026-12-19-c152",
-  "headline": "The Trade Desk sunsets Solimar for Kokai transition as stock trades at $15.20",
+  "headline": "The Trade Desk sunsets Solimar for Kokai transition alongside 4% stock decline",
   "tldr": "The Trade Desk sunsets Solimar for Kokai while shares trade at $15.20.",
   "terms": [
-   "trade_desk",
-   "desk",
-   "trade",
-   "ttd",
    "ttd_stock",
-   "stock",
+   "trade_desk",
+   "ttd",
+   "desk",
    "desk_ttd",
-   "desk_stock",
-   "nasdaq_ttd",
-   "outlook",
-   "desk_market",
-   "stock_forecasts"
+   "stock_forecasts",
+   "trade",
+   "forecasts",
+   "stock",
+   "stock_slips",
+   "slips_ad-tech",
+   "ad-tech_consolidation"
   ],
   "events": [
    {
@@ -7035,7 +7045,7 @@
    },
    {
     "date": "24 Dec",
-    "text": "The Trade Desk establishes a definitive shutdown timeline for Solimar alongside a 4% stock decline to $15.20.",
+    "text": "The Trade Desk establishes a definitive 2027 shutdown timeline for Solimar alongside a stock decline to $15.20.",
     "cites": []
    }
   ],
@@ -7062,7 +7072,7 @@
    },
    {
     "date": "2026-12-24",
-    "n": 8
+    "n": 2
    }
   ],
   "dates": [
@@ -8916,21 +8926,21 @@
  },
  {
   "id": "s-2026-12-22-c521",
-  "headline": "Google deletes blog post admitting AI search cuts website traffic after an editorial lapse",
-  "tldr": "Google deleted a blog post on 21 December 2026 admitting AI search reduces website traffic.",
+  "headline": "Google deletes blog post admitting AI search cuts publisher clicks after publishing",
+  "tldr": "Google deleted a Cloud blog post on 21 December 2026 after admitting AI search reduces publisher traffic.",
   "terms": [
-   "google",
    "post",
-   "search",
+   "google",
    "blog_post",
-   "clicks",
+   "search",
    "blog",
    "post_admitting",
-   "fewer",
-   "google_admits",
+   "post_acknowledging",
    "traffic",
    "google_deletes",
-   "admits_search"
+   "admitting",
+   "clicks",
+   "deletes"
   ],
   "events": [
    {
@@ -8945,7 +8955,7 @@
    },
    {
     "date": "24 Dec",
-    "text": "Google blamed an editorial lapse for publishing the admission that AI search cuts publisher clicks.",
+    "text": "Google blamed an editorial lapse on 24 December 2026 for publishing the admission that AI search cuts publisher clicks.",
     "cites": []
    }
   ],
@@ -8960,7 +8970,7 @@
    },
    {
     "date": "2026-12-24",
-    "n": 31
+    "n": 22
    }
   ],
   "dates": [
@@ -9726,8 +9736,8 @@
  },
  {
   "id": "s-2026-12-23-c482",
-  "headline": "OpenAI integrates full-fledged ad agency capabilities into ChatGPT on 23 Dec",
-  "tldr": "OpenAI integrates full-fledged ad agency capabilities into ChatGPT on 23 December 2026.",
+  "headline": "OpenAI integrates full-fledged ad agency capabilities into ChatGPT, threatening traditional ad service vendors",
+  "tldr": "OpenAI integrates full ad agency capabilities into ChatGPT on 23 December 2026.",
   "terms": [
    "openai_integrates",
    "integrates_full-fledged",
@@ -9750,7 +9760,7 @@
    },
    {
     "date": "24 Dec",
-    "text": "ChatGPT adds full ad agency capabilities.",
+    "text": "OpenAI integrates full-fledged ad agency capabilities into ChatGPT.",
     "cites": []
    }
   ],
@@ -10171,19 +10181,19 @@
  },
  {
   "id": "s-2026-12-23-c133",
-  "headline": "India projects 29.5 lakh direct jobs for the media and entertainment sector in FY27",
-  "tldr": "India's Ministry of Information and Broadcasting projects 29.5 lakh direct jobs in the media and entertainment sector for FY27.",
+  "headline": "India projects 29.5 lakh direct jobs for media and entertainment sector in FY27",
+  "tldr": "India's Ministry of Information and Broadcasting projects 29.5 lakh direct jobs in the media sector for FY27.",
   "terms": [
    "29.5_lakh",
    "29.5",
-   "sector",
-   "sector_projected",
-   "lakh",
    "fy27",
-   "lakh_direct",
-   "projected",
-   "direct_jobs",
-   "jobs_fy27",
+   "sector",
+   "lakh",
+   "sector_projected",
+   "projected_employ",
+   "employ_29.5",
+   "india_sector",
+   "fy27_mib",
    "media_entertainment",
    "entertainment_sector"
   ],
@@ -10192,42 +10202,52 @@
     "date": "23 Dec",
     "text": "India's Ministry of Information and Broadcasting projects 29.5 lakh direct jobs in the media and entertainment sector for FY27.",
     "cites": []
+   },
+   {
+    "date": "24 Dec",
+    "text": "India's Ministry of Information and Broadcasting projects 29.5 lakh direct jobs in the media and entertainment sector for FY27 on 23 Dec 2026.",
+    "cites": []
    }
   ],
   "outlets": [
    {
     "date": "2026-12-23",
     "n": 6
+   },
+   {
+    "date": "2026-12-24",
+    "n": 4
    }
   ],
   "dates": [
-   "2026-12-23"
+   "2026-12-23",
+   "2026-12-24"
   ],
   "first_seen": "2026-12-23",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-24"
  },
  {
   "id": "s-2026-12-24-c713",
-  "headline": "Traders price in an 88% chance of a January 2027 Fed rate hike",
-  "tldr": "Traders see an 88% chance of a Federal Reserve rate hike in January 2027.",
+  "headline": "Traders price in an 88% chance of a January 2027 Federal Reserve rate hike",
+  "tldr": "Traders price in an 88% chance of a Federal Reserve rate hike in January 2027.",
   "terms": [
    "rate_hike",
    "fed_rate",
    "hike",
    "rate",
-   "fed",
-   "data_keeps",
-   "keeps_fed",
    "hike_expectations",
-   "gold",
-   "keeps",
+   "fed",
    "expectations",
-   "expectations_intact"
+   "data_keeps",
+   "data",
+   "january_fed",
+   "keeps",
+   "hike_bets"
   ],
   "events": [
    {
     "date": "24 Dec",
-    "text": "Traders see an 88% chance of a Federal Reserve rate hike in January 2027.",
+    "text": "Traders price in an 88% chance of a Federal Reserve rate hike in January 2027.",
     "cites": []
    }
   ],
@@ -10256,10 +10276,10 @@
    "plans_intentional",
    "intentional_discovery",
    "discovery_ads",
-   "ads",
    "google_bars",
    "bars_agents",
-   "agents_dv360"
+   "agents_dv360",
+   "dv360_tests"
   ],
   "events": [
    {
@@ -10282,33 +10302,33 @@
  },
  {
   "id": "s-2026-12-24-c722",
-  "headline": "Fed preferred inflation gauge hits 3-year high at 3.8% in November, raising rate hike odds",
-  "tldr": "The Fed's preferred inflation gauge rose 3.8% in November 2026.",
+  "headline": "Federal Reserve preferred inflation gauge hits 3-year high at 3.8% in November, raising rate hike odds",
+  "tldr": "The Federal Reserve's preferred inflation gauge reached 3.8% in November 2026, hitting a three-year high.",
   "terms": [
    "fed_preferred",
-   "preferred",
-   "gauge",
    "preferred_inflation",
    "inflation_gauge",
+   "preferred",
+   "gauge",
    "inflation",
+   "hits_3-year",
+   "3-year_high",
    "fed",
-   "gauge_rose",
-   "rose",
+   "3-year",
    "expected",
-   "high",
-   "inflation_fed"
+   "high"
   ],
   "events": [
    {
     "date": "24 Dec",
-    "text": "The Fed's preferred inflation gauge rose 3.8% in November 2026.",
+    "text": "The Federal Reserve's preferred inflation gauge reached 3.8% in November 2026, hitting a three-year high.",
     "cites": []
    }
   ],
   "outlets": [
    {
     "date": "2026-12-24",
-    "n": 5
+    "n": 4
    }
   ],
   "dates": [
@@ -10356,21 +10376,21 @@
  },
  {
   "id": "s-2026-12-24-c15",
-  "headline": "DOJ and FTC begin review of U.S. Horizontal Merger Guidelines on 22 Dec",
+  "headline": "DOJ and FTC begin review of U.S. Horizontal Merger Guidelines on 22 December",
   "tldr": "DOJ and FTC launch review of U.S. Horizontal Merger Guidelines on 22 December 2026.",
   "terms": [
    "antitrust_alert",
    "alert_doj",
+   "doj_ftc",
    "ftc_review",
    "review_u.s",
    "u.s_horizontal",
    "horizontal_merger",
-   "doj_ftc",
    "merger_guidelines",
    "horizontal",
-   "alert",
+   "antitrust",
    "doj",
-   "merger"
+   "alert"
   ],
   "events": [
    {
@@ -10430,21 +10450,21 @@
  },
  {
   "id": "s-2026-12-24-c24",
-  "headline": "Italy targets user data value with VAT claims against Spotify, TikTok and Google",
+  "headline": "Italy extends VAT claims on free accounts to Spotify, TikTok and Google",
   "tldr": "Italy extends VAT claims on free accounts to Spotify, TikTok and Google on 23 Dec 2026.",
   "terms": [
+   "italy",
+   "italy_wants",
    "spotify_tiktok",
    "vat",
+   "wants",
    "spotify",
-   "italy",
+   "google",
    "tiktok",
-   "wants_vat",
-   "vat_user",
-   "user_data",
-   "data_google",
-   "google_spotify",
-   "italy_wants",
-   "italy_vat"
+   "microsoft_changed",
+   "changed_deal",
+   "deal_italy",
+   "wants_know"
   ],
   "events": [
    {
@@ -10456,7 +10476,7 @@
   "outlets": [
    {
     "date": "2026-12-24",
-    "n": 2
+    "n": 3
    }
   ],
   "dates": [
@@ -10494,6 +10514,302 @@
    {
     "date": "2026-12-24",
     "n": 5
+   }
+  ],
+  "dates": [
+   "2026-12-24"
+  ],
+  "first_seen": "2026-12-24",
+  "last_seen": "2026-12-24"
+ },
+ {
+  "id": "s-2026-12-24-c702",
+  "headline": "Trump slams Federal Reserve interest rate hikes, calling central bank biggest US problem",
+  "tldr": "US President Trump criticized Federal Reserve interest rate hikes on 24 December 2026, calling the central bank America's biggest problem.",
+  "terms": [
+   "biggest_problem",
+   "problem",
+   "trump",
+   "biggest",
+   "fed",
+   "interest",
+   "china",
+   "interest_rates",
+   "lowest_interest",
+   "rate_hikes",
+   "trump_fed",
+   "problem_china"
+  ],
+  "events": [
+   {
+    "date": "24 Dec",
+    "text": "US President Trump criticized Federal Reserve interest rate hikes on 24 December 2026, calling the central bank America's biggest problem.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-24",
+    "n": 13
+   }
+  ],
+  "dates": [
+   "2026-12-24"
+  ],
+  "first_seen": "2026-12-24",
+  "last_seen": "2026-12-24"
+ },
+ {
+  "id": "s-2026-12-24-c14",
+  "headline": "Google restricts AI agents on its ad platforms, changing how advertisers buy inventory",
+  "tldr": "Google restricts AI agents on its ad platforms as of 24 December 2026.",
+  "terms": [
+   "google_restricting",
+   "restricting_agents",
+   "agents_platforms",
+   "platforms_mean",
+   "mean_advertisers",
+   "advertisers_agencies",
+   "restricting",
+   "mean",
+   "advertisers",
+   "platforms",
+   "agencies",
+   "agents"
+  ],
+  "events": [
+   {
+    "date": "24 Dec",
+    "text": "Google restricts AI agents on its ad platforms as of 24 December 2026.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-24",
+    "n": 1
+   }
+  ],
+  "dates": [
+   "2026-12-24"
+  ],
+  "first_seen": "2026-12-24",
+  "last_seen": "2026-12-24"
+ },
+ {
+  "id": "s-2026-12-24-c544",
+  "headline": "Google tests new AI ad formats as search advertising faces revenue growth pressure",
+  "tldr": "Google tests new AI ad formats on 23 December 2026 amid search advertising pressure.",
+  "terms": [
+   "google_tests",
+   "tests_formats",
+   "formats_search",
+   "search_advertising",
+   "advertising_faces",
+   "faces_mounting",
+   "mounting_pressure",
+   "mounting",
+   "formats",
+   "tests",
+   "pressure",
+   "faces"
+  ],
+  "events": [
+   {
+    "date": "24 Dec",
+    "text": "Google tests new AI ad formats on 23 December 2026 amid search advertising pressure.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-24",
+    "n": 1
+   }
+  ],
+  "dates": [
+   "2026-12-24"
+  ],
+  "first_seen": "2026-12-24",
+  "last_seen": "2026-12-24"
+ },
+ {
+  "id": "s-2026-12-24-c490",
+  "headline": "OpenAI CEO calls for US federal AI regulation and safety standards on 24 December",
+  "tldr": "OpenAI CEO calls for US federal AI regulation and safety standards on 24 December 2026.",
+  "terms": [
+   "openai_ceo",
+   "ceo_calls",
+   "calls",
+   "ceo",
+   "calls_u.s",
+   "u.s_authorities",
+   "authorities_regulate",
+   "openai",
+   "calls_federal",
+   "federal_regulation",
+   "regulation_safety",
+   "safety_standards"
+  ],
+  "events": [
+   {
+    "date": "24 Dec",
+    "text": "OpenAI CEO calls for US federal AI regulation and safety standards on 24 December 2026.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-24",
+    "n": 2
+   }
+  ],
+  "dates": [
+   "2026-12-24"
+  ],
+  "first_seen": "2026-12-24",
+  "last_seen": "2026-12-24"
+ },
+ {
+  "id": "s-2026-12-24-c155",
+  "headline": "ChatGPT transitions from an AI assistant to an emerging brand advertising platform on 23 Dec",
+  "tldr": "ChatGPT transitions from an AI assistant to an emerging brand advertising platform on 23 Dec 2026.",
+  "terms": [
+   "chatgpt_transitions",
+   "transitions_assistant",
+   "assistant_emerging",
+   "emerging_brand",
+   "brand_advertising",
+   "advertising_platform",
+   "transitions",
+   "emerging",
+   "assistant",
+   "platform",
+   "brand",
+   "chatgpt"
+  ],
+  "events": [
+   {
+    "date": "24 Dec",
+    "text": "ChatGPT transitions from an AI assistant to an emerging brand advertising platform on 23 Dec 2026.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-24",
+    "n": 1
+   }
+  ],
+  "dates": [
+   "2026-12-24"
+  ],
+  "first_seen": "2026-12-24",
+  "last_seen": "2026-12-24"
+ },
+ {
+  "id": "s-2026-12-24-c30",
+  "headline": "Gracenote strikes its first DSP deal, providing show-level CTV data to Trade Desk",
+  "tldr": "Gracenote strikes its first DSP deal, providing show-level CTV data to Trade Desk on 27 August 2026.",
+  "terms": [
+   "gracenote_strikes",
+   "strikes_first",
+   "first_dsp",
+   "dsp_deal",
+   "deal_provides",
+   "provides_show-level",
+   "show-level_ctv",
+   "ctv_data",
+   "data_trade",
+   "gracenote",
+   "provides",
+   "show-level"
+  ],
+  "events": [
+   {
+    "date": "24 Dec",
+    "text": "Gracenote strikes its first DSP deal, providing show-level CTV data to Trade Desk on 27 August 2026.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-24",
+    "n": 1
+   }
+  ],
+  "dates": [
+   "2026-12-24"
+  ],
+  "first_seen": "2026-12-24",
+  "last_seen": "2026-12-24"
+ },
+ {
+  "id": "s-2026-12-24-c217",
+  "headline": "US and China extend trade truce to July 2027 as President Trump criticizes Fed rate hikes",
+  "tldr": "The US and China extended their trade truce to July 10, 2027, while the chip bill remains unsigned.",
+  "terms": [
+   "extend_trade",
+   "trade_truce",
+   "extend",
+   "truce",
+   "china_extend",
+   "trade",
+   "china",
+   "july",
+   "trump_administration",
+   "administration_china",
+   "china_agreed",
+   "agreed_extend"
+  ],
+  "events": [
+   {
+    "date": "24 Dec",
+    "text": "The US and China extended their trade truce to July 10, 2027, while the chip bill remains unsigned.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-24",
+    "n": 3
+   }
+  ],
+  "dates": [
+   "2026-12-24"
+  ],
+  "first_seen": "2026-12-24",
+  "last_seen": "2026-12-24"
+ },
+ {
+  "id": "s-2026-12-24-c209",
+  "headline": "US equity indexes rise as administration extends China trade truce by six months to prevent disruption",
+  "tldr": "US equity indexes rose as the administration extended the China trade truce by six months.",
+  "terms": [
+   "equity_indexes",
+   "indexes_rise",
+   "equity",
+   "indexes",
+   "november_inflation",
+   "rise",
+   "trade",
+   "november",
+   "rise_despite",
+   "despite_trade",
+   "trade_volatility",
+   "volatility_november"
+  ],
+  "events": [
+   {
+    "date": "24 Dec",
+    "text": "US equity indexes rose as the administration extended the China trade truce by six months.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-24",
+    "n": 1
    }
   ],
   "dates": [
