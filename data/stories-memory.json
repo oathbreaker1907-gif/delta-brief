@@ -6616,28 +6616,23 @@
  },
  {
   "id": "s-2026-12-19-c152",
-  "headline": "The Trade Desk sunsets Solimar for Kokai transition alongside 4% stock decline",
-  "tldr": "The Trade Desk sunsets Solimar for Kokai while shares trade at $15.20.",
+  "headline": "The Trade Desk stock slips 4% to $15.35 as ad-tech consolidation stays in focus",
+  "tldr": "The Trade Desk stock slips 4% to $15.35 amid ad-tech consolidation.",
   "terms": [
    "ttd_stock",
    "trade_desk",
    "ttd",
-   "desk",
    "desk_ttd",
-   "stock_forecasts",
+   "desk",
    "trade",
-   "forecasts",
    "stock",
-   "stock_slips",
-   "slips_ad-tech",
-   "ad-tech_consolidation"
+   "stock_forecasts",
+   "price_$15.35",
+   "stock_price",
+   "forecasts",
+   "$15.35"
   ],
   "events": [
-   {
-    "date": "19 Dec",
-    "text": "Trade Desk retires Solimar and launches Kokai while valuation questions persist.",
-    "cites": []
-   },
    {
     "date": "20 Dec",
     "text": "The Trade Desk establishes a hard shutdown date for Solimar to make Kokai its sole platform.",
@@ -6661,6 +6656,11 @@
    {
     "date": "24 Dec",
     "text": "The Trade Desk establishes a definitive 2027 shutdown timeline for Solimar alongside a stock decline to $15.20.",
+    "cites": []
+   },
+   {
+    "date": "25 Dec",
+    "text": "Trade Desk stock trades at $15.35 after slipping 4% on December 23.",
     "cites": []
    }
   ],
@@ -6688,6 +6688,10 @@
    {
     "date": "2026-12-24",
     "n": 2
+   },
+   {
+    "date": "2026-12-25",
+    "n": 3
    }
   ],
   "dates": [
@@ -6696,10 +6700,11 @@
    "2026-12-21",
    "2026-12-22",
    "2026-12-23",
-   "2026-12-24"
+   "2026-12-24",
+   "2026-12-25"
   ],
   "first_seen": "2026-12-19",
-  "last_seen": "2026-12-24"
+  "last_seen": "2026-12-25"
  },
  {
   "id": "s-2026-12-19-c254",
@@ -7113,8 +7118,8 @@
  },
  {
   "id": "s-2026-12-20-c467",
-  "headline": "OpenAI launches ChatGPT for Marketing with fifty tool connectors and new plugin integration",
-  "tldr": "OpenAI launched ChatGPT for Marketing with 50 tool connectors and a new plugin integration on 24 Dec 2026.",
+  "headline": "OpenAI launches ChatGPT for Marketing with 50 connectors on 24 Dec 2026",
+  "tldr": "OpenAI launched ChatGPT for Marketing with 50 tool connectors on 24 Dec 2026.",
   "terms": [
    "openai_launches",
    "launches_chatgpt",
@@ -7154,7 +7159,7 @@
    },
    {
     "date": "25 Dec",
-    "text": "Emergent detailed the new plugin integration expanding ChatGPT for Marketing across campaign management tools.",
+    "text": "Emergent detailed new plugin integrations expanding ChatGPT for Marketing across campaign management tools on 24 Dec 2026.",
     "cites": []
    }
   ],
@@ -9525,21 +9530,21 @@
  },
  {
   "id": "s-2026-12-23-c317",
-  "headline": "AppLovin offers $1.5 billion on 22 December 2026 to acquire French adtech firm Criteo",
+  "headline": "AppLovin offers $1.5 billion to acquire Criteo to capture 17,000 advertisers",
   "tldr": "AppLovin offered $1.5 billion on 22 December 2026 to acquire French adtech firm Criteo.",
   "terms": [
-   "$1.5_billion",
-   "$1.5",
-   "billion",
-   "criteo",
-   "applovin",
-   "applovin_acquire",
-   "acquire_criteo",
-   "criteo_$1.5",
-   "billion_all-cash",
-   "all-cash_deal",
    "applovin_offers",
-   "offers_$1.5"
+   "offers_$1.5",
+   "$1.5_billion",
+   "billion_criteo",
+   "criteo_real",
+   "real_prize",
+   "prize_advertisers",
+   "$1.5",
+   "prize",
+   "criteo",
+   "advertisers",
+   "real"
   ],
   "events": [
    {
@@ -9551,6 +9556,11 @@
     "date": "24 Dec",
     "text": "AppLovin offered $1.5 billion on 22 December 2026 to acquire Criteo.",
     "cites": []
+   },
+   {
+    "date": "25 Dec",
+    "text": "AppLovin offered $1.5 billion on 22 December 2026 to acquire French adtech firm Criteo.",
+    "cites": []
    }
   ],
   "outlets": [
@@ -9561,14 +9571,19 @@
    {
     "date": "2026-12-24",
     "n": 2
+   },
+   {
+    "date": "2026-12-25",
+    "n": 1
    }
   ],
   "dates": [
    "2026-12-23",
-   "2026-12-24"
+   "2026-12-24",
+   "2026-12-25"
   ],
   "first_seen": "2026-12-23",
-  "last_seen": "2026-12-24"
+  "last_seen": "2026-12-25"
  },
  {
   "id": "s-2026-12-23-c313",
@@ -10297,26 +10312,31 @@
  },
  {
   "id": "s-2026-12-24-c490",
-  "headline": "OpenAI CEO calls for US federal AI regulation and safety standards on 24 Dec",
-  "tldr": "OpenAI CEO called for US federal AI regulation and safety standards on 24 December.",
+  "headline": "OpenAI CEO Sam Altman proposes a new US federal agency to regulate advanced AI",
+  "tldr": "OpenAI CEO Sam Altman called for a new US federal agency to oversee superintelligence on 24 December.",
   "terms": [
    "openai_ceo",
    "ceo_calls",
    "ceo",
    "regulate",
-   "openai",
    "calls",
+   "openai",
+   "calls_agency",
+   "agency_oversee",
+   "oversee_superintelligence",
    "calls_u.s",
    "u.s_authorities",
-   "authorities_regulate",
-   "federal_regulation",
-   "regulation_safety",
-   "safety_standards"
+   "authorities_regulate"
   ],
   "events": [
    {
     "date": "24 Dec",
     "text": "OpenAI CEO called for US federal AI regulation and safety standards on 24 December.",
+    "cites": []
+   },
+   {
+    "date": "25 Dec",
+    "text": "OpenAI CEO Sam Altman proposed a new US federal agency specifically to oversee superintelligence.",
     "cites": []
    }
   ],
@@ -10324,13 +10344,18 @@
    {
     "date": "2026-12-24",
     "n": 3
+   },
+   {
+    "date": "2026-12-25",
+    "n": 7
    }
   ],
   "dates": [
-   "2026-12-24"
+   "2026-12-24",
+   "2026-12-25"
   ],
   "first_seen": "2026-12-24",
-  "last_seen": "2026-12-24"
+  "last_seen": "2026-12-25"
  },
  {
   "id": "s-2026-12-24-c155",
@@ -10418,14 +10443,14 @@
  },
  {
   "id": "s-2026-12-24-c217",
-  "headline": "US and China extend trade truce to July 2027 while chip bill remains unsigned",
-  "tldr": "The US and China extend their trade truce to July 10, 2027, with the chip bill unsigned.",
+  "headline": "US and China extend trade truce to July 10, 2027, as chip bill remains unsigned",
+  "tldr": "The US and China extend their trade truce to July 10, 2027.",
   "terms": [
    "extend_trade",
    "trade_truce",
    "extend",
-   "truce",
    "china",
+   "truce",
    "trade",
    "trump_administration",
    "administration_china",
@@ -10442,7 +10467,7 @@
    },
    {
     "date": "25 Dec",
-    "text": "The US and China formally extend their trade truce to July 10, 2027.",
+    "text": "The US and China formally formalized the 6-month extension to July 10, 2027, lifting Wall Street indexes on Dec. 24.",
     "cites": []
    }
   ],
@@ -10453,7 +10478,7 @@
    },
    {
     "date": "2026-12-25",
-    "n": 3
+    "n": 6
    }
   ],
   "dates": [
@@ -10569,8 +10594,8 @@
  },
  {
   "id": "s-2026-12-24-c65",
-  "headline": "Magnite buys Yospace on 24 Dec to expand live streaming TV ad technology",
-  "tldr": "Magnite buys Yospace on 24 Dec to expand live streaming TV advertising capabilities.",
+  "headline": "Magnite buys Yospace on 24 Dec to expand live streaming TV ad tech capabilities",
+  "tldr": "Magnite bought Yospace on 24 Dec to expand live streaming TV ad tech.",
   "terms": [
    "magnite_buying",
    "buying_yospace",
@@ -10579,10 +10604,10 @@
    "means_ads",
    "ads_streaming",
    "yospace",
-   "buying",
+   "streaming",
    "magnite",
    "means",
-   "streaming",
+   "buying",
    "deal"
   ],
   "events": [
@@ -10590,19 +10615,29 @@
     "date": "24 Dec",
     "text": "Magnite buys Yospace on 24 Dec to expand live streaming TV advertising capabilities.",
     "cites": []
+   },
+   {
+    "date": "25 Dec",
+    "text": "Magnite bought Yospace on 24 Dec to expand live streaming TV ad tech.",
+    "cites": []
    }
   ],
   "outlets": [
    {
     "date": "2026-12-24",
     "n": 1
+   },
+   {
+    "date": "2026-12-25",
+    "n": 1
    }
   ],
   "dates": [
-   "2026-12-24"
+   "2026-12-24",
+   "2026-12-25"
   ],
   "first_seen": "2026-12-24",
-  "last_seen": "2026-12-24"
+  "last_seen": "2026-12-25"
  },
  {
   "id": "s-2026-12-24-c207",
@@ -10643,33 +10678,33 @@
  },
  {
   "id": "s-2026-12-25-c514",
-  "headline": "Meta staff admitted in internal chats that AI models drive publisher traffic away",
-  "tldr": "Meta employees admitted in an unredacted court filing that AI models drive traffic away from publishers.",
+  "headline": "Meta staff admitted in an unsealed filing that AI models drive publisher traffic away",
+  "tldr": "Meta employees admitted in an unsealed court filing on 25 December 2026 that AI models drive publisher traffic away.",
   "terms": [
    "hurt_publishers",
    "meta_staff",
-   "publishers",
-   "knew_answers",
-   "meta",
    "hurt",
-   "knew",
    "staff",
-   "answers",
+   "publishers",
    "staff_knew",
+   "knew_answers",
    "answers_hurt",
-   "staff_admitted"
+   "staff_admitted",
+   "admitted_hurt",
+   "publishers_internal",
+   "internal_chats"
   ],
   "events": [
    {
     "date": "25 Dec",
-    "text": "Meta employees admitted in an unredacted court filing that AI models drive traffic away from publishers.",
+    "text": "Meta employees admitted in an unsealed court filing on 25 December 2026 that AI models drive publisher traffic away.",
     "cites": []
    }
   ],
   "outlets": [
    {
     "date": "2026-12-25",
-    "n": 3
+    "n": 9
    }
   ],
   "dates": [
@@ -10717,7 +10752,7 @@
  },
  {
   "id": "s-2026-12-25-c532",
-  "headline": "Google plans Gemini-powered advertising recommendations within AI Overviews",
+  "headline": "Google plans AI Overviews ads featuring Gemini notes explaining ad relevance",
   "tldr": "Google plans to launch AI Overviews ads featuring Gemini notes explaining ad relevance.",
   "terms": [
    "google_plans",
@@ -10731,7 +10766,7 @@
    "overviews_ads",
    "gemini_note",
    "note_fit",
-   "ads_gemini"
+   "recommendations"
   ],
   "events": [
    {
@@ -10828,7 +10863,7 @@
  },
  {
   "id": "s-2026-12-25-c17",
-  "headline": "Google restricts AI agents on its ad platforms, altering programmatic workflows for agencies.",
+  "headline": "Google restricts AI agents on ad platforms on 24 Dec, altering programmatic ad tech workflows",
   "tldr": "Google restricted AI agents on its ad platforms on 24 Dec.",
   "terms": [
    "google_restricting",
@@ -10838,11 +10873,11 @@
    "mean_advertisers",
    "advertisers_agencies",
    "restricting",
-   "advertisers",
    "mean",
-   "agencies",
+   "advertisers",
    "platforms",
-   "agents"
+   "agencies",
+   "google"
   ],
   "events": [
    {
@@ -10865,26 +10900,26 @@
  },
  {
   "id": "s-2026-12-25-c508",
-  "headline": "Google pays news publishers for content and expands its AI content pilot.",
-  "tldr": "Google expanded an AI content pilot and pays news publishers under deals reported on 23 Dec.",
+  "headline": "FTC asks judge to reject Amazon customer trust defense ahead of antitrust trial",
+  "tldr": "The FTC asked a judge to dismiss Amazon's customer trust defense on 24 Dec.",
   "terms": [
-   "expands_pilot",
-   "pilot",
-   "expands",
-   "openai_expands",
-   "pilot_across",
-   "across_european",
-   "european_markets",
-   "google_pays",
-   "pays_publishers",
-   "publishers_content",
-   "content_expands",
-   "pays"
+   "ftc_asks",
+   "asks_judge",
+   "judge_throw",
+   "throw_amazon",
+   "amazon_customer",
+   "customer_trust",
+   "trust_defense",
+   "defense_antitrust",
+   "antitrust_trial",
+   "asks",
+   "antitrust",
+   "throw"
   ],
   "events": [
    {
     "date": "25 Dec",
-    "text": "Google expanded an AI content pilot and pays news publishers under deals reported on 23 Dec.",
+    "text": "The FTC asked a judge to dismiss Amazon's customer trust defense on 24 Dec.",
     "cites": []
    }
   ],
@@ -10939,26 +10974,174 @@
  },
  {
   "id": "s-2026-12-25-c719",
-  "headline": "MeitY tells Lok Sabha that DPDP Act bans targeted advertising and tracking for children",
-  "tldr": "MeitY told the Lok Sabha on 24 Dec 2026 that the DPDP Act bars targeted ads and tracking for children.",
+  "headline": "MeitY informs Lok Sabha that DPDP Act bans targeted ads and tracking for children",
+  "tldr": "MeitY told the Lok Sabha on 24 Dec that the DPDP Act prohibits targeted ads and tracking for children.",
   "terms": [
    "dpdp_act",
    "targeted",
    "lok_sabha",
+   "act",
    "dpdp",
    "act_bars",
-   "act",
    "tracking_targeted",
    "targeted_ads",
    "lok",
    "sabha",
-   "bars",
-   "tracking"
+   "tracking",
+   "bars"
   ],
   "events": [
    {
     "date": "25 Dec",
-    "text": "MeitY told the Lok Sabha on 24 Dec 2026 that the DPDP Act bars targeted ads and tracking for children.",
+    "text": "MeitY told the Lok Sabha on 24 Dec that the DPDP Act prohibits targeted ads and tracking for children.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-25",
+    "n": 3
+   }
+  ],
+  "dates": [
+   "2026-12-25"
+  ],
+  "first_seen": "2026-12-25",
+  "last_seen": "2026-12-25"
+ },
+ {
+  "id": "s-2026-12-25-c120",
+  "headline": "Dutch court orders Meta to halt smart glasses sales over privacy and data concerns",
+  "tldr": "A Dutch court ordered Meta on 24 December 2026 to halt smart glasses sales due to privacy and AI data concerns.",
+  "terms": [
+   "smart_glasses",
+   "glasses",
+   "dutch_court",
+   "meta",
+   "smart",
+   "court",
+   "dutch",
+   "sales",
+   "court_bans",
+   "glasses_sales",
+   "privacy",
+   "meta_smart"
+  ],
+  "events": [
+   {
+    "date": "25 Dec",
+    "text": "A Dutch court ordered Meta on 24 December 2026 to halt smart glasses sales due to privacy and AI data concerns.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-25",
+    "n": 21
+   }
+  ],
+  "dates": [
+   "2026-12-25"
+  ],
+  "first_seen": "2026-12-25",
+  "last_seen": "2026-12-25"
+ },
+ {
+  "id": "s-2026-12-25-c6",
+  "headline": "Walmart expands ad tech arsenal for 2027 to compete with Amazon in retail media",
+  "tldr": "Walmart expanded its ad tech arsenal for 2027 to challenge Amazon's retail media dominance on 25 Dec.",
+  "terms": [
+   "amazon_towers",
+   "towers_retail",
+   "retail_media",
+   "media_walmart",
+   "walmart_closing",
+   "closing_bigger",
+   "bigger_tech",
+   "tech_arsenal",
+   "towers",
+   "arsenal",
+   "closing",
+   "walmart"
+  ],
+  "events": [
+   {
+    "date": "25 Dec",
+    "text": "Walmart expanded its ad tech arsenal for 2027 to challenge Amazon's retail media dominance on 25 Dec.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-25",
+    "n": 1
+   }
+  ],
+  "dates": [
+   "2026-12-25"
+  ],
+  "first_seen": "2026-12-25",
+  "last_seen": "2026-12-25"
+ },
+ {
+  "id": "s-2026-12-25-c504",
+  "headline": "FTC updates Dot Com disclosures for mobile and social media ads on 24 Dec 2026",
+  "tldr": "The FTC updated Dot Com disclosures for mobile and social media ads on 24 Dec 2026.",
+  "terms": [
+   "ftc_updates",
+   "updates_dot",
+   "dot_com",
+   "com_disclosures",
+   "disclosures_address",
+   "address_mobile",
+   "mobile_social",
+   "media_advertising",
+   "social_media",
+   "dot",
+   "com",
+   "disclosures"
+  ],
+  "events": [
+   {
+    "date": "25 Dec",
+    "text": "The FTC updated Dot Com disclosures for mobile and social media ads on 24 Dec 2026.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-25",
+    "n": 1
+   }
+  ],
+  "dates": [
+   "2026-12-25"
+  ],
+  "first_seen": "2026-12-25",
+  "last_seen": "2026-12-25"
+ },
+ {
+  "id": "s-2026-12-25-c260",
+  "headline": "Microsoft issues 3 workarounds for unpatched Windows SMB flaw CVE-2026-126983",
+  "tldr": "Microsoft releases 3 workarounds for unpatched Windows SMB vulnerability CVE-2026-126983.",
+  "terms": [
+   "smb_flaw",
+   "smb",
+   "flaw",
+   "windows",
+   "microsoft",
+   "cve-2026-126983_smb",
+   "flaw_unpatched",
+   "unpatched_protect",
+   "protect_yourself",
+   "windows_smb",
+   "flaw_patch",
+   "patch_yet"
+  ],
+  "events": [
+   {
+    "date": "25 Dec",
+    "text": "Microsoft releases 3 workarounds for unpatched Windows SMB vulnerability CVE-2026-126983.",
     "cites": []
    }
   ],
