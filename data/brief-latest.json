@@ -1,550 +1,219 @@
 {
- "generated_at": "2026-12-25T13:59:56.317Z",
- "edition_date": "2026-12-25",
+ "generated_at": "2026-12-25T23:03:53.133Z",
+ "edition_date": "2026-12-26",
  "sample": false,
  "model": "gemini-flash-lite-latest",
  "refresh_hours": 6,
  "funnel": {
   "feeds_ok": 47,
   "feeds_total": 49,
-  "fetched": 1606,
-  "in_window": 1130,
-  "unique": 944,
-  "clusters": 753,
-  "multi_outlet_clusters": 82,
-  "triaged": 53,
-  "summarized": 16,
-  "outlets": 438
+  "fetched": 1447,
+  "in_window": 932,
+  "unique": 809,
+  "clusters": 652,
+  "multi_outlet_clusters": 57,
+  "triaged": 49,
+  "summarized": 13,
+  "outlets": 383
  },
  "cost": {
   "gemini_calls": 6,
-  "naive_calls": 1130,
-  "actual_tokens": 33127,
-  "naive_tokens": 1186500,
-  "actual_usd": 0.0478,
-  "naive_usd": 0.7288,
+  "naive_calls": 932,
+  "actual_tokens": 31409,
+  "naive_tokens": 978600,
+  "actual_usd": 0.0472,
+  "naive_usd": 0.6011,
   "price_note": "Illustrative at Gemini Flash paid-tier list price; this prototype runs on the free tier."
  },
- "runtime_seconds": 331,
+ "runtime_seconds": 298,
  "grounded": true,
  "digests": {
   "ceo": {
-   "big_picture": "Google tests ads inside Gemini search answers and AppLovin bids $1.5 billion for Criteo. These moves intensify competitive pressure across search ads syndicated through the Yahoo/Bing network and programmatic ad tech.",
+   "big_picture": "Google tests AI-written ad summaries in AI Overviews and AppLovin bids $1.5 billion for Criteo. These developments accelerate platform competition across search ads syndicated through the Yahoo/Bing network and programmatic ad tech.",
    "themes": [
     {
-     "name": "Generative Search Disruption",
-     "take": "Google deploys ads inside Gemini answers, altering search syndication mechanics.",
+     "name": "AI search competition",
+     "take": "Google deploys AI Overviews and TPU hardware to challenge search ads syndicated through the Yahoo/Bing network.",
      "ids": [
       "s-2026-12-25-c243",
-      "s-2026-12-25-c391"
+      "s-2026-12-25-c112"
      ]
     },
     {
-     "name": "Platform M&A Consolidation",
-     "take": "AppLovin and Magnite execute buyouts to capture advertiser spend and scale tech.",
+     "name": "Ad tech consolidation",
+     "take": "AppLovin bids $1.5 billion for Criteo and Walmart expands retail media, pressuring the publisher network.",
      "ids": [
       "s-2026-12-23-c317",
-      "s-2026-12-24-c65"
+      "s-2026-12-25-c6"
      ]
     }
    ],
    "moves": [
-    "Review search syndication revenue projections with the product team by Friday.",
-    "Assess programmatic ad tech competitive positioning against AppLovin by Wednesday.",
-    "Audit publisher network traffic retention strategies with engineering by Friday."
+    "Audit proprietary hardware costs to match Google TPU deployment by Friday."
    ],
    "move_ids": [
-    "s-2026-12-25-c243",
-    "s-2026-12-23-c317",
-    "s-2026-12-25-c391"
+    "s-2026-12-25-c112"
    ],
    "tea": [
     {
      "id": "s-2026-12-25-c243",
-     "line": "Google tests ads inside AI answers where Gemini explains why products suit users.",
-     "so_what": "Impacts search ads syndicated through the Yahoo/Bing network."
+     "line": "Google tests AI-written ad summaries and Gemini product pitches inside AI Overviews on 25 Dec.",
+     "so_what": "Search ads syndicated through the Yahoo/Bing network face direct competition from Google."
     },
     {
      "id": "s-2026-12-23-c317",
-     "line": "AppLovin offered $1.5 billion to acquire Criteo on 22 Dec 2026.",
-     "so_what": "Alters competitive dynamics in programmatic ad tech."
-    },
-    {
-     "id": "s-2026-12-24-c65",
-     "line": "Magnite bought Yospace on 24 Dec to expand live streaming TV ad tech.",
-     "so_what": "Increases competition in programmatic ad tech."
+     "line": "AppLovin offered $1.5 billion on 22 December 2026 to acquire French ad-tech firm Criteo.",
+     "so_what": "AppLovin scales programmatic ad tech aggressively, intensifying competition in the publisher network."
     },
     {
      "id": "s-2026-12-25-c6",
-     "line": "Walmart expands its ad tech arsenal for 2027 to challenge Amazon on 25 Dec.",
-     "so_what": "Increases competition against our publisher network."
+     "line": "Walmart expands its ad tech arsenal for 2027 to challenge Amazon retail media dominance on 25 Dec.",
+     "so_what": "Programmatic ad tech competition intensifies as retail giants build closed-loop advertising ecosystems."
+    },
+    {
+     "id": "s-2026-12-25-c112",
+     "line": "Google deploys 7th-generation Tensor Processing Units to protect search margins on 25 Dec.",
+     "so_what": "Search ads syndicated through Yahoo and Bing require efficient hardware backends."
     },
     {
      "id": "s-2026-12-25-c391",
-     "line": "Meta employees admitted AI answers divert traffic away from publishers.",
-     "so_what": "Threatens the publisher network line of business."
+     "line": "Meta court filing shows employees admitted AI answers divert traffic away from publishers on 25 Dec.",
+     "so_what": "The publisher network line of business faces existential risk from generative search."
     }
    ]
   },
   "sales": {
-   "big_picture": "AppLovin offers $1.5 billion for Criteo and Google tests ads inside Gemini search answers. These actions alter agency negotiations and brand budget allocation across our publisher network.",
+   "big_picture": "Walmart expands its retail media arsenal and OpenAI reaches 185,000 advertisers on ChatGPT Ads. These shifts drive advertisers away from open web display toward closed ecosystems, impacting contextual display ads.",
    "themes": [
     {
-     "name": "Retail Media Growth",
-     "take": "Walmart and Amazon expand ad tech arsenals to capture brand budgets.",
+     "name": "Retail media shift",
+     "take": "Brand advertisers reallocate budgets from open web display toward Walmart and retail media networks.",
      "ids": [
       "s-2026-12-25-c6",
-      "s-2026-12-25-c210"
+      "s-2026-12-26-c62"
      ]
     },
     {
-     "name": "Search & Attribution Shifts",
-     "take": "Google tests generative search ads while Meta deploys a 90-day cookie window.",
+     "name": "Conversational ad growth",
+     "take": "OpenAI reaches 185,000 advertisers on ChatGPT Ads, complicating publisher inventory renewal conversations.",
      "ids": [
-      "s-2026-12-25-c243",
-      "s-2026-12-25-c250"
+      "s-2026-12-26-c366",
+      "s-2026-12-25-c391"
      ]
     }
    ],
    "moves": [
-    "Brief agency partners on retail media budget reallocation strategies by Thursday.",
-    "Update pitch decks for programmatic ad tech to address Magnite's Yospace acquisition by Friday.",
-    "Review audience segment compliance under India's DPDP Act with sales teams by Wednesday."
+    "Brief display advertisers on retail media budget shifts during quarterly reviews by Wednesday."
    ],
    "move_ids": [
-    "s-2026-12-25-c6",
-    "s-2026-12-24-c65",
-    "s-2026-12-25-c719"
+    "s-2026-12-25-c6"
    ],
    "tea": [
     {
-     "id": "s-2026-12-23-c317",
-     "line": "AppLovin offered $1.5 billion to acquire Criteo on 22 Dec 2026.",
-     "so_what": "Consolidates advertiser relationships under larger tech conglomerates."
+     "id": "s-2026-12-25-c6",
+     "line": "Walmart expands its ad tech arsenal for 2027 to challenge Amazon retail media dominance on 25 Dec.",
+     "so_what": "Brand advertisers reallocate budgets from open web display toward closed retail media networks."
+    },
+    {
+     "id": "s-2026-12-26-c62",
+     "line": "MarkHub24 reported on 25 December 2026 that advertisers shift budgets toward AI conversations and retail media.",
+     "so_what": "Budget shifts toward AI conversations threaten traditional contextual display ad share."
+    },
+    {
+     "id": "s-2026-12-26-c366",
+     "line": "OpenAI reached between 181,000 and 185,000 advertisers on ChatGPT Ads by 25 December 2026.",
+     "so_what": "Pitch direct value against conversational ad platforms hitting growth limits in the US."
     },
     {
      "id": "s-2026-12-25-c243",
-     "line": "Google tests ads inside AI answers where Gemini explains why products suit users.",
-     "so_what": "Alters search budget allocation across ad networks."
+     "line": "Google tests AI-written ad summaries and Gemini product pitches inside AI Overviews on 25 Dec.",
+     "so_what": "Advertisers demand similar AI-driven product pitch placements across syndicated search inventory."
     },
     {
-     "id": "s-2026-12-25-c6",
-     "line": "Walmart expands its ad tech arsenal for 2027 to challenge Amazon on 25 Dec.",
-     "so_what": "Shifts advertiser budgets toward retail media."
-    },
-    {
-     "id": "s-2026-12-24-c65",
-     "line": "Magnite bought Yospace on 24 Dec to expand live streaming TV ad tech.",
-     "so_what": "Alters programmatic ad tech pitches for integrated packages."
-    },
-    {
-     "id": "s-2026-12-25-c719",
-     "line": "MeitY told the Lok Sabha on 24 Dec that the DPDP Act prohibits targeted ads for children.",
-     "so_what": "Requires removing child audience segments across our publisher network."
+     "id": "s-2026-12-23-c317",
+     "line": "AppLovin offered $1.5 billion on 22 December 2026 to acquire French ad-tech firm Criteo.",
+     "so_what": "Agency clients face consolidation as AppLovin pursues 17,000 Criteo advertisers."
     }
    ]
   },
   "cfo": {
-   "big_picture": "AppLovin bids $1.5 billion for Criteo and Lazard forecasts higher interest rates for 2027. These developments alter valuation benchmarks and capital availability for programmatic ad tech.",
+   "big_picture": "Lazard issues a 2027 outlook warning of tempered AI returns and AppLovin bids $1.5 billion for Criteo. These financial pressures alter capital costs and profit margins across the publisher network.",
    "themes": [
     {
-     "name": "Macroeconomic Headwinds",
-     "take": "Higher interest rates and slowing growth constrain publisher monetization budgets.",
+     "name": "Macro cost pressures",
+     "take": "Lazard warns of higher interest rates and tempered AI returns, increasing the cost of capital.",
      "ids": [
       "s-2026-12-25-c600",
       "s-2026-12-24-c702"
      ]
     },
     {
-     "name": "Infrastructure Costs",
-     "take": "Google deploys 7th-generation Tensor Processing Units to protect search margins.",
+     "name": "Ad tech multiples",
+     "take": "AppLovin bids $1.5 billion for Criteo while Magnite shares gain 5.2%, holding valuations high.",
      "ids": [
-      "s-2026-12-25-c112",
-      "s-2026-12-25-c243"
+      "s-2026-12-23-c317",
+      "s-2026-12-26-c151"
      ]
     }
    ],
    "moves": [
-    "Recalculate debt servicing costs under higher interest rate projections by Friday.",
-    "Analyze search syndication gross margins following Google's TPU deployment by Wednesday.",
-    "Evaluate programmatic yield impacts from Walmart's retail media expansion by Thursday."
+    "Analyze Criteo acquisition valuation multiples for programmatic ad tech benchmarking by Wednesday."
    ],
    "move_ids": [
-    "s-2026-12-25-c600",
-    "s-2026-12-25-c112",
-    "s-2026-12-25-c6"
+    "s-2026-12-23-c317"
    ],
    "tea": [
     {
-     "id": "s-2026-12-23-c317",
-     "line": "AppLovin offered $1.5 billion to acquire Criteo on 22 Dec 2026.",
-     "so_what": "Sets new pricing benchmarks for programmatic assets."
-    },
-    {
      "id": "s-2026-12-25-c600",
-     "line": "Lazard's 2027 outlook sees lower AI expectations and higher interest rates.",
-     "so_what": "Increases debt servicing costs and reduces capital availability."
+     "line": "Lazard issued its 2027 outlook warning of tempered AI returns and higher interest rates.",
+     "so_what": "Higher interest rates increase cost of capital and discount rates for publisher network cash flows."
     },
     {
-     "id": "s-2026-12-25-c243",
-     "line": "Google tests ads inside AI answers where Gemini explains why products suit users.",
-     "so_what": "Alters CPC rates across search syndication partners."
+     "id": "s-2026-12-23-c317",
+     "line": "AppLovin offered $1.5 billion on 22 December 2026 to acquire French ad-tech firm Criteo.",
+     "so_what": "Acquisition valuations in programmatic ad tech hold at high multiples."
     },
     {
-     "id": "s-2026-12-25-c6",
-     "line": "Walmart expands its ad tech arsenal for 2027 to challenge Amazon on 25 Dec.",
-     "so_what": "Impacts publisher network margins and programmatic yield rates."
+     "id": "s-2026-12-24-c702",
+     "line": "Donald Trump criticized Federal Reserve interest rate hikes on 24 December 2026, citing $245 billion in debt interest.",
+     "so_what": "Higher interest rates increase debt servicing expenses and influence foreign exchange volatility."
     },
     {
      "id": "s-2026-12-25-c112",
-     "line": "Google deploys 7th-generation Tensor Processing Units to protect search margins.",
-     "so_what": "Changes gross margins on search ads syndicated through Yahoo and Bing."
+     "line": "Google deploys 7th-generation Tensor Processing Units to protect search margins on 25 Dec.",
+     "so_what": "Capital expenditure on custom silicon sets the margin baseline for search monetization across the industry."
+    },
+    {
+     "id": "s-2026-12-25-c243",
+     "line": "Google tests AI-written ad summaries and Gemini product pitches inside AI Overviews on 25 Dec.",
+     "so_what": "R&D costs rise to match Google's AI search ad deployment."
     }
    ]
   }
  },
  "stories": [
   {
-   "id": "s-2026-12-25-c391",
-   "headline": "Meta internal court filing reveals employees admitted AI answers divert traffic away from publishers",
-   "one_liner": "Meta employees admitted in internal chats and documents that AI answers divert traffic away from publishers.",
-   "tldr": "Meta employees admitted in internal chats and documents that AI answers divert traffic away from publishers.",
-   "dek": "Meta staff warned in internal documents that AI-generated summaries reduce traffic sent to external publishers. The unsealed court filing exposes internal acknowledgment of AI search risks.",
-   "what_happened": [
-    {
-     "text": "Meta internal documents revealed employees admitted AI answers divert traffic away from publishers.",
-     "cites": [
-      1
-     ]
-    },
-    {
-     "text": "An unsealed court filing showed Meta staff warned AI-generated answers pose a risk to publisher traffic.",
-     "cites": [
-      5
-     ]
-    },
-    {
-     "text": "Meta employees discussed how AI summaries reduce publisher traffic, citing a 0.24% figure in chats.",
-     "cites": [
-      8
-     ]
-    }
-   ],
-   "bullets": [
-    {
-     "text": "Meta internal documents revealed employees admitted AI answers divert traffic away from publishers.",
-     "cites": [
-      1
-     ]
-    },
-    {
-     "text": "An unsealed court filing showed Meta staff warned AI-generated answers pose a risk to publisher traffic.",
-     "cites": [
-      5
-     ]
-    },
-    {
-     "text": "Meta employees discussed how AI summaries reduce publisher traffic, citing a 0.24% figure in chats.",
-     "cites": [
-      8
-     ]
-    }
-   ],
-   "numbers": [
-    {
-     "value": "0.24%",
-     "label": "Traffic figure cited"
-    }
-   ],
-   "context": "Tech platforms increasingly deploy AI search answers directly on their platforms, altering referral traffic patterns for web publishers who rely on search and social clicks.",
-   "before": null,
-   "watch_next": "Further unsealing of court documents in ongoing litigation involving Meta.",
-   "timeline": [
-    {
-     "date": "24 Dec 2026",
-     "text": "The Verge reported Meta employees knew AI answers might drive traffic away from publishers.",
-     "cites": [
-      3
-     ]
-    },
-    {
-     "date": "25 Dec 2026",
-     "text": "Court filings and internal documents exposed Meta staff warnings regarding AI impact on publisher traffic.",
-     "cites": [
-      1,
-      5,
-      8
-     ]
-    }
-   ],
-   "sides": [],
-   "perspectives": [],
-   "terms": [],
-   "opinion_cites": [],
-   "trend": "rising",
-   "why": {
-    "ceo": "Platform AI answers pull eyeballs away from independent sites, directly reducing the page views available on Media.net's publisher network. Audit our publisher concentration in verticals most exposed to social referral drops and diversify direct supply deals.",
-    "sales": "Advertisers will demand lower CPMs as publisher referral traffic shrinks across major platforms. Reassure publisher clients by highlighting direct-intent search traffic resilience.",
-    "cfo": "Traffic diversion by platform AI cuts ad impressions across partner networks, directly lowering publisher network revenue yields. Monitor publisher partner churn rates weekly."
-   },
-   "topic": "AI & search",
-   "iab": "Technology & Computing",
-   "importance": 78,
-   "relevance": {
-    "ceo": 85,
-    "sales": 80,
-    "cfo": 70
-   },
-   "novelty": 100,
-   "day": 1,
-   "new_today": null,
-   "consensus": "consistent",
-   "consensus_note": "Reports agree internal Meta files show staff warned about AI traffic diversion.",
-   "entities": [
-    "Meta",
-    "The Verge"
-   ],
-   "sentiment": "negative",
-   "so_what": {
-    "ceo": "Meta's internal findings confirm platform AI features threaten the publisher network line of business by starving sites of referral traffic.",
-    "sales": "Publisher inventory partners face reduced audience reach, complicating direct deals tied to guaranteed impression volumes.",
-    "cfo": "Publisher traffic erosion risks shrinking available contextual display inventory across monetized partner sites."
-   },
-   "ask_team": {
-    "ceo": "Which publisher verticals in our network show the steepest referral traffic dips from social AI summaries?",
-    "sales": "Are publisher clients adjusting their minimum yield floors in response to platform AI traffic leaks?",
-    "cfo": "What is our modeled revenue exposure if publisher network impressions drop by five percent next quarter?"
-   },
-   "outlet_count": 13,
-   "article_count": 13,
-   "sources": [
-    {
-     "outlet": "BigGo Finance",
-     "title": "Meta Internal Documents Exposed: Employees Admit AI Answers Are Diverting Traffic Away From Publishers",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBLLUkzYXM5LXNmcUI3Y0hiUlFqaXZURGF4cmxNSFZnWGRSVDg3cWVLb0ZwQkczMWtDenM5Si1KRVZwQ29aS2N4QlR5dGg0VFNMbkJoR3A2Q09pYmNVbm42ZDFQVmVTcDlIQzN3ZkxzT0hicUsyQ3c?oc=5",
-     "published": "2026-12-25T06:25:00.000Z"
-    },
-    {
-     "outlet": "news.lavx.hu",
-     "title": "Meta employees said AI answers could drive traffic away from publishers",
-     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQSU9fWnhUQVA0aUZVS0tYdG1pa3o3OVZBaEpaanR6M29LdTV2UkFPTEJlUXp6b1lQUGZ3bV9Uck5vd0VhaHhMS0tQeDhJUU92WmtJUjc3aFZNdUdPUjFUdHdoYWZ3bG5mY2RIRWFCd3ZTTEVtemhBSUNFWFpTRGF0WDNxLTg2X29tRFNaVnpJbjZOa1lfMlVQXzhUbU5BeFdrV0E?oc=5",
-     "published": "2026-12-25T01:45:53.000Z"
-    },
-    {
-     "outlet": "The Verge",
-     "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
-     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNbXJzdk00M3JIVF9XZnhFNVl3OHZPbmotWEV0SXBIQkVpNWlVa2pyaDdKOUd6a2ZTLWpnQTZPZHBZWDB0anRSR21OT3VxTDd1N0FFYmQ0Nm9id2RRVEkxNnVhQ29pY1ktcTRKekY3VzhUQnBxcE5nYmdxdlFTdTNKYVBzVGJUVEF2ME12SUNmdEZXQUFZRDRtSzY4dmtXWEpmMXpMZ0JB?oc=5",
-     "published": "2026-12-24T13:08:03.000Z"
-    },
-    {
-     "outlet": "TechnoSports Media Group",
-     "title": "Meta Staff Warned AI Answers Could Divert Publisher Traffic",
-     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPb19USHpwSl8yOXNBM2Q3THI0bTk1ZzJWaUFMNzdtTzZxWElnTHp3V1RLbFg5VE41RTBGOUFVWldZMzFTYm1FS21SYmJsS1B5R2pTZjBMMmlSaEZZV192TG1qNEVyOGZrcWlRY2tQVEZETlZIYVo5cFFnRDBHRGJ4QnBXV1BSQ2p3bnk4ZkNnMWd6dw?oc=5",
-     "published": "2026-12-25T09:25:19.000Z"
-    },
-    {
-     "outlet": "Arageek",
-     "title": "Meta staff flagged AI answers as a risk to publisher traffic, court filing shows",
-     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNVEs0Z0M4YXBacEZkU0hQMW1tTWUxQTlDVkU3SDl3WHlVcG1xazZfb1Ruc2UzbG5HSE5wWnJ1UEtkSmVKdlVQRlJmaTJUcVFES000TTJhdm9sYTRzWFhqWDQ1WGcwN0p4SXIwOWxTOTUwbXE2Z2pUNHBWWXJTNGo2UzA4YjJVQ3Q0WlNPdjhTV0VQQXRvYzVzT2N4akJZaUhtTkRUS1hTdENDUQ?oc=5",
-     "published": "2026-12-25T08:42:38.000Z"
-    },
-    {
-     "outlet": "ForkLog",
-     "title": "Meta Staff Warned of AI Impact on Publisher Traffic",
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNOENfbmZrYzI5WWctT3BTVlM1bmVQWDFndWlLczZQZ0dOUUlQWFZiVXZQd2RiaWZoTzRsZXF5M0lsRkoxYVY5X0JKZzRmUlUyQU5PUW1XSjlFbHhmMUplQWN3NVk2WXhtMVBlYk5BTV9FYVJEdEdraFdaX3RJQzBZTA?oc=5",
-     "published": "2026-12-25T07:42:44.000Z"
-    },
-    {
-     "outlet": "Buttondown",
-     "title": "🤖 How are AI summaries reducing publisher traffic?",
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQMlhHbVBLVkFwM2hnNXBhanZkMTZlZFBoUGRxczhqdjdoU210b0JYLTdHY2hvWlRqSWpXZDJFbXFZc010YVJ1ZE5YeVIzWGk3SXhWSlNvSUtmM09fN1A2UmV4WWc0eHZEa2JuSVpDdWRtQURRY0JPamFhZTRReUxMNEZkZXNUaldKdFdWc3ZzdWZVdGM?oc=5",
-     "published": "2026-12-25T04:39:27.000Z"
-    },
-    {
-     "outlet": "shattered.io",
-     "title": "Meta Staff Knew AI Cuts Publisher Traffic: 0.24% Cited",
-     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxONG1Qc3JUZXlJdktlTXJIcGtId1lvOEtpTWJITGtlNi11a3puMWhWdnFzaHJxTjBCR0dzMnEzVnlLdW5oZUU2V1ZJb2hsWG9OSGlJQjRRLWhlWXp0ejEzSDA2bnZlWG1WdEp4ZDJPTlU4dXE0bmRxX3p3UTlMcEk2dWxwdjdpMHV3NzM1dEtaNDFSMTZ1N25UQw?oc=5",
-     "published": "2026-12-25T02:17:38.000Z"
-    }
-   ],
-   "is_bubble_candidate": false
-  },
-  {
-   "id": "s-2026-12-25-c120",
-   "headline": "Dutch court orders Meta to halt smart glasses sales over privacy and AI data concerns",
-   "one_liner": "A Dutch court ordered Meta on 24 December 2026 to halt smart glasses sales due to privacy and data concerns.",
-   "tldr": "A Dutch court ordered Meta on 24 December 2026 to halt smart glasses sales due to privacy and data concerns.",
-   "dek": "A Dutch court ordered Meta to halt sales of its smart glasses on 24 December 2026. The ban targets severe privacy violations and AI data risks.",
-   "what_happened": [
-    {
-     "text": "A Dutch court ordered Meta to halt smart glasses sales due to privacy and data concerns on 24 December 2026.",
-     "cites": [
-      1
-     ]
-    },
-    {
-     "text": "Judges banned sales of the devices over public privacy risks and data infringement.",
-     "cites": [
-      8
-     ]
-    }
-   ],
-   "bullets": [
-    {
-     "text": "A Dutch court ordered Meta to halt smart glasses sales due to privacy and data concerns on 24 December 2026.",
-     "cites": [
-      1
-     ]
-    },
-    {
-     "text": "Judges banned sales of the devices over public privacy risks and data infringement.",
-     "cites": [
-      8
-     ]
-    }
-   ],
-   "numbers": [
-    {
-     "value": "24 Dec 2026",
-     "label": "Court order date"
-    }
-   ],
-   "context": "European data protection authorities aggressively scrutinize consumer hardware equipped with cameras and AI data collection tools.",
-   "before": "A Dutch court ordered Meta on 24 December 2026 to halt smart glasses sales due to privacy and AI data concerns.",
-   "watch_next": "Meta's appeal filing in the Dutch legal system.",
-   "timeline": [
-    {
-     "date": "24 Dec 2026",
-     "text": "Dutch court banned sales of Meta smart glasses over privacy violations.",
-     "cites": [
-      6
-     ]
-    },
-    {
-     "date": "25 Dec",
-     "text": "A Dutch court ordered Meta on 24 December 2026 to halt smart glasses sales due to privacy and AI data concerns.",
-     "cites": []
-    },
-    {
-     "date": "25 Dec 2026",
-     "text": "International reports detailed the Netherlands sales ban on Meta smart glasses.",
-     "cites": [
-      1
-     ]
-    }
-   ],
-   "sides": [],
-   "perspectives": [],
-   "terms": [],
-   "opinion_cites": [],
-   "trend": "rising",
-   "why": {
-    "ceo": "European courts demonstrate zero tolerance for data collection practices embedded in consumer AI hardware, threatening cross-device ad attribution models. Review our EU data compliance protocols across all programmatic ad tech deployments.",
-    "sales": "Brands running campaigns tied to smart hardware will shift spend to standard web channels. Pitch advertisers on our contextual display inventory as a privacy-safe alternative.",
-    "cfo": "Stricter European enforcement limits device-targeted inventory value. Quantify our revenue exposure to hardware-dependent contextual campaigns in the Netherlands."
-   },
-   "topic": "Privacy",
-   "iab": "Law, Government & Politics",
-   "importance": 72,
-   "relevance": {
-    "ceo": 75,
-    "sales": 40,
-    "cfo": 45
-   },
-   "novelty": 100,
-   "day": 1,
-   "new_today": null,
-   "consensus": "consistent",
-   "consensus_note": "All sources confirm the Dutch court issued a sales halt for Meta smart glasses.",
-   "entities": [
-    "Meta"
-   ],
-   "sentiment": "negative",
-   "so_what": {
-    "ceo": "Regulatory aggression in Europe against hardware AI creates compliance risks for contextual display ad targeting on connected devices.",
-    "sales": "Brand advertisers marketing consumer tech in Europe must reallocate budgets away from banned hardware ecosystems.",
-    "cfo": "Legal headwinds for Meta hardware shrink addressable device-level data pools for programmatic ad tech."
-   },
-   "ask_team": {
-    "ceo": "Does the Dutch ruling signal broader EU enforcement against AI data collection in consumer wearables?",
-    "sales": "Are European brand clients pausing hardware-adjacent ad campaigns following the Meta ruling?",
-    "cfo": "What percentage of our European programmatic ad tech revenue originates from device-targeted placements?"
-   },
-   "outlet_count": 23,
-   "article_count": 23,
-   "sources": [
-    {
-     "outlet": "Jurist.org",
-     "title": "Dutch court orders ban on sales of Meta smart glasses over privacy concerns",
-     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQZ1U2QmE1U2lUZnFtWC0teGpaSXpoc1Q0dHF3Y2FrWkFNZzB5VEdIMmhyeTI0Y3BqRUZnNmdTemtrb2NmellTNFdZSmxTMkpYSWFrazZnY0dwYlJfMXY5MUkxaVJRQ2VCZmlrYmxaMlJHVHNHVnE5M000WWpfaHNDYU91aGlqeEo0NzZpSGhkb19wY2R1UE9RYU9HM2RxbldxZkI2ZDZGWWM0MWhWTW40V3dR?oc=5",
-     "published": "2026-12-25T11:59:45.000Z"
-    },
-    {
-     "outlet": "EU Today",
-     "title": "Dutch Court’s Meta Glasses Ban Puts Europe’s Privacy Rules to the Test",
-     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE4zcDF2Ql9vcnkxWm9VUUJLR0FXc003cEEyVXpKR0xTNnBWMXhybTIwZzRrUU80NzBlOGFuN0tTUjdoUEtUZmwxV1NmUEQxdHRYZllsdElka2UzWHpUWVY5U2lDVnhqT0V2WFJuNG84aV93bF9TdFZv?oc=5",
-     "published": "2026-12-25T07:15:00.000Z"
-    },
-    {
-     "outlet": "Nation Thailand",
-     "title": "Dutch court orders Meta to halt smart glasses sales over privacy risks",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9pQ2ZBT3N3YUxVbjBZTXBhRHE0aWhydnpEeGtNNDA5ZkUzYVRwYzVya21HS1ZwU1hMMlUyWDczQTA2ZlduS1dMejgxREw0ZFBvZ19yTmhnUjd0R1VhRk9J?oc=5",
-     "published": "2026-12-25T07:03:00.000Z"
-    },
-    {
-     "outlet": "CGTN",
-     "title": "Netherlands halts Meta smart glasses sales over privacy concerns",
-     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPZlQ4WXZ1NmF3WHdnR0QtYloyWmtoT2VRel81ZTM3T25oYU4zbWZ6VC1NbjhLVjBmcXh2SWxsTGc1UnNmcG5MeFFINnNXS25ZdWI5OFR6ak5MQTZ4cW5sbXhzWVNSN1VEMHowU1NGa0d1bFVOeHdFdFFjSE9ZeFVBbmFLMU14VVZMRHhBZzRyUlA4UFEzSWtyXzFqaGl3VXNvWGp4N29STDNRZHRDMlpLUUdvTkhFNHJJWlNlcWx3?oc=5",
-     "published": "2026-12-25T02:01:24.000Z"
-    },
-    {
-     "outlet": "ABC11 News",
-     "title": "Meta smart glasses banned in Netherlands over privacy fears",
-     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPUzhkU1hTY3V2OVNQLTJuUjNUbGw4OHNCcUV3RWRHckl0NWZvUlBNb3JNUkQtYlkwczZoVU9tRTlzckloRVpOT2xiRWc5eG41WEI2X2FTUk1xR1VzYWx0LV9NTUFrSEdRRURlcWVjdFQ1ZmJDc1FrNlgwYThGVEFzckY2N2RGYlhKS21xMEtKZ3NUUWJpZm5CQjdIYmFIRW9vS29hMkNBYWJ2QQ?oc=5",
-     "published": "2026-12-24T22:59:34.000Z"
-    },
-    {
-     "outlet": "RTL Today",
-     "title": "Privacy invasion: Dutch court bans sales of Meta smart glasses",
-     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQbmdua0NpQnZNeHAyQ0I3LWc5ME4xSURaVHh0NUlDSzRJYklTaVZabzgxRDZiQ3hUTTRwLVIxaEFoVzVSZXV3TTh1YzRHTmRrdVd6X0FETFV5NWlLUW5SRzhEWVBnejZ6eDlVWlVYRWxISnhsLV9mR3JDdE1aYkk3NHdEVlRBNmZNNl82U2psUQ?oc=5",
-     "published": "2026-12-24T16:57:43.000Z"
-    },
-    {
-     "outlet": "RFI",
-     "title": "Dutch court bans sales of Meta smart glasses",
-     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNOEp1OEx1Mk1VRUVJSm52OERLUlNCeXcxTGszc2EwbFhQTklJdUJDbnRMM2kxOHB1eWpKSml2SmVqWHhiQV9JeGR0LXY2MGFnLXVOX1RHdmRnS2lKbzI1MFdvRGE0UXpuemxnUjh6VzYzTTk2WlZjU2hIZkl1STdJdGhLMGdzMmRGd0xmbDdCRF92MWdOY1BNXzlB?oc=5",
-     "published": "2026-12-24T16:46:01.000Z"
-    },
-    {
-     "outlet": "CyberInsider",
-     "title": "Dutch court bans Meta smart glasses sales due to privacy violations",
-     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQSGF4LU11VGJaODVhTTVYbUZLNXhfdzBRUi10LUlwcklXNUZITFFrNlZzXzY3blM2VEE4cExYMU44MktReEVFR1FGM0FEbUdSQ090QWh0dDlhdk5WaUZfSERTODVPV0tEbFZHY3JHWjN4X2RIRTRZT3FvWG1kZkhscWN3V1NyZVk?oc=5",
-     "published": "2026-12-24T16:31:08.000Z"
-    }
-   ],
-   "is_bubble_candidate": false
-  },
-  {
    "id": "s-2026-12-25-c243",
-   "headline": "Google tests AI-written ad summaries and Gemini product pitches inside AI Overviews",
-   "one_liner": "Google tests ads inside AI answers where Gemini explains why products suit users.",
-   "tldr": "Google tests ads inside AI answers where Gemini explains why products suit users.",
-   "dek": "Google tests new ad formats inside AI search answers. Gemini generates personalized product pitches explaining why specific items suit users.",
+   "headline": "Google tests AI-written ad summaries and Gemini product pitches inside AI Overviews on 25 Dec",
+   "one_liner": "Google tests AI-written ad summaries and Gemini product pitches inside AI Overviews on 25 Dec.",
+   "tldr": "Google tests AI-written ad summaries and Gemini product pitches inside AI Overviews on 25 Dec.",
+   "dek": "Google tests AI-written ad summaries and Gemini product pitches inside AI Overviews. This format changes how search users encounter sponsored product recommendations.",
    "what_happened": [
     {
-     "text": "Google tests AI-written ad summaries inside AI Overviews.",
+     "text": "Google tests AI-written ad summaries inside AI Overviews as part of new search features.",
      "cites": [
       2
      ]
     },
     {
-     "text": "Google tests ads in AI answers where Gemini explains why a product suits the user.",
+     "text": "Google tests ads inside AI answers where Gemini explains why products suit users.",
      "cites": [
+      3,
       4
      ]
     },
     {
-     "text": "Google tests intentional discovery ads inside AI answers.",
+     "text": "TechnoSports Media Group reports on Google testing intentional discovery ads inside AI answers on 25 Dec.",
      "cites": [
       1
      ]
@@ -552,35 +221,45 @@
    ],
    "bullets": [
     {
-     "text": "Google tests AI-written ad summaries inside AI Overviews.",
+     "text": "Google tests AI-written ad summaries inside AI Overviews as part of new search features.",
      "cites": [
       2
      ]
     },
     {
-     "text": "Google tests ads in AI answers where Gemini explains why a product suits the user.",
+     "text": "Google tests ads inside AI answers where Gemini explains why products suit users.",
      "cites": [
+      3,
       4
      ]
     },
     {
-     "text": "Google tests intentional discovery ads inside AI answers.",
+     "text": "TechnoSports Media Group reports on Google testing intentional discovery ads inside AI answers on 25 Dec.",
      "cites": [
       1
      ]
     }
    ],
    "numbers": [],
-   "context": "Search engines monetize generative AI search interfaces by embedding tailored commercial recommendations directly into conversational answers.",
-   "before": null,
-   "watch_next": "Google's formal rollout announcement for Gemini ad summaries in search.",
+   "context": "Google integrates generative artificial intelligence deeper into search results through AI Overviews, creating new surfaces for commercial intent and sponsored product pitches.",
+   "before": "Google tested ads inside AI answers where Gemini explains why products suit users.",
+   "watch_next": "Google rolls out wider publisher tests for AI Overviews in Q1 2027.",
    "timeline": [
     {
-     "date": "25 Dec 2026",
-     "text": "Google tests Gemini ad pitches and AI-written ad summaries inside AI search answers.",
+     "date": "24 Dec",
+     "text": "Arageek reports Google plans to test ads where Gemini explains product suitability.",
      "cites": [
+      5
+     ]
+    },
+    {
+     "date": "25 Dec",
+     "text": "Google deploys tests for AI-written ad summaries and Gemini product pitches.",
+     "cites": [
+      1,
       2,
-      3
+      3,
+      4
      ]
     }
    ],
@@ -589,47 +268,43 @@
    "terms": [
     {
      "term": "AI Overviews",
-     "meaning": "Google's generative AI feature that answers search queries with summarized text."
-    },
-    {
-     "term": "Gemini",
-     "meaning": "Google's suite of generative artificial intelligence models."
+     "meaning": "Google search feature providing generative AI summaries at the top of results."
     }
    ],
    "opinion_cites": [],
-   "trend": "rising",
+   "trend": "steady",
    "why": {
-    "ceo": "Google integrating generative ad summaries into AI search accelerates the shift away from traditional blue-link search ads. Evaluate our syndication agreements with Yahoo and Bing to ensure partner parity on AI-driven search monetization.",
-    "sales": "Advertisers will demand conversational, AI-driven ad formats matching Google's Gemini pitches. Develop pitch decks showcasing our contextual and search ad targeting capabilities.",
-    "cfo": "Generative search ads change auction dynamics and click-through rates. Model the financial impact on search ads syndicated through Yahoo and Bing if AI Overviews capture 30 percent of search queries."
+    "ceo": "Google embeds generative ads inside search answers, shifting user attention away from traditional links. Audit search syndication agreements with Yahoo and Bing to evaluate exposure to AI Overviews.",
+    "sales": "Buyers want AI-generated ad summaries that explain product fit to consumers. Pitch brand partners on customized contextual placements that mimic AI recommendation formats.",
+    "cfo": "Search monetization shifts toward costly generative infrastructure. Model the gross margin impact of running LLM-powered ad summaries across publisher inventory."
    },
-   "topic": "AI & search",
-   "iab": "Technology & Computing",
-   "importance": 82,
+   "topic": "Ad tech",
+   "iab": "Advertising",
+   "importance": 90,
    "relevance": {
-    "ceo": 90,
-    "sales": 85,
-    "cfo": 75
+    "ceo": 95,
+    "sales": 90,
+    "cfo": 85
    },
-   "novelty": 100,
-   "day": 1,
-   "new_today": null,
+   "novelty": 65,
+   "day": 2,
+   "new_today": "Google tests AI-written ad summaries and Gemini product pitches inside AI Overviews.",
    "consensus": "consistent",
-   "consensus_note": "Reports confirm Google is testing Gemini-powered ads within AI search answers.",
+   "consensus_note": "Sources agree Google is testing Gemini ad pitches in search.",
    "entities": [
     "Google",
     "Gemini"
    ],
    "sentiment": "neutral",
    "so_what": {
-    "ceo": "Google's expansion of ads inside AI search directly impacts search ads syndicated through the Yahoo/Bing network.",
-    "sales": "Advertisers gain new intent-driven placements inside AI answers, altering search budget allocation across networks.",
-    "cfo": "Search monetization mechanics shift toward generative ad placements, altering CPC rates across syndication partners."
+    "ceo": "Search ads syndicated through the Yahoo/Bing network face direct competition from Google's AI Overviews ad formats.",
+    "sales": "Advertisers demand similar AI-driven product pitch placements across syndicated search inventory.",
+    "cfo": "R&D costs rise to match Google's AI search ad deployment."
    },
    "ask_team": {
-    "ceo": "How do our Yahoo and Bing syndication partners plan to match Google's Gemini-powered search ad formats?",
-    "sales": "Are search advertisers asking for AI-generated ad pitches on our syndicated search network?",
-    "cfo": "What is our projected margin on syndicated search ads if query monetization shifts to AI summaries?"
+    "ceo": "How do we replicate Gemini-style product pitches within our search syndication network?",
+    "sales": "Which enterprise advertisers are asking for AI Overview style ad placements?",
+    "cfo": "What is the compute cost per query for generating AI ad summaries?"
    },
    "outlet_count": 5,
    "article_count": 5,
@@ -668,20 +343,187 @@
    "is_bubble_candidate": false
   },
   {
-   "id": "s-2026-12-23-c317",
-   "headline": "AppLovin pursues $1.5 billion acquisition of Criteo to capture 17,000 advertisers",
-   "one_liner": "AppLovin offered $1.5 billion to acquire French adtech firm Criteo to capture 17,000 advertisers.",
-   "tldr": "AppLovin offered $1.5 billion to acquire French adtech firm Criteo to capture 17,000 advertisers.",
-   "dek": "AppLovin offers $1.5 billion to acquire French adtech firm Criteo. The transaction targets Criteo's vast network of 17,000 advertisers.",
+   "id": "s-2026-12-25-c391",
+   "headline": "Meta internal court filing reveals employees admitted AI answers divert traffic away from publishers on 25 Dec",
+   "one_liner": "Meta court filing shows employees admitted AI answers divert traffic away from publishers on 25 Dec.",
+   "tldr": "Meta court filing shows employees admitted AI answers divert traffic away from publishers on 25 Dec.",
+   "dek": "Meta internal court filing reveals employees admitted AI answers divert traffic away from publishers. This unsealed document exposes direct internal acknowledgment of traffic loss.",
    "what_happened": [
     {
-     "text": "AppLovin offered $1.5 billion to acquire French adtech firm Criteo.",
+     "text": "Meta internal court filing reveals employees admitted AI answers divert traffic away from publishers.",
      "cites": [
       1
      ]
     },
     {
-     "text": "The acquisition targets Criteo's network of 17,000 advertisers.",
+     "text": "The Verge reports Meta employees knew AI answers might drive traffic away from publishers on 24 Dec.",
+     "cites": [
+      3
+     ]
+    },
+    {
+     "text": "Shattered.io cites a 0.24% figure in reporting Meta staff knew AI cuts publisher traffic.",
+     "cites": [
+      8
+     ]
+    }
+   ],
+   "bullets": [
+    {
+     "text": "Meta internal court filing reveals employees admitted AI answers divert traffic away from publishers.",
+     "cites": [
+      1
+     ]
+    },
+    {
+     "text": "The Verge reports Meta employees knew AI answers might drive traffic away from publishers on 24 Dec.",
+     "cites": [
+      3
+     ]
+    },
+    {
+     "text": "Shattered.io cites a 0.24% figure in reporting Meta staff knew AI cuts publisher traffic.",
+     "cites": [
+      8
+     ]
+    }
+   ],
+   "numbers": [
+    {
+     "value": "0.24%",
+     "label": "Traffic metric cited"
+    }
+   ],
+   "context": "Antitrust and privacy litigation against major platforms frequently unseals internal communications revealing how executive decisions impact third-party publishers and creators.",
+   "before": "Meta internal court filing revealed employees admitted AI answers divert traffic away from publishers.",
+   "watch_next": "Additional unsealed exhibits in the Meta court docket during January 2027.",
+   "timeline": [
+    {
+     "date": "24 Dec",
+     "text": "The Verge uncovers internal Meta documents regarding AI impact on publishers.",
+     "cites": [
+      3
+     ]
+    },
+    {
+     "date": "25 Dec",
+     "text": "Multiple outlets report unsealed court filings detailing Meta staff warnings on publisher traffic.",
+     "cites": [
+      1,
+      2,
+      4,
+      5,
+      6,
+      7,
+      8
+     ]
+    }
+   ],
+   "sides": [],
+   "perspectives": [],
+   "terms": [
+    {
+     "term": "Unsealed filing",
+     "meaning": "Court documents previously kept confidential that become accessible to the public."
+    }
+   ],
+   "opinion_cites": [],
+   "trend": "fading",
+   "why": {
+    "ceo": "Meta's internal admissions validate publisher fears that platform AI features destroy referral traffic. Strengthen direct data partnerships with our publisher network to insulate them from platform shifts.",
+    "sales": "Publishers losing traffic to AI platforms seek alternative monetization sources. Pitch Media.net contextual display ads as a reliable revenue engine that does not rely on social referrals.",
+    "cfo": "Publisher traffic degradation threatens inventory volume across our monetization network. Review yield guarantees and minimum revenue shares for vulnerable publisher accounts."
+   },
+   "topic": "AI & search",
+   "iab": "Technology & Computing",
+   "importance": 85,
+   "relevance": {
+    "ceo": 90,
+    "sales": 80,
+    "cfo": 70
+   },
+   "novelty": 65,
+   "day": 2,
+   "new_today": "Court documents and internal chats confirm Meta staff warned explicitly about publisher traffic loss.",
+   "consensus": "consistent",
+   "consensus_note": "Reporting aligns on the contents of the unsealed Meta documents.",
+   "entities": [
+    "Meta"
+   ],
+   "sentiment": "negative",
+   "so_what": {
+    "ceo": "The publisher network line of business faces existential risk if generative search and AI answers starve supply partners of organic traffic.",
+    "sales": "Publisher partners express heightened anxiety over traffic retention, complicating inventory renewal conversations.",
+    "cfo": "Publisher yield pressures could depress programmatic ad tech margins as supply-side partners demand higher revenue shares."
+   },
+   "ask_team": {
+    "ceo": "How do platform AI traffic losses affect the long-term valuation of our publisher network?",
+    "sales": "Are publishing partners asking for higher revenue splits due to platform traffic declines?",
+    "cfo": "What percentage of our publisher network inventory depends on social referral traffic?"
+   },
+   "outlet_count": 12,
+   "article_count": 12,
+   "sources": [
+    {
+     "outlet": "BigGo Finance",
+     "title": "Meta Internal Documents Exposed: Employees Admit AI Answers Are Diverting Traffic Away From Publishers",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBLLUkzYXM5LXNmcUI3Y0hiUlFqaXZURGF4cmxNSFZnWGRSVDg3cWVLb0ZwQkczMWtDenM5Si1KRVZwQ29aS2N4QlR5dGg0VFNMbkJoR3A2Q09pYmNVbm42ZDFQVmVTcDlIQzN3ZkxzT0hicUsyQ3c?oc=5",
+     "published": "2026-12-25T06:25:00.000Z"
+    },
+    {
+     "outlet": "news.lavx.hu",
+     "title": "Meta employees said AI answers could drive traffic away from publishers",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQSU9fWnhUQVA0aUZVS0tYdG1pa3o3OVZBaEpaanR6M29LdTV2UkFPTEJlUXp6b1lQUGZ3bV9Uck5vd0VhaHhMS0tQeDhJUU92WmtJUjc3aFZNdUdPUjFUdHdoYWZ3bG5mY2RIRWFCd3ZTTEVtemhBSUNFWFpTRGF0WDNxLTg2X29tRFNaVnpJbjZOa1lfMlVQXzhUbU5BeFdrV0E?oc=5",
+     "published": "2026-12-25T01:45:53.000Z"
+    },
+    {
+     "outlet": "The Verge",
+     "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNbXJzdk00M3JIVF9XZnhFNVl3OHZPbmotWEV0SXBIQkVpNWlVa2pyaDdKOUd6a2ZTLWpnQTZPZHBZWDB0anRSR21OT3VxTDd1N0FFYmQ0Nm9id2RRVEkxNnVhQ29pY1ktcTRKekY3VzhUQnBxcE5nYmdxdlFTdTNKYVBzVGJUVEF2ME12SUNmdEZXQUFZRDRtSzY4dmtXWEpmMXpMZ0JB?oc=5",
+     "published": "2026-12-24T13:08:03.000Z"
+    },
+    {
+     "outlet": "Meteora Web",
+     "title": "Meta AI and publisher traffic, what the court files say",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOWHh4aFlPLUl0eGVsUjJFTkVYOVppOU5ZNXYwWUVXQXJLSnI1YnI2ellzLU56QjZpRkV1anhvOUFWOWd2SVJSR0N3cTJ0WnRlMnJLa245V29XT0dnRDVhLUowemJLWjJwcHdzLU14VmcyZXQ4ZW9RZ0xOSHRFNlFrWFdGUGc4NGlrbUxMVmJheDJ3NDJJZWc?oc=5",
+     "published": "2026-12-25T17:34:30.000Z"
+    },
+    {
+     "outlet": "TechnoSports Media Group",
+     "title": "Meta Staff Warned AI Answers Could Divert Publisher Traffic",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPb19USHpwSl8yOXNBM2Q3THI0bTk1ZzJWaUFMNzdtTzZxWElnTHp3V1RLbFg5VE41RTBGOUFVWldZMzFTYm1FS21SYmJsS1B5R2pTZjBMMmlSaEZZV192TG1qNEVyOGZrcWlRY2tQVEZETlZIYVo5cFFnRDBHRGJ4QnBXV1BSQ2p3bnk4ZkNnMWd6dw?oc=5",
+     "published": "2026-12-25T09:25:19.000Z"
+    },
+    {
+     "outlet": "ForkLog",
+     "title": "Meta Staff Warned of AI Impact on Publisher Traffic",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNOENfbmZrYzI5WWctT3BTVlM1bmVQWDFndWlLczZQZ0dOUUlQWFZiVXZQd2RiaWZoTzRsZXF5M0lsRkoxYVY5X0JKZzRmUlUyQU5PUW1XSjlFbHhmMUplQWN3NVk2WXhtMVBlYk5BTV9FYVJEdEdraFdaX3RJQzBZTA?oc=5",
+     "published": "2026-12-25T07:42:44.000Z"
+    },
+    {
+     "outlet": "Buttondown",
+     "title": "🤖 How are AI summaries reducing publisher traffic?",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQMlhHbVBLVkFwM2hnNXBhanZkMTZlZFBoUGRxczhqdjdoU210b0JYLTdHY2hvWlRqSWpXZDJFbXFZc010YVJ1ZE5YeVIzWGk3SXhWSlNvSUtmM09fN1A2UmV4WWc0eHZEa2JuSVpDdWRtQURRY0JPamFhZTRReUxMNEZkZXNUaldKdFdWc3ZzdWZVdGM?oc=5",
+     "published": "2026-12-25T04:39:27.000Z"
+    },
+    {
+     "outlet": "shattered.io",
+     "title": "Meta Staff Knew AI Cuts Publisher Traffic: 0.24% Cited",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxONG1Qc3JUZXlJdktlTXJIcGtId1lvOEtpTWJITGtlNi11a3puMWhWdnFzaHJxTjBCR0dzMnEzVnlLdW5oZUU2V1ZJb2hsWG9OSGlJQjRRLWhlWXp0ejEzSDA2bnZlWG1WdEp4ZDJPTlU4dXE0bmRxX3p3UTlMcEk2dWxwdjdpMHV3NzM1dEtaNDFSMTZ1N25UQw?oc=5",
+     "published": "2026-12-25T02:17:38.000Z"
+    }
+   ],
+   "is_bubble_candidate": false
+  },
+  {
+   "id": "s-2026-12-25-c6",
+   "headline": "Walmart expands its ad tech arsenal for 2027 to challenge Amazon retail media dominance on 25 Dec",
+   "one_liner": "Walmart expands its ad tech arsenal for 2027 to challenge Amazon retail media dominance on 25 Dec.",
+   "tldr": "Walmart expands its ad tech arsenal for 2027 to challenge Amazon retail media dominance on 25 Dec.",
+   "dek": "Walmart expands its ad tech arsenal for 2027 to challenge Amazon's retail media dominance. This expansion increases competition for brand advertising budgets across retail networks.",
+   "what_happened": [
+    {
+     "text": "Digiday reports Walmart expands its ad tech arsenal for 2027 to challenge Amazon retail media dominance on 25 Dec.",
      "cites": [
       1
      ]
@@ -689,13 +531,208 @@
    ],
    "bullets": [
     {
-     "text": "AppLovin offered $1.5 billion to acquire French adtech firm Criteo.",
+     "text": "Digiday reports Walmart expands its ad tech arsenal for 2027 to challenge Amazon retail media dominance on 25 Dec.",
+     "cites": [
+      1
+     ]
+    }
+   ],
+   "numbers": [
+    {
+     "value": "2027",
+     "label": "Strategic target year"
+    }
+   ],
+   "context": "Retail media networks represent one of the fastest-growing advertising segments, prompting major retailers to build proprietary ad tech stacks to capture brand marketing budgets.",
+   "before": "Walmart expanded its ad tech arsenal for 2027 to challenge Amazon retail media dominance on 25 Dec.",
+   "watch_next": "Walmart Q1 2027 retail media earnings and technology deployment updates.",
+   "timeline": [
+    {
+     "date": "25 Dec",
+     "text": "Digiday publishes analysis on Walmart scaling its retail media technology stack for 2027.",
+     "cites": [
+      1
+     ]
+    }
+   ],
+   "sides": [],
+   "perspectives": [],
+   "terms": [
+    {
+     "term": "Retail media network",
+     "meaning": "Advertising platform operated by a retailer using first-party shopper data."
+    }
+   ],
+   "opinion_cites": [],
+   "trend": "steady",
+   "why": {
+    "ceo": "Walmart scales its ad tech arsenal to challenge Amazon, absorbing brand marketing dollars that otherwise flow to open web programmatic channels. Position Media.net's contextual display ads as an alternative reach vehicle outside walled gardens.",
+    "sales": "Brand budgets concentrate inside retail media networks like Walmart and Amazon. Offer agencies contextual display packages that complement retail media campaigns with open web reach.",
+    "cfo": "Retail media consolidation squeezes independent ad tech pricing power. Audit our programmatic ad tech infrastructure costs to maintain operating margins against scaled retail competitors."
+   },
+   "topic": "Ad tech",
+   "iab": "Advertising",
+   "importance": 90,
+   "relevance": {
+    "ceo": 90,
+    "sales": 95,
+    "cfo": 85
+   },
+   "novelty": 65,
+   "day": 2,
+   "new_today": "Digiday details the specific 2027 ad tech capabilities deployed by Walmart.",
+   "consensus": "single-source",
+   "consensus_note": "Digiday reports on Walmart's strategic retail media expansion.",
+   "entities": [
+    "Walmart",
+    "Amazon"
+   ],
+   "sentiment": "positive",
+   "so_what": {
+    "ceo": "Programmatic ad tech competition intensifies as retail giants build closed-loop advertising ecosystems.",
+    "sales": "Brand advertisers reallocate budgets from open web display toward closed retail media networks.",
+    "cfo": "Retail media capital expenditures compress margins across independent ad tech providers."
+   },
+   "ask_team": {
+    "ceo": "How does Walmart's ad tech expansion alter our competitive positioning in programmatic advertising?",
+    "sales": "Are enterprise agency clients shifting display budgets into Walmart Connect?",
+    "cfo": "What is our cost structure for programmatic ad tech relative to retail media platforms?"
+   },
+   "outlet_count": 1,
+   "article_count": 1,
+   "sources": [
+    {
+     "outlet": "Digiday",
+     "title": "As Amazon towers over retail media, Walmart is closing in with a bigger ad tech arsenal for 2027",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQMWJxOW5qWTdNMWg2OVdwMDNWUG9Bc1JJWG9oWWt0NHRuaTdTNU8zY1drcjVCUDZBZmM4TzA2UVZhZU1FYTB2OFI2cjk2aDVzODE0cnlsejA2ZTI5Q05SVm9sZkZqMWg1NWJKd0pVdWwyNHp0UjdVYWtpU09CNjc2R1VJSWpuV09HU19keFlrUl90MTB6OC1rMkpEc0lhVUhEMC1NUFRZZS1MNURCRFJpR2hQcl9EbC10OVJnSFEtN291R3I2?oc=5",
+     "published": "2026-12-25T09:12:01.000Z"
+    }
+   ],
+   "is_bubble_candidate": false
+  },
+  {
+   "id": "s-2026-12-25-c112",
+   "headline": "Google deploys 7th-generation Tensor Processing Units to protect search margins on 25 Dec",
+   "one_liner": "Google deploys 7th-generation Tensor Processing Units to protect search margins on 25 Dec.",
+   "tldr": "Google deploys 7th-generation Tensor Processing Units to protect search margins on 25 Dec.",
+   "dek": "Google deploys 7th-generation Tensor Processing Units to protect search margins as revenue faces pressure. This hardware update reduces compute costs for generative search queries.",
+   "what_happened": [
+    {
+     "text": "Shattered.io reports Google bets on 7th-generation TPUs as search revenue experiences pressure on 25 Dec.",
+     "cites": [
+      1
+     ]
+    }
+   ],
+   "bullets": [
+    {
+     "text": "Shattered.io reports Google bets on 7th-generation TPUs as search revenue experiences pressure on 25 Dec.",
+     "cites": [
+      1
+     ]
+    }
+   ],
+   "numbers": [
+    {
+     "value": "7th-gen",
+     "label": "TPU generation"
+    }
+   ],
+   "context": "Running generative artificial intelligence features inside search queries creates massive infrastructure expenses, forcing search operators to deploy custom silicon to protect operating margins.",
+   "before": "Google deployed 7th-generation Tensor Processing Units to protect search margins.",
+   "watch_next": "Google upcoming quarterly earnings report detailing infrastructure capital expenditures and TPU deployment scale.",
+   "timeline": [
+    {
+     "date": "25 Dec",
+     "text": "Shattered.io reports on Google deploying 7th-generation TPUs amid search revenue pressures.",
+     "cites": [
+      1
+     ]
+    }
+   ],
+   "sides": [],
+   "perspectives": [],
+   "terms": [
+    {
+     "term": "Tensor Processing Unit",
+     "meaning": "Google's custom-developed ASIC designed for neural network machine learning."
+    }
+   ],
+   "opinion_cites": [],
+   "trend": "steady",
+   "why": {
+    "ceo": "Google deploys custom silicon to lower the cost of serving AI search queries, protecting search margins. Verify that our search syndication partners maintain competitive infrastructure economics through Yahoo and Bing.",
+    "sales": "Lower query serving costs for search operators preserve auction dynamics and advertiser CPCs. Assure agency partners that syndicated search pricing remains stable.",
+    "cfo": "Hardware efficiency dictates profitability in AI-driven search monetization. Monitor partner capital expenditure announcements from Microsoft and Yahoo for margin implications."
+   },
+   "topic": "AI & search",
+   "iab": "Technology & Computing",
+   "importance": 85,
+   "relevance": {
+    "ceo": 90,
+    "sales": 75,
+    "cfo": 85
+   },
+   "novelty": 65,
+   "day": 2,
+   "new_today": "Shattered.io links the 7th-gen TPU rollout directly to search revenue pressure.",
+   "consensus": "single-source",
+   "consensus_note": "Reports confirm Google's deployment of new TPU hardware for search.",
+   "entities": [
+    "Google"
+   ],
+   "sentiment": "neutral",
+   "so_what": {
+    "ceo": "Search ads syndicated through Yahoo and Bing require efficient hardware backends to compete with Google's TPU cost advantages.",
+    "sales": "Infrastructure efficiency at search partners dictates ad pricing competitiveness across syndicated search feeds.",
+    "cfo": "Capital expenditure on custom silicon sets the margin baseline for search monetization across the industry."
+   },
+   "ask_team": {
+    "ceo": "Do our search syndication partners have equivalent custom silicon to counter Google's 7th-gen TPUs?",
+    "sales": "How do search ad cost-per-click trends reflect Google's infrastructure updates?",
+    "cfo": "What capital expenditure commitments are required to keep our search syndication backend competitive?"
+   },
+   "outlet_count": 1,
+   "article_count": 1,
+   "sources": [
+    {
+     "outlet": "shattered.io",
+     "title": "Google Bets on 7th-Gen TPUs as Search Revenue Is Pressured",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOZkY5V2FTaUNKNThkU09sUXJnNjVOSXQyTkk5S0hxc2V1UVB1YjhfVUpmcE5abEY3dlNFcjNPMTlsNHRZU3E3Z1psMWpvbElNendQOGlLTlZjbHFQRkVGY2dkd1VGMnhZLVVWWFZBbVhkZnFpYlJPTTNjdjdpZF9RY2dFa3NnaEE3VDVfTXN5UWZLTzJ5MjJlekNn?oc=5",
+     "published": "2026-12-25T11:18:34.000Z"
+    }
+   ],
+   "is_bubble_candidate": false
+  },
+  {
+   "id": "s-2026-12-23-c317",
+   "headline": "AppLovin Bids $1.5 Billion for Criteo to Acquire 17,000 Advertisers by 2027",
+   "one_liner": "AppLovin offered $1.5 billion on 22 December 2026 to acquire French ad-tech firm Criteo.",
+   "tldr": "AppLovin offered $1.5 billion on 22 December 2026 to acquire French ad-tech firm Criteo.",
+   "dek": "AppLovin offers $1.5 billion to buy French ad-tech firm Criteo. The deal targets Criteo's 17,000 advertisers to expand market share.",
+   "what_happened": [
+    {
+     "text": "AppLovin offered $1.5 billion on 22 December 2026 to acquire French ad-tech firm Criteo.",
      "cites": [
       1
      ]
     },
     {
-     "text": "The acquisition targets Criteo's network of 17,000 advertisers.",
+     "text": "Market analysis highlights Criteo's 17,000 advertisers as the strategic prize driving AppLovin's bid.",
+     "cites": [
+      1
+     ]
+    }
+   ],
+   "bullets": [
+    {
+     "text": "AppLovin offered $1.5 billion on 22 December 2026 to acquire French ad-tech firm Criteo.",
+     "cites": [
+      1
+     ]
+    },
+    {
+     "text": "Market analysis highlights Criteo's 17,000 advertisers as the strategic prize driving AppLovin's bid.",
      "cites": [
       1
      ]
@@ -704,24 +741,20 @@
    "numbers": [
     {
      "value": "$1.5 billion",
-     "label": "Acquisition offer"
+     "label": "AppLovin bid amount"
     },
     {
      "value": "17,000",
-     "label": "Advertiser count"
-    },
-    {
-     "value": "22 Dec 2026",
-     "label": "Offer date"
+     "label": "Criteo advertisers"
     }
    ],
-   "context": "Ad-tech consolidation accelerates as major players acquire scaled publisher and advertiser networks to secure proprietary demand and supply channels.",
-   "before": "AppLovin offered $1.5 billion on 22 December 2026 to acquire French adtech firm Criteo.",
-   "watch_next": "Criteo's formal response to AppLovin's buyout offer.",
+   "context": "AppLovin targets consolidation in programmatic ad tech by bidding for Criteo and its advertiser base.",
+   "before": "AppLovin pursued a $1.5 billion acquisition of Criteo to capture 17,000 advertisers.",
+   "watch_next": "Review Criteo board response and shareholder filings on the $1.5 billion offer.",
    "timeline": [
     {
      "date": "22 Dec 2026",
-     "text": "AppLovin offered $1.5 billion to acquire Criteo.",
+     "text": "AppLovin offered about $1.5 billion to acquire French ad-tech firm Criteo.",
      "cites": [
       1
      ]
@@ -738,12 +771,12 @@
     },
     {
      "date": "25 Dec",
-     "text": "AppLovin offered $1.5 billion on 22 December 2026 to acquire French adtech firm Criteo.",
+     "text": "Market analysis highlights Criteo's 17,000 advertisers as the strategic prize driving AppLovin's bid.",
      "cites": []
     },
     {
      "date": "25 Dec 2026",
-     "text": "Reports highlighted Criteo's 17,000 advertisers as the primary acquisition target.",
+     "text": "Market analysis highlights Criteo's 17,000 advertisers as the strategic prize.",
      "cites": [
       1
      ]
@@ -751,41 +784,48 @@
    ],
    "sides": [],
    "perspectives": [],
-   "terms": [],
-   "opinion_cites": [],
-   "trend": "fading",
+   "terms": [
+    {
+     "term": "Programmatic ad tech",
+     "meaning": "Automated technology for buying and selling digital advertising space."
+    }
+   ],
+   "opinion_cites": [
+    1
+   ],
+   "trend": "steady",
    "why": {
-    "ceo": "AppLovin buying Criteo combines massive advertiser demand with scaled inventory, increasing competitive pressure in programmatic ad tech. Audit our proprietary advertiser direct relationships to insulate against consolidated platform lock-in.",
-    "sales": "A combined AppLovin and Criteo commands greater agency leverage. Target mid-market agencies looking for independent alternatives to consolidated ad tech giants.",
-    "cfo": "M&A activity at $1.5 billion validates valuations in programmatic ad tech. Review our capital allocation and acquisition readiness for mid-tier ad-tech assets."
+    "ceo": "AppLovin expands its ad inventory and advertiser base, pressuring programmatic ad tech competitors. Audit Media.net publisher exclusivity contracts.",
+    "sales": "Criteo's 17,000 advertisers may shift budgets if the merger consolidates platforms. Secure multi-year publisher agreements now.",
+    "cfo": "Consolidation changes market pricing power in programmatic ad tech. Monitor margin pressure on syndicated search and contextual inventory."
    },
    "topic": "Ad tech",
    "iab": "Business & Finance",
-   "importance": 82,
+   "importance": 85,
    "relevance": {
     "ceo": 90,
     "sales": 85,
-    "cfo": 80
+    "cfo": 90
    },
-   "novelty": 40,
-   "day": 3,
+   "novelty": 65,
+   "day": 4,
    "new_today": "Market analysis highlights Criteo's 17,000 advertisers as the strategic prize driving AppLovin's bid.",
    "consensus": "single-source",
-   "consensus_note": "Sources agree on the $1.5 billion valuation and the strategic focus on Criteo's advertiser base.",
+   "consensus_note": null,
    "entities": [
     "AppLovin",
     "Criteo"
    ],
    "sentiment": "positive",
    "so_what": {
-    "ceo": "AppLovin's consolidation play alters competitive dynamics in programmatic ad tech and publisher monetization.",
-    "sales": "Advertiser relationships consolidate under larger tech conglomerates, altering agency negotiations and direct brand budgets.",
-    "cfo": "Ad-tech valuations shift as scaled platform bids set new pricing benchmarks for programmatic assets."
+    "ceo": "AppLovin scales programmatic ad tech aggressively, intensifying competition in the publisher network.",
+    "sales": "Agency clients face consolidation as AppLovin pursues 17,000 Criteo advertisers.",
+    "cfo": "Acquisition valuations in programmatic ad tech hold at high multiples."
    },
    "ask_team": {
-    "ceo": "Does the AppLovin bid for Criteo trigger defensive M&A among other programmatic ad tech competitors?",
-    "sales": "Are agencies altering budget allocations between Criteo and independent networks following the buyout offer?",
-    "cfo": "How does the $1.5 billion valuation multiple compare to our internal valuation for programmatic ad tech assets?"
+    "ceo": "Does the AppLovin bid change our acquisition strategy in programmatic ad tech?",
+    "sales": "Which key Criteo advertisers are most vulnerable to defection during this acquisition?",
+    "cfo": "What is our exposure if AppLovin bundles its new inventory aggressively?"
    },
    "outlet_count": 1,
    "article_count": 1,
@@ -800,897 +840,21 @@
    "is_bubble_candidate": false
   },
   {
-   "id": "s-2026-12-25-c6",
-   "headline": "Walmart expands ad tech arsenal for 2027 to challenge Amazon retail media dominance",
-   "one_liner": "Walmart expands its ad tech arsenal for 2027 to challenge Amazon's retail media dominance on 25 Dec.",
-   "tldr": "Walmart expands its ad tech arsenal for 2027 to challenge Amazon's retail media dominance on 25 Dec.",
-   "dek": "Walmart builds a larger ad tech arsenal for 2027 to challenge Amazon in retail media. This shifts retail media competition and advertiser budgets.",
-   "what_happened": [
-    {
-     "text": "Walmart expanded its ad tech arsenal for 2027 to challenge Amazon in retail media on 25 Dec.",
-     "cites": [
-      1
-     ]
-    }
-   ],
-   "bullets": [
-    {
-     "text": "Walmart expanded its ad tech arsenal for 2027 to challenge Amazon in retail media on 25 Dec.",
-     "cites": [
-      1
-     ]
-    }
-   ],
-   "numbers": [],
-   "context": "Retail media networks represent a fast-growing ad spending channel where physical retailers monetize first-party shopper data.",
-   "before": "Walmart expanded its ad tech arsenal for 2027 to challenge Amazon's retail media dominance on 25 Dec.",
-   "watch_next": "Walmart reveals its Q1 2027 retail media earnings and ad tech platform updates.",
-   "timeline": [
-    {
-     "date": "25 Dec",
-     "text": "Walmart expanded its ad tech arsenal for 2027 to challenge Amazon's retail media dominance.",
-     "cites": [
-      1
-     ]
-    }
-   ],
-   "sides": [],
-   "perspectives": [],
-   "terms": [
-    {
-     "term": "Retail media",
-     "meaning": "Advertising sold on e-commerce websites and apps owned by traditional retailers."
-    }
-   ],
-   "opinion_cites": [],
-   "trend": "new",
-   "why": {
-    "ceo": "Walmart's push strengthens retail media as a dominant ad channel, pulling budgets from traditional contextual display and programmatic ad tech. Audit our publisher network contracts to ensure high-value inventory resists retail media consolidation.",
-    "sales": "Brands allocate larger shares of digital budgets to retail networks, reducing spend available for our publisher network monetization. Pitch brands on unique contextual reach outside walled retail gardens.",
-    "cfo": "Aggressive retail media scaling compresses programmatic ad tech margins as competition for ad dollars intensifies. Track publisher retention metrics across our core monetization network."
-   },
-   "topic": "Ad tech",
-   "iab": "Business & Finance",
-   "importance": 80,
-   "relevance": {
-    "ceo": 85,
-    "sales": 85,
-    "cfo": 75
-   },
-   "novelty": 100,
-   "day": 1,
-   "new_today": null,
-   "consensus": "single-source",
-   "consensus_note": "Industry reports confirm Walmart builds out ad capabilities to contest Amazon.",
-   "entities": [
-    "Walmart",
-    "Amazon"
-   ],
-   "sentiment": "neutral",
-   "so_what": {
-    "ceo": "Walmart increases competitive pressure on our publisher network and programmatic ad tech lines.",
-    "sales": "Advertisers shift budgets toward retail media, altering our agency and brand pitch strategies.",
-    "cfo": "Retail media expansion impacts publisher network margins and programmatic yield rates."
-   },
-   "ask_team": {
-    "ceo": "How does Walmart's 2027 ad tech expansion affect publisher retention in our network?",
-    "sales": "What specific retail media budgets are our top agency clients reallocating away from us?",
-    "cfo": "What is the projected margin impact on programmatic ad tech from retail media growth?"
-   },
-   "outlet_count": 1,
-   "article_count": 1,
-   "sources": [
-    {
-     "outlet": "Digiday",
-     "title": "As Amazon towers over retail media, Walmart is closing in with a bigger ad tech arsenal for 2027",
-     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQMWJxOW5qWTdNMWg2OVdwMDNWUG9Bc1JJWG9oWWt0NHRuaTdTNU8zY1drcjVCUDZBZmM4TzA2UVZhZU1FYTB2OFI2cjk2aDVzODE0cnlsejA2ZTI5Q05SVm9sZkZqMWg1NWJKd0pVdWwyNHp0UjdVYWtpU09CNjc2R1VJSWpuV09HU19keFlrUl90MTB6OC1rMkpEc0lhVUhEMC1NUFRZZS1MNURCRFJpR2hQcl9EbC10OVJnSFEtN291R3I2?oc=5",
-     "published": "2026-12-25T09:12:01.000Z"
-    }
-   ],
-   "is_bubble_candidate": false
-  },
-  {
-   "id": "s-2026-12-24-c65",
-   "headline": "Magnite buys Yospace on 24 Dec to expand live streaming TV ad tech capabilities",
-   "one_liner": "Magnite bought Yospace on 24 Dec to expand live streaming TV ad tech capabilities.",
-   "tldr": "Magnite bought Yospace on 24 Dec to expand live streaming TV ad tech capabilities.",
-   "dek": "Magnite bought Yospace on 24 Dec to expand live streaming TV ad tech. This consolidates Connected TV advertising infrastructure.",
-   "what_happened": [
-    {
-     "text": "Magnite bought Yospace on 24 Dec to expand live streaming TV ad tech capabilities.",
-     "cites": [
-      1
-     ]
-    }
-   ],
-   "bullets": [
-    {
-     "text": "Magnite bought Yospace on 24 Dec to expand live streaming TV ad tech capabilities.",
-     "cites": [
-      1
-     ]
-    }
-   ],
-   "numbers": [],
-   "context": "Magnite operates as a major independent sell-side advertising platform, while Yospace provides server-side ad insertion for live streaming TV.",
-   "before": "Magnite bought Yospace on 24 Dec to expand live streaming TV ad tech.",
-   "watch_next": "Magnite reports integration milestones and revenue contributions from Yospace in upcoming earnings.",
-   "timeline": [
-    {
-     "date": "24 Dec",
-     "text": "Magnite bought Yospace to expand live streaming TV advertising capabilities.",
-     "cites": [
-      1
-     ]
-    },
-    {
-     "date": "25 Dec",
-     "text": "Magnite bought Yospace on 24 Dec to expand live streaming TV ad tech.",
-     "cites": []
-    }
-   ],
-   "sides": [],
-   "perspectives": [],
-   "terms": [
-    {
-     "term": "Server-side ad insertion",
-     "meaning": "Technology stitching ads directly into video streams to prevent ad blockers."
-    }
-   ],
-   "opinion_cites": [],
-   "trend": "steady",
-   "why": {
-    "ceo": "Magnite's acquisition integrates live streaming TV ad tech directly into sell-side infrastructure, challenging our programmatic ad tech offerings. Review our video monetization capabilities to counter consolidated ad tech platforms.",
-    "sales": "Buyers demand unified programmatic solutions spanning display and streaming video. Package our publisher network inventory with advanced video formats to match consolidated competitor offerings.",
-    "cfo": "Consolidation in ad tech reduces independent vendor options, impacting take rates. Model the margin effects of competing against broader programmatic platforms."
-   },
-   "topic": "CTV & video",
-   "iab": "Technology & Computing",
-   "importance": 78,
-   "relevance": {
-    "ceo": 85,
-    "sales": 85,
-    "cfo": 75
-   },
-   "novelty": 40,
-   "day": 2,
-   "new_today": "Magnite bought Yospace on 24 Dec to expand live streaming TV ad tech.",
-   "consensus": "single-source",
-   "consensus_note": "Reporting verifies the acquisition date and strategic rationale for live streaming TV.",
-   "entities": [
-    "Magnite",
-    "Yospace"
-   ],
-   "sentiment": "neutral",
-   "so_what": {
-    "ceo": "Magnite strengthens its video ad tech position, heightening competition in programmatic ad tech.",
-    "sales": "Clients seek integrated video and display packages, altering our programmatic ad tech pitches.",
-    "cfo": "M&A consolidation in video ad tech changes market multiples and publisher pricing power."
-   },
-   "ask_team": {
-    "ceo": "What gaps does Magnite's purchase of Yospace create in our programmatic ad tech roadmap?",
-    "sales": "Are clients asking for unified live streaming TV options alongside our contextual display ads?",
-    "cfo": "How does this acquisition influence valuation multiples for independent ad tech assets?"
-   },
-   "outlet_count": 1,
-   "article_count": 1,
-   "sources": [
-    {
-     "outlet": "Agency Reporter",
-     "title": "Magnite Is Buying Yospace: What the Deal Means for Ads on Live Streaming TV",
-     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNRzhFS0pYSWEwZzQ2LUJGMFd4cFM4UmQ1b1hPWHM0R2VpT1h3dWNOakZZaGc4WnN3N1NwRnljUklIYTFVa3luSFJsMnZLclBNLW4xQlZRYmhRdy1lZmVsNlhsQ1BsU010d21PSHBjUUVyMC1GMXFCSnBuMUFucnp5TDhQWTY?oc=5",
-     "published": "2026-12-24T04:43:22.000Z"
-    }
-   ],
-   "is_bubble_candidate": false
-  },
-  {
-   "id": "s-2026-12-24-c702",
-   "headline": "Trump criticizes Federal Reserve rate hikes on 24 Dec, calling central bank America's biggest problem",
-   "one_liner": "US President Trump criticized Federal Reserve interest rate hikes on 24 December, calling the central bank America's biggest problem.",
-   "tldr": "US President Trump criticized Federal Reserve interest rate hikes on 24 December, calling the central bank America's biggest problem.",
-   "dek": "US President Trump criticized Federal Reserve interest rate hikes on 24 December, calling the central bank America's biggest problem. This pressures monetary policy and macroeconomic forecasts.",
-   "what_happened": [
-    {
-     "text": "US President Trump criticized Federal Reserve interest rate hikes on 24 December, calling the central bank America's biggest problem.",
-     "cites": [
-      1
-     ]
-    },
-    {
-     "text": "Interest on the US national debt cost $245 billion in the last two months alone.",
-     "cites": [
-      3
-     ]
-    }
-   ],
-   "bullets": [
-    {
-     "text": "US President Trump criticized Federal Reserve interest rate hikes on 24 December, calling the central bank America's biggest problem.",
-     "cites": [
-      1
-     ]
-    },
-    {
-     "text": "Interest on the US national debt cost $245 billion in the last two months alone.",
-     "cites": [
-      3
-     ]
-    }
-   ],
-   "numbers": [
-    {
-     "value": "$245B",
-     "label": "National debt interest cost"
-    }
-   ],
-   "context": "Federal Reserve monetary policy dictates benchmark interest rates, influencing corporate borrowing costs and broader advertising budgets.",
-   "before": "US President Trump criticized Federal Reserve interest rate hikes on 24 December, calling the central bank America's biggest problem.",
-   "watch_next": "The Federal Open Market Committee schedules its next monetary policy meeting and rate decision.",
-   "timeline": [
-    {
-     "date": "24 Dec",
-     "text": "US President Trump criticized Federal Reserve interest rate hikes and labeled the bank America's biggest problem.",
-     "cites": [
-      1,
-      2,
-      3,
-      4,
-      5,
-      6,
-      7,
-      8
-     ]
-    },
-    {
-     "date": "25 Dec",
-     "text": "US President Trump publicly labels the Federal Reserve America's biggest problem over recent interest rate hikes.",
-     "cites": []
-    }
-   ],
-   "sides": [],
-   "perspectives": [],
-   "terms": [
-    {
-     "term": "Federal Reserve",
-     "meaning": "The central banking system of the United States."
-    }
-   ],
-   "opinion_cites": [],
-   "trend": "fading",
-   "why": {
-    "ceo": "Public friction between the White House and the Federal Reserve increases macroeconomic uncertainty, threatening advertiser budgets in search ads syndicated through Yahoo and Bing. Stress-test our revenue forecasts against potential interest rate volatility.",
-    "sales": "Brands scale back advertising spend during periods of macroeconomic and monetary policy uncertainty. Reassure agency partners on campaign ROI to protect search ads syndicated through Yahoo and Bing commitments.",
-    "cfo": "Higher interest rates increase borrowing costs and reduce client liquidity, creating collection risks. Review cash reserves and floating-rate debt exposures immediately."
-   },
-   "topic": "Macro",
-   "iab": "Business & Finance",
-   "importance": 70,
-   "relevance": {
-    "ceo": 75,
-    "sales": 40,
-    "cfo": 80
-   },
-   "novelty": 40,
-   "day": 2,
-   "new_today": "US President Trump criticized Federal Reserve interest rate hikes on 24 December, calling the central bank America's biggest problem.",
-   "consensus": "consistent",
-   "consensus_note": "Multiple sources report Trump's public criticism of Federal Reserve rate policies.",
-   "entities": [
-    "Federal Reserve",
-    "Donald Trump"
-   ],
-   "sentiment": "negative",
-   "so_what": {
-    "ceo": "Interest rate disputes create macroeconomic volatility affecting global advertising demand across all lines of business.",
-    "sales": "Advertisers tighten campaign budgets when borrowing costs and policy friction escalate.",
-    "cfo": "Uncertain interest rate paths alter debt servicing costs and working-capital returns."
-   },
-   "ask_team": {
-    "ceo": "How does ongoing political pressure on the Federal Reserve impact our search ads syndicated through Yahoo and Bing revenue projections?",
-    "sales": "Are agency partners delaying quarterly ad spend commitments due to macroeconomic policy uncertainty?",
-    "cfo": "What is our total exposure to fluctuating interest rates on corporate debt facilities?"
-   },
-   "outlet_count": 8,
-   "article_count": 8,
-   "sources": [
-    {
-     "outlet": "Cryptonews.net",
-     "title": "Trump Blasts Fed as 'Biggest Problem,' Not China, Over Hikes",
-     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1HaTBCcjM3QTlQZ2FjWU1veFl5dlN5MGExdjQ2azdJU0I4di1sOTNJTG1JcF9aVDl6VUVXaER2cjVDRndMSTJ6UnRCdFVQOW01TTN2WVBYcno?oc=5",
-     "published": "2026-12-24T22:15:35.000Z"
-    },
-    {
-     "outlet": "AL.com",
-     "title": "Trump says this US institution is America’s ‘biggest problem’ — not China",
-     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPWTFPaVNPb1JhclZnS2YtTVpwek1qb0l4LXlHZXdsSW1QY1JaQkRhZDF6WjVhbDdkRGE0bFI3dzNPWENjX2NaNDZUY2ZtdmtVUEwyTGZvRkZBNWtBaU9UdW85bHJTN0lQMnVFdjAySUZBbDh5MmxLWGVhLXhqUW9ZMjRiVkVZUWx2UEdsZGxPZThZaEQzN2FmY2w4VDNXNDJPOFRGZVZxUEtDVlpNNmc?oc=5",
-     "published": "2026-12-24T19:35:00.000Z"
-    },
-    {
-     "outlet": "24/7 Wall St.",
-     "title": "Trump Says 'The Biggest Problem We Have Isn't China, It's the Fed' As Interest on the National Debt Costs $245 Billion in Last Two Months Alone",
-     "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOLVB3a09va3FXdXJjekRqelQzY2pON3ZoejFpQXpqaEFYdlMyRXJfQVIzQmxoMHAyRWFfVTJBdGpySUR1MWJwMGJKdFNZNHZjMTlkTER0ZVNZc2x0NVJTSUxta3ZweXc0UVVwYW9Ua2Y5SFN5cVNaa2x0cTd5UmowbTVvRnpFdmttVFdsaFM1d1NiZ0FKYU0yQVY3SXBFRGxLaEVnSlZLT1hydzVXTjA0aUNkQWctelAwdHZKQUNsRXJibXN1b21VYnJBU0lVQlFfU0JnbmRsdXlNUlVkZVpNTGl0ZEdLV19DMENDdHlfMmZwWXRaNTFzcHd0ako2Rl8xZmp0UV9valYzOFFEWmc?oc=5",
-     "published": "2026-12-24T12:33:00.000Z"
-    },
-    {
-     "outlet": "International Business Times UK",
-     "title": "Donald Trump Calls Fed, Not China, the 'Biggest Problem' Facing America After December Interest Rate Hike",
-     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE4zMnVleXlWb0xaSWkyYnA0cFVBWmpOTFFWSXpCUGttUjlzazBZTEh2TElHekJjdTV1RkVaaFhUcEkyQkt2V2NoZktvLUx6VHhOSFhRd291c2NlVlJ1WkVNYnJ1TDdzbl9HOU04YVJSS1kyZUZTSTFUVzJnSmg?oc=5",
-     "published": "2026-12-24T12:15:21.000Z"
-    },
-    {
-     "outlet": "Benzinga",
-     "title": "Trump Turns on the Fed Again, Says US Should Have Lowest Interest Rates in the World: ‘Biggest Problem We",
-     "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPQ1ZwaUtHdWJHNGlhNDBEN1pzUUgwRk1kOUxId3cwelZZNTRBVUY2SVJoeFc0UzFCcFdRdWNNTzBDS3Q5WmV6c3ZfMHR4ZUNjVEtEZDBBNFVfcTlidTdOSlFocjZfZEpIOUswOUdFY0poVmkya2NRQ09GNG5abXJqbUNDMjQtRFVOYWdiV1gtMHVhUEk5VlI1b2VjWmR4SlJuMkcwRjFaa1FDeGotQlBaOFlpVDVEZzdtUzdhSjhmeG02ZWhQalgtSUhTYW5wc3RLZG9VVEpvWk9GZlNFSGVhVThCOVFDdmdIejhBV0ZPRHNPV2UwSFFrSi14NkxSNFhBbXNlNFRLNHRWa0dyVDdNQzFR?oc=5",
-     "published": "2026-12-24T05:33:03.000Z"
-    },
-    {
-     "outlet": "TradingView",
-     "title": "Trump Turns on the Fed Again, Says US Should Have Lowest Interest Rates in the World: ‘Biggest Problem We Have Isn’t China, It’s the Fed’",
-     "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxQeFB2aHV4QXIza3NPWGQ4cW9fMEQ3NGtYeFhfTmVSYWxVOFcwN2RZclhQNTNXRWRCVXJjWWg3azZGUG1hcTRvWXM2OUJIbkwtdGhMSXU2aUhBVkxXWU9zWVFONWFqUHd0SlZaNFo1SEpCUWZDbWRHSDczMU9QTWFVaTlyQnVudFB4M0U1aHgzWnB1MWdtZXg4dVAzTTlDN3lpbUhwcUt1VGtmZ00wZTRtU3l3a1hCSWd0MlhuMFlIQUw2NDk0RFR4OFA5czQ3S2pHTFJweUFMd0htTDRMMlJZY2Rlekw5V3A4NnVQUUlodjNSUGpZUVNPQXJYZzlzVlg2TWctNE5Bc0lPbUYxWEtNVTlsR2UySE1oa3Vr?oc=5",
-     "published": "2026-12-24T05:33:00.000Z"
-    },
-    {
-     "outlet": "Open Magazine",
-     "title": "Trump calls the US Fed a bigger problem than China. Why is the man he picked raising interest rates?",
-     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQeWlIOWFiUTBFa3BHNmZvWmh6M3NmQlBac0Z4OEEwRXdqbmFPblNsazBITGgwLUE3eERwbWlZVXRmWGNwWi1GRWtIQWVtSEl3VWVjRjBhSy1hOGQwTDU0MzdMa1RGU3I4UXpCdTA2aFdTaWxNY2FNVE15dkhZdHNvNkk2UGp5Z0wtUGF2OUkwUjJXVGJuNVJ2OTZxdk1Kb2lBUU81SFcwaW0ySC0zZFBJek45Zm5YZDZBNVdzQVJUZ2gzYXF6MHNlRGc3NlpDOVZ0?oc=5",
-     "published": "2026-12-24T02:59:18.000Z"
-    },
-    {
-     "outlet": "The Hill",
-     "title": "Trump calls the Fed the ‘Biggest Problem’",
-     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNVTFkeHkzbjVCVFJXNkdRaG1wbnpETXNHYkROVy1uTTV2bEViVTVXYzhMd1pqSkpQVkM1UmtVVTJjTEpsNkxEelI4VTdWMEpwT2wxaTFmdVktQlpUOHJLd2sxM2liNHNlbV9RMkJhSld5TlZ1SGhfWEYzLWl2T09HcUFkb05pZHNEXzRGRNIBkgFBVV95cUxNTTZYQV9sa3FoRFhfLTNSWlVQOUN5LW1jeno3TmRhMkR3bUdRcEhaTTc2V1ZzenA1dXBPQmMtSWRMblZHeFhJTWROcE5QUm9lV2NwOFBZeHhKcXNqV3IwNkpJVW5RUXNtSVhGajltLW1WNjllLWNpTzYzN1A1ZktuX1hPT0EyRlRWQjA2TFcwanNaZw?oc=5",
-     "published": "2026-12-24T02:56:00.000Z"
-    }
-   ],
-   "is_bubble_candidate": false
-  },
-  {
-   "id": "s-2026-12-25-c17",
-   "headline": "Google restricts AI agents on ad platforms on 24 Dec, altering programmatic workflows",
-   "one_liner": "Google restricted AI agents on its ad platforms on 24 Dec.",
-   "tldr": "Google restricted AI agents on its ad platforms on 24 Dec.",
-   "dek": "Google restricted AI agents on its ad platforms on 24 Dec. This alters programmatic ad tech workflows for advertisers and agencies.",
-   "what_happened": [
-    {
-     "text": "Google restricted AI agents on its ad platforms on 24 Dec.",
-     "cites": [
-      1
-     ]
-    }
-   ],
-   "bullets": [
-    {
-     "text": "Google restricted AI agents on its ad platforms on 24 Dec.",
-     "cites": [
-      1
-     ]
-    }
-   ],
-   "numbers": [],
-   "context": "Advertisers increasingly deploy automated artificial intelligence agents to manage bidding, campaign creation, and optimization across programmatic networks.",
-   "before": "Google restricted AI agents on its ad platforms on 24 Dec.",
-   "watch_next": "Google issues updated developer guidelines for automated tools interacting with its advertising systems.",
-   "timeline": [
-    {
-     "date": "24 Dec",
-     "text": "Google restricted AI agents on its ad platforms.",
-     "cites": [
-      1
-     ]
-    },
-    {
-     "date": "25 Dec",
-     "text": "Google restricted AI agents on its ad platforms on 24 Dec.",
-     "cites": []
-    }
-   ],
-   "sides": [],
-   "perspectives": [],
-   "terms": [
-    {
-     "term": "AI agents",
-     "meaning": "Autonomous software programs utilizing artificial intelligence to execute complex tasks."
-    }
-   ],
-   "opinion_cites": [],
-   "trend": "new",
-   "why": {
-    "ceo": "Google restricting AI agents on ad platforms changes how programmatic ad tech buyers automate campaigns. Audit our own programmatic bidding interfaces to ensure compliance with emerging platform constraints.",
-    "sales": "Agencies relying on autonomous AI tools for campaign management face operational roadblocks. Pitch our programmatic ad tech solutions as flexible alternatives for automated campaign execution.",
-    "cfo": "Platform restrictions on automated bidding introduce friction into programmatic workflows, potentially slowing ad spend velocity. Monitor daily programmatic yield rates."
-   },
-   "topic": "AI & search",
-   "iab": "Technology & Computing",
-   "importance": 76,
-   "relevance": {
-    "ceo": 80,
-    "sales": 75,
-    "cfo": 65
-   },
-   "novelty": 100,
-   "day": 1,
-   "new_today": null,
-   "consensus": "single-source",
-   "consensus_note": "Reporting confirms Google implemented restrictions on AI agents across ad platforms on 24 Dec.",
-   "entities": [
-    "Google"
-   ],
-   "sentiment": "negative",
-   "so_what": {
-    "ceo": "Google's platform restrictions reshape how automated tools interact with programmatic ad tech ecosystems.",
-    "sales": "Agency clients must alter automated bidding workflows, affecting campaign execution speed.",
-    "cfo": "Workflow changes in programmatic buying tools alter operational efficiency and client campaign margins."
-   },
-   "ask_team": {
-    "ceo": "How do Google's AI agent restrictions affect our programmatic ad tech integration standards?",
-    "sales": "What feedback do we receive from agencies adjusting their automated bidding workflows?",
-    "cfo": "Do these platform changes threaten programmatic ad spend velocity this quarter?"
-   },
-   "outlet_count": 1,
-   "article_count": 1,
-   "sources": [
-    {
-     "outlet": "Storyboard18",
-     "title": "Google is restricting AI agents on its ad platforms: What does it mean for advertisers and agencies?",
-     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNcjY5WG9odVdzalhWMHYxMkJVZHBmaHNLb25vdmc2TXhicmxkQ3IwRHMxNldaaTRjNjJhcVRLZkN6dnc0VGNWdHk4MmVCem0wV3V1SFhOTXkwMUh5NDFxSE5Nbm11YVVoYUdMWjRYdTNNdDBmTE12VzFYWGhDd0pOaVhCd1pWaGJKV3ZIeW8yV2k5ZVNPQ3FKU1pFMkp4YkRpMHlsb1h0RVc0Mnk4c2hHbWFjMmZDSzZnWTRBTkJBWE5MUmPSAcgBQVVfeXFMT2JMN1hMTERsUzVHSTVNdVd5UlFHc0xZdkluamdBSllZM1ZBVWFXRlEzWm1lLTM1T0U2OFZqQmZkR19NSXJ2WEFsdjE2cXpzeXpiWlNVN0lpeXZUam8xclhBc1d0aFRtUm5PT2R4QUF0TUVaTlhLR3JiM2VsQXg1YWpJdUxORUJXQno3bXRiNFNldUhyTV9JTzE0TzZIZndVWC1qb2FIcjVLY0NpaGpLYk9PLXVKTHFUUUc3S292dTQwc0NyVUZIaFk?oc=5",
-     "published": "2026-12-24T03:14:59.000Z"
-    }
-   ],
-   "is_bubble_candidate": false
-  },
-  {
-   "id": "s-2026-12-25-c112",
-   "headline": "Google deploys 7th-generation TPUs as search revenue faces mounting pressure from rivals",
-   "one_liner": "Google deploys 7th-generation Tensor Processing Units to protect search margins.",
-   "tldr": "Google deploys 7th-generation Tensor Processing Units to protect search margins.",
-   "dek": "Google builds new custom silicon chips to handle rising compute costs. The hardware shift changes infrastructure spending across search syndication networks.",
-   "what_happened": [
-    {
-     "text": "Google deploys 7th-generation Tensor Processing Units to process search queries under margin pressure.",
-     "cites": [
-      1
-     ]
-    }
-   ],
-   "bullets": [
-    {
-     "text": "Google deploys 7th-generation Tensor Processing Units to process search queries under margin pressure.",
-     "cites": [
-      1
-     ]
-    }
-   ],
-   "numbers": [
-    {
-     "value": "7th-Gen",
-     "label": "TPU version"
-    }
-   ],
-   "context": "Custom silicon investments dictate search infrastructure costs and partner revenue shares across the Yahoo and Bing syndication ecosystem.",
-   "before": "Google relied on earlier chip generations for search query processing.",
-   "watch_next": "Google reports quarterly infrastructure capital expenditures on earnings day.",
-   "timeline": [
-    {
-     "date": "25 Dec 2026",
-     "text": "Google introduces 7th-generation TPUs to offset search revenue pressures.",
-     "cites": [
-      1
-     ]
-    }
-   ],
-   "sides": [],
-   "perspectives": [],
-   "terms": [
-    {
-     "term": "TPU",
-     "meaning": "Tensor Processing Unit, Google's custom ASIC chip designed for machine learning workloads."
-    }
-   ],
-   "opinion_cites": [],
-   "trend": "new",
-   "why": {
-    "ceo": "Google's hardware costs dictate the economics of our search syndication partnership with Yahoo and Bing. Review search margin forecasts and compute amortization schedules with our infrastructure vendors this week.",
-    "sales": "Advertisers demand stable pricing while hardware costs shift underneath search ad delivery. Validate that our CPC floors protect campaign margins against publisher payout changes.",
-    "cfo": "Compute amortization schedules change as Google rolls out new custom silicon for search processing. Model the impact of hardware depreciation shifts on our search ad margin structures."
-   },
-   "topic": "AI & search",
-   "iab": "Technology & Computing",
-   "importance": 75,
-   "relevance": {
-    "ceo": 80,
-    "sales": 60,
-    "cfo": 70
-   },
-   "novelty": 100,
-   "day": 1,
-   "new_today": null,
-   "consensus": "single-source",
-   "consensus_note": "",
-   "entities": [
-    "Google"
-   ],
-   "sentiment": "neutral",
-   "so_what": {
-    "ceo": "Search syndication margins face infrastructure cost shifts as Google deploys new silicon.",
-    "sales": "Publisher partners see no immediate changes to query distribution terms.",
-    "cfo": "Compute cost allocations change gross margins on search ads syndicated through Yahoo and Bing."
-   },
-   "ask_team": {
-    "ceo": "How do Google's 7th-gen TPU deployments alter our search syndication cost-sharing economics?",
-    "sales": "Are advertisers asking for price adjustments due to Google's hardware infrastructure shifts?",
-    "cfo": "What is the precise margin impact of Google's new chip architecture on our search revenue?"
-   },
-   "outlet_count": 1,
-   "article_count": 1,
-   "sources": [
-    {
-     "outlet": "shattered.io",
-     "title": "Google Bets on 7th-Gen TPUs as Search Revenue Is Pressured",
-     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOZkY5V2FTaUNKNThkU09sUXJnNjVOSXQyTkk5S0hxc2V1UVB1YjhfVUpmcE5abEY3dlNFcjNPMTlsNHRZU3E3Z1psMWpvbElNendQOGlLTlZjbHFQRkVGY2dkd1VGMnhZLVVWWFZBbVhkZnFpYlJPTTNjdjdpZF9RY2dFa3NnaEE3VDVfTXN5UWZLTzJ5MjJlekNn?oc=5",
-     "published": "2026-12-25T11:18:34.000Z"
-    }
-   ],
-   "is_bubble_candidate": false
-  },
-  {
-   "id": "s-2026-12-25-c719",
-   "headline": "MeitY informs Lok Sabha that DPDP Act bans targeted ads and tracking for children",
-   "one_liner": "MeitY told the Lok Sabha on 24 Dec that the DPDP Act prohibits targeted ads and tracking for children.",
-   "tldr": "MeitY told the Lok Sabha on 24 Dec that the DPDP Act prohibits targeted ads and tracking for children.",
-   "dek": "India enforces strict privacy rules across digital platforms. The statutory ban restricts behavioral profiling for minor users.",
-   "what_happened": [
-    {
-     "text": "MeitY told the Lok Sabha on 24 Dec that the DPDP Act prohibits targeted ads and tracking for children.",
-     "cites": [
-      1,
-      2
-     ]
-    },
-    {
-     "text": "The Ministry mandates verifiable parental consent before processing minor data under the DPDP framework.",
-     "cites": [
-      3
-     ]
-    }
-   ],
-   "bullets": [
-    {
-     "text": "MeitY told the Lok Sabha on 24 Dec that the DPDP Act prohibits targeted ads and tracking for children.",
-     "cites": [
-      1,
-      2
-     ]
-    },
-    {
-     "text": "The Ministry mandates verifiable parental consent before processing minor data under the DPDP framework.",
-     "cites": [
-      3
-     ]
-    }
-   ],
-   "numbers": [],
-   "context": "India's Digital Personal Data Protection Act sets strict compliance mandates for ad tech platforms operating within the region.",
-   "before": "MeitY briefed parliament on 24 Dec that the DPDP Act prohibits targeted ads and tracking for children.",
-   "watch_next": "MeitY issues final rules detailing verifiable parental consent verification procedures.",
-   "timeline": [
-    {
-     "date": "24 Dec 2026",
-     "text": "MeitY informs the Lok Sabha about DPDP Act minor protections.",
-     "cites": [
-      1,
-      2
-     ]
-    },
-    {
-     "date": "25 Dec",
-     "text": "MeitY told the Lok Sabha on 24 Dec that the DPDP Act prohibits targeted ads and tracking for children.",
-     "cites": []
-    }
-   ],
-   "sides": [],
-   "perspectives": [],
-   "terms": [
-    {
-     "term": "DPDP Act",
-     "meaning": "Digital Personal Data Protection Act, India's primary privacy legislation."
-    }
-   ],
-   "opinion_cites": [],
-   "trend": "rising",
-   "why": {
-    "ceo": "India's DPDP Act restricts behavioral profiling and mandates verifiable parental consent for users under 18 across our publisher network. Audit all Indian inventory traffic sources immediately to segregate minor user sessions and eliminate non-compliant ad calls.",
-    "sales": "Brands lose minor-focused behavioral segments across our publisher network in India. Reallocate client budgets toward contextual display inventory that does not rely on user tracking.",
-    "cfo": "Non-compliance penalties under the DPDP Act threaten regional operating margins. Quantify the revenue exposure from minor traffic and budget for parental consent verification tools."
-   },
-   "topic": "Privacy",
-   "iab": "Law, Government & Politics",
-   "importance": 75,
-   "relevance": {
-    "ceo": 70,
-    "sales": 80,
-    "cfo": 65
-   },
-   "novelty": 100,
-   "day": 1,
-   "new_today": null,
-   "consensus": "consistent",
-   "consensus_note": "",
-   "entities": [
-    "MeitY",
-    "Lok Sabha"
-   ],
-   "sentiment": "negative",
-   "so_what": {
-    "ceo": "Publisher network monetization in India faces restrictions on behavioral data collection for minors.",
-    "sales": "Advertisers must remove child-targeted audience segments across our publisher network.",
-    "cfo": "Compliance investments rise to meet parental consent verification mandates in India."
-   },
-   "ask_team": {
-    "ceo": "What percentage of our Indian publisher network traffic originates from users under 18?",
-    "sales": "How are we pitching contextual display alternatives to brands running youth-targeted campaigns in India?",
-    "cfo": "What is the projected cost of implementing verifiable parental consent mechanisms across our publisher network?"
-   },
-   "outlet_count": 3,
-   "article_count": 3,
-   "sources": [
-    {
-     "outlet": "MediaBrief",
-     "title": "DPDP Act bars targeted advertising at children, Government tells Lok Sabha",
-     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE8yRkpwVi12OVRhQkFJT3FxUGJ0WVQwV0hub3kyZFNtRVFVeGJvUVlodVU4RjQyZTFiUkRmc3FxVFpDUjRPTk5lVDM5WFoyd0ppOHdLelRicnZVV2lBc1ZMNVZJQTZ3YUsyMVd3ZDRhX0RLUHVGZ2d5SWpn?oc=5",
-     "published": "2026-12-24T14:28:42.000Z"
-    },
-    {
-     "outlet": "KalingaTV",
-     "title": "No Tracking, No Targeted Ads for Minors: Govt Details DPDP Act Safeguards in Lok Sabha",
-     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPSzI5TU10Y2FRR2dnazZ3ZDQ2Nmh3NGJTT2VUSGJ1dTNITnZrLXAtbUJWSXF1aWxIZHhfNEVFSWx0NEpOR3o0UmRsQ3dvYXlQemljTUZnbHRHTlFZa0ZraHpVT3R3a2haRFZRQ09lMzVxVVRjaU9vZElEY2VfMGpLYkI3NEctU2VPcmE0UFI5OTk4UGZ1ZS02SEt6d2ZoWGRNY05BeUYweDllUlhGWTRTZFVUZjNRd28?oc=5",
-     "published": "2026-12-24T10:06:34.000Z"
-    },
-    {
-     "outlet": "Livemint",
-     "title": "DPDP Act bars tracking and targeted ads aimed at children, mandates verifiable parental consent: MeitY",
-     "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOTHg1OEpMVkphQzltSzRZU0ZyaEQ4YkVmUkNPU2xQUGk1OHFJUTJpOVN2VkJ4bElQU25uOHJnc1BseV9pVXN4c3ktR2ZRMG9DQ2hPTEQtMktIYlFfUjFxYUZ1UTc0cFVfeUVEYVI1RkVabEV0R1VVR1VudFhWUWFvNV9BbkQ3YS11UDNiSTRSYzU5bDdPYW1rMmctdTJqVmk1QlM2TmxrV19QYWRmYk4zcG9MNExGZmJ6WmNGUXVXUkJTLTJBRWF0YmpWNjUxUHhtMzd4cHVCN1pzNUZsVmFWUjhDeDVndzNJeWFaS9IB8gFBVV95cUxPRkM2TmRFcnBFb2x4T2dXSnVNNnlzenE1TXBGZmd0VHdINE5qMVIzallMMmlqT0Q1aEdhVjBGTEdOUnB0ZnRLQ3A0anRJVEF4Q2JJbVlreU5VTkhjTFdEMUdRZXRZWUdqQ2Z6TXJSbmZVLUNlTEVnOE9aZ1B1alpQMjJPanJxZWRodXBXZmdOOFBRSjNNQ0FqbkowYjQ5c1E2R19ReTNERzZwUl9kc1diVFFQTW9NMXdBTWd6M3BJS0N3RHV4RzFMeFZLYk9yd0Fkc0dscG9QX1AzRm5uaFhlaDU5cnl6ajNLV0lrVm9RRFFXUQ?oc=5",
-     "published": "2026-12-24T05:27:16.000Z"
-    }
-   ],
-   "is_bubble_candidate": false
-  },
-  {
-   "id": "s-2026-12-25-c250",
-   "headline": "Meta introduces 90-day attribution cookie to match more customer conversions on ads",
-   "one_liner": "Meta added a 90-day cookie setting on 25 Dec to match more customer events.",
-   "tldr": "Meta added a 90-day cookie setting on 25 Dec to match more customer events.",
-   "dek": "Meta extends tracking windows for advertiser campaigns. The measurement update captures delayed consumer purchases across social platforms.",
-   "what_happened": [
-    {
-     "text": "Meta launched a 90-day cookie setting to match more conversion events to ad campaigns on 25 Dec.",
-     "cites": [
-      1
-     ]
-    },
-    {
-     "text": "Social Samosa reported on 24 Dec that Meta added the measurement setting to capture delayed customer purchases.",
-     "cites": [
-      2
-     ]
-    }
-   ],
-   "bullets": [
-    {
-     "text": "Meta launched a 90-day cookie setting to match more conversion events to ad campaigns on 25 Dec.",
-     "cites": [
-      1
-     ]
-    },
-    {
-     "text": "Social Samosa reported on 24 Dec that Meta added the measurement setting to capture delayed customer purchases.",
-     "cites": [
-      2
-     ]
-    }
-   ],
-   "numbers": [
-    {
-     "value": "90-Day",
-     "label": "Cookie attribution window"
-    }
-   ],
-   "context": "Extended attribution windows alter how advertisers measure return on ad spend across competing channels like programmatic display and search.",
-   "before": "Meta used shorter attribution windows for ad conversion tracking.",
-   "watch_next": "Meta releases fourth-quarter platform conversion attribution benchmarks.",
-   "timeline": [
-    {
-     "date": "24 Dec 2026",
-     "text": "Social Samosa reports Meta's new ad measurement setting.",
-     "cites": [
-      2
-     ]
-    },
-    {
-     "date": "25 Dec 2026",
-     "text": "Meta deploys the 90-day cookie to match more customer events.",
-     "cites": [
-      1
-     ]
-    }
-   ],
-   "sides": [],
-   "perspectives": [],
-   "terms": [
-    {
-     "term": "Attribution Window",
-     "meaning": "The time period after an ad click or view during which a conversion can be credited to that ad."
-    }
-   ],
-   "opinion_cites": [],
-   "trend": "new",
-   "why": {
-    "ceo": "Meta's 90-day cookie captures longer conversion paths, drawing budgets away from open-web programmatic display. Audit our programmatic ad tech attribution models and pitch multi-touch measurement solutions to performance advertisers.",
-    "sales": "Advertisers demand extended attribution windows to match Meta's new 90-day setting. Update our programmatic ad tech client proposals to highlight comparable conversion tracking windows.",
-    "cfo": "Longer attribution windows on social platforms divert performance ad spend away from open-web monetization. Measure the shift in client ROAS metrics and adjust revenue forecasts for programmatic ad tech."
-   },
-   "topic": "Ad tech",
-   "iab": "Technology & Computing",
-   "importance": 68,
-   "relevance": {
-    "ceo": 60,
-    "sales": 75,
-    "cfo": 60
-   },
-   "novelty": 100,
-   "day": 1,
-   "new_today": null,
-   "consensus": "consistent",
-   "consensus_note": "",
-   "entities": [
-    "Meta"
-   ],
-   "sentiment": "positive",
-   "so_what": {
-    "ceo": "Meta's extended attribution window shifts advertiser spending toward closed-loop social platforms.",
-    "sales": "Advertisers reallocate performance budgets toward Meta to capture 90-day conversion attribution.",
-    "cfo": "Programmatic display budgets face competitive pressure as brands favor longer attribution windows on social platforms."
-   },
-   "ask_team": {
-    "ceo": "How does Meta's 90-day attribution window impact advertiser demand for our programmatic ad tech?",
-    "sales": "Which clients are shifting performance budgets to Meta following the 90-day cookie rollout?",
-    "cfo": "What adjustments are needed in our programmatic revenue forecasts to counter Meta's attribution advantage?"
-   },
-   "outlet_count": 2,
-   "article_count": 2,
-   "sources": [
-    {
-     "outlet": "thekeyword.co",
-     "title": "Meta Adds a 90-Day Cookie to Match More Customer Events",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1TbHFxY1gxNjdIaXh0VEppbnNNZFNRMnRmU0RlQ3VOYWxFQnBEeVhUazVpSnZlUzdiRW80M0stTVhNSGpGU01OZkRZdE9MWmRXNkxOaGNMeWx5bTFJbDFXdnQ1MEU0a2pWb0lhZw?oc=5",
-     "published": "2026-12-25T10:39:12.000Z"
-    },
-    {
-     "outlet": "Social Samosa",
-     "title": "Meta adds new ad measurement setting to match more conversions to customers",
-     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxObXhFNTFnUVNYT3hjMTViRDVfbVp0bVdwU1laUzRrRUpyRWRHd21iN01SclQyQ1VkTWU2OEhlYjNQd1hmamtPTUJvU1gtLXo0R1E5Q0tleVRlYS1yVDhXMFpMT2JiY2FvUGxHUFJYY0RBS1VNSHhaV1E0bnV4aVM3eS1lN3ZDVkRkbnFMZkttUXRGek1GaVdJX0YwZ29NM1ZGeTZHMUtJZlZVeURX0gGsAUFVX3lxTE5teEU1MWdRU1hPeGMxNWJENV9tWnRtV3BTWVpTNGtFSnJFZEd3bWI3TVJyVDJDVWRNZTY4SGViM1B3WGZqa09NQm9TWC0tejRHUTlDS2V5VGVhLXJUOFcwWkxPYmJjYW9QbEdQUlhjREFLVU1IeFpXUTRudXhpUzd5LWU3dkNWRGRucUxmS21RdEZ6TUZpV0lfRjBnb00zVkZ5NkcxS0lmVlV5RFc?oc=5",
-     "published": "2026-12-24T07:26:16.000Z"
-    }
-   ],
-   "is_bubble_candidate": false
-  },
-  {
-   "id": "s-2026-12-25-c504",
-   "headline": "FTC updates Dot Com disclosures to govern mobile and social media advertising",
-   "one_liner": "The FTC updated Dot Com disclosures for mobile and social media ads on 24 Dec 2026.",
-   "tldr": "The FTC updated Dot Com disclosures for mobile and social media ads on 24 Dec 2026.",
-   "dek": "The FTC revises regulatory guidance for digital ad placements. The updated standards change how brands present disclosures on mobile screens.",
-   "what_happened": [
-    {
-     "text": "The FTC updated Dot Com disclosures to address mobile and social media advertising on 24 Dec 2026.",
-     "cites": [
-      1
-     ]
-    }
-   ],
-   "bullets": [
-    {
-     "text": "The FTC updated Dot Com disclosures to address mobile and social media advertising on 24 Dec 2026.",
-     "cites": [
-      1
-     ]
-    }
-   ],
-   "numbers": [],
-   "context": "Federal trade rules dictate how contextual and programmatic ads display required disclosures on constrained mobile screens.",
-   "before": "The FTC regulated digital disclosures under older Dot Com guidelines.",
-   "watch_next": "FTC enforcement actions under the updated Dot Com disclosure guidelines.",
-   "timeline": [
-    {
-     "date": "24 Dec 2026",
-     "text": "The FTC updates Dot Com disclosures for mobile and social media.",
-     "cites": [
-      1
-     ]
-    },
-    {
-     "date": "25 Dec",
-     "text": "The FTC updated Dot Com disclosures for mobile and social media ads on 24 Dec 2026.",
-     "cites": []
-    }
-   ],
-   "sides": [],
-   "perspectives": [],
-   "terms": [
-    {
-     "term": "Dot Com Disclosures",
-     "meaning": "FTC guidance on how online advertisers must make required disclosures clear and conspicuous."
-    }
-   ],
-   "opinion_cites": [],
-   "trend": "new",
-   "why": {
-    "ceo": "The FTC updated Dot Com disclosures on 24 Dec 2026 to target mobile and social media ad formats. Review creative rendering engines across our publisher network to ensure contextual display ads comply with new mobile disclosure rules.",
-    "sales": "Advertisers require compliant ad creative formats for mobile campaigns. Update our publisher network creative specifications to incorporate the revised FTC disclosure standards.",
-    "cfo": "Regulatory non-compliance risks FTC penalties. Allocate legal review resources to verify that mobile ad rendering templates meet the updated disclosure guidelines."
-   },
-   "topic": "Ad tech",
-   "iab": "Law, Government & Politics",
-   "importance": 68,
-   "relevance": {
-    "ceo": 60,
-    "sales": 75,
-    "cfo": 50
-   },
-   "novelty": 100,
-   "day": 1,
-   "new_today": null,
-   "consensus": "single-source",
-   "consensus_note": "",
-   "entities": [
-    "FTC"
-   ],
-   "sentiment": "neutral",
-   "so_what": {
-    "ceo": "Mobile ad formats across our publisher network require compliance reviews under new FTC disclosure rules.",
-    "sales": "Advertisers update creative templates to meet revised FTC mobile disclosure standards.",
-    "cfo": "Legal review costs increase to verify compliance with updated FTC mobile disclosure mandates."
-   },
-   "ask_team": {
-    "ceo": "Are our mobile contextual ad formats fully compliant with the updated FTC Dot Com disclosures?",
-    "sales": "How are agency clients adjusting mobile creative templates to meet the new FTC disclosure rules?",
-    "cfo": "What legal expenses are associated with auditing our ad formats for FTC compliance?"
-   },
-   "outlet_count": 1,
-   "article_count": 1,
-   "sources": [
-    {
-     "outlet": "Legal 500",
-     "title": "FTC Updates Dot Com Disclosures To Address Mobile And Social Media Advertising",
-     "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNWVNzZ2dQcUk5U3JfLWxZenhCM0tBNTAtaVdETmdvdUVyYmdUVE9FbV90OERFUzRXbWhEeWxMbndFQWhlQW1IMTJydmZod1RRN0x6bjBrRDZkdDh6RGxkVmhvQUptTnhDRUpUbkZ1dmtkR21zNkgwbmlDQ0Vrbl95UXA0SEZsLXM4M3laakxJMjEzTHZHcjh2OEpPRHU3eU54LVVZaEpKR2ZBQjFWTV9QeDFYcndoOVlrMU1RYzUwVVBNcDFJVWUydVhKN1ZDZjBWcXFteWlkX1pfNUwxMkxsQXFvMEthTWt2Zmh5VkFZZEI3eXpH?oc=5",
-     "published": "2026-12-24T06:54:40.000Z"
-    }
-   ],
-   "is_bubble_candidate": false
-  },
-  {
    "id": "s-2026-12-25-c600",
-   "headline": "Lazard 2027 outlook forecasts tempered artificial intelligence returns and higher interest rates",
-   "one_liner": "Lazard's 2027 outlook sees lower AI expectations and higher interest rates.",
-   "tldr": "Lazard's 2027 outlook sees lower AI expectations and higher interest rates.",
-   "dek": "Lazard's 2027 outlook warns of lower AI returns and higher interest rates. This combination reshapes corporate investment hurdles.",
+   "headline": "Lazard 2027 Outlook Warns of Tempered Artificial Intelligence Returns and Higher Interest Rates",
+   "one_liner": "Lazard issued its 2027 outlook warning of tempered AI returns and higher interest rates.",
+   "tldr": "Lazard issued its 2027 outlook warning of tempered AI returns and higher interest rates.",
+   "dek": "Lazard releases its 2027 outlook forecasting lower returns from artificial intelligence. The report also projects persistent high interest rates across markets.",
    "what_happened": [
     {
-     "text": "Lazard published its 2027 outlook on 25 December 2026 forecasting tempered artificial intelligence returns.",
+     "text": "Lazard's 2027 outlook forecasts tempered artificial intelligence returns and higher interest rates.",
      "cites": [
       1,
       2
      ]
     },
     {
-     "text": "Lazard's 2027 outlook warns of higher interest rates.",
-     "cites": [
-      1,
-      2
-     ]
-    },
-    {
-     "text": "The Atlanta Fed cut its gross domestic product growth estimate nearly in half.",
+     "text": "Atlanta Fed cut its gross domestic product growth estimate nearly in half as higher interest rates take their toll.",
      "cites": [
       3
      ]
@@ -1698,21 +862,14 @@
    ],
    "bullets": [
     {
-     "text": "Lazard published its 2027 outlook on 25 December 2026 forecasting tempered artificial intelligence returns.",
+     "text": "Lazard's 2027 outlook forecasts tempered artificial intelligence returns and higher interest rates.",
      "cites": [
       1,
       2
      ]
     },
     {
-     "text": "Lazard's 2027 outlook warns of higher interest rates.",
-     "cites": [
-      1,
-      2
-     ]
-    },
-    {
-     "text": "The Atlanta Fed cut its gross domestic product growth estimate nearly in half.",
+     "text": "Atlanta Fed cut its gross domestic product growth estimate nearly in half as higher interest rates take their toll.",
      "cites": [
       3
      ]
@@ -1721,23 +878,28 @@
    "numbers": [
     {
      "value": "2027",
-     "label": "Outlook horizon year"
+     "label": "Outlook target year"
     }
    ],
-   "context": "Macroeconomic tightening and revised technology adoption curves force firms to re-evaluate capital expenditures and software budgets.",
-   "before": "Markets anticipated rapid monetization of generative artificial intelligence and declining central bank rates.",
-   "watch_next": null,
+   "context": "Higher interest rates and moderated artificial intelligence enthusiasm reshape capital allocation across financial markets and technology sectors.",
+   "before": "Lazard forecasted tempered artificial intelligence returns and higher interest rates in its 2027 outlook.",
+   "watch_next": "Review Atlanta Fed gross domestic product updates in January 2027.",
    "timeline": [
     {
      "date": "24 Dec 2026",
-     "text": "Atlanta Fed cuts GDP growth estimate nearly in half.",
+     "text": "Atlanta Fed cut gross domestic product growth estimate nearly in half.",
      "cites": [
       3
      ]
     },
     {
+     "date": "25 Dec",
+     "text": "Lazard's 2027 outlook sees lower AI expectations and higher interest rates.",
+     "cites": []
+    },
+    {
      "date": "25 Dec 2026",
-     "text": "Lazard releases its 2027 outlook predicting tempered AI returns and higher rates.",
+     "text": "Lazard released its 2027 outlook warning of tempered AI returns and higher interest rates.",
      "cites": [
       1,
       2
@@ -1749,14 +911,8 @@
     {
      "stance": "nuanced",
      "who": "Lazard",
-     "text": "Expects tempered returns on artificial intelligence investments alongside sustained higher interest rates.",
+     "text": "Forecasts tempered artificial intelligence returns and higher interest rates for 2027.",
      "cite": 1
-    },
-    {
-     "stance": "against",
-     "who": "Atlanta Fed",
-     "text": "Cuts gross domestic product growth estimate nearly in half as higher interest rates take effect.",
-     "cite": 3
     }
    ],
    "terms": [],
@@ -1765,39 +921,39 @@
     2,
     4
    ],
-   "trend": "rising",
+   "trend": "steady",
    "why": {
-    "ceo": "Lazard's forecast of persistent high interest rates and moderated AI returns means our enterprise partners face capital constraints. Review all capital allocation for search ads syndicated through Yahoo and Bing to protect operating margins.",
-    "sales": "Slowing GDP growth and expensive debt force brand advertisers to demand immediate ROI. Realign sales pitches on performance-driven contextual display ads rather than long-term brand building.",
-    "cfo": "Higher interest rates and reduced GDP growth forecasts raise our cost of capital and dampen ad spend. Model cash flow impacts across search syndication and publisher monetization under a prolonged high-rate scenario."
+    "ceo": "Tempered AI returns signal slowing tech-sector capital expenditure. Reallocate resources toward high-yield publisher monetization lines.",
+    "sales": "Advertisers respond to macroeconomic strain by scrutinizing ad spend. Emphasize performance-driven contextual display ads.",
+    "cfo": "Higher interest rates and reduced gross domestic product growth compress valuation multiples. Model cash flows using higher discount rates."
    },
    "topic": "Macro",
    "iab": "Business & Finance",
-   "importance": 72,
+   "importance": 80,
    "relevance": {
-    "ceo": 75,
-    "sales": 50,
-    "cfo": 80
+    "ceo": 85,
+    "sales": 60,
+    "cfo": 90
    },
-   "novelty": 100,
-   "day": 1,
-   "new_today": null,
+   "novelty": 65,
+   "day": 2,
+   "new_today": "Atlanta Fed cut its gross domestic product growth estimate nearly in half as higher interest rates take their toll.",
    "consensus": "consistent",
-   "consensus_note": "Financial forecasts align on restrictive monetary policy impacts.",
+   "consensus_note": null,
    "entities": [
     "Lazard",
     "Atlanta Fed"
    ],
    "sentiment": "negative",
    "so_what": {
-    "ceo": "Higher rates and slowing GDP constrain publisher monetization budgets across search and display.",
-    "sales": "Advertisers tighten campaign budgets in response to higher borrowing costs and slower growth.",
-    "cfo": "Elevated interest rates increase debt servicing costs and reduce capital availability."
+    "ceo": "Softer macroeconomic growth impacts publisher monetization and contextual display ad budgets.",
+    "sales": "Advertisers tighten budgets as gross domestic product growth projections decline.",
+    "cfo": "Higher interest rates increase cost of capital and discount rates for publisher network cash flows."
    },
    "ask_team": {
-    "ceo": "How do higher interest rates alter our strategic investments in search syndication?",
-    "sales": "Which client sectors are cutting ad budgets due to macro tightening?",
-    "cfo": "What is our exposure to floating interest rates in our debt facilities?"
+    "ceo": "How exposed is our publisher network to a broad contraction in tech-sector ad spend?",
+    "sales": "Are clients shifting budgets away from brand campaigns toward direct-response search ads?",
+    "cfo": "What is our current debt service cost under higher interest rate projections?"
    },
    "outlet_count": 4,
    "article_count": 4,
@@ -1830,242 +986,476 @@
    "is_bubble_candidate": false
   },
   {
-   "id": "s-2026-12-25-c387",
-   "headline": "Meta spends over $100 million annually licensing news content for artificial intelligence training",
-   "one_liner": "Meta spends over $100 million annually to license news content for AI, court filings show.",
-   "tldr": "Meta spends over $100 million annually to license news content for AI, court filings show.",
-   "dek": "Court filings reveal Meta pays north of $100 million a year for news licenses. This establishes a baseline cost for proprietary training data.",
+   "id": "s-2026-12-26-c62",
+   "headline": "Advertisers Shift Budgets Toward Artificial Intelligence Conversations and Retail Media Channels",
+   "one_liner": "MarkHub24 reported on 25 December 2026 that advertisers shift budgets toward AI conversations and retail media.",
+   "tldr": "MarkHub24 reported on 25 December 2026 that advertisers shift budgets toward AI conversations and retail media.",
+   "dek": "Marketers reallocate ad budgets to artificial intelligence conversations and retail media platforms. This shift alters spending across digital channels.",
    "what_happened": [
     {
-     "text": "Meta spends over $100 million annually to license news content for artificial intelligence.",
+     "text": "Advertisers shift budgets toward artificial intelligence conversations and retail media.",
      "cites": [
       1
-     ]
-    },
-    {
-     "text": "Court filings reveal Meta invests somewhere north of $100 million a year in news licensing.",
-     "cites": [
-      3
      ]
     }
    ],
    "bullets": [
     {
-     "text": "Meta spends over $100 million annually to license news content for artificial intelligence.",
+     "text": "Advertisers shift budgets toward artificial intelligence conversations and retail media.",
      "cites": [
       1
      ]
-    },
-    {
-     "text": "Court filings reveal Meta invests somewhere north of $100 million a year in news licensing.",
-     "cites": [
-      3
-     ]
     }
    ],
-   "numbers": [
-    {
-     "value": "$100 million",
-     "label": "Annual news licensing spend"
-    }
-   ],
-   "context": "Tech platforms face ongoing legal scrutiny over copyright use in training large language models, prompting formal content licensing deals with publishers.",
-   "before": "Market observers lacked precise figures on platform spending for proprietary text data.",
-   "watch_next": "Review subsequent court disclosures regarding publisher payouts in ongoing copyright litigation.",
+   "numbers": [],
+   "context": "Retail media networks and conversational AI interfaces capture digital advertising budgets previously allocated to traditional display and search.",
+   "before": "none",
+   "watch_next": "Track quarterly retail media ad revenue disclosures from major platforms.",
    "timeline": [
     {
      "date": "25 Dec 2026",
-     "text": "Court filings reveal Meta spends over $100 million annually on news licensing.",
+     "text": "Advertisers shifted budgets toward AI conversations and retail media.",
      "cites": [
       1
      ]
     }
    ],
    "sides": [],
-   "perspectives": [],
-   "terms": [],
-   "opinion_cites": [],
-   "trend": "rising",
-   "why": {
-    "ceo": "Meta's nine-figure outlay proves publishers command direct fees for AI training inputs, raising acquisition costs across the publisher network. Audit our content licensing liabilities and data acquisition terms immediately.",
-    "sales": "Publishers leveraging these platform payouts will demand higher CPM floors for contextual display inventory. Prepare sales teams for tighter margin negotiations with network partners.",
-    "cfo": "Multi-million dollar content licensing costs establish a steep baseline for proprietary data in programmatic ad tech. Re-forecast our publisher payout models to account for rising content acquisition pricing."
-   },
-   "topic": "AI & search",
-   "iab": "Technology & Computing",
-   "importance": 74,
-   "relevance": {
-    "ceo": 75,
-    "sales": 60,
-    "cfo": 70
-   },
-   "novelty": 100,
-   "day": 1,
-   "new_today": null,
-   "consensus": "consistent",
-   "consensus_note": "Sources agree on the court filing figure.",
-   "entities": [
-    "Meta"
-   ],
-   "sentiment": "neutral",
-   "so_what": {
-    "ceo": "Affirms publishers extract cash for AI data, impacting publisher network monetization costs.",
-    "sales": "Strengthens publisher bargaining power for contextual display inventory and data rights.",
-    "cfo": "Sets a market benchmark for proprietary content acquisition expenses."
-   },
-   "ask_team": {
-    "ceo": "How does Meta's $100 million licensing baseline change our publisher acquisition costs?",
-    "sales": "Are our network publishers using AI licensing precedents to demand higher revenue shares?",
-    "cfo": "What reserves do we need for content licensing expenses in programmatic ad tech?"
-   },
-   "outlet_count": 3,
-   "article_count": 3,
-   "sources": [
+   "perspectives": [
     {
-     "outlet": "FlipItMoney",
-     "title": "Meta pays over $100 million annually to license news content for AI, court says",
-     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQRElOb2dHZEJuTWg1YVFCWTVMLUptOTZHR0tzamVkeEduY21jemUwazZRbGRjdk8tdFdkcnFuQ1cxUE5yY2UydXRwOURrUWUtWjdXanZWSUhZQ1VqSGgwTTdVc1RZYTVWMG5LTVlqN0lKdlhCNzhHb2p3blR5dXlxOWt3UnNncEs2ZHdnckJXNzZPdWVSaFBDS1BWdEd6R05iYnNyUzF3NA?oc=5",
-     "published": "2026-12-25T12:53:00.000Z"
-    },
-    {
-     "outlet": "MLQ.ai",
-     "title": "Meta spends over $100 million a year licensing news for AI, filing says",
-     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPODZQYmZraHdWUGdUaWs0RHRxRFBwMzBIMmo1bkEwUkpHeWFLUEJPc0RsUURMSHlBYURvZG9PNTVaNHJnb2ZiSzBqcUFFcWVLR0N1eXdSQzNZU21Jckw0YVU5blNiWFlmbXhnNm5wMVdQS0ZwOTdjNXVWQ1NvZUVhLVEyenZucUplUWg5bzd5UDk3UTdv?oc=5",
-     "published": "2026-12-25T12:49:45.000Z"
-    },
-    {
-     "outlet": "Business Insider",
-     "title": "Meta is spending ‘somewhere north of $100 million’ a year to license news content for AI, court filing shows",
-     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZFBRaGl1TzhjVHNVWC1reDZTLXdUSUJ1TnhBU1p0UzFJMkNLQWpEMTdLakhrWWNRak1PSXJKV0psVkxkZ2MxS0d3YnNnUld2Y2VZSkFTRHlNaG5rQ3ZYVVZHdkV2UUlnR1NLeWxiMGVSb2IwbVFVUVBYRjMybW9ldTc2R19VamhPcE5LRWQ5S1kzVlNfUTFqdTF4TXNmdw?oc=5",
-     "published": "2026-12-25T11:23:00.000Z"
+     "stance": "for",
+     "who": "MarkHub24",
+     "text": "Advertisers shift budgets toward AI conversations and retail media.",
+     "cite": 1
     }
    ],
-   "is_bubble_candidate": false
-  },
-  {
-   "id": "s-2026-12-25-c210",
-   "headline": "The Trade Desk stock drops 59% in 2026 while Amazon shares gain 20.5%",
-   "one_liner": "The Trade Desk lost 59 percent in 2026 while Amazon gained 20.5 percent.",
-   "tldr": "The Trade Desk lost 59 percent in 2026 while Amazon gained 20.5 percent.",
-   "dek": "The Trade Desk lost 59 percent of its value in 2026 as Amazon gained 20.5 percent. This shift alters competitive dynamics in programmatic ad tech.",
-   "what_happened": [
+   "terms": [
     {
-     "text": "The Trade Desk lost 59 percent in 2026.",
-     "cites": [
-      1
-     ]
-    },
-    {
-     "text": "Amazon gained 20.5 percent in 2026.",
-     "cites": [
-      1
-     ]
+     "term": "Retail media",
+     "meaning": "Advertising space sold directly on retailer e-commerce websites and apps."
     }
    ],
-   "bullets": [
-    {
-     "text": "The Trade Desk lost 59 percent in 2026.",
-     "cites": [
-      1
-     ]
-    },
-    {
-     "text": "Amazon gained 20.5 percent in 2026.",
-     "cites": [
-      1
-     ]
-    }
-   ],
-   "numbers": [
-    {
-     "value": "59%",
-     "label": "The Trade Desk annual decline"
-    },
-    {
-     "value": "20.5%",
-     "label": "Amazon annual gain"
-    }
-   ],
-   "context": "Retail media networks and walled gardens capture larger shares of digital ad budgets, pressuring independent demand-side platforms.",
-   "before": "Investors evaluated ad-tech valuations amid shifting platform ad revenues and changing interest rates.",
-   "watch_next": "Review fourth-quarter earnings reports for retail media growth rates.",
-   "timeline": [
-    {
-     "date": "24 Dec 2026",
-     "text": "Annual performance figures show The Trade Desk down 59 percent and Amazon up 20.5 percent.",
-     "cites": [
-      1
-     ]
-    }
-   ],
-   "sides": [],
-   "perspectives": [],
-   "terms": [],
    "opinion_cites": [
     1
    ],
    "trend": "new",
    "why": {
-    "ceo": "Amazon's 20.5 percent gain against The Trade Desk's 59 percent drop signals agency dollars consolidating into retail walled gardens. Pivot our programmatic ad tech strategy to integrate more closely with retail media networks.",
-    "sales": "Advertisers shift budgets toward retail media platforms offering closed-loop attribution. Adjust pitches to highlight our publisher network reach against walled garden silos.",
-    "cfo": "Public market multiples for independent ad tech compress when major players drop 59 percent. Reassess our valuation models and capital allocation for programmatic ad tech investments."
+    "ceo": "Advertisers moving budgets to AI conversations require Media.net to integrate conversational ad units into publisher monetization lines.",
+    "sales": "Pitch retail media integration to agency clients requesting AI conversational placements.",
+    "cfo": "Monitor margin erosion in contextual display ads as budgets migrate to retail media networks."
    },
-   "topic": "Markets",
-   "iab": "Business & Finance",
-   "importance": 60,
+   "topic": "Ad tech",
+   "iab": "Advertising",
+   "importance": 85,
    "relevance": {
-    "ceo": 50,
-    "sales": 40,
+    "ceo": 85,
+    "sales": 95,
+    "cfo": 80
+   },
+   "novelty": 100,
+   "day": 1,
+   "new_today": null,
+   "consensus": "single-source",
+   "consensus_note": null,
+   "entities": [
+    "MarkHub24"
+   ],
+   "sentiment": "mixed",
+   "so_what": {
+    "ceo": "Budget shifts toward AI conversations threaten traditional contextual display ad share.",
+    "sales": "Advertisers demand integration with retail media and conversational AI ad placements.",
+    "cfo": "Revenue mix shifts toward retail media partners, altering publisher network margins."
+   },
+   "ask_team": {
+    "ceo": "What is our product roadmap for capturing AI conversation ad budgets?",
+    "sales": "How many clients have asked for retail media inventory this quarter?",
+    "cfo": "What are the margin differences between retail media monetization and our publisher network?"
+   },
+   "outlet_count": 1,
+   "article_count": 1,
+   "sources": [
+    {
+     "outlet": "MarkHub24",
+     "title": "Advertisers Shift Budgets Toward AI Conversations and Retail Media",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOVFVTYUhSRkVGTU1JYnRXWU5XZmV2eHdSQzR1eUhLX2Y4RjRFZ2pfY2ZfY3JBOHF4WHZvZ1NkVVBaVjFnSndqS3JMYXpCUXJFd0pLZDEwSVJDczAtSHl1Nk1PbmVqZ0xMU0FnNGtiTnZYQjdXNm5ONDNtdU05QjJtdl9hV1lyWkZ4RjdWcTBjWGVwb2RpUEtJQ1VITWVRUQ?oc=5",
+     "published": "2026-12-25T16:18:05.000Z"
+    }
+   ],
+   "is_bubble_candidate": false
+  },
+  {
+   "id": "s-2026-12-26-c210",
+   "headline": "Amazon Weighs Access for OpenAI and Meta Artificial Intelligence Agents to Shop Store",
+   "one_liner": "Amazon is in talks on 25 December 2026 to let OpenAI and Meta AI agents shop its store.",
+   "tldr": "Amazon is in talks on 25 December 2026 to let OpenAI and Meta AI agents shop its store.",
+   "dek": "Amazon discusses partnerships allowing OpenAI and Meta artificial intelligence agents to shop its store. The talks explore agentic commerce integration.",
+   "what_happened": [
+    {
+     "text": "Amazon reportedly weighs access for OpenAI and Meta agents to shop its store.",
+     "cites": [
+      1,
+      2,
+      3
+     ]
+    }
+   ],
+   "bullets": [
+    {
+     "text": "Amazon reportedly weighs access for OpenAI and Meta agents to shop its store.",
+     "cites": [
+      1,
+      2,
+      3
+     ]
+    }
+   ],
+   "numbers": [],
+   "context": "Artificial intelligence agents develop direct commerce capabilities, bypassing traditional search engines and retail interfaces.",
+   "before": "none",
+   "watch_next": null,
+   "timeline": [
+    {
+     "date": "25 Dec 2026",
+     "text": "Amazon discussed letting OpenAI and Meta AI agents shop its store.",
+     "cites": [
+      1,
+      2,
+      3
+     ]
+    }
+   ],
+   "sides": [],
+   "perspectives": [
+    {
+     "stance": "nuanced",
+     "who": "Emergent",
+     "text": "Amazon weighs access for OpenAI and Meta agents.",
+     "cite": 1
+    }
+   ],
+   "terms": [
+    {
+     "term": "AI agent",
+     "meaning": "Autonomous software that executes tasks and transactions on behalf of users."
+    }
+   ],
+   "opinion_cites": [
+    1,
+    2,
+    3
+   ],
+   "trend": "rising",
+   "why": {
+    "ceo": "Agentic shopping bypasses standard browser-based searches. Update the search ads syndicated through Yahoo and Bing strategy to capture agent traffic.",
+    "sales": "Offer brand clients positioning within conversational shopping agents developed by OpenAI and Meta.",
+    "cfo": "Model revenue risks to syndicated search if consumer queries migrate to closed AI agent platforms."
+   },
+   "topic": "Big Tech",
+   "iab": "Technology & Computing",
+   "importance": 80,
+   "relevance": {
+    "ceo": 85,
+    "sales": 70,
+    "cfo": 60
+   },
+   "novelty": 100,
+   "day": 1,
+   "new_today": null,
+   "consensus": "consistent",
+   "consensus_note": null,
+   "entities": [
+    "Amazon",
+    "OpenAI",
+    "Meta"
+   ],
+   "sentiment": "positive",
+   "so_what": {
+    "ceo": "AI agents reshape search and shopping traffic, impacting search ads syndicated through Yahoo and Bing.",
+    "sales": "Brands seek ad placements within OpenAI and Meta agent workflows rather than traditional web searches.",
+    "cfo": "Syndicated search revenue models face disruption if AI agents handle product discovery and purchasing."
+   },
+   "ask_team": {
+    "ceo": "How do we syndicate search ads into OpenAI and Meta shopping agents?",
+    "sales": "Are agency clients shifting performance budgets to AI agent platforms?",
+    "cfo": "What contingency plans exist for potential volume drops in Yahoo and Bing syndicated search?"
+   },
+   "outlet_count": 3,
+   "article_count": 3,
+   "sources": [
+    {
+     "outlet": "Emergent",
+     "title": "Amazon reportedly weighs access for OpenAI and Meta agents",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOTWZOQWxsbHU2MnJ5R25faGZCQW1zMWlvSG01RGo0cGgxVDQxOTVVRmI2UExHZUF1cC03czNfV2YwVDJ0WkNMMkVnU0M4Rnl4MmtyUVZ3cGYwS21KbTZ1alc2M0xGZzloTWpJRHlmLWZtLVVIei1McW5aTFEzV2RScQ?oc=5",
+     "published": "2026-12-25T17:43:09.000Z"
+    },
+    {
+     "outlet": "Arageek",
+     "title": "Amazon reportedly in talks to let OpenAI and Meta AI agents shop its store",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNX21rdi12YkVsYVBqa2xSUmp3VUFKcWNMSDlEQ0hVa0tCN0tDbkRkeUc2LVZ4ckF3aUk4N1pfajFzd3hNOWRtUzNldzJUTVY0UXhxcDdPN1lrVGdpVEF5X254bXFjaXdsZEJjOHk4eTdLa0NWMDRXSHBCUi1uSVZRclp0WHR0cnp4ZWM3MWlkWm90bFNzR0xtMFBSRnFXc0VFaGdF?oc=5",
+     "published": "2026-12-25T17:00:18.000Z"
+    },
+    {
+     "outlet": "The News International",
+     "title": "Amazon reportedly in talks with Meta and OpenAI over AI agent partnerships",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPUTZ0UEVjNGlXVzN5UDRkSXZ0ck5PZ192TGlHRzFmWjBuanVQNFVxWVVXSlhkTk1xSzV5MzhMaU9KTm0yWjFMZ3RjWDRmNDRQY1dhS0pKckNDVERIalFTUFA3MWE4bmFNRzlZOEY0M2RnNzZYX05MbkJpRW1MYUFXc21zbkU2M2ZQMHFHd3dhV3JCbVVieFo3Z29qZU9SS0JadGFQVE1KSnFTLWQ2eXIxM2RtU2JDeGfSAbMBQVVfeXFMTUVtMzg4dkhaZ2V3am0zaVR0Q1MzYWN0YzVWczM5elpBTEtSWlVRdThRNlFyUmx6QS0wLVhFYkRrSTdXbjd6bEc2amY1MmZhTUx4VTFqemctOFR4ak5oWWE5dE1rUlRGS211TmtELWF6VlhhSkJndTkzMEpWZ3AwMzJ6UHFLUlYtMzE5ZmhnWVhyX0ljbkZEb1ZSdkdqUGw0TXRFUGVQTGpHVkVvVGZiRThUX1E?oc=5",
+     "published": "2026-12-25T13:13:00.000Z"
+    }
+   ],
+   "is_bubble_candidate": false
+  },
+  {
+   "id": "s-2026-12-26-c366",
+   "headline": "OpenAI reports 181,000 to 185,000 advertisers on ChatGPT Ads as US growth stalls",
+   "one_liner": "OpenAI reached between 181,000 and 185,000 advertisers on ChatGPT Ads by 25 December 2026.",
+   "tldr": "OpenAI reached between 181,000 and 185,000 advertisers on ChatGPT Ads by 25 December 2026.",
+   "dek": "OpenAI crosses 180,000 advertisers on ChatGPT Ads, but domestic expansion slows. This shift impacts competitive ad spend across search syndication.",
+   "what_happened": [
+    {
+     "text": "WeRSM reported on 25 December 2026 that ChatGPT Ads reached 181,000 advertisers while US growth stalled.",
+     "cites": [
+      1
+     ]
+    },
+    {
+     "text": "MarkHub24 reported on 24 December 2026 that ChatGPT Ads surpassed 185,000 advertisers amid stalling growth.",
+     "cites": [
+      2
+     ]
+    }
+   ],
+   "bullets": [
+    {
+     "text": "WeRSM reported on 25 December 2026 that ChatGPT Ads reached 181,000 advertisers while US growth stalled.",
+     "cites": [
+      1
+     ]
+    },
+    {
+     "text": "MarkHub24 reported on 24 December 2026 that ChatGPT Ads surpassed 185,000 advertisers amid stalling growth.",
+     "cites": [
+      2
+     ]
+    }
+   ],
+   "numbers": [
+    {
+     "value": "181,000",
+     "label": "Advertisers (WeRSM)"
+    },
+    {
+     "value": "185,000",
+     "label": "Advertisers (MarkHub24)"
+    },
+    {
+     "value": "25 Dec 2026",
+     "label": "Report date"
+    }
+   ],
+   "context": "OpenAI scales its advertising platform to monetize conversational search traffic, competing directly with traditional search syndication networks.",
+   "before": "OpenAI launched conversational ad units to capture search and display budgets.",
+   "watch_next": "Track OpenAI publisher network announcements in Q1 2027.",
+   "timeline": [
+    {
+     "date": "24 Dec 2026",
+     "text": "MarkHub24 reported ChatGPT Ads passed 185,000 advertisers with stalled growth.",
+     "cites": [
+      2
+     ]
+    },
+    {
+     "date": "25 Dec 2026",
+     "text": "WeRSM reported ChatGPT Ads reached 181,000 advertisers.",
+     "cites": [
+      1
+     ]
+    }
+   ],
+   "sides": [],
+   "perspectives": [
+    {
+     "stance": "nuanced",
+     "who": "WeRSM",
+     "text": "Advertiser count hits 181,000, but domestic expansion slows.",
+     "cite": 1
+    }
+   ],
+   "terms": [
+    {
+     "term": "ChatGPT Ads",
+     "meaning": "Sponsored placements delivered within conversational AI interactions."
+    }
+   ],
+   "opinion_cites": [],
+   "trend": "new",
+   "why": {
+    "ceo": "OpenAI captures enterprise marketing spend through conversational interfaces, threatening our search ads syndicated through the Yahoo/Bing network. Audit publisher acquisition metrics and prepare defensive positioning against conversational ad formats.",
+    "sales": "Advertisers test generative AI placements, diverting budgets away from standard publisher network inventory. Highlight our deterministic publisher reach to clients testing early AI channels.",
+    "cfo": "Stalling US growth in conversational ads signals potential customer acquisition cost spikes for rivals. Model potential yield impacts on search syndication revenue if AI ad adoption plateaus."
+   },
+   "topic": "Ad tech",
+   "iab": "Advertising",
+   "importance": 80,
+   "relevance": {
+    "ceo": 85,
+    "sales": 90,
+    "cfo": 75
+   },
+   "novelty": 100,
+   "day": 1,
+   "new_today": null,
+   "consensus": "consistent",
+   "consensus_note": "Sources confirm advertiser milestone alongside domestic growth slowdown.",
+   "entities": [
+    "OpenAI",
+    "WeRSM",
+    "MarkHub24"
+   ],
+   "sentiment": "mixed",
+   "so_what": {
+    "ceo": "Search syndication faces new competitive pressure as AI chat platforms capture brand budgets.",
+    "sales": "Pitch direct value against conversational ad platforms hitting growth limits in the US.",
+    "cfo": "Monitor publisher yield fluctuations if brand dollars shift toward generative AI interfaces."
+   },
+   "ask_team": {
+    "ceo": "What percentage of our top 50 advertisers ran tests on conversational AI ad units this quarter?",
+    "sales": "Which client categories reallocated search budgets to ChatGPT Ads in December?",
+    "cfo": "How do publisher CPMs on syndicated search compare against reported AI ad unit pricing?"
+   },
+   "outlet_count": 2,
+   "article_count": 2,
+   "sources": [
+    {
+     "outlet": "WeRSM",
+     "title": "ChatGPT Ads Reach 181,000 Advertisers, but US Growth Has Stalled",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBpV2w4TFhtM0drd2FBM1JmVEpEd1RxVUVWeFo2Vzl6WUlIaGRlMFZzZFAydXphWkZBZjlVR0ZMODd3WTg3bFVEMFY1dUpFLThGZlJUQTIzUEVxWXFya1FEUG1vRUFjQUlZdzB3?oc=5",
+     "published": "2026-12-25T17:19:48.000Z"
+    },
+    {
+     "outlet": "MarkHub24",
+     "title": "Chat GPT Ads has passed 185,000 advertisers, though growth has stalled",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOZlI0d1VfWGhLSFE0eWpQRk9KaVhoQ2VRNWUxOTk1ODFSb0ZLQ1hBbzF6dm5FdVlTWnNOWXRqdnFkakR2bW94Y3VmUkZ5eDNZU0ZpNnlVamdPbmpGeDFHMTZfZDY2ZDdjaDJqSlJlRDRfZFJncjlFVWpkdEpMNG9hZzJwQ1pLWktqOWNwczlCVlktOFdZMEJCeVdOVlhKNHpBT3c?oc=5",
+     "published": "2026-12-24T14:35:44.000Z"
+    }
+   ],
+   "is_bubble_candidate": false
+  },
+  {
+   "id": "s-2026-12-26-c21",
+   "headline": "Google clarifies AI-agent policy to confirm no blanket ban on Google Ads",
+   "one_liner": "Google published an AI-agent policy on 25 December 2026 clarifying that automated tools face no blanket ban.",
+   "tldr": "Google published an AI-agent policy on 25 December 2026 clarifying that automated tools face no blanket ban.",
+   "dek": "Google issues an AI-agent policy clarification. This update preserves ad delivery paths for automated tools.",
+   "what_happened": [
+    {
+     "text": "WeRSM reported on 25 December 2026 that Google's AI-agent policy does not ban Google Ads entirely.",
+     "cites": [
+      1
+     ]
+    }
+   ],
+   "bullets": [
+    {
+     "text": "WeRSM reported on 25 December 2026 that Google's AI-agent policy does not ban Google Ads entirely.",
+     "cites": [
+      1
+     ]
+    }
+   ],
+   "numbers": [
+    {
+     "value": "25 Dec 2026",
+     "label": "Report date"
+    }
+   ],
+   "context": "Automated agents increasingly manage bidding, campaign setup, and user interactions across major ad exchanges.",
+   "before": "Industry observers debated whether automated AI agents would violate platform terms of service for ad placement.",
+   "watch_next": "Review Google policy enforcement updates scheduled for January 2027.",
+   "timeline": [
+    {
+     "date": "25 Dec 2026",
+     "text": "WeRSM detailed Google's AI-agent policy clarification.",
+     "cites": [
+      1
+     ]
+    }
+   ],
+   "sides": [],
+   "perspectives": [
+    {
+     "stance": "nuanced",
+     "who": "WeRSM",
+     "text": "Google establishes clear rules rather than outright prohibition for automated ad interactions.",
+     "cite": 1
+    }
+   ],
+   "terms": [
+    {
+     "term": "AI-agent policy",
+     "meaning": "Platform rules governing automated software acting on behalf of users."
+    }
+   ],
+   "opinion_cites": [],
+   "trend": "new",
+   "why": {
+    "ceo": "Google's formal stance on automated agents legitimizes programmatic ad tech workflows across major ecosystems. Ensure our automated buying tools align strictly with the updated policy parameters.",
+    "sales": "Agencies deploying automated campaign tools can maintain spending without fear of immediate account suspension. Reinforce trust with programmatic clients relying on automated execution.",
+    "cfo": "Regulatory clarity on automated agents protects programmatic ad tech revenue streams from sudden policy-driven disruptions."
+   },
+   "topic": "Ad tech",
+   "iab": "Advertising",
+   "importance": 75,
+   "relevance": {
+    "ceo": 80,
+    "sales": 85,
     "cfo": 70
    },
    "novelty": 100,
    "day": 1,
    "new_today": null,
    "consensus": "single-source",
-   "consensus_note": "Market data reports identical stock return figures.",
+   "consensus_note": "Reporting confirms the policy permits controlled automated agent usage.",
    "entities": [
-    "The Trade Desk",
-    "Amazon"
+    "Google",
+    "WeRSM"
    ],
-   "sentiment": "mixed",
+   "sentiment": "positive",
    "so_what": {
-    "ceo": "Validates retail media dominance over independent programmatic ad tech platforms.",
-    "sales": "Shifts agency spend toward retail media networks and away from open web buyers.",
-    "cfo": "Reflects valuation compression for independent ad-tech players impacting multiples."
+    "ceo": "Programmatic ad tech benefits from clear rules governing automated bidding and agent-driven inventory access.",
+    "sales": "Assure agency clients that automated campaign management tools comply with primary search platforms.",
+    "cfo": "No immediate cost or margin impact from platform policy clarifications."
    },
    "ask_team": {
-    "ceo": "How do we capture budgets migrating from independent platforms to Amazon?",
-    "sales": "Which enterprise clients are actively shifting ad spend from independent DSPs to retail networks?",
-    "cfo": "What valuation discount does public market sentiment apply to our programmatic ad tech peers?"
+    "ceo": "Does our programmatic ad tech stack require any workflow adjustments under Google's agent guidelines?",
+    "sales": "Are agencies asking about automated agent compliance for campaigns running on our publisher network?",
+    "cfo": "What share of our programmatic traffic originates from automated buying agents?"
    },
    "outlet_count": 1,
    "article_count": 1,
    "sources": [
     {
-     "outlet": "TIKR.com",
-     "title": "The Trade Desk Lost 59% in 2026 While Amazon Gained 20.5%. Is It Time to Sell, or Load Up?",
-     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNQlZUNUU2X2NvbXFCZVhtTV81NUtxekJBOE9kMjZBSHVPRXdreXg1aGttaU9mUEhpaU1XNlY5eHRtd2ZFMG5tejIxNHdTQTJyVTJhRGJfT2lydDZLT21zN2NmakpPbmJYM1E5SnpfU1JQdEliaWl4Q01rbzhfZGdGNXJQdGpGck1VZ09wQjNKbVdxek1kU0FRN0hPWHRXNUc4Tk5admNQQ3VHT2doOFRkZw?oc=5",
-     "published": "2026-12-24T20:14:20.000Z"
+     "outlet": "WeRSM",
+     "title": "Google’s AI-Agent Policy Is Not a Blanket Ban on Google Ads",
+     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1MSUQwZl9fbnpWMTVXX3lONHYtZ1IxSzVGMUpUZEp0RU1WSEVqblRtLTFsNnhUTElNYlRHOTlGQVFITG51Nkt1NVJhWXZnQlNpc1R3Vl9nb2w0UXNYQ0RLLThRQmRScXl2bVJJeTBIR0kwd1hyeEtr?oc=5",
+     "published": "2026-12-25T19:41:01.000Z"
     }
    ],
    "is_bubble_candidate": false
   },
   {
-   "id": "s-2026-12-25-c242",
-   "headline": "Meta Muse Video 2 fuels circular dead internet of automated artificial intelligence advertising",
-   "one_liner": "Meta releases Muse Video 2 to generate automated artificial intelligence video ads.",
-   "tldr": "Meta releases Muse Video 2 to generate automated artificial intelligence video ads.",
-   "dek": "Meta releases Muse Video 2, generating criticism over automated synthetic advertising. This tool expands synthetic media creation across social feeds.",
+   "id": "s-2026-12-26-c382",
+   "headline": "Search News Buzz recaps Google publisher contract disputes and new AI ad formats",
+   "one_liner": "Search Engine Roundtable published a video recap on 25 December 2026 covering publisher contracts and AI ad formats.",
+   "tldr": "Search Engine Roundtable published a video recap on 25 December 2026 covering publisher contracts and AI ad formats.",
+   "dek": "Search industry recaps highlight publisher contract disputes and AI ad formats. These updates alter search syndication dynamics.",
    "what_happened": [
     {
-     "text": "Meta released Muse Video 2 to generate artificial intelligence video advertisements.",
+     "text": "Search Engine Roundtable released a video recap on 25 December 2026 detailing Google's publisher contract issues and AI ad formats.",
      "cites": [
-      1,
-      2
+      1
      ]
     },
     {
-     "text": "Industry observers report Meta created a circular dead internet of automated artificial intelligence ads.",
+     "text": "Howl.link published a companion video on 25 December 2026 covering Google's contract with the web and AI visibility abuse.",
      "cites": [
       2
      ]
@@ -2073,14 +1463,13 @@
    ],
    "bullets": [
     {
-     "text": "Meta released Muse Video 2 to generate artificial intelligence video advertisements.",
+     "text": "Search Engine Roundtable released a video recap on 25 December 2026 detailing Google's publisher contract issues and AI ad formats.",
      "cites": [
-      1,
-      2
+      1
      ]
     },
     {
-     "text": "Industry observers report Meta created a circular dead internet of automated artificial intelligence ads.",
+     "text": "Howl.link published a companion video on 25 December 2026 covering Google's contract with the web and AI visibility abuse.",
      "cites": [
       2
      ]
@@ -2088,17 +1477,17 @@
    ],
    "numbers": [
     {
-     "value": "2",
-     "label": "Muse Video version"
+     "value": "25 Dec 2026",
+     "label": "Recap release date"
     }
    ],
-   "context": "Generative video tools lower production costs for marketers while raising concerns about content quality and inventory authenticity on publisher networks.",
-   "before": "Platforms deployed early generative video models for basic promotional content creation.",
-   "watch_next": null,
+   "context": "Publishers depend on search engine referral traffic and ad syndication revenue, facing disruption from AI-driven search overviews.",
+   "before": "Publishers raised concerns regarding Google's changing search result layouts and contractual terms.",
+   "watch_next": "Evaluate Google search algorithm updates in January 2027.",
    "timeline": [
     {
-     "date": "24 Dec 2026",
-     "text": "Reports highlight Meta Muse Video 2 driving automated synthetic ad generation.",
+     "date": "25 Dec 2026",
+     "text": "Search Engine Roundtable and Howl.link published video recaps on search ecosystem changes.",
      "cites": [
       1,
       2
@@ -2108,67 +1497,362 @@
    "sides": [],
    "perspectives": [
     {
-     "stance": "against",
-     "who": "404 Media",
-     "text": "Characterizes AI advertising output as a circular dead internet phenomenon.",
-     "cite": 2
+     "stance": "nuanced",
+     "who": "Search Engine Roundtable",
+     "text": "Google alters contract terms and search features, impacting publisher visibility and monetization.",
+     "cite": 1
     }
    ],
-   "terms": [],
+   "terms": [
+    {
+     "term": "AI visibility abuse",
+     "meaning": "Manipulation of search engines using AI-generated content to capture organic rankings."
+    }
+   ],
    "opinion_cites": [
     1,
     2
    ],
    "trend": "new",
    "why": {
-    "ceo": "Meta's Muse Video 2 floods ad inventory with low-cost synthetic video, degrading user trust in web ecosystems. Enforce strict content quality guidelines across our publisher network to protect contextual display integrity.",
-    "sales": "Advertisers dealing with synthetic ad fatigue need trusted, human-verified environments. Pitch our publisher network as a premium alternative to automated social feeds.",
-    "cfo": "Automated video generation reduces ad production expenses but risks diminishing inventory value. Track yield metrics on our contextual display ads to detect any pricing erosion from synthetic inventory surplus."
+    "ceo": "Strained publisher relations across search ecosystems affect our publisher network as content creators seek alternative monetization. Strengthen direct publisher partnerships to insulate our supply inventory.",
+    "sales": "Publishers feel squeezed by changing search contracts and AI visibility shifts, making them receptive to diversified monetization. Pitch our contextual display ads as an alternative revenue stream.",
+    "cfo": "Publisher instability directly threatens our publisher network margins if supply sources experience traffic declines."
    },
    "topic": "AI & search",
-   "iab": "Technology & Computing",
-   "importance": 50,
+   "iab": "Advertising",
+   "importance": 70,
    "relevance": {
-    "ceo": 40,
-    "sales": 40,
-    "cfo": 30
+    "ceo": 75,
+    "sales": 80,
+    "cfo": 60
    },
    "novelty": 100,
    "day": 1,
    "new_today": null,
    "consensus": "consistent",
-   "consensus_note": "Reports agree on the function and reception of Muse Video 2.",
+   "consensus_note": "Analysts agree publisher relations and AI formats remain contentious.",
    "entities": [
-    "Meta"
+    "Google",
+    "Search Engine Roundtable",
+    "Howl.link"
    ],
    "sentiment": "negative",
    "so_what": {
-    "ceo": "Synthetic ad proliferation alters the quality standards required across our publisher network.",
-    "sales": "Brands seeking human-verified inventory can differentiate campaigns from synthetic ad clutter.",
-    "cfo": "Low-cost AI video generation may compress ad production margins for creative agencies."
+    "ceo": "Publisher network monetization faces headwinds as search engines alter contracts and content visibility rules.",
+    "sales": "Address publisher concerns regarding referral traffic volatility during client renewals.",
+    "cfo": "Monitor publisher churn risks tied to disputed contracts and shifting search traffic."
    },
    "ask_team": {
-    "ceo": "What automated filters do we use to block synthetic AI ads from our publisher network?",
-    "sales": "Can we package human-verified inventory as a premium offering against AI-generated ad clutter?",
-    "cfo": "Do synthetic ad tools impact CPM pricing on our contextual display inventory?"
+    "ceo": "How do Google's contract shifts impact publisher retention across our network?",
+    "sales": "What publisher objections are surfacing regarding search traffic changes during contract discussions?",
+    "cfo": "What is our exposure if top publisher partners experience traffic drops from AI search features?"
    },
    "outlet_count": 2,
    "article_count": 2,
    "sources": [
     {
-     "outlet": "AI Weekly",
-     "title": "Meta's Muse Video 2 Fuels 'Circular Dead Internet' of AI Ads",
-     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQZHZCT1Z2dU9DZmtkWUFkQW1JWTlReURxc2JGaGYwMS1fbHlGV0JrcjRGOUFvS1BmS1ZOSEZ2blVxZEx1RVJMWkJIcDRsdVR4a0xYcVpZYTc0WXIybThfRF9CaUJPR3M2VUdKWVZTUFllM2h3ajZCcWV5M3JjZVdRc0RtWTRwVlhkWDlrRg?oc=5",
-     "published": "2026-12-24T19:58:41.000Z"
+     "outlet": "Search Engine Roundtable",
+     "title": "Search News Buzz Video Recap: Google's Broken Contract With The Web, AI Visibility Abuse, New AI Ad Formats & Christmas Spirit Search Features",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5iRGFvUll0ZkwybFVTWmRBR2tCb3BoSzhHb0tsa0FVRl9tU0JoeEdjYjRacGNrZk55dFZvTGhLNGduQUoxNUI2aDBuOTdBMWhxbjRnWUM4cUZDNkJWNWF3MUxfQzZPaHc?oc=5",
+     "published": "2026-12-25T13:01:00.000Z"
     },
     {
-     "outlet": "404 Media",
-     "title": "Meta Has Created a Circular Dead Internet of AI Advertising Hell",
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPX2tCLU9LSGlsblFUcVVGV0FjZXFwWjlWR2t0N3l1RDlnRUlROVVYb1JOMVhna1lvSjJIQ280ODZaUVBlQll0T0pDVEJ2MTliZW9UYUVqd2hLZFpzOGF0UENpNVZwT0VzVFZwZFNNREtTc28xeHRYRmc1eHBXSnVMSHZGV1dlMG9EcV9CNWV3Q3dDU28?oc=5",
-     "published": "2026-12-24T14:00:52.000Z"
+     "outlet": "Howl.link",
+     "title": "Google’s Broken Contract With The Web, AI Visibility Abuse, New AI Ad Formats & Christmas Spirit - YouTube",
+     "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9EWVY4V29EZ0w4cnEtbUVOMV9MUVBYRjUzZ2Z3QVNhaGs0V2E0azNPT3dPSFJWcG1nSnRZ?oc=5",
+     "published": "2026-12-25T12:59:02.000Z"
     }
    ],
-   "is_bubble_candidate": true
+   "is_bubble_candidate": false
+  },
+  {
+   "id": "s-2026-12-24-c702",
+   "headline": "Trump criticizes Federal Reserve rate hikes as national debt interest costs mount",
+   "one_liner": "Donald Trump criticized Federal Reserve interest rate hikes on 24 December 2026, citing $245 billion in debt interest.",
+   "tldr": "Donald Trump criticized Federal Reserve interest rate hikes on 24 December 2026, citing $245 billion in debt interest.",
+   "dek": "Donald Trump labels the Federal Reserve America's biggest problem following December rate increases. This friction influences macroeconomic borrowing costs into 2027.",
+   "what_happened": [
+    {
+     "text": "Cryptonews.net reported on 24 December 2026 that Donald Trump criticized the Federal Reserve over interest rate hikes.",
+     "cites": [
+      1
+     ]
+    },
+    {
+     "text": "24/7 Wall St. reported on 24 December 2026 that interest on the national debt cost $245 billion in the prior two months.",
+     "cites": [
+      3
+     ]
+    },
+    {
+     "text": "International Business Times UK reported on 24 December 2026 that Trump called the Fed America's biggest problem after the December hike.",
+     "cites": [
+      4
+     ]
+    }
+   ],
+   "bullets": [
+    {
+     "text": "Cryptonews.net reported on 24 December 2026 that Donald Trump criticized the Federal Reserve over interest rate hikes.",
+     "cites": [
+      1
+     ]
+    },
+    {
+     "text": "24/7 Wall St. reported on 24 December 2026 that interest on the national debt cost $245 billion in the prior two months.",
+     "cites": [
+      3
+     ]
+    },
+    {
+     "text": "International Business Times UK reported on 24 December 2026 that Trump called the Fed America's biggest problem after the December hike.",
+     "cites": [
+      4
+     ]
+    }
+   ],
+   "numbers": [
+    {
+     "value": "$245 Billion",
+     "label": "National debt interest (2 months)"
+    },
+    {
+     "value": "24 Dec 2026",
+     "label": "Statement date"
+    }
+   ],
+   "context": "Federal Reserve interest rate decisions dictate corporate borrowing costs, advertising budgets, and broader capital market liquidity.",
+   "before": "The Federal Reserve adjusted interest rates in December, sparking public debate over macroeconomic monetary policy and debt servicing costs.",
+   "watch_next": null,
+   "timeline": [
+    {
+     "date": "24 Dec",
+     "text": "US President Trump criticized Federal Reserve interest rate hikes on 24 December, calling the central bank America's biggest problem.",
+     "cites": []
+    },
+    {
+     "date": "24 Dec 2026",
+     "text": "Donald Trump criticized Federal Reserve rate hikes, calling the central bank America's biggest problem.",
+     "cites": [
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "date": "25 Dec",
+     "text": "US President Trump criticized Federal Reserve interest rate hikes on 24 December, calling the central bank America's biggest problem.",
+     "cites": []
+    },
+    {
+     "date": "25 Dec 2026",
+     "text": "Media outlets continued coverage of political pushback against Federal Reserve monetary tightening.",
+     "cites": [
+      1
+     ]
+    }
+   ],
+   "sides": [],
+   "perspectives": [
+    {
+     "stance": "against",
+     "who": "Donald Trump",
+     "text": "The Federal Reserve is America's biggest problem due to rate hikes and debt costs.",
+     "cite": 1
+    }
+   ],
+   "terms": [
+    {
+     "term": "Federal Reserve",
+     "meaning": "The central bank of the United States managing monetary policy and interest rates."
+    }
+   ],
+   "opinion_cites": [],
+   "trend": "fading",
+   "why": {
+    "ceo": "Persistently high interest rates driven by Federal Reserve policy impact macroeconomic liquidity, filtering down to advertiser budgets in search ads syndicated through the Yahoo/Bing network. Review operating cash reserves against sustained high borrowing costs.",
+    "sales": "Advertisers facing elevated debt servicing costs scrutinize marketing ROI more closely. Emphasize performance-based attribution in contextual display ads to protect deal sizes.",
+    "cfo": "National debt interest costs reaching $245 billion over two months signal broader fiscal tightening. Model cash flow impacts under a higher-for-longer interest rate scenario through 2027."
+   },
+   "topic": "Macro",
+   "iab": "Business & Finance",
+   "importance": 75,
+   "relevance": {
+    "ceo": 80,
+    "sales": 40,
+    "cfo": 85
+   },
+   "novelty": 65,
+   "day": 3,
+   "new_today": "Added specific national debt interest figures totaling $245 billion over two months.",
+   "consensus": "consistent",
+   "consensus_note": "Reports consistently document political criticism directed at Federal Reserve rate policy.",
+   "entities": [
+    "Donald Trump",
+    "Federal Reserve",
+    "Cryptonews.net",
+    "24/7 Wall St."
+   ],
+   "sentiment": "negative",
+   "so_what": {
+    "ceo": "Macroeconomic rate policy volatility impacts advertiser capital allocation and digital ad spend across all business lines.",
+    "sales": "Prepare for advertiser budget caution if high borrowing costs constrain corporate marketing outlays.",
+    "cfo": "Higher interest rates increase debt servicing expenses and influence foreign exchange volatility."
+   },
+   "ask_team": {
+    "ceo": "How do current interest rate forecasts alter our M&A and capital expenditure plans for 2027?",
+    "sales": "Are enterprise clients citing macro rate pressures when negotiating Q1 advertising commitments?",
+    "cfo": "What is our net interest income exposure given ongoing Federal Reserve rate levels?"
+   },
+   "outlet_count": 4,
+   "article_count": 4,
+   "sources": [
+    {
+     "outlet": "Cryptonews.net",
+     "title": "Trump Blasts Fed as 'Biggest Problem,' Not China, Over Hikes",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1HaTBCcjM3QTlQZ2FjWU1veFl5dlN5MGExdjQ2azdJU0I4di1sOTNJTG1JcF9aVDl6VUVXaER2cjVDRndMSTJ6UnRCdFVQOW01TTN2WVBYcno?oc=5",
+     "published": "2026-12-24T22:15:35.000Z"
+    },
+    {
+     "outlet": "AL.com",
+     "title": "Trump says this US institution is America’s ‘biggest problem’ — not China",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPWTFPaVNPb1JhclZnS2YtTVpwek1qb0l4LXlHZXdsSW1QY1JaQkRhZDF6WjVhbDdkRGE0bFI3dzNPWENjX2NaNDZUY2ZtdmtVUEwyTGZvRkZBNWtBaU9UdW85bHJTN0lQMnVFdjAySUZBbDh5MmxLWGVhLXhqUW9ZMjRiVkVZUWx2UEdsZGxPZThZaEQzN2FmY2w4VDNXNDJPOFRGZVZxUEtDVlpNNmc?oc=5",
+     "published": "2026-12-24T19:35:00.000Z"
+    },
+    {
+     "outlet": "24/7 Wall St.",
+     "title": "Trump Says 'The Biggest Problem We Have Isn't China, It's the Fed' As Interest on the National Debt Costs $245 Billion in Last Two Months Alone",
+     "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOLVB3a09va3FXdXJjekRqelQzY2pON3ZoejFpQXpqaEFYdlMyRXJfQVIzQmxoMHAyRWFfVTJBdGpySUR1MWJwMGJKdFNZNHZjMTlkTER0ZVNZc2x0NVJTSUxta3ZweXc0UVVwYW9Ua2Y5SFN5cVNaa2x0cTd5UmowbTVvRnpFdmttVFdsaFM1d1NiZ0FKYU0yQVY3SXBFRGxLaEVnSlZLT1hydzVXTjA0aUNkQWctelAwdHZKQUNsRXJibXN1b21VYnJBU0lVQlFfU0JnbmRsdXlNUlVkZVpNTGl0ZEdLV19DMENDdHlfMmZwWXRaNTFzcHd0ako2Rl8xZmp0UV9valYzOFFEWmc?oc=5",
+     "published": "2026-12-24T12:33:00.000Z"
+    },
+    {
+     "outlet": "International Business Times UK",
+     "title": "Donald Trump Calls Fed, Not China, the 'Biggest Problem' Facing America After December Interest Rate Hike",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE4zMnVleXlWb0xaSWkyYnA0cFVBWmpOTFFWSXpCUGttUjlzazBZTEh2TElHekJjdTV1RkVaaFhUcEkyQkt2V2NoZktvLUx6VHhOSFhRd291c2NlVlJ1WkVNYnJ1TDdzbl9HOU04YVJSS1kyZUZTSTFUVzJnSmg?oc=5",
+     "published": "2026-12-24T12:15:21.000Z"
+    }
+   ],
+   "is_bubble_candidate": false
+  },
+  {
+   "id": "s-2026-12-26-c151",
+   "headline": "Magnite shares climb 5.2% on 24 Dec as advertising stocks catch year-end bids",
+   "one_liner": "Magnite shares gained 5.2% on 24 Dec as advertising stocks caught year-end bids.",
+   "tldr": "Magnite shares gained 5.2% on 24 Dec as advertising stocks caught year-end bids.",
+   "dek": "Magnite shares rose 5.2% on 24 Dec in a year-end ad sector rally. This move changes trading momentum for programmatic ad tech firms.",
+   "what_happened": [
+    {
+     "text": "Magnite shares climbed 5.2% on 24 Dec as advertising stocks caught year-end bids.",
+     "cites": [
+      2
+     ]
+    },
+    {
+     "text": "Magnite shares advanced 6% on 24 Dec during year-end trading activity.",
+     "cites": [
+      1
+     ]
+    }
+   ],
+   "bullets": [
+    {
+     "text": "Magnite shares climbed 5.2% on 24 Dec as advertising stocks caught year-end bids.",
+     "cites": [
+      2
+     ]
+    },
+    {
+     "text": "Magnite shares advanced 6% on 24 Dec during year-end trading activity.",
+     "cites": [
+      1
+     ]
+    }
+   ],
+   "numbers": [
+    {
+     "value": "5.2%",
+     "label": "Share price increase"
+    },
+    {
+     "value": "6%",
+     "label": "Share price advance"
+    }
+   ],
+   "context": "Magnite operates as a sell-side advertising platform, competing in programmatic ad tech markets alongside publisher monetization services.",
+   "before": "Magnite traded without notable year-end sector momentum.",
+   "watch_next": "Track Q4 earnings releases for programmatic ad tech providers in February 2027.",
+   "timeline": [
+    {
+     "date": "24 Dec 2026",
+     "text": "Magnite shares climbed 5.2% to 6% in year-end trading.",
+     "cites": [
+      1,
+      2
+     ]
+    }
+   ],
+   "sides": [],
+   "perspectives": [],
+   "terms": [
+    {
+     "term": "Magnite",
+     "meaning": "A publicly traded sell-side advertising platform for programmatic ad tech."
+    }
+   ],
+   "opinion_cites": [],
+   "trend": "new",
+   "why": {
+    "ceo": "Public market revaluations of programmatic ad tech peers shift competitive dynamics for Media.net's publisher monetization business. Review competitive positioning against public sell-side platforms.",
+    "sales": "Higher stock valuations for programmatic peers signal buyer confidence that affects publisher contract negotiations. Audit publisher payout terms against competitor rates.",
+    "cfo": "Equity price increases lower the cost of issuing stock for M&A in programmatic ad tech. Model potential dilution thresholds for strategic transactions."
+   },
+   "topic": "Ad tech",
+   "iab": "Business & Finance",
+   "importance": 70,
+   "relevance": {
+    "ceo": 60,
+    "sales": 70,
+    "cfo": 80
+   },
+   "novelty": 100,
+   "day": 1,
+   "new_today": null,
+   "consensus": "consistent",
+   "consensus_note": "Sources agree on share price gains.",
+   "entities": [
+    "Magnite",
+    "NASDAQ"
+   ],
+   "sentiment": "positive",
+   "so_what": {
+    "ceo": "Programmatic ad tech valuations rise, impacting market sentiment across publisher monetization platforms.",
+    "sales": "Publisher clients evaluate platform partner stability amid shifting public valuations.",
+    "cfo": "Public equity repricing alters cost of capital for programmatic ad tech acquisitions."
+   },
+   "ask_team": {
+    "ceo": "How do Magnite's valuation multiples affect our publisher monetization strategy?",
+    "sales": "Are publishers demanding better revenue shares given public ad tech rallies?",
+    "cfo": "Does this public equity movement open opportunities for programmatic asset acquisitions?"
+   },
+   "outlet_count": 2,
+   "article_count": 2,
+   "sources": [
+    {
+     "outlet": "kalkine.ca",
+     "title": "Magnite (NASDAQ:MGNI) Advances 6% as Advertising Shares Catch Year-End Bid",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQQm5XQ0l3MWk1azc3UjViY1UtOF9nS2NMdXg5UDc0eG1hN1dlUHJBRGdRYkVTSFNQZzhKN2RzMS1WaXFTY2huaGczeDN0NlUtSTEzRTYzVnVmWTc1VHhMQ3k3ZlphdDZsbDR4VlQ2VWxjRzJlTS1UbFk0VUZVczBnaFhSM3ZoY2h4T0Q1T29HV1U1Y2ctRWJaZ0h0X3NvTFEzLUhvdm5GVXI?oc=5",
+     "published": "2026-12-24T20:07:00.000Z"
+    },
+    {
+     "outlet": "MarketBeat",
+     "title": "Magnite (NASDAQ:MGNI) Shares Climb 5.2% - Still a Buy?",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNeGNKZkt3RjZmSXpUOHBKc0E5Nm5UY3RsQmUzTzlsMnlITGozaUpYV2hWZmo5eDdKQkg2MWNudHVSdWdWOXNKNHRCTzFMT0NHS2tUQnJkRGdOY3ZnaWxBX2xrak5ZeGZnMUJialp1blRMazNCRW1kNDV1aWc2cC1XeDhVVmNaeGtYOUt2SEZxaC1YLU5TeW95SmNUM0d5dWxDMTBfdFJESm1XU00?oc=5",
+     "published": "2026-12-24T16:48:57.000Z"
+    }
+   ],
+   "is_bubble_candidate": false
   }
  ]
 }

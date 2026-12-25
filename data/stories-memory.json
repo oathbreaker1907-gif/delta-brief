@@ -94,140 +94,6 @@
   "last_seen": "2026-12-18"
  },
  {
-  "id": "s-2026-12-04-c539",
-  "headline": "The European Union finalizes AWS and Azure gatekeeper designations under the Digital Markets Act.",
-  "tldr": "The European Union designated Amazon Web Services and Microsoft Azure as DMA gatekeepers on 9 Dec 2026.",
-  "terms": [
-   "digital_markets",
-   "markets_act",
-   "aws_azure",
-   "azure",
-   "markets",
-   "act",
-   "designates",
-   "gatekeepers",
-   "digital",
-   "aws",
-   "act_now",
-   "now_aws"
-  ],
-  "events": [
-   {
-    "date": "4 Dec",
-    "text": "The European Union targeted Amazon and Microsoft cloud services for DMA gatekeeper status on 3 Dec 2026.",
-    "cites": []
-   },
-   {
-    "date": "5 Dec",
-    "text": "The European Union designated Amazon and Microsoft cloud services for DMA gatekeeper status on 3 Dec 2026.",
-    "cites": []
-   },
-   {
-    "date": "9 Dec",
-    "text": "The European Union officially finalized the AWS and Azure gatekeeper designations on 9 Dec 2026, triggering a strict six-month compliance window.",
-    "cites": []
-   },
-   {
-    "date": "10 Dec",
-    "text": "The European Union officially finalized the AWS and Azure gatekeeper designations on 9 Dec 2026, triggering a strict six-month compliance window.",
-    "cites": []
-   },
-   {
-    "date": "11 Dec",
-    "text": "The European Union finalized the AWS and Azure gatekeeper designations on 9 Dec 2026, initiating the compliance countdown.",
-    "cites": []
-   }
-  ],
-  "outlets": [
-   {
-    "date": "2026-12-04",
-    "n": 2
-   },
-   {
-    "date": "2026-12-05",
-    "n": 2
-   },
-   {
-    "date": "2026-12-09",
-    "n": 56
-   },
-   {
-    "date": "2026-12-10",
-    "n": 27
-   },
-   {
-    "date": "2026-12-11",
-    "n": 11
-   }
-  ],
-  "dates": [
-   "2026-12-04",
-   "2026-12-05",
-   "2026-12-09",
-   "2026-12-10",
-   "2026-12-11"
-  ],
-  "first_seen": "2026-12-04",
-  "last_seen": "2026-12-11"
- },
- {
-  "id": "s-2026-12-07-c297",
-  "headline": "Meta expands Muse AI agent integrations for small businesses across multiple regions",
-  "tldr": "Meta added seven connectors to its Muse AI agent for small businesses on 11 Dec 2026.",
-  "terms": [
-   "meta_muse",
-   "muse",
-   "muse_agent",
-   "meta",
-   "agent",
-   "small_businesses",
-   "takes",
-   "small",
-   "agent_goes",
-   "goes_uae",
-   "uae_use",
-   "businesses"
-  ],
-  "events": [
-   {
-    "date": "7 Dec",
-    "text": "Meta launched its Muse AI agent in the EU on 7 Dec.",
-    "cites": []
-   },
-   {
-    "date": "8 Dec",
-    "text": "Meta made Muse available across iOS, Android, and muse.ai for EU users.",
-    "cites": []
-   },
-   {
-    "date": "11 Dec",
-    "text": "Meta added seven connectors to Muse for small businesses on 11 Dec 2026.",
-    "cites": []
-   }
-  ],
-  "outlets": [
-   {
-    "date": "2026-12-07",
-    "n": 15
-   },
-   {
-    "date": "2026-12-08",
-    "n": 22
-   },
-   {
-    "date": "2026-12-11",
-    "n": 11
-   }
-  ],
-  "dates": [
-   "2026-12-07",
-   "2026-12-08",
-   "2026-12-11"
-  ],
-  "first_seen": "2026-12-07",
-  "last_seen": "2026-12-11"
- },
- {
   "id": "s-2026-12-09-c659",
   "headline": "Federal Reserve raises interest rates by 25 basis points and signals two more hikes",
   "tldr": "The Federal Reserve raises interest rates by 25 basis points on December 22, 2026, signaling two more hikes in 2027.",
@@ -322,167 +188,6 @@
   "last_seen": "2026-12-23"
  },
  {
-  "id": "s-2026-12-09-c69",
-  "headline": "Magnite agrees to acquire Yospace on 8 Dec 2026 to expand dynamic ad insertion",
-  "tldr": "Magnite agreed to acquire dynamic ad insertion provider Yospace on 8 Dec 2026, boosting its stock by 2.1 per cent.",
-  "terms": [
-   "acquire",
-   "yospace",
-   "acquire_yospace",
-   "dynamic_insertion",
-   "magnite",
-   "dynamic",
-   "insertion",
-   "magnite_acquire",
-   "yospace_dynamic",
-   "insertion_firm",
-   "magnite_announces",
-   "announces_plans"
-  ],
-  "events": [
-   {
-    "date": "9 Dec",
-    "text": "Magnite signed an agreement to acquire dynamic ad insertion provider Yospace on 8 Dec 2026.",
-    "cites": []
-   },
-   {
-    "date": "10 Dec",
-    "text": "Magnite signed an agreement to acquire Yospace on 8 Dec 2026, boosting its stock by 2.1 percent.",
-    "cites": []
-   },
-   {
-    "date": "11 Dec",
-    "text": "Magnite stock rose 2.1 per cent following the acquisition announcement.",
-    "cites": []
-   }
-  ],
-  "outlets": [
-   {
-    "date": "2026-12-09",
-    "n": 34
-   },
-   {
-    "date": "2026-12-10",
-    "n": 8
-   },
-   {
-    "date": "2026-12-11",
-    "n": 3
-   }
-  ],
-  "dates": [
-   "2026-12-09",
-   "2026-12-10",
-   "2026-12-11"
-  ],
-  "first_seen": "2026-12-09",
-  "last_seen": "2026-12-11"
- },
- {
-  "id": "s-2026-12-09-c290",
-  "headline": "EU General Court dismisses Meta challenge against targeted advertising ban on 9 Dec 2026",
-  "tldr": "The EU General Court dismissed Meta's challenge against the targeted advertising ban on 9 Dec 2026.",
-  "terms": [
-   "meta_loses",
-   "loses",
-   "loses_court",
-   "meta",
-   "court",
-   "fight",
-   "data",
-   "court_fight",
-   "court_appeal",
-   "court_battle",
-   "battle",
-   "appeal"
-  ],
-  "events": [
-   {
-    "date": "9 Dec",
-    "text": "The EU General Court dismissed Meta's challenge against the targeted advertising ban on 9 Dec 2026.",
-    "cites": []
-   },
-   {
-    "date": "10 Dec",
-    "text": "The EU General Court officially dismissed Meta's challenge against the targeted advertising ban on 9 Dec 2026.",
-    "cites": []
-   },
-   {
-    "date": "11 Dec",
-    "text": "The EU General Court officially dismissed Meta's challenge against the targeted advertising ban on 9 Dec 2026.",
-    "cites": []
-   }
-  ],
-  "outlets": [
-   {
-    "date": "2026-12-09",
-    "n": 8
-   },
-   {
-    "date": "2026-12-10",
-    "n": 24
-   },
-   {
-    "date": "2026-12-11",
-    "n": 13
-   }
-  ],
-  "dates": [
-   "2026-12-09",
-   "2026-12-10",
-   "2026-12-11"
-  ],
-  "first_seen": "2026-12-09",
-  "last_seen": "2026-12-11"
- },
- {
-  "id": "s-2026-12-09-c195",
-  "headline": "Omnicom Media India unifies linear TV and CTV planning on Omni on 9 Dec",
-  "tldr": "Omnicom Media India unified linear TV and CTV planning on the Omni platform on 9 Dec.",
-  "terms": [
-   "ctv_planning",
-   "planning",
-   "omnicom",
-   "omnicom_media",
-   "linear_ctv",
-   "ctv",
-   "linear",
-   "media_launches",
-   "launches_tool",
-   "tool_combine",
-   "combine_ctv",
-   "media_india"
-  ],
-  "events": [
-   {
-    "date": "9 Dec",
-    "text": "Omnicom Media India unifies linear TV and CTV planning on Omni on 9 Dec 2026.",
-    "cites": []
-   },
-   {
-    "date": "11 Dec",
-    "text": "Omnicom Media India combined linear television and connected TV planning onto the Omni platform on 9 Dec.",
-    "cites": []
-   }
-  ],
-  "outlets": [
-   {
-    "date": "2026-12-09",
-    "n": 2
-   },
-   {
-    "date": "2026-12-11",
-    "n": 3
-   }
-  ],
-  "dates": [
-   "2026-12-09",
-   "2026-12-11"
-  ],
-  "first_seen": "2026-12-09",
-  "last_seen": "2026-12-11"
- },
- {
   "id": "s-2026-12-10-c814",
   "headline": "Federal Reserve raises interest rates to 4.25% on 10 Dec and signals two 2027 hikes",
   "tldr": "Federal Reserve raised interest rates to 4.25% on 10 Dec 2026 and signaled two more hikes in 2027.",
@@ -540,90 +245,6 @@
   "last_seen": "2026-12-14"
  },
  {
-  "id": "s-2026-12-10-c103",
-  "headline": "Google begins testing discovery ads in AI Search on 9 Dec 2026 to monetize discovery",
-  "tldr": "Google began testing discovery ads in AI search on 9 Dec 2026.",
-  "terms": [
-   "discovery",
-   "ads_search",
-   "search",
-   "discovery_ads",
-   "google_pilots",
-   "ads",
-   "google",
-   "pilots",
-   "pilots_ads",
-   "ads_discovery",
-   "discovery_stage",
-   "stage_search"
-  ],
-  "events": [
-   {
-    "date": "10 Dec",
-    "text": "Google began testing discovery ads on 9 Dec 2026 as artificial intelligence reshapes search.",
-    "cites": []
-   },
-   {
-    "date": "11 Dec",
-    "text": "Google began testing a new discovery ads format in AI search on 9 Dec 2026.",
-    "cites": []
-   }
-  ],
-  "outlets": [
-   {
-    "date": "2026-12-10",
-    "n": 1
-   },
-   {
-    "date": "2026-12-11",
-    "n": 4
-   }
-  ],
-  "dates": [
-   "2026-12-10",
-   "2026-12-11"
-  ],
-  "first_seen": "2026-12-10",
-  "last_seen": "2026-12-11"
- },
- {
-  "id": "s-2026-12-11-c125",
-  "headline": "The EU General Court rejects Meta's appeal against the ban on targeted advertising data consent.",
-  "tldr": "The EU General Court rejected Meta's appeal against restrictions on using personal data for targeted advertising on 10 Dec 2026.",
-  "terms": [
-   "ban_upheld",
-   "upheld_facebook",
-   "facebook_still",
-   "still_show",
-   "show_personalized",
-   "personalized_ads",
-   "advertising_ban",
-   "meta_targeted",
-   "upheld",
-   "targeted_advertising",
-   "personalized",
-   "still"
-  ],
-  "events": [
-   {
-    "date": "11 Dec",
-    "text": "The EU General Court rejected Meta's appeal against restrictions on using personal data for targeted advertising on 10 Dec 2026.",
-    "cites": []
-   }
-  ],
-  "outlets": [
-   {
-    "date": "2026-12-11",
-    "n": 31
-   }
-  ],
-  "dates": [
-   "2026-12-11"
-  ],
-  "first_seen": "2026-12-11",
-  "last_seen": "2026-12-11"
- },
- {
   "id": "s-2026-12-11-c309",
   "headline": "Google integrates UCP checkout into YouTube ads for mobile and television",
   "tldr": "Google adds UCP checkout to YouTube ads on mobile and television as of 14 Dec.",
@@ -669,524 +290,6 @@
   ],
   "first_seen": "2026-12-11",
   "last_seen": "2026-12-14"
- },
- {
-  "id": "s-2026-12-11-c666",
-  "headline": "US Supreme Court rules Video Privacy Protection Act applies to online data sharing",
-  "tldr": "The US Supreme Court unanimously rules that the Video Privacy Protection Act applies to online data-sharing.",
-  "terms": [
-   "privacy_law",
-   "law",
-   "privacy",
-   "applies",
-   "law_algorithmic",
-   "algorithmic_pricing",
-   "algorithmic",
-   "justices_privacy",
-   "law_applies",
-   "applies_online",
-   "online_data-sharing",
-   "pricing"
-  ],
-  "events": [
-   {
-    "date": "11 Dec",
-    "text": "The US Supreme Court unanimously rules that the Video Privacy Protection Act applies to online data-sharing.",
-    "cites": []
-   }
-  ],
-  "outlets": [
-   {
-    "date": "2026-12-11",
-    "n": 7
-   }
-  ],
-  "dates": [
-   "2026-12-11"
-  ],
-  "first_seen": "2026-12-11",
-  "last_seen": "2026-12-11"
- },
- {
-  "id": "s-2026-12-11-c557",
-  "headline": "BigGo Finance reports ChatGPT ads record a 0.37 percent purchase rate",
-  "tldr": "BigGo Finance reported that ChatGPT ads recorded a 0.37 percent purchase rate.",
-  "terms": [
-   "ads_purchase",
-   "purchase_rate",
-   "rate_0.37%",
-   "0.37%_third",
-   "third_google",
-   "search_three",
-   "three_conditions",
-   "conditions_deciding",
-   "deciding_whether",
-   "whether_advertise",
-   "google_search",
-   "chatgpt_ads"
-  ],
-  "events": [
-   {
-    "date": "11 Dec",
-    "text": "BigGo Finance reported that ChatGPT ads recorded a 0.37 percent purchase rate.",
-    "cites": []
-   }
-  ],
-  "outlets": [
-   {
-    "date": "2026-12-11",
-    "n": 1
-   }
-  ],
-  "dates": [
-   "2026-12-11"
-  ],
-  "first_seen": "2026-12-11",
-  "last_seen": "2026-12-11"
- },
- {
-  "id": "s-2026-12-11-c554",
-  "headline": "Adobe expands OpenAI partnership to integrate marketing and creative tools into ChatGPT",
-  "tldr": "Adobe expanded its OpenAI partnership to bring creative and marketing tools into ChatGPT.",
-  "terms": [
-   "adobe",
-   "partnership",
-   "partnership_bring",
-   "bring",
-   "tools_chatgpt",
-   "adobe_openai",
-   "adobe_expands",
-   "openai",
-   "chatgpt",
-   "tools",
-   "bring_creative",
-   "openai_expand"
-  ],
-  "events": [
-   {
-    "date": "11 Dec",
-    "text": "Adobe expanded its OpenAI partnership to bring creative and marketing tools into ChatGPT.",
-    "cites": []
-   }
-  ],
-  "outlets": [
-   {
-    "date": "2026-12-11",
-    "n": 8
-   }
-  ],
-  "dates": [
-   "2026-12-11"
-  ],
-  "first_seen": "2026-12-11",
-  "last_seen": "2026-12-11"
- },
- {
-  "id": "s-2026-12-11-c502",
-  "headline": "Curium raises $9 million on 9 Dec 2026 to optimize brand visibility in AI search",
-  "tldr": "AI startup Curium raised $9 million on 9 Dec 2026 to help brands appear in ChatGPT recommendations.",
-  "terms": [
-   "show_search",
-   "million_help",
-   "help_brands",
-   "curium_raises",
-   "raises_million",
-   "show",
-   "curium",
-   "help",
-   "search",
-   "brand_non-brand",
-   "non-brand_takes",
-   "takes_hotel"
-  ],
-  "events": [
-   {
-    "date": "11 Dec",
-    "text": "AI startup Curium raised $9 million on 9 Dec 2026 to help brands appear in ChatGPT recommendations.",
-    "cites": []
-   }
-  ],
-  "outlets": [
-   {
-    "date": "2026-12-11",
-    "n": 3
-   }
-  ],
-  "dates": [
-   "2026-12-11"
-  ],
-  "first_seen": "2026-12-11",
-  "last_seen": "2026-12-11"
- },
- {
-  "id": "s-2026-12-11-c164",
-  "headline": "Seventy-three per cent of advertisers plan to increase connected TV spending in 2027",
-  "tldr": "Seventy-three per cent of advertisers plan to boost connected TV spending in 2027 according to a 10 Dec survey.",
-  "terms": [
-   "plan_boost",
-   "plan",
-   "advertisers_plan",
-   "boost",
-   "advertisers",
-   "ctv",
-   "spending",
-   "boost_ctv",
-   "ctv_investment",
-   "plan_bigger",
-   "bigger_ctv",
-   "ctv_spending"
-  ],
-  "events": [
-   {
-    "date": "11 Dec",
-    "text": "Seventy-three per cent of advertisers plan to boost connected TV spending in 2027 according to a 10 Dec survey.",
-    "cites": []
-   }
-  ],
-  "outlets": [
-   {
-    "date": "2026-12-11",
-    "n": 5
-   }
-  ],
-  "dates": [
-   "2026-12-11"
-  ],
-  "first_seen": "2026-12-11",
-  "last_seen": "2026-12-11"
- },
- {
-  "id": "s-2026-12-11-c41",
-  "headline": "Zee5 partners with Magnite on 9 Dec 2026 to strengthen streaming ad monetization",
-  "tldr": "Zee5 partnered with Magnite on 9 Dec 2026 to use the SpringServe platform for streaming ad monetization.",
-  "terms": [
-   "streaming_monetisation",
-   "monetisation",
-   "zee_partners",
-   "partners_magnite",
-   "monetisation_strategy",
-   "strengthen_streaming",
-   "streaming",
-   "magnite",
-   "zee",
-   "strengthen",
-   "strategy",
-   "partners"
-  ],
-  "events": [
-   {
-    "date": "11 Dec",
-    "text": "Zee5 partnered with Magnite on 9 Dec 2026 to use the SpringServe platform for streaming ad monetization.",
-    "cites": []
-   }
-  ],
-  "outlets": [
-   {
-    "date": "2026-12-11",
-    "n": 3
-   }
-  ],
-  "dates": [
-   "2026-12-11"
-  ],
-  "first_seen": "2026-12-11",
-  "last_seen": "2026-12-11"
- },
- {
-  "id": "s-2026-12-11-c2",
-  "headline": "Magnite outlines CTV gains and Google upside at Wells Fargo TMT Summit on 9 Dec",
-  "tldr": "Magnite discussed CTV gains and Google upside at the Wells Fargo TMT Summit on 9 Dec.",
-  "terms": [
-   "magnite_wells",
-   "fargo_tmt",
-   "tmt_summit",
-   "summit_ctv",
-   "ctv_gains",
-   "gains_google",
-   "google_upside",
-   "wells_fargo",
-   "tmt",
-   "upside",
-   "wells",
-   "fargo"
-  ],
-  "events": [
-   {
-    "date": "11 Dec",
-    "text": "Magnite discussed CTV gains and Google upside at the Wells Fargo TMT Summit on 9 Dec.",
-    "cites": []
-   }
-  ],
-  "outlets": [
-   {
-    "date": "2026-12-11",
-    "n": 1
-   }
-  ],
-  "dates": [
-   "2026-12-11"
-  ],
-  "first_seen": "2026-12-11",
-  "last_seen": "2026-12-11"
- },
- {
-  "id": "s-2026-12-11-c12",
-  "headline": "WunderKIND Ads launches programmatic CTV home screen ads, achieving 4X CPG brand lift",
-  "tldr": "WunderKIND Ads launched programmatic CTV home screen ads driving 4X CPG brand lift on 10 Dec.",
-  "terms": [
-   "wunderkind_ads",
-   "ctv_home",
-   "home_screen",
-   "wunderkind",
-   "screen",
-   "home",
-   "programmatic",
-   "ads",
-   "ads_takes",
-   "takes_ctv",
-   "screen_advertising",
-   "advertising_programmatic"
-  ],
-  "events": [
-   {
-    "date": "11 Dec",
-    "text": "WunderKIND Ads launched programmatic CTV home screen ads driving 4X CPG brand lift on 10 Dec.",
-    "cites": []
-   }
-  ],
-  "outlets": [
-   {
-    "date": "2026-12-11",
-    "n": 2
-   }
-  ],
-  "dates": [
-   "2026-12-11"
-  ],
-  "first_seen": "2026-12-11",
-  "last_seen": "2026-12-11"
- },
- {
-  "id": "s-2026-12-11-c79",
-  "headline": "Wedbush adds AppLovin to Best Ideas List on 10 Dec, retaining a $600 price target",
-  "tldr": "Wedbush added AppLovin to its Best Ideas List with a $600 price target on 10 Dec.",
-  "terms": [
-   "best_ideas",
-   "ideas_list",
-   "ideas",
-   "wedbush",
-   "list",
-   "best",
-   "applovin",
-   "wedbush_adds",
-   "adds_applovin",
-   "$600",
-   "adds",
-   "applovin_app"
-  ],
-  "events": [
-   {
-    "date": "11 Dec",
-    "text": "Wedbush added AppLovin to its Best Ideas List with a $600 price target on 10 Dec.",
-    "cites": []
-   }
-  ],
-  "outlets": [
-   {
-    "date": "2026-12-11",
-    "n": 6
-   }
-  ],
-  "dates": [
-   "2026-12-11"
-  ],
-  "first_seen": "2026-12-11",
-  "last_seen": "2026-12-11"
- },
- {
-  "id": "s-2026-12-11-c650",
-  "headline": "EU designates Amazon Web Services and Microsoft Azure as Digital Markets Act gatekeepers",
-  "tldr": "The EU designated Amazon Web Services and Microsoft Azure as Digital Markets Act gatekeepers.",
-  "terms": [
-   "amazon_web",
-   "web_services",
-   "web",
-   "services",
-   "azure",
-   "designates_amazon",
-   "services_microsoft",
-   "azure_digital",
-   "act_gatekeepers",
-   "amazon",
-   "digital_markets",
-   "markets_act"
-  ],
-  "events": [
-   {
-    "date": "11 Dec",
-    "text": "The EU designated Amazon Web Services and Microsoft Azure as Digital Markets Act gatekeepers.",
-    "cites": []
-   }
-  ],
-  "outlets": [
-   {
-    "date": "2026-12-11",
-    "n": 6
-   }
-  ],
-  "dates": [
-   "2026-12-11"
-  ],
-  "first_seen": "2026-12-11",
-  "last_seen": "2026-12-11"
- },
- {
-  "id": "s-2026-12-11-c284",
-  "headline": "Trump extends US-China trade truce past Jan 10 ahead of Miami G20 Xi meeting",
-  "tldr": "President Trump announced an extension of the US-China trade truce ahead of meeting Xi at the Miami G20.",
-  "terms": [
-   "trade_truce",
-   "truce",
-   "trade",
-   "trump",
-   "extend",
-   "trump_extend",
-   "china_trade",
-   "china",
-   "trump_china",
-   "extend_us-china",
-   "us-china_trade",
-   "truce_ahead"
-  ],
-  "events": [
-   {
-    "date": "11 Dec",
-    "text": "President Trump announced an extension of the US-China trade truce ahead of meeting Xi at the Miami G20.",
-    "cites": []
-   }
-  ],
-  "outlets": [
-   {
-    "date": "2026-12-11",
-    "n": 4
-   }
-  ],
-  "dates": [
-   "2026-12-11"
-  ],
-  "first_seen": "2026-12-11",
-  "last_seen": "2026-12-11"
- },
- {
-  "id": "s-2026-12-11-c478",
-  "headline": "Google updates Search Console API to return AI Overviews and AI Mode data",
-  "tldr": "Google updated the Search Console API on 10 Dec 2026 to return AI Overviews data.",
-  "terms": [
-   "search_console",
-   "console_api",
-   "console",
-   "api",
-   "search",
-   "adds_data",
-   "data_search",
-   "google_adds",
-   "google",
-   "api_opens",
-   "opens_instagram",
-   "instagram_tiktok"
-  ],
-  "events": [
-   {
-    "date": "11 Dec",
-    "text": "Google updated the Search Console API on 10 Dec 2026 to return AI Overviews data.",
-    "cites": []
-   }
-  ],
-  "outlets": [
-   {
-    "date": "2026-12-11",
-    "n": 3
-   }
-  ],
-  "dates": [
-   "2026-12-11"
-  ],
-  "first_seen": "2026-12-11",
-  "last_seen": "2026-12-11"
- },
- {
-  "id": "s-2026-12-11-c91",
-  "headline": "YouTube expands connected TV advertising and creator shows in India with 120 million viewers",
-  "tldr": "YouTube reported 120 million connected TV viewers in India on 11 Dec 2026.",
-  "terms": [
-   "expands_ctv",
-   "ctv_advertising",
-   "ctv",
-   "expands",
-   "youtube_expands",
-   "advertising_creator-led",
-   "shows_india",
-   "creator-led_shows",
-   "lemma_expands",
-   "advertising_capabilities",
-   "capabilities_india",
-   "india_hmd"
-  ],
-  "events": [
-   {
-    "date": "11 Dec",
-    "text": "YouTube reported 120 million connected TV viewers in India on 11 Dec 2026.",
-    "cites": []
-   }
-  ],
-  "outlets": [
-   {
-    "date": "2026-12-11",
-    "n": 4
-   }
-  ],
-  "dates": [
-   "2026-12-11"
-  ],
-  "first_seen": "2026-12-11",
-  "last_seen": "2026-12-11"
- },
- {
-  "id": "s-2026-12-11-c379",
-  "headline": "Google expands AI Max rollout and releases API update version 26.3 on 11 December",
-  "tldr": "Google expands the AI Max rollout and releases version 26.3 of its API on 11 December 2026.",
-  "terms": [
-   "google_ads",
-   "ads",
-   "google",
-   "ads_max",
-   "max_watch",
-   "watch_rollout",
-   "rollout_expands",
-   "max",
-   "ads_releases",
-   "releases_minor",
-   "minor_google",
-   "ads_api"
-  ],
-  "events": [
-   {
-    "date": "11 Dec",
-    "text": "Google expands the AI Max rollout and releases version 26.3 of its API on 11 December 2026.",
-    "cites": []
-   }
-  ],
-  "outlets": [
-   {
-    "date": "2026-12-11",
-    "n": 2
-   }
-  ],
-  "dates": [
-   "2026-12-11"
-  ],
-  "first_seen": "2026-12-11",
-  "last_seen": "2026-12-11"
  },
  {
   "id": "s-2026-12-11-c700",
@@ -1254,80 +357,6 @@
   ],
   "first_seen": "2026-12-11",
   "last_seen": "2026-12-19"
- },
- {
-  "id": "s-2026-12-11-c336",
-  "headline": "Criteo rallies 61 percent in a month despite falling earnings reports",
-  "tldr": "Criteo rallies 61.42 percent in a month as shares climb 20.23 percent in a week.",
-  "terms": [
-   "criteo_nasdaq",
-   "nasdaq_crto",
-   "crto",
-   "criteo",
-   "61.42%",
-   "crto_20.23%",
-   "nasdaq",
-   "61.42%_month",
-   "20.23%",
-   "month",
-   "20.23%_despite",
-   "despite_falling"
-  ],
-  "events": [
-   {
-    "date": "11 Dec",
-    "text": "Criteo rallies 61.42 percent in a month as shares climb 20.23 percent in a week.",
-    "cites": []
-   }
-  ],
-  "outlets": [
-   {
-    "date": "2026-12-11",
-    "n": 2
-   }
-  ],
-  "dates": [
-   "2026-12-11"
-  ],
-  "first_seen": "2026-12-11",
-  "last_seen": "2026-12-11"
- },
- {
-  "id": "s-2026-12-11-c548",
-  "headline": "OpenAI adds custom date range picker to ChatGPT Business Hub Insights on 11 Dec",
-  "tldr": "OpenAI adds a custom date range picker to ChatGPT Business Hub Insights on 11 Dec.",
-  "terms": [
-   "chatgpt_business",
-   "business_hub",
-   "business",
-   "hub",
-   "chatgpt",
-   "hub_insights",
-   "insights_gets",
-   "gets_custom",
-   "custom_date",
-   "date_range",
-   "range_picker",
-   "google_business"
-  ],
-  "events": [
-   {
-    "date": "11 Dec",
-    "text": "OpenAI adds a custom date range picker to ChatGPT Business Hub Insights on 11 Dec.",
-    "cites": []
-   }
-  ],
-  "outlets": [
-   {
-    "date": "2026-12-11",
-    "n": 2
-   }
-  ],
-  "dates": [
-   "2026-12-11"
-  ],
-  "first_seen": "2026-12-11",
-  "last_seen": "2026-12-11"
  },
  {
   "id": "s-2026-12-13-c326",
@@ -9530,8 +8559,8 @@
  },
  {
   "id": "s-2026-12-23-c317",
-  "headline": "AppLovin pursues $1.5 billion acquisition of Criteo to capture 17,000 advertisers",
-  "tldr": "AppLovin offered $1.5 billion to acquire French adtech firm Criteo to capture 17,000 advertisers.",
+  "headline": "AppLovin Bids $1.5 Billion for Criteo to Acquire 17,000 Advertisers by 2027",
+  "tldr": "AppLovin offered $1.5 billion on 22 December 2026 to acquire French ad-tech firm Criteo.",
   "terms": [
    "applovin_offers",
    "offers_$1.5",
@@ -9543,8 +8572,8 @@
    "$1.5",
    "criteo",
    "prize",
-   "advertisers",
-   "real"
+   "real",
+   "advertisers"
   ],
   "events": [
    {
@@ -9561,6 +8590,11 @@
     "date": "25 Dec",
     "text": "Market analysis highlights Criteo's 17,000 advertisers as the strategic prize driving AppLovin's bid.",
     "cites": []
+   },
+   {
+    "date": "26 Dec",
+    "text": "Market analysis highlights Criteo's 17,000 advertisers as the strategic prize driving AppLovin's bid.",
+    "cites": []
    }
   ],
   "outlets": [
@@ -9575,15 +8609,20 @@
    {
     "date": "2026-12-25",
     "n": 1
+   },
+   {
+    "date": "2026-12-26",
+    "n": 1
    }
   ],
   "dates": [
    "2026-12-23",
    "2026-12-24",
-   "2026-12-25"
+   "2026-12-25",
+   "2026-12-26"
   ],
   "first_seen": "2026-12-23",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "id": "s-2026-12-23-c313",
@@ -10181,21 +9220,21 @@
  },
  {
   "id": "s-2026-12-24-c702",
-  "headline": "Trump criticizes Federal Reserve rate hikes on 24 Dec, calling central bank America's biggest problem",
-  "tldr": "US President Trump criticized Federal Reserve interest rate hikes on 24 December, calling the central bank America's biggest problem.",
+  "headline": "Trump criticizes Federal Reserve rate hikes as national debt interest costs mount",
+  "tldr": "Donald Trump criticized Federal Reserve interest rate hikes on 24 December 2026, citing $245 billion in debt interest.",
   "terms": [
    "biggest_problem",
    "problem",
-   "trump",
    "biggest",
-   "fed",
-   "china",
-   "trump_calls",
-   "calls_fed",
    "problem_china",
-   "fed_biggest",
-   "interest",
-   "calls"
+   "china",
+   "trump",
+   "america",
+   "fed",
+   "trump_institution",
+   "institution_america",
+   "america_biggest",
+   "blasts_fed"
   ],
   "events": [
    {
@@ -10207,6 +9246,11 @@
     "date": "25 Dec",
     "text": "US President Trump criticized Federal Reserve interest rate hikes on 24 December, calling the central bank America's biggest problem.",
     "cites": []
+   },
+   {
+    "date": "26 Dec",
+    "text": "Added specific national debt interest figures totaling $245 billion over two months.",
+    "cites": []
    }
   ],
   "outlets": [
@@ -10217,14 +9261,19 @@
    {
     "date": "2026-12-25",
     "n": 8
+   },
+   {
+    "date": "2026-12-26",
+    "n": 4
    }
   ],
   "dates": [
    "2026-12-24",
-   "2026-12-25"
+   "2026-12-25",
+   "2026-12-26"
   ],
   "first_seen": "2026-12-24",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "id": "s-2026-12-24-c14",
@@ -11048,26 +10097,31 @@
  },
  {
   "id": "s-2026-12-25-c6",
-  "headline": "Walmart expands ad tech arsenal for 2027 to challenge Amazon retail media dominance",
-  "tldr": "Walmart expands its ad tech arsenal for 2027 to challenge Amazon's retail media dominance on 25 Dec.",
+  "headline": "Walmart expands its ad tech arsenal for 2027 to challenge Amazon retail media dominance on 25 Dec",
+  "tldr": "Walmart expands its ad tech arsenal for 2027 to challenge Amazon retail media dominance on 25 Dec.",
   "terms": [
    "amazon_towers",
    "towers_retail",
-   "retail_media",
    "media_walmart",
    "walmart_closing",
    "closing_bigger",
    "bigger_tech",
    "tech_arsenal",
+   "retail_media",
    "towers",
    "arsenal",
-   "walmart",
-   "closing"
+   "closing",
+   "walmart"
   ],
   "events": [
    {
     "date": "25 Dec",
     "text": "Walmart expands its ad tech arsenal for 2027 to challenge Amazon's retail media dominance on 25 Dec.",
+    "cites": []
+   },
+   {
+    "date": "26 Dec",
+    "text": "Digiday details the specific 2027 ad tech capabilities deployed by Walmart.",
     "cites": []
    }
   ],
@@ -11075,13 +10129,18 @@
    {
     "date": "2026-12-25",
     "n": 1
+   },
+   {
+    "date": "2026-12-26",
+    "n": 1
    }
   ],
   "dates": [
-   "2026-12-25"
+   "2026-12-25",
+   "2026-12-26"
   ],
   "first_seen": "2026-12-25",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "id": "s-2026-12-25-c504",
@@ -11159,8 +10218,8 @@
  },
  {
   "id": "s-2026-12-25-c391",
-  "headline": "Meta internal court filing reveals employees admitted AI answers divert traffic away from publishers",
-  "tldr": "Meta employees admitted in internal chats and documents that AI answers divert traffic away from publishers.",
+  "headline": "Meta internal court filing reveals employees admitted AI answers divert traffic away from publishers on 25 Dec",
+  "tldr": "Meta court filing shows employees admitted AI answers divert traffic away from publishers on 25 Dec.",
   "terms": [
    "traffic_away",
    "away_publishers",
@@ -11180,24 +10239,34 @@
     "date": "25 Dec",
     "text": "Meta employees admitted in internal chats and documents that AI answers divert traffic away from publishers.",
     "cites": []
+   },
+   {
+    "date": "26 Dec",
+    "text": "Court documents and internal chats confirm Meta staff warned explicitly about publisher traffic loss.",
+    "cites": []
    }
   ],
   "outlets": [
    {
     "date": "2026-12-25",
     "n": 13
+   },
+   {
+    "date": "2026-12-26",
+    "n": 12
    }
   ],
   "dates": [
-   "2026-12-25"
+   "2026-12-25",
+   "2026-12-26"
   ],
   "first_seen": "2026-12-25",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "id": "s-2026-12-25-c243",
-  "headline": "Google tests AI-written ad summaries and Gemini product pitches inside AI Overviews",
-  "tldr": "Google tests ads inside AI answers where Gemini explains why products suit users.",
+  "headline": "Google tests AI-written ad summaries and Gemini product pitches inside AI Overviews on 25 Dec",
+  "tldr": "Google tests AI-written ad summaries and Gemini product pitches inside AI Overviews on 25 Dec.",
   "terms": [
    "google_tests",
    "tests",
@@ -11217,24 +10286,34 @@
     "date": "25 Dec",
     "text": "Google tests ads inside AI answers where Gemini explains why products suit users.",
     "cites": []
+   },
+   {
+    "date": "26 Dec",
+    "text": "Google tests AI-written ad summaries and Gemini product pitches inside AI Overviews.",
+    "cites": []
    }
   ],
   "outlets": [
    {
     "date": "2026-12-25",
     "n": 5
+   },
+   {
+    "date": "2026-12-26",
+    "n": 5
    }
   ],
   "dates": [
-   "2026-12-25"
+   "2026-12-25",
+   "2026-12-26"
   ],
   "first_seen": "2026-12-25",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "id": "s-2026-12-25-c112",
-  "headline": "Google deploys 7th-generation TPUs as search revenue faces mounting pressure from rivals",
-  "tldr": "Google deploys 7th-generation Tensor Processing Units to protect search margins.",
+  "headline": "Google deploys 7th-generation Tensor Processing Units to protect search margins on 25 Dec",
+  "tldr": "Google deploys 7th-generation Tensor Processing Units to protect search margins on 25 Dec.",
   "terms": [
    "google_bets",
    "bets_7th-gen",
@@ -11245,8 +10324,8 @@
    "7th-gen",
    "tpus",
    "pressured",
-   "revenue",
    "bets",
+   "revenue",
    "search"
   ],
   "events": [
@@ -11254,19 +10333,29 @@
     "date": "25 Dec",
     "text": "Google deploys 7th-generation Tensor Processing Units to protect search margins.",
     "cites": []
+   },
+   {
+    "date": "26 Dec",
+    "text": "Shattered.io links the 7th-gen TPU rollout directly to search revenue pressure.",
+    "cites": []
    }
   ],
   "outlets": [
    {
     "date": "2026-12-25",
     "n": 1
+   },
+   {
+    "date": "2026-12-26",
+    "n": 1
    }
   ],
   "dates": [
-   "2026-12-25"
+   "2026-12-25",
+   "2026-12-26"
   ],
   "first_seen": "2026-12-25",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "id": "s-2026-12-25-c250",
@@ -11307,8 +10396,8 @@
  },
  {
   "id": "s-2026-12-25-c600",
-  "headline": "Lazard 2027 outlook forecasts tempered artificial intelligence returns and higher interest rates",
-  "tldr": "Lazard's 2027 outlook sees lower AI expectations and higher interest rates.",
+  "headline": "Lazard 2027 Outlook Warns of Tempered Artificial Intelligence Returns and Higher Interest Rates",
+  "tldr": "Lazard issued its 2027 outlook warning of tempered AI returns and higher interest rates.",
   "terms": [
    "higher_interest",
    "interest_rates",
@@ -11328,19 +10417,29 @@
     "date": "25 Dec",
     "text": "Lazard's 2027 outlook sees lower AI expectations and higher interest rates.",
     "cites": []
+   },
+   {
+    "date": "26 Dec",
+    "text": "Atlanta Fed cut its gross domestic product growth estimate nearly in half as higher interest rates take their toll.",
+    "cites": []
    }
   ],
   "outlets": [
    {
     "date": "2026-12-25",
     "n": 4
+   },
+   {
+    "date": "2026-12-26",
+    "n": 4
    }
   ],
   "dates": [
-   "2026-12-25"
+   "2026-12-25",
+   "2026-12-26"
   ],
   "first_seen": "2026-12-25",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "id": "s-2026-12-25-c387",
@@ -11452,5 +10551,227 @@
   ],
   "first_seen": "2026-12-25",
   "last_seen": "2026-12-25"
+ },
+ {
+  "id": "s-2026-12-26-c62",
+  "headline": "Advertisers Shift Budgets Toward Artificial Intelligence Conversations and Retail Media Channels",
+  "tldr": "MarkHub24 reported on 25 December 2026 that advertisers shift budgets toward AI conversations and retail media.",
+  "terms": [
+   "advertisers_shift",
+   "shift_budgets",
+   "budgets_toward",
+   "toward_conversations",
+   "conversations_retail",
+   "retail_media",
+   "toward",
+   "conversations",
+   "shift",
+   "budgets",
+   "advertisers",
+   "retail"
+  ],
+  "events": [
+   {
+    "date": "26 Dec",
+    "text": "MarkHub24 reported on 25 December 2026 that advertisers shift budgets toward AI conversations and retail media.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-26",
+    "n": 1
+   }
+  ],
+  "dates": [
+   "2026-12-26"
+  ],
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26"
+ },
+ {
+  "id": "s-2026-12-26-c210",
+  "headline": "Amazon Weighs Access for OpenAI and Meta Artificial Intelligence Agents to Shop Store",
+  "tldr": "Amazon is in talks on 25 December 2026 to let OpenAI and Meta AI agents shop its store.",
+  "terms": [
+   "amazon_reportedly",
+   "reportedly",
+   "openai_meta",
+   "meta_agents",
+   "reportedly_talks",
+   "amazon",
+   "openai",
+   "talks",
+   "meta",
+   "reportedly_weighs",
+   "weighs_access",
+   "access_openai"
+  ],
+  "events": [
+   {
+    "date": "26 Dec",
+    "text": "Amazon is in talks on 25 December 2026 to let OpenAI and Meta AI agents shop its store.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-26",
+    "n": 3
+   }
+  ],
+  "dates": [
+   "2026-12-26"
+  ],
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26"
+ },
+ {
+  "id": "s-2026-12-26-c366",
+  "headline": "OpenAI reports 181,000 to 185,000 advertisers on ChatGPT Ads as US growth stalls",
+  "tldr": "OpenAI reached between 181,000 and 185,000 advertisers on ChatGPT Ads by 25 December 2026.",
+  "terms": [
+   "growth_stalled",
+   "stalled",
+   "advertisers",
+   "chatgpt_ads",
+   "ads_reach",
+   "reach_advertisers",
+   "advertisers_growth",
+   "growth",
+   "ads",
+   "chat_gpt",
+   "gpt_ads",
+   "ads_passed"
+  ],
+  "events": [
+   {
+    "date": "26 Dec",
+    "text": "OpenAI reached between 181,000 and 185,000 advertisers on ChatGPT Ads by 25 December 2026.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-26",
+    "n": 2
+   }
+  ],
+  "dates": [
+   "2026-12-26"
+  ],
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26"
+ },
+ {
+  "id": "s-2026-12-26-c21",
+  "headline": "Google clarifies AI-agent policy to confirm no blanket ban on Google Ads",
+  "tldr": "Google published an AI-agent policy on 25 December 2026 clarifying that automated tools face no blanket ban.",
+  "terms": [
+   "google",
+   "google_ai-agent",
+   "ai-agent_policy",
+   "policy_blanket",
+   "blanket_ban",
+   "ban_google",
+   "google_ads",
+   "ai-agent",
+   "blanket",
+   "policy",
+   "ban",
+   "ads"
+  ],
+  "events": [
+   {
+    "date": "26 Dec",
+    "text": "Google published an AI-agent policy on 25 December 2026 clarifying that automated tools face no blanket ban.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-26",
+    "n": 1
+   }
+  ],
+  "dates": [
+   "2026-12-26"
+  ],
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26"
+ },
+ {
+  "id": "s-2026-12-26-c382",
+  "headline": "Search News Buzz recaps Google publisher contract disputes and new AI ad formats",
+  "tldr": "Search Engine Roundtable published a video recap on 25 December 2026 covering publisher contracts and AI ad formats.",
+  "terms": [
+   "google_broken",
+   "broken_contract",
+   "contract_web",
+   "web_visibility",
+   "visibility_abuse",
+   "abuse_formats",
+   "formats_christmas",
+   "christmas_spirit",
+   "broken",
+   "contract",
+   "abuse",
+   "formats"
+  ],
+  "events": [
+   {
+    "date": "26 Dec",
+    "text": "Search Engine Roundtable published a video recap on 25 December 2026 covering publisher contracts and AI ad formats.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-26",
+    "n": 2
+   }
+  ],
+  "dates": [
+   "2026-12-26"
+  ],
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26"
+ },
+ {
+  "id": "s-2026-12-26-c151",
+  "headline": "Magnite shares climb 5.2% on 24 Dec as advertising stocks catch year-end bids",
+  "tldr": "Magnite shares gained 5.2% on 24 Dec as advertising stocks caught year-end bids.",
+  "terms": [
+   "magnite_nasdaq",
+   "nasdaq_mgni",
+   "magnite",
+   "mgni",
+   "shares",
+   "nasdaq",
+   "mgni_shares",
+   "shares_climb",
+   "climb_5.2%",
+   "5.2%_still",
+   "still_buy",
+   "mgni_advances"
+  ],
+  "events": [
+   {
+    "date": "26 Dec",
+    "text": "Magnite shares gained 5.2% on 24 Dec as advertising stocks caught year-end bids.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-26",
+    "n": 2
+   }
+  ],
+  "dates": [
+   "2026-12-26"
+  ],
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26"
  }
 ]
