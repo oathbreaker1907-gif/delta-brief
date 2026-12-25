@@ -9530,8 +9530,8 @@
  },
  {
   "id": "s-2026-12-23-c317",
-  "headline": "AppLovin offers $1.5 billion to acquire Criteo to capture 17,000 advertisers",
-  "tldr": "AppLovin offered $1.5 billion on 22 December 2026 to acquire French adtech firm Criteo.",
+  "headline": "AppLovin pursues $1.5 billion acquisition of Criteo to capture 17,000 advertisers",
+  "tldr": "AppLovin offered $1.5 billion to acquire French adtech firm Criteo to capture 17,000 advertisers.",
   "terms": [
    "applovin_offers",
    "offers_$1.5",
@@ -9541,8 +9541,8 @@
    "real_prize",
    "prize_advertisers",
    "$1.5",
-   "prize",
    "criteo",
+   "prize",
    "advertisers",
    "real"
   ],
@@ -9559,7 +9559,7 @@
    },
    {
     "date": "25 Dec",
-    "text": "AppLovin offered $1.5 billion on 22 December 2026 to acquire French adtech firm Criteo.",
+    "text": "Market analysis highlights Criteo's 17,000 advertisers as the strategic prize driving AppLovin's bid.",
     "cites": []
    }
   ],
@@ -10181,21 +10181,21 @@
  },
  {
   "id": "s-2026-12-24-c702",
-  "headline": "US President Trump criticizes Federal Reserve rate hikes, calling the central bank America's biggest problem",
+  "headline": "Trump criticizes Federal Reserve rate hikes on 24 Dec, calling central bank America's biggest problem",
   "tldr": "US President Trump criticized Federal Reserve interest rate hikes on 24 December, calling the central bank America's biggest problem.",
   "terms": [
    "biggest_problem",
    "problem",
-   "biggest",
    "trump",
+   "biggest",
    "fed",
    "china",
    "trump_calls",
+   "calls_fed",
    "problem_china",
+   "fed_biggest",
    "interest",
-   "calls",
-   "lowest_interest",
-   "interest_rates"
+   "calls"
   ],
   "events": [
    {
@@ -10205,7 +10205,7 @@
    },
    {
     "date": "25 Dec",
-    "text": "US President Trump publicly labels the Federal Reserve America's biggest problem over recent interest rate hikes.",
+    "text": "US President Trump criticized Federal Reserve interest rate hikes on 24 December, calling the central bank America's biggest problem.",
     "cites": []
    }
   ],
@@ -10216,7 +10216,7 @@
    },
    {
     "date": "2026-12-25",
-    "n": 12
+    "n": 8
    }
   ],
   "dates": [
@@ -10595,7 +10595,7 @@
  {
   "id": "s-2026-12-24-c65",
   "headline": "Magnite buys Yospace on 24 Dec to expand live streaming TV ad tech capabilities",
-  "tldr": "Magnite bought Yospace on 24 Dec to expand live streaming TV ad tech.",
+  "tldr": "Magnite bought Yospace on 24 Dec to expand live streaming TV ad tech capabilities.",
   "terms": [
    "magnite_buying",
    "buying_yospace",
@@ -10604,11 +10604,11 @@
    "means_ads",
    "ads_streaming",
    "yospace",
-   "streaming",
-   "magnite",
    "means",
+   "magnite",
    "buying",
-   "deal"
+   "deal",
+   "streaming"
   ],
   "events": [
    {
@@ -10863,7 +10863,7 @@
  },
  {
   "id": "s-2026-12-25-c17",
-  "headline": "Google restricts AI agents on ad platforms on 24 Dec, altering programmatic ad tech workflows",
+  "headline": "Google restricts AI agents on ad platforms on 24 Dec, altering programmatic workflows",
   "tldr": "Google restricted AI agents on its ad platforms on 24 Dec.",
   "terms": [
    "google_restricting",
@@ -10873,9 +10873,9 @@
    "mean_advertisers",
    "advertisers_agencies",
    "restricting",
-   "mean",
    "advertisers",
    "platforms",
+   "mean",
    "agencies",
    "google"
   ],
@@ -10979,16 +10979,16 @@
   "terms": [
    "dpdp_act",
    "targeted",
-   "lok_sabha",
    "act",
-   "dpdp",
+   "lok_sabha",
    "act_bars",
+   "dpdp",
    "tracking_targeted",
    "targeted_ads",
    "lok",
    "sabha",
-   "tracking",
-   "bars"
+   "bars",
+   "tracking"
   ],
   "events": [
    {
@@ -11011,33 +11011,33 @@
  },
  {
   "id": "s-2026-12-25-c120",
-  "headline": "Dutch court orders Meta to halt smart glasses sales over privacy and data concerns",
-  "tldr": "A Dutch court ordered Meta on 24 December 2026 to halt smart glasses sales due to privacy and AI data concerns.",
+  "headline": "Dutch court orders Meta to halt smart glasses sales over privacy and AI data concerns",
+  "tldr": "A Dutch court ordered Meta on 24 December 2026 to halt smart glasses sales due to privacy and data concerns.",
   "terms": [
    "smart_glasses",
    "glasses",
    "dutch_court",
    "meta",
    "smart",
+   "sales",
    "court",
    "dutch",
-   "sales",
-   "court_bans",
    "glasses_sales",
    "privacy",
-   "meta_smart"
+   "meta_smart",
+   "court_bans"
   ],
   "events": [
    {
     "date": "25 Dec",
-    "text": "A Dutch court ordered Meta on 24 December 2026 to halt smart glasses sales due to privacy and AI data concerns.",
+    "text": "A Dutch court ordered Meta on 24 December 2026 to halt smart glasses sales due to privacy and data concerns.",
     "cites": []
    }
   ],
   "outlets": [
    {
     "date": "2026-12-25",
-    "n": 21
+    "n": 23
    }
   ],
   "dates": [
@@ -11048,8 +11048,8 @@
  },
  {
   "id": "s-2026-12-25-c6",
-  "headline": "Walmart expands ad tech arsenal for 2027 to compete with Amazon in retail media",
-  "tldr": "Walmart expanded its ad tech arsenal for 2027 to challenge Amazon's retail media dominance on 25 Dec.",
+  "headline": "Walmart expands ad tech arsenal for 2027 to challenge Amazon retail media dominance",
+  "tldr": "Walmart expands its ad tech arsenal for 2027 to challenge Amazon's retail media dominance on 25 Dec.",
   "terms": [
    "amazon_towers",
    "towers_retail",
@@ -11061,13 +11061,13 @@
    "tech_arsenal",
    "towers",
    "arsenal",
-   "closing",
-   "walmart"
+   "walmart",
+   "closing"
   ],
   "events": [
    {
     "date": "25 Dec",
-    "text": "Walmart expanded its ad tech arsenal for 2027 to challenge Amazon's retail media dominance on 25 Dec.",
+    "text": "Walmart expands its ad tech arsenal for 2027 to challenge Amazon's retail media dominance on 25 Dec.",
     "cites": []
    }
   ],
@@ -11085,7 +11085,7 @@
  },
  {
   "id": "s-2026-12-25-c504",
-  "headline": "FTC updates Dot Com disclosures for mobile and social media ads on 24 Dec 2026",
+  "headline": "FTC updates Dot Com disclosures to govern mobile and social media advertising",
   "tldr": "The FTC updated Dot Com disclosures for mobile and social media ads on 24 Dec 2026.",
   "terms": [
    "ftc_updates",
@@ -11149,6 +11149,302 @@
    {
     "date": "2026-12-25",
     "n": 3
+   }
+  ],
+  "dates": [
+   "2026-12-25"
+  ],
+  "first_seen": "2026-12-25",
+  "last_seen": "2026-12-25"
+ },
+ {
+  "id": "s-2026-12-25-c391",
+  "headline": "Meta internal court filing reveals employees admitted AI answers divert traffic away from publishers",
+  "tldr": "Meta employees admitted in internal chats and documents that AI answers divert traffic away from publishers.",
+  "terms": [
+   "traffic_away",
+   "away_publishers",
+   "answers_drive",
+   "drive_traffic",
+   "employees",
+   "away",
+   "meta_employees",
+   "publishers",
+   "answers",
+   "traffic",
+   "drive",
+   "meta"
+  ],
+  "events": [
+   {
+    "date": "25 Dec",
+    "text": "Meta employees admitted in internal chats and documents that AI answers divert traffic away from publishers.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-25",
+    "n": 13
+   }
+  ],
+  "dates": [
+   "2026-12-25"
+  ],
+  "first_seen": "2026-12-25",
+  "last_seen": "2026-12-25"
+ },
+ {
+  "id": "s-2026-12-25-c243",
+  "headline": "Google tests AI-written ad summaries and Gemini product pitches inside AI Overviews",
+  "tldr": "Google tests ads inside AI answers where Gemini explains why products suit users.",
+  "terms": [
+   "google_tests",
+   "tests",
+   "inside",
+   "google",
+   "tests_ai-written",
+   "ai-written_summaries",
+   "summaries_inside",
+   "inside_overviews",
+   "tests_intentional",
+   "intentional_discovery",
+   "discovery_ads",
+   "ads_inside"
+  ],
+  "events": [
+   {
+    "date": "25 Dec",
+    "text": "Google tests ads inside AI answers where Gemini explains why products suit users.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-25",
+    "n": 5
+   }
+  ],
+  "dates": [
+   "2026-12-25"
+  ],
+  "first_seen": "2026-12-25",
+  "last_seen": "2026-12-25"
+ },
+ {
+  "id": "s-2026-12-25-c112",
+  "headline": "Google deploys 7th-generation TPUs as search revenue faces mounting pressure from rivals",
+  "tldr": "Google deploys 7th-generation Tensor Processing Units to protect search margins.",
+  "terms": [
+   "google_bets",
+   "bets_7th-gen",
+   "7th-gen_tpus",
+   "tpus_search",
+   "search_revenue",
+   "revenue_pressured",
+   "7th-gen",
+   "tpus",
+   "pressured",
+   "revenue",
+   "bets",
+   "search"
+  ],
+  "events": [
+   {
+    "date": "25 Dec",
+    "text": "Google deploys 7th-generation Tensor Processing Units to protect search margins.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-25",
+    "n": 1
+   }
+  ],
+  "dates": [
+   "2026-12-25"
+  ],
+  "first_seen": "2026-12-25",
+  "last_seen": "2026-12-25"
+ },
+ {
+  "id": "s-2026-12-25-c250",
+  "headline": "Meta introduces 90-day attribution cookie to match more customer conversions on ads",
+  "tldr": "Meta added a 90-day cookie setting on 25 Dec to match more customer events.",
+  "terms": [
+   "meta_adds",
+   "adds",
+   "match",
+   "adds_measurement",
+   "measurement_setting",
+   "setting_match",
+   "match_conversions",
+   "conversions_customers",
+   "adds_90-day",
+   "90-day_cookie",
+   "cookie_match",
+   "match_customer"
+  ],
+  "events": [
+   {
+    "date": "25 Dec",
+    "text": "Meta added a 90-day cookie setting on 25 Dec to match more customer events.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-25",
+    "n": 2
+   }
+  ],
+  "dates": [
+   "2026-12-25"
+  ],
+  "first_seen": "2026-12-25",
+  "last_seen": "2026-12-25"
+ },
+ {
+  "id": "s-2026-12-25-c600",
+  "headline": "Lazard 2027 outlook forecasts tempered artificial intelligence returns and higher interest rates",
+  "tldr": "Lazard's 2027 outlook sees lower AI expectations and higher interest rates.",
+  "terms": [
+   "higher_interest",
+   "interest_rates",
+   "higher",
+   "interest",
+   "rates",
+   "lazard_outlook",
+   "lazard",
+   "outlook",
+   "rates_reshaping",
+   "reshaping_investment",
+   "investment_opportunities",
+   "outlook_warns"
+  ],
+  "events": [
+   {
+    "date": "25 Dec",
+    "text": "Lazard's 2027 outlook sees lower AI expectations and higher interest rates.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-25",
+    "n": 4
+   }
+  ],
+  "dates": [
+   "2026-12-25"
+  ],
+  "first_seen": "2026-12-25",
+  "last_seen": "2026-12-25"
+ },
+ {
+  "id": "s-2026-12-25-c387",
+  "headline": "Meta spends over $100 million annually licensing news content for artificial intelligence training",
+  "tldr": "Meta spends over $100 million annually to license news content for AI, court filings show.",
+  "terms": [
+   "$100_million",
+   "$100",
+   "license_content",
+   "content_court",
+   "million",
+   "license",
+   "filing",
+   "meta",
+   "meta_spends",
+   "spends_$100",
+   "million_licensing",
+   "licensing_filing"
+  ],
+  "events": [
+   {
+    "date": "25 Dec",
+    "text": "Meta spends over $100 million annually to license news content for AI, court filings show.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-25",
+    "n": 3
+   }
+  ],
+  "dates": [
+   "2026-12-25"
+  ],
+  "first_seen": "2026-12-25",
+  "last_seen": "2026-12-25"
+ },
+ {
+  "id": "s-2026-12-25-c210",
+  "headline": "The Trade Desk stock drops 59% in 2026 while Amazon shares gain 20.5%",
+  "tldr": "The Trade Desk lost 59 percent in 2026 while Amazon gained 20.5 percent.",
+  "terms": [
+   "desk_lost",
+   "lost_59%",
+   "59%_amazon",
+   "amazon_gained",
+   "gained_20.5%",
+   "20.5%_time",
+   "time_sell",
+   "sell_load",
+   "trade_desk",
+   "59%",
+   "gained",
+   "load"
+  ],
+  "events": [
+   {
+    "date": "25 Dec",
+    "text": "The Trade Desk lost 59 percent in 2026 while Amazon gained 20.5 percent.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-25",
+    "n": 1
+   }
+  ],
+  "dates": [
+   "2026-12-25"
+  ],
+  "first_seen": "2026-12-25",
+  "last_seen": "2026-12-25"
+ },
+ {
+  "id": "s-2026-12-25-c242",
+  "headline": "Meta Muse Video 2 fuels circular dead internet of automated artificial intelligence advertising",
+  "tldr": "Meta releases Muse Video 2 to generate automated artificial intelligence video ads.",
+  "terms": [
+   "circular_dead",
+   "dead_internet",
+   "circular",
+   "dead",
+   "internet",
+   "meta_created",
+   "created_circular",
+   "internet_advertising",
+   "advertising_hell",
+   "muse_video",
+   "video_fuels",
+   "fuels_circular"
+  ],
+  "events": [
+   {
+    "date": "25 Dec",
+    "text": "Meta releases Muse Video 2 to generate automated artificial intelligence video ads.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-25",
+    "n": 2
    }
   ],
   "dates": [
