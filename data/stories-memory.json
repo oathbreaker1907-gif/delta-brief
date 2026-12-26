@@ -95,21 +95,21 @@
  },
  {
   "id": "s-2026-12-09-c659",
-  "headline": "Federal Reserve raises interest rates by 25 basis points on 25 Dec",
-  "tldr": "The Federal Reserve raises interest rates by 25 basis points on 25 Dec, signaling two more hikes.",
+  "headline": "Federal Reserve raises interest rates by 25 basis points, signaling two more hikes in 2027",
+  "tldr": "The Federal Reserve raised interest rates by 25 basis points on 25 Dec, signaling two more hikes.",
   "terms": [
-   "federal_reserve",
    "interest_rates",
    "rates",
-   "reserve_raises",
+   "interest",
    "raises_interest",
+   "federal_reserve",
+   "fed_great",
+   "great_reversal",
+   "reversal_interest",
+   "rates_return",
    "reserve",
    "raises",
-   "federal",
-   "interest",
-   "rates_citing",
-   "citing_persistent",
-   "persistent_inflation"
+   "federal"
   ],
   "events": [
    {
@@ -139,7 +139,7 @@
    },
    {
     "date": "26 Dec",
-    "text": "The Federal Reserve executes a 25 basis point hike and confirms two further increases for 2027.",
+    "text": "Analysts project potential rate paths returning to 5 percent in 2027 based on inflation data.",
     "cites": []
    }
   ],
@@ -8574,8 +8574,8 @@
    "$1.5",
    "criteo",
    "real",
-   "offers",
-   "prize"
+   "prize",
+   "offers"
   ],
   "events": [
    {
@@ -10082,21 +10082,21 @@
  },
  {
   "id": "s-2026-12-25-c120",
-  "headline": "Dutch court orders Meta on 24 Dec to halt smart glasses sales over privacy and GDPR concerns",
-  "tldr": "A Dutch court ordered Meta on 24 December 2026 to halt smart glasses sales due to privacy and data concerns.",
+  "headline": "Dutch court orders Meta to halt smart glasses sales over privacy and GDPR concerns",
+  "tldr": "A Dutch court ordered Meta on 24 December 2026 to halt smart glasses sales due to privacy and GDPR concerns.",
   "terms": [
    "smart_glasses",
    "glasses",
    "smart",
-   "dutch_court",
    "privacy",
    "meta",
-   "dutch",
    "meta_smart",
-   "court",
-   "court_orders",
+   "netherlands",
+   "dutch_court",
    "sales",
-   "netherlands"
+   "glasses_sales",
+   "privacy_concerns",
+   "dutch"
   ],
   "events": [
    {
@@ -10106,7 +10106,7 @@
    },
    {
     "date": "26 Dec",
-    "text": "Dutch court bans sale of Meta smart glasses over privacy and GDPR concerns.",
+    "text": "Netherlands becomes first country to ban Meta AI glasses over privacy concerns.",
     "cites": []
    }
   ],
@@ -10117,7 +10117,7 @@
    },
    {
     "date": "2026-12-26",
-    "n": 10
+    "n": 9
    }
   ],
   "dates": [
@@ -10130,7 +10130,7 @@
  {
   "id": "s-2026-12-25-c6",
   "headline": "Walmart expands its ad tech arsenal for 2027 to challenge Amazon retail media dominance",
-  "tldr": "Walmart expands its ad tech arsenal for 2027 to challenge Amazon retail media dominance on 25 Dec.",
+  "tldr": "Walmart expands its ad tech arsenal on 25 December 2026 to challenge Amazon retail media dominance.",
   "terms": [
    "amazon_towers",
    "towers_retail",
@@ -10153,7 +10153,7 @@
    },
    {
     "date": "26 Dec",
-    "text": "Walmart expands its ad tech arsenal for 2027 to challenge Amazon retail media dominance.",
+    "text": "Walmart introduces a larger ad tech arsenal for 2027 on 25 December 2026.",
     "cites": []
    }
   ],
@@ -10250,21 +10250,21 @@
  },
  {
   "id": "s-2026-12-25-c391",
-  "headline": "Meta internal court filing reveals employees admitted AI answers divert traffic away from publishers on 25 Dec",
-  "tldr": "Meta court filing shows employees admitted AI answers divert traffic away from publishers on 25 Dec.",
+  "headline": "Meta internal court filings reveal employees admitted AI answers divert traffic away from publishers",
+  "tldr": "Meta employees admitted in court-filed internal chats on 25 December 2025 that AI answers divert traffic away from publishers.",
   "terms": [
    "traffic_away",
    "away_publishers",
-   "answers_drive",
-   "drive_traffic",
-   "employees",
    "away",
-   "meta_employees",
    "publishers",
+   "employees",
    "answers",
    "traffic",
-   "drive",
-   "meta"
+   "employees_answers",
+   "answers_drive",
+   "drive_traffic",
+   "meta_employees",
+   "drive"
   ],
   "events": [
    {
@@ -10285,7 +10285,7 @@
    },
    {
     "date": "2026-12-26",
-    "n": 12
+    "n": 7
    }
   ],
   "dates": [
@@ -10297,8 +10297,8 @@
  },
  {
   "id": "s-2026-12-25-c243",
-  "headline": "Google tests AI-written ad summaries and Gemini product pitches inside AI Overviews on 25 Dec",
-  "tldr": "Google tests AI-written ad summaries and Gemini product pitches inside AI Overviews on 25 Dec.",
+  "headline": "Google tests AI-written ad summaries and Gemini product pitches inside AI Overviews",
+  "tldr": "Google tests AI-written ad summaries and Gemini product pitches inside AI Overviews on 25 December 2025.",
   "terms": [
    "google_tests",
    "tests",
@@ -10345,7 +10345,7 @@
  {
   "id": "s-2026-12-25-c112",
   "headline": "Google deploys 7th-generation Tensor Processing Units to protect search margins on 25 Dec",
-  "tldr": "Google deploys 7th-generation Tensor Processing Units to protect search margins on 25 Dec.",
+  "tldr": "Google deploys 7th-generation Tensor Processing Units on 25 December 2026 to protect search margins.",
   "terms": [
    "google_bets",
    "bets_7th-gen",
@@ -10368,7 +10368,7 @@
    },
    {
     "date": "26 Dec",
-    "text": "Google deploys 7th-generation Tensor Processing Units to protect search margins.",
+    "text": "Google deploys 7th-generation Tensor Processing Units on 25 December 2026 to protect search margins.",
     "cites": []
    }
   ],
@@ -10475,21 +10475,21 @@
  },
  {
   "id": "s-2026-12-25-c387",
-  "headline": "Meta spends over $100 million annually licensing news content for AI training",
-  "tldr": "Meta spends over $100 million annually licensing news content for AI training.",
+  "headline": "Meta spends over $100 million annually licensing news content for AI training on 25 Dec",
+  "tldr": "Court filings show Meta spends over $100 million annually licensing news content for AI training.",
   "terms": [
-   "license_content",
-   "content_court",
    "$100_million",
-   "license",
+   "meta_spends",
    "$100",
-   "content",
-   "court",
+   "spends",
+   "spends_$100",
    "million",
-   "meta_pays",
-   "pays_$100",
-   "million_annually",
-   "annually_license"
+   "license_content",
+   "meta",
+   "licensing",
+   "million_licensing",
+   "annually",
+   "license"
   ],
   "events": [
    {
@@ -10499,7 +10499,7 @@
    },
    {
     "date": "26 Dec",
-    "text": "Court filings provide precise figures confirming Meta's annual news licensing expenditure exceeds $100 million.",
+    "text": "Court filings quantify Meta's annual news licensing spend at over $100 million.",
     "cites": []
    }
   ],
@@ -10510,7 +10510,7 @@
    },
    {
     "date": "2026-12-26",
-    "n": 4
+    "n": 6
    }
   ],
   "dates": [
@@ -10596,8 +10596,8 @@
  },
  {
   "id": "s-2026-12-26-c62",
-  "headline": "Advertisers shift budgets toward artificial intelligence conversations and retail media channels on 25 Dec",
-  "tldr": "MarkHub24 reported on 25 Dec 2026 that advertisers shift budgets toward AI conversations and retail media.",
+  "headline": "Advertisers shift budgets toward artificial intelligence conversations and retail media channels",
+  "tldr": "MarkHub24 reports on 25 December 2026 that advertisers shift budgets toward AI and retail media.",
   "terms": [
    "advertisers_shift",
    "shift_budgets",
@@ -10615,7 +10615,7 @@
   "events": [
    {
     "date": "26 Dec",
-    "text": "MarkHub24 reported on 25 Dec 2026 that advertisers shift budgets toward AI conversations and retail media.",
+    "text": "MarkHub24 reports on 25 December 2026 that advertisers shift budgets toward AI and retail media.",
     "cites": []
    }
   ],
@@ -10634,32 +10634,32 @@
  {
   "id": "s-2026-12-26-c210",
   "headline": "Amazon discusses talks on 25 Dec to let OpenAI and Meta AI agents shop its store",
-  "tldr": "Amazon is in talks on 25 December 2026 to let OpenAI and Meta AI agents shop its store.",
+  "tldr": "Amazon discusses plans on 25 December 2026 to let OpenAI and Meta AI agents shop its store.",
   "terms": [
    "amazon_reportedly",
-   "reportedly",
-   "openai_meta",
-   "meta_agents",
    "amazon",
    "openai",
    "agents",
-   "meta",
    "meta_openai",
+   "reportedly",
+   "openai_meta",
+   "meta_agents",
+   "meta",
+   "talks",
    "reportedly_talks",
-   "weighs",
-   "talks"
+   "openai_agents"
   ],
   "events": [
    {
     "date": "26 Dec",
-    "text": "Amazon is in talks on 25 December 2026 to let OpenAI and Meta AI agents shop its store.",
+    "text": "Amazon discusses plans on 25 December 2026 to let OpenAI and Meta AI agents shop its store.",
     "cites": []
    }
   ],
   "outlets": [
    {
     "date": "2026-12-26",
-    "n": 5
+    "n": 6
    }
   ],
   "dates": [
@@ -10670,8 +10670,8 @@
  },
  {
   "id": "s-2026-12-26-c366",
-  "headline": "OpenAI reaches 185,000 advertisers on ChatGPT Ads as US growth stalls",
-  "tldr": "OpenAI reached between 181,000 and 185,000 advertisers on ChatGPT Ads by 25 December 2026.",
+  "headline": "OpenAI reaches 185,000 advertisers on ChatGPT Ads as United States growth stalls",
+  "tldr": "OpenAI reaches up to 185,000 ChatGPT Ads advertisers by 25 December 2026 amid stalled US growth.",
   "terms": [
    "chatgpt_ads",
    "ads_reach",
@@ -10688,7 +10688,7 @@
   "events": [
    {
     "date": "26 Dec",
-    "text": "OpenAI reached between 181,000 and 185,000 advertisers on ChatGPT Ads by 25 December 2026.",
+    "text": "OpenAI reaches up to 185,000 ChatGPT Ads advertisers by 25 December 2026 amid stalled US growth.",
     "cites": []
    }
   ],
@@ -10706,8 +10706,8 @@
  },
  {
   "id": "s-2026-12-26-c21",
-  "headline": "Google clarifies AI-agent policy to confirm no blanket ban on Google Ads",
-  "tldr": "Google published an AI-agent policy on 25 December 2026 clarifying that automated tools face no blanket ban.",
+  "headline": "Google clarifies AI-agent policy to confirm no blanket ban on Google Ads placement",
+  "tldr": "Google published an AI-agent policy on 25 December confirming no blanket ban on automated tools.",
   "terms": [
    "google",
    "google_ai-agent",
@@ -10725,7 +10725,7 @@
   "events": [
    {
     "date": "26 Dec",
-    "text": "Google published an AI-agent policy on 25 December 2026 clarifying that automated tools face no blanket ban.",
+    "text": "Google published an AI-agent policy on 25 December confirming no blanket ban on automated tools.",
     "cites": []
    }
   ],
@@ -10955,6 +10955,227 @@
    {
     "date": "2026-12-26",
     "n": 4
+   }
+  ],
+  "dates": [
+   "2026-12-26"
+  ],
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26"
+ },
+ {
+  "id": "s-2026-12-26-c283",
+  "headline": "OpenAI CEO Altman warns AI reached turning point and urges stronger federal oversight on 25 Dec",
+  "tldr": "OpenAI CEO Sam Altman warns on 25 December 2026 that AI reached a turning point.",
+  "terms": [
+   "altman_warns",
+   "warns_reached",
+   "reached_turning",
+   "turning_point",
+   "point_urges",
+   "urges_stronger",
+   "stronger_federal",
+   "federal_oversight",
+   "altman",
+   "reached",
+   "point",
+   "urges"
+  ],
+  "events": [
+   {
+    "date": "26 Dec",
+    "text": "OpenAI CEO Sam Altman warns on 25 December 2026 that AI reached a turning point.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-26",
+    "n": 2
+   }
+  ],
+  "dates": [
+   "2026-12-26"
+  ],
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26"
+ },
+ {
+  "id": "s-2026-12-26-c2",
+  "headline": "EU antitrust chief meets Google, Meta, OpenAI, and Amazon CEOs amid rising scrutiny",
+  "tldr": "EU antitrust chief meets Google, Meta, OpenAI, and Amazon CEOs on 25 December 2026.",
+  "terms": [
+   "antitrust_chief",
+   "chief_meets",
+   "meets_google",
+   "google_meta",
+   "openai_amazon",
+   "amazon_ceos",
+   "ceos_amidst",
+   "amidst_scrutiny",
+   "meta_openai",
+   "antitrust",
+   "meets",
+   "amidst"
+  ],
+  "events": [
+   {
+    "date": "26 Dec",
+    "text": "EU antitrust chief meets Google, Meta, OpenAI, and Amazon CEOs on 25 December 2026.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-26",
+    "n": 1
+   }
+  ],
+  "dates": [
+   "2026-12-26"
+  ],
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26"
+ },
+ {
+  "id": "s-2026-12-26-c127",
+  "headline": "Indo-Finnish firm plans privacy-focused social media platform offering a 70% creator revenue share",
+  "tldr": "An Indo-Finnish firm launches a social media platform offering a 70% creator revenue share and ₹150 crore data centres.",
+  "terms": [
+   "indo-finnish_firm",
+   "70%_creator",
+   "indo-finnish",
+   "70%",
+   "firm",
+   "share",
+   "creator",
+   "plans",
+   "firm_plans",
+   "media_platform",
+   "platform_70%",
+   "creator_share"
+  ],
+  "events": [
+   {
+    "date": "26 Dec",
+    "text": "An Indo-Finnish firm launches a social media platform offering a 70% creator revenue share and ₹150 crore data centres.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-26",
+    "n": 2
+   }
+  ],
+  "dates": [
+   "2026-12-26"
+  ],
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26"
+ },
+ {
+  "id": "s-2026-12-26-c528",
+  "headline": "RBI unifies digital payment rules under a single framework with ₹100 daily delay compensation",
+  "tldr": "The RBI unifies digital payment rules on 1 Jan 2027, introducing ₹25,000 fraud cover and ₹100 daily delay fines.",
+  "terms": [
+   "rules_jan",
+   "jan",
+   "rules",
+   "jan_refund",
+   "refund_fine",
+   "upi_rules",
+   "fine",
+   "rbi_banking",
+   "banking_rules",
+   "jan_fraud",
+   "fraud_cover",
+   "cover_sms"
+  ],
+  "events": [
+   {
+    "date": "26 Dec",
+    "text": "The RBI unifies digital payment rules on 1 Jan 2027, introducing ₹25,000 fraud cover and ₹100 daily delay fines.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-26",
+    "n": 10
+   }
+  ],
+  "dates": [
+   "2026-12-26"
+  ],
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26"
+ },
+ {
+  "id": "s-2026-12-26-c45",
+  "headline": "Meta posts $196.2B in ad revenue through data monetization, altering publisher margins",
+  "tldr": "Meta generated $196.2B in ad revenue via data monetization on 26 Dec 2026.",
+  "terms": [
+   "meta_$196.2b",
+   "$196.2b_revenue",
+   "revenue_data",
+   "data_monetization",
+   "monetization_explained",
+   "$196.2b",
+   "monetization",
+   "explained",
+   "revenue",
+   "data",
+   "meta"
+  ],
+  "events": [
+   {
+    "date": "26 Dec",
+    "text": "Meta generated $196.2B in ad revenue via data monetization on 26 Dec 2026.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-26",
+    "n": 1
+   }
+  ],
+  "dates": [
+   "2026-12-26"
+  ],
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26"
+ },
+ {
+  "id": "s-2026-12-26-c284",
+  "headline": "OpenAI launches free ChatGPT Plus for academic researchers, shifting AI access limits",
+  "tldr": "OpenAI launched free ChatGPT Plus access for academic researchers on 26 Dec 2026.",
+  "terms": [
+   "chatgpt_plus",
+   "plus",
+   "chatgpt",
+   "plus_pricing",
+   "pricing_features",
+   "features_usage",
+   "usage_limits",
+   "openai_launches",
+   "launches_free",
+   "free_chatgpt",
+   "plus_academic",
+   "academic_researchers"
+  ],
+  "events": [
+   {
+    "date": "26 Dec",
+    "text": "OpenAI launched free ChatGPT Plus access for academic researchers on 26 Dec 2026.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-26",
+    "n": 2
    }
   ],
   "dates": [
