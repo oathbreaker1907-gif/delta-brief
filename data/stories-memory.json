@@ -95,28 +95,23 @@
  },
  {
   "id": "s-2026-12-09-c659",
-  "headline": "Federal Reserve raises interest rates by 25 basis points, signaling two more hikes in 2027",
-  "tldr": "The Federal Reserve raised interest rates by 25 basis points on 25 Dec, signaling two more hikes.",
+  "headline": "Federal Reserve raises interest rates by 25 basis points with two more hikes signaled for 2027",
+  "tldr": "The Federal Reserve raised interest rates by 25 basis points, signaling two more hikes in 2027.",
   "terms": [
    "interest_rates",
    "rates",
-   "interest",
-   "raises_interest",
    "federal_reserve",
-   "fed_great",
-   "great_reversal",
-   "reversal_interest",
-   "rates_return",
+   "raises_interest",
+   "persistent_inflation",
+   "interest",
    "reserve",
+   "federal",
+   "persistent",
    "raises",
-   "federal"
+   "inflation",
+   "reserve_raises"
   ],
   "events": [
-   {
-    "date": "16 Dec",
-    "text": "The Federal Reserve implements a 0.25 percentage point rate increase to 4.25% and signals additional tightening.",
-    "cites": []
-   },
    {
     "date": "18 Dec",
     "text": "The Bank of England keeps interest rates unchanged at 4% on 17 Dec 2026, diverging from the Federal Reserve.",
@@ -141,13 +136,14 @@
     "date": "26 Dec",
     "text": "Analysts project potential rate paths returning to 5 percent in 2027 based on inflation data.",
     "cites": []
+   },
+   {
+    "date": "27 Dec",
+    "text": "Reports confirm persistent inflation drives expectations of further hikes in 2027.",
+    "cites": []
    }
   ],
   "outlets": [
-   {
-    "date": "2026-12-15",
-    "n": 6
-   },
    {
     "date": "2026-12-16",
     "n": 10
@@ -171,6 +167,10 @@
    {
     "date": "2026-12-26",
     "n": 4
+   },
+   {
+    "date": "2026-12-27",
+    "n": 4
    }
   ],
   "dates": [
@@ -183,10 +183,11 @@
    "2026-12-20",
    "2026-12-21",
    "2026-12-23",
-   "2026-12-26"
+   "2026-12-26",
+   "2026-12-27"
   ],
   "first_seen": "2026-12-09",
-  "last_seen": "2026-12-26"
+  "last_seen": "2026-12-27"
  },
  {
   "id": "s-2026-12-10-c814",
@@ -10082,21 +10083,21 @@
  },
  {
   "id": "s-2026-12-25-c120",
-  "headline": "Dutch court orders Meta to halt smart glasses sales over privacy and GDPR concerns",
+  "headline": "Dutch court orders immediate ban on Meta smart glasses sales over privacy and GDPR concerns on 24 December",
   "tldr": "A Dutch court ordered Meta on 24 December 2026 to halt smart glasses sales due to privacy and GDPR concerns.",
   "terms": [
    "smart_glasses",
+   "dutch_court",
    "glasses",
+   "dutch",
+   "meta_smart",
+   "glasses_privacy",
    "smart",
+   "court",
    "privacy",
    "meta",
-   "meta_smart",
-   "netherlands",
-   "dutch_court",
-   "sales",
-   "glasses_sales",
-   "privacy_concerns",
-   "dutch"
+   "court_bans",
+   "bans"
   ],
   "events": [
    {
@@ -10108,6 +10109,11 @@
     "date": "26 Dec",
     "text": "Netherlands becomes first country to ban Meta AI glasses over privacy concerns.",
     "cites": []
+   },
+   {
+    "date": "27 Dec",
+    "text": "Netherlands becomes first country to ban Meta AI glasses over privacy concerns on 26 December 2026.",
+    "cites": []
    }
   ],
   "outlets": [
@@ -10118,14 +10124,19 @@
    {
     "date": "2026-12-26",
     "n": 9
+   },
+   {
+    "date": "2026-12-27",
+    "n": 9
    }
   ],
   "dates": [
    "2026-12-25",
-   "2026-12-26"
+   "2026-12-26",
+   "2026-12-27"
   ],
   "first_seen": "2026-12-25",
-  "last_seen": "2026-12-26"
+  "last_seen": "2026-12-27"
  },
  {
   "id": "s-2026-12-25-c6",
@@ -10297,21 +10308,21 @@
  },
  {
   "id": "s-2026-12-25-c243",
-  "headline": "Google tests AI-written ad summaries and Gemini product pitches inside AI Overviews",
+  "headline": "Google tests AI-written ad summaries and Gemini product pitches inside AI Overviews on 25 December",
   "tldr": "Google tests AI-written ad summaries and Gemini product pitches inside AI Overviews on 25 December 2025.",
   "terms": [
+   "ads_inside",
    "google_tests",
    "tests",
    "inside",
    "google",
-   "tests_ai-written",
-   "ai-written_summaries",
-   "summaries_inside",
-   "inside_overviews",
    "tests_intentional",
    "intentional_discovery",
    "discovery_ads",
-   "ads_inside"
+   "inside_answers",
+   "ads",
+   "tests_ads",
+   "search_cash"
   ],
   "events": [
    {
@@ -10323,6 +10334,11 @@
     "date": "26 Dec",
     "text": "Google tests AI-written ad summaries and Gemini product pitches inside AI Overviews.",
     "cites": []
+   },
+   {
+    "date": "27 Dec",
+    "text": "Google tests AI-written ad summaries and Gemini product pitches inside AI Overviews on 26 December 2026.",
+    "cites": []
    }
   ],
   "outlets": [
@@ -10333,14 +10349,19 @@
    {
     "date": "2026-12-26",
     "n": 4
+   },
+   {
+    "date": "2026-12-27",
+    "n": 2
    }
   ],
   "dates": [
    "2026-12-25",
-   "2026-12-26"
+   "2026-12-26",
+   "2026-12-27"
   ],
   "first_seen": "2026-12-25",
-  "last_seen": "2026-12-26"
+  "last_seen": "2026-12-27"
  },
  {
   "id": "s-2026-12-25-c112",
@@ -10475,17 +10496,17 @@
  },
  {
   "id": "s-2026-12-25-c387",
-  "headline": "Meta spends over $100 million annually licensing news content for AI training on 25 Dec",
-  "tldr": "Court filings show Meta spends over $100 million annually licensing news content for AI training.",
+  "headline": "Meta Spends Over $100 Million Annually Licensing News Content for AI Training",
+  "tldr": "Meta spends over $100 million annually licensing news content for AI training, according to court filings.",
   "terms": [
    "$100_million",
    "meta_spends",
    "$100",
-   "spends",
    "spends_$100",
+   "spends",
    "million",
-   "license_content",
    "meta",
+   "license_content",
    "licensing",
    "million_licensing",
    "annually",
@@ -10501,6 +10522,11 @@
     "date": "26 Dec",
     "text": "Court filings quantify Meta's annual news licensing spend at over $100 million.",
     "cites": []
+   },
+   {
+    "date": "27 Dec",
+    "text": "Court disclosures confirm the exact magnitude of Meta's annual news licensing expenditure.",
+    "cites": []
    }
   ],
   "outlets": [
@@ -10511,14 +10537,19 @@
    {
     "date": "2026-12-26",
     "n": 6
+   },
+   {
+    "date": "2026-12-27",
+    "n": 7
    }
   ],
   "dates": [
    "2026-12-25",
-   "2026-12-26"
+   "2026-12-26",
+   "2026-12-27"
   ],
   "first_seen": "2026-12-25",
-  "last_seen": "2026-12-26"
+  "last_seen": "2026-12-27"
  },
  {
   "id": "s-2026-12-25-c210",
@@ -10596,8 +10627,8 @@
  },
  {
   "id": "s-2026-12-26-c62",
-  "headline": "Advertisers shift budgets toward artificial intelligence conversations and retail media channels",
-  "tldr": "MarkHub24 reports on 25 December 2026 that advertisers shift budgets toward AI and retail media.",
+  "headline": "Advertisers Shift Budgets Toward Artificial Intelligence Conversations and Retail Media Channels on 25 Dec",
+  "tldr": "MarkHub24 reports that advertisers shift budgets toward AI conversations and retail media.",
   "terms": [
    "advertisers_shift",
    "shift_budgets",
@@ -10605,11 +10636,11 @@
    "toward_conversations",
    "conversations_retail",
    "retail_media",
-   "shift",
    "budgets",
    "conversations",
-   "toward",
    "advertisers",
+   "shift",
+   "toward",
    "retail"
   ],
   "events": [
@@ -10617,41 +10648,56 @@
     "date": "26 Dec",
     "text": "MarkHub24 reports on 25 December 2026 that advertisers shift budgets toward AI and retail media.",
     "cites": []
+   },
+   {
+    "date": "27 Dec",
+    "text": "MarkHub24 details specific budget reallocations toward AI and retail media channels.",
+    "cites": []
    }
   ],
   "outlets": [
    {
     "date": "2026-12-26",
     "n": 1
+   },
+   {
+    "date": "2026-12-27",
+    "n": 1
    }
   ],
   "dates": [
-   "2026-12-26"
+   "2026-12-26",
+   "2026-12-27"
   ],
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26"
+  "last_seen": "2026-12-27"
  },
  {
   "id": "s-2026-12-26-c210",
-  "headline": "Amazon discusses talks on 25 Dec to let OpenAI and Meta AI agents shop its store",
+  "headline": "Amazon discusses plans on 25 December to let OpenAI and Meta AI agents shop its store",
   "tldr": "Amazon discusses plans on 25 December 2026 to let OpenAI and Meta AI agents shop its store.",
   "terms": [
-   "amazon_reportedly",
    "amazon",
-   "openai",
-   "agents",
    "meta_openai",
-   "reportedly",
-   "openai_meta",
-   "meta_agents",
+   "agents",
+   "openai",
+   "amazon_reportedly",
    "meta",
    "talks",
-   "reportedly_talks",
-   "openai_agents"
+   "reportedly",
+   "meta_agents",
+   "openai_meta",
+   "amazon_talks",
+   "talks_meta"
   ],
   "events": [
    {
     "date": "26 Dec",
+    "text": "Amazon discusses plans on 25 December 2026 to let OpenAI and Meta AI agents shop its store.",
+    "cites": []
+   },
+   {
+    "date": "27 Dec",
     "text": "Amazon discusses plans on 25 December 2026 to let OpenAI and Meta AI agents shop its store.",
     "cites": []
    }
@@ -10660,17 +10706,22 @@
    {
     "date": "2026-12-26",
     "n": 6
+   },
+   {
+    "date": "2026-12-27",
+    "n": 10
    }
   ],
   "dates": [
-   "2026-12-26"
+   "2026-12-26",
+   "2026-12-27"
   ],
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26"
+  "last_seen": "2026-12-27"
  },
  {
   "id": "s-2026-12-26-c366",
-  "headline": "OpenAI reaches 185,000 advertisers on ChatGPT Ads as United States growth stalls",
+  "headline": "OpenAI Reaches 185,000 Advertisers on ChatGPT Ads as United States Growth Stalls",
   "tldr": "OpenAI reaches up to 185,000 ChatGPT Ads advertisers by 25 December 2026 amid stalled US growth.",
   "terms": [
    "chatgpt_ads",
@@ -10679,8 +10730,8 @@
    "advertisers_growth",
    "growth_stalled",
    "stalled",
-   "reach",
    "advertisers",
+   "reach",
    "chatgpt",
    "growth",
    "ads"
@@ -10690,19 +10741,29 @@
     "date": "26 Dec",
     "text": "OpenAI reaches up to 185,000 ChatGPT Ads advertisers by 25 December 2026 amid stalled US growth.",
     "cites": []
+   },
+   {
+    "date": "27 Dec",
+    "text": "Updated advertiser totals confirm 185,000 accounts alongside domestic growth plateaus.",
+    "cites": []
    }
   ],
   "outlets": [
    {
     "date": "2026-12-26",
     "n": 1
+   },
+   {
+    "date": "2026-12-27",
+    "n": 1
    }
   ],
   "dates": [
-   "2026-12-26"
+   "2026-12-26",
+   "2026-12-27"
   ],
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26"
+  "last_seen": "2026-12-27"
  },
  {
   "id": "s-2026-12-26-c21",
@@ -11039,8 +11100,8 @@
  },
  {
   "id": "s-2026-12-26-c127",
-  "headline": "Indo-Finnish firm plans privacy-focused social media platform offering a 70% creator revenue share",
-  "tldr": "An Indo-Finnish firm launches a social media platform offering a 70% creator revenue share and ₹150 crore data centres.",
+  "headline": "Indo-Finnish firm builds privacy-focused platform offering 70% creator revenue share and ₹150 crore data centres",
+  "tldr": "An Indo-Finnish firm launches a privacy-focused platform offering a 70% creator revenue share and ₹150 crore data centres.",
   "terms": [
    "indo-finnish_firm",
    "70%_creator",
@@ -11048,17 +11109,22 @@
    "70%",
    "firm",
    "share",
-   "creator",
    "plans",
+   "creator",
    "firm_plans",
+   "plans_social",
    "media_platform",
-   "platform_70%",
-   "creator_share"
+   "platform_70%"
   ],
   "events": [
    {
     "date": "26 Dec",
     "text": "An Indo-Finnish firm launches a social media platform offering a 70% creator revenue share and ₹150 crore data centres.",
+    "cites": []
+   },
+   {
+    "date": "27 Dec",
+    "text": "Coverage highlights hyperlocal ads integration alongside privacy features and infrastructure plans.",
     "cites": []
    }
   ],
@@ -11066,13 +11132,18 @@
    {
     "date": "2026-12-26",
     "n": 2
+   },
+   {
+    "date": "2026-12-27",
+    "n": 2
    }
   ],
   "dates": [
-   "2026-12-26"
+   "2026-12-26",
+   "2026-12-27"
   ],
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26"
+  "last_seen": "2026-12-27"
  },
  {
   "id": "s-2026-12-26-c528",
@@ -11183,5 +11254,219 @@
   ],
   "first_seen": "2026-12-26",
   "last_seen": "2026-12-26"
+ },
+ {
+  "id": "s-2026-12-27-c17",
+  "headline": "AppLovin makes a $1.5 billion bid for Criteo to drive adtech consolidation on 26 December",
+  "tldr": "AppLovin makes a $1.5 billion bid for Criteo on 26 December 2026.",
+  "terms": [
+   "adtech_consolidation",
+   "consolidation_applovin",
+   "applovin_$1.5",
+   "$1.5_billion",
+   "billion_bid",
+   "bid_criteo",
+   "adtech",
+   "consolidation",
+   "$1.5",
+   "bid",
+   "criteo",
+   "applovin"
+  ],
+  "events": [
+   {
+    "date": "27 Dec",
+    "text": "AppLovin makes a $1.5 billion bid for Criteo on 26 December 2026.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-27",
+    "n": 1
+   }
+  ],
+  "dates": [
+   "2026-12-27"
+  ],
+  "first_seen": "2026-12-27",
+  "last_seen": "2026-12-27"
+ },
+ {
+  "id": "s-2026-12-27-c241",
+  "headline": "Meta Employees Warned Meta AI Could Drain Publisher Traffic, According to Court Filing",
+  "tldr": "Meta employees warned that Meta AI would drain publisher traffic, an unsealed court filing shows.",
+  "terms": [
+   "publisher_traffic",
+   "publisher",
+   "traffic",
+   "meta_publisher",
+   "traffic_court",
+   "court_files",
+   "meta",
+   "court",
+   "files",
+   "meta_employees",
+   "employees_warned",
+   "warned_meta"
+  ],
+  "events": [
+   {
+    "date": "27 Dec",
+    "text": "Meta employees warned that Meta AI would drain publisher traffic, an unsealed court filing shows.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-27",
+    "n": 2
+   }
+  ],
+  "dates": [
+   "2026-12-27"
+  ],
+  "first_seen": "2026-12-27",
+  "last_seen": "2026-12-27"
+ },
+ {
+  "id": "s-2026-12-27-c238",
+  "headline": "Meta added $51B in ad revenue in a year as YouTube reached $44B",
+  "tldr": "Meta added $51 billion in ad revenue over a year, while YouTube reached $44 billion.",
+  "terms": [
+   "ads",
+   "meta_added",
+   "added_$51b",
+   "$51b_ads",
+   "ads_youtube",
+   "youtube_ads",
+   "ads_total",
+   "total_$44b",
+   "added",
+   "$51b",
+   "total",
+   "$44b"
+  ],
+  "events": [
+   {
+    "date": "27 Dec",
+    "text": "Meta added $51 billion in ad revenue over a year, while YouTube reached $44 billion.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-27",
+    "n": 1
+   }
+  ],
+  "dates": [
+   "2026-12-27"
+  ],
+  "first_seen": "2026-12-27",
+  "last_seen": "2026-12-27"
+ },
+ {
+  "id": "s-2026-12-27-c414",
+  "headline": "Google applies its search playbook to artificial intelligence according to Blaze Media",
+  "tldr": "Google applies its search playbook to artificial intelligence, according to Blaze Media.",
+  "terms": [
+   "google_artificial",
+   "artificial_intelligence",
+   "intelligence_search",
+   "artificial",
+   "intelligence",
+   "search",
+   "google"
+  ],
+  "events": [
+   {
+    "date": "27 Dec",
+    "text": "Google applies its search playbook to artificial intelligence, according to Blaze Media.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-27",
+    "n": 1
+   }
+  ],
+  "dates": [
+   "2026-12-27"
+  ],
+  "first_seen": "2026-12-27",
+  "last_seen": "2026-12-27"
+ },
+ {
+  "id": "s-2026-12-27-c250",
+  "headline": "AppLovin quarterly revenue surpassed Pinterest in latest financial results",
+  "tldr": "AppLovin surpassed Pinterest in quarterly revenue according to Pluang figures.",
+  "terms": [
+   "applovin_quarterly",
+   "quarterly_revenue",
+   "revenue_surpassed",
+   "surpassed_pinteres",
+   "surpassed",
+   "pinteres",
+   "quarterly",
+   "applovin",
+   "revenue"
+  ],
+  "events": [
+   {
+    "date": "27 Dec",
+    "text": "AppLovin surpassed Pinterest in quarterly revenue according to Pluang figures.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-27",
+    "n": 1
+   }
+  ],
+  "dates": [
+   "2026-12-27"
+  ],
+  "first_seen": "2026-12-27",
+  "last_seen": "2026-12-27"
+ },
+ {
+  "id": "s-2026-12-27-c428",
+  "headline": "Courts advanced class action lawsuits regarding Southern Comfort malt drinks and Fruit Roll-Ups",
+  "tldr": "Courts advanced deceptive advertising class actions for Southern Comfort malt drinks and Fruit Roll-Ups.",
+  "terms": [
+   "class_action",
+   "advertising_class",
+   "class",
+   "action_moves",
+   "action",
+   "moves",
+   "advertising",
+   "procera_avh",
+   "avh_false",
+   "false_advertising",
+   "action_settlement",
+   "fruit_roll-ups"
+  ],
+  "events": [
+   {
+    "date": "27 Dec",
+    "text": "Courts advanced deceptive advertising class actions for Southern Comfort malt drinks and Fruit Roll-Ups.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-27",
+    "n": 2
+   }
+  ],
+  "dates": [
+   "2026-12-27"
+  ],
+  "first_seen": "2026-12-27",
+  "last_seen": "2026-12-27"
  }
 ]
