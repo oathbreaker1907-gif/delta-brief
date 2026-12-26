@@ -95,28 +95,23 @@
  },
  {
   "id": "s-2026-12-09-c659",
-  "headline": "Federal Reserve raises interest rates by 25 basis points and signals two more hikes",
-  "tldr": "The Federal Reserve raises interest rates by 25 basis points on December 22, 2026, signaling two more hikes in 2027.",
+  "headline": "Federal Reserve raises interest rates by 25 basis points on 25 Dec",
+  "tldr": "The Federal Reserve raises interest rates by 25 basis points on 25 Dec, signaling two more hikes.",
   "terms": [
+   "federal_reserve",
    "interest_rates",
    "rates",
-   "interest",
-   "raises_interest",
-   "federal_reserve",
    "reserve_raises",
+   "raises_interest",
    "reserve",
-   "lower_interest",
+   "raises",
    "federal",
-   "trump",
-   "trump_urges",
-   "rates_boost"
+   "interest",
+   "rates_citing",
+   "citing_persistent",
+   "persistent_inflation"
   ],
   "events": [
-   {
-    "date": "15 Dec",
-    "text": "Stifel warns higher interest rates could drive the S&P 500 down to 7,000 in 2027.",
-    "cites": []
-   },
    {
     "date": "16 Dec",
     "text": "The Federal Reserve implements a 0.25 percentage point rate increase to 4.25% and signals additional tightening.",
@@ -141,13 +136,14 @@
     "date": "23 Dec",
     "text": "The Federal Reserve executes a 25 basis point hike and commits to two additional rate increases through 2027.",
     "cites": []
+   },
+   {
+    "date": "26 Dec",
+    "text": "The Federal Reserve executes a 25 basis point hike and confirms two further increases for 2027.",
+    "cites": []
    }
   ],
   "outlets": [
-   {
-    "date": "2026-12-14",
-    "n": 4
-   },
    {
     "date": "2026-12-15",
     "n": 6
@@ -171,6 +167,10 @@
    {
     "date": "2026-12-23",
     "n": 6
+   },
+   {
+    "date": "2026-12-26",
+    "n": 4
    }
   ],
   "dates": [
@@ -182,10 +182,11 @@
    "2026-12-18",
    "2026-12-20",
    "2026-12-21",
-   "2026-12-23"
+   "2026-12-23",
+   "2026-12-26"
   ],
   "first_seen": "2026-12-09",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-26"
  },
  {
   "id": "s-2026-12-10-c814",
@@ -5645,28 +5646,23 @@
  },
  {
   "id": "s-2026-12-19-c152",
-  "headline": "The Trade Desk stock slips 4% to $15.35 as ad-tech consolidation stays in focus",
-  "tldr": "The Trade Desk stock slips 4% to $15.35 amid ad-tech consolidation.",
+  "headline": "The Trade Desk stock slips 4% to $15.35 as ad tech consolidation stays in focus on 25 Dec",
+  "tldr": "The Trade Desk stock trades at $15.35 after slipping 4% on 25 Dec.",
   "terms": [
-   "ttd_stock",
    "trade_desk",
-   "ttd",
-   "desk_ttd",
    "desk",
+   "desk_ttd",
+   "ttd_stock",
    "trade",
+   "ttd",
    "stock",
    "stock_forecasts",
-   "price_$15.35",
-   "stock_price",
-   "forecasts",
-   "$15.35"
+   "stock_undervalued",
+   "undervalued_84%",
+   "84%_five",
+   "five_fall"
   ],
   "events": [
-   {
-    "date": "20 Dec",
-    "text": "The Trade Desk establishes a hard shutdown date for Solimar to make Kokai its sole platform.",
-    "cites": []
-   },
    {
     "date": "21 Dec",
     "text": "The Trade Desk establishes a definitive 2027 shutdown timeline for Solimar.",
@@ -5691,13 +5687,14 @@
     "date": "25 Dec",
     "text": "Trade Desk stock trades at $15.35 after slipping 4% on December 23.",
     "cites": []
+   },
+   {
+    "date": "26 Dec",
+    "text": "Trade Desk stock trades at $15.35 after slipping 4% on December 23.",
+    "cites": []
    }
   ],
   "outlets": [
-   {
-    "date": "2026-12-19",
-    "n": 4
-   },
    {
     "date": "2026-12-20",
     "n": 3
@@ -5721,6 +5718,10 @@
    {
     "date": "2026-12-25",
     "n": 3
+   },
+   {
+    "date": "2026-12-26",
+    "n": 4
    }
   ],
   "dates": [
@@ -5730,10 +5731,11 @@
    "2026-12-22",
    "2026-12-23",
    "2026-12-24",
-   "2026-12-25"
+   "2026-12-25",
+   "2026-12-26"
   ],
   "first_seen": "2026-12-19",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "id": "s-2026-12-19-c254",
@@ -8559,7 +8561,7 @@
  },
  {
   "id": "s-2026-12-23-c317",
-  "headline": "AppLovin Bids $1.5 Billion for Criteo to Acquire 17,000 Advertisers by 2027",
+  "headline": "AppLovin offers $1.5 billion for Criteo to absorb 17,000 advertisers by 2027",
   "tldr": "AppLovin offered $1.5 billion on 22 December 2026 to acquire French ad-tech firm Criteo.",
   "terms": [
    "applovin_offers",
@@ -8571,9 +8573,9 @@
    "prize_advertisers",
    "$1.5",
    "criteo",
-   "prize",
    "real",
-   "advertisers"
+   "offers",
+   "prize"
   ],
   "events": [
    {
@@ -9492,21 +9494,21 @@
  },
  {
   "id": "s-2026-12-24-c217",
-  "headline": "US and China extend trade truce to July 10, 2027, as chip bill remains unsigned",
-  "tldr": "The US and China extend their trade truce to July 10, 2027.",
+  "headline": "US and China extend trade truce to 10 Jul 2027 on 25 Dec",
+  "tldr": "The US and China extend their trade truce to 10 Jul 2027 on 25 Dec.",
   "terms": [
-   "extend_trade",
    "trade_truce",
-   "extend",
-   "china",
    "truce",
+   "china",
+   "six_months",
+   "china_trade",
    "trade",
-   "trump_administration",
-   "administration_china",
-   "china_agreed",
-   "agreed_extend",
-   "truce_months",
-   "china_extend"
+   "six",
+   "months",
+   "china_extend",
+   "extend_trade",
+   "truce_six",
+   "months_fresh"
   ],
   "events": [
    {
@@ -9518,6 +9520,11 @@
     "date": "25 Dec",
     "text": "The US and China formally formalized the 6-month extension to July 10, 2027, lifting Wall Street indexes on Dec. 24.",
     "cites": []
+   },
+   {
+    "date": "26 Dec",
+    "text": "Markets price in the six-month trade truce extension through July 10, 2027.",
+    "cites": []
    }
   ],
   "outlets": [
@@ -9528,14 +9535,19 @@
    {
     "date": "2026-12-25",
     "n": 6
+   },
+   {
+    "date": "2026-12-26",
+    "n": 3
    }
   ],
   "dates": [
    "2026-12-24",
-   "2026-12-25"
+   "2026-12-25",
+   "2026-12-26"
   ],
   "first_seen": "2026-12-24",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "id": "s-2026-12-24-c209",
@@ -9727,26 +9739,31 @@
  },
  {
   "id": "s-2026-12-25-c514",
-  "headline": "Meta staff admitted in an unsealed filing that AI models drive publisher traffic away",
+  "headline": "Meta staff admitted in an unsealed court filing on 25 Dec that AI models drive publisher traffic away",
   "tldr": "Meta employees admitted in an unsealed court filing on 25 December 2026 that AI models drive publisher traffic away.",
   "terms": [
-   "hurt_publishers",
    "meta_staff",
-   "hurt",
-   "staff",
    "publishers",
-   "staff_knew",
+   "staff",
    "knew_answers",
    "answers_hurt",
-   "staff_admitted",
-   "admitted_hurt",
-   "publishers_internal",
-   "internal_chats"
+   "hurt_publishers",
+   "staff_knew",
+   "warned_taking",
+   "taking_readers",
+   "readers_publishers",
+   "publishers_filing",
+   "filing_shows"
   ],
   "events": [
    {
     "date": "25 Dec",
     "text": "Meta employees admitted in an unsealed court filing on 25 December 2026 that AI models drive publisher traffic away.",
+    "cites": []
+   },
+   {
+    "date": "26 Dec",
+    "text": "Court filings reveal internal Meta admissions regarding AI traffic diversion.",
     "cites": []
    }
   ],
@@ -9754,13 +9771,18 @@
    {
     "date": "2026-12-25",
     "n": 9
+   },
+   {
+    "date": "2026-12-26",
+    "n": 9
    }
   ],
   "dates": [
-   "2026-12-25"
+   "2026-12-25",
+   "2026-12-26"
   ],
   "first_seen": "2026-12-25",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "id": "s-2026-12-25-c507",
@@ -10060,26 +10082,31 @@
  },
  {
   "id": "s-2026-12-25-c120",
-  "headline": "Dutch court orders Meta to halt smart glasses sales over privacy and AI data concerns",
+  "headline": "Dutch court orders Meta on 24 Dec to halt smart glasses sales over privacy and GDPR concerns",
   "tldr": "A Dutch court ordered Meta on 24 December 2026 to halt smart glasses sales due to privacy and data concerns.",
   "terms": [
    "smart_glasses",
    "glasses",
-   "dutch_court",
-   "meta",
    "smart",
-   "sales",
-   "court",
-   "dutch",
-   "glasses_sales",
+   "dutch_court",
    "privacy",
+   "meta",
+   "dutch",
    "meta_smart",
-   "court_bans"
+   "court",
+   "court_orders",
+   "sales",
+   "netherlands"
   ],
   "events": [
    {
     "date": "25 Dec",
     "text": "A Dutch court ordered Meta on 24 December 2026 to halt smart glasses sales due to privacy and data concerns.",
+    "cites": []
+   },
+   {
+    "date": "26 Dec",
+    "text": "Dutch court bans sale of Meta smart glasses over privacy and GDPR concerns.",
     "cites": []
    }
   ],
@@ -10087,17 +10114,22 @@
    {
     "date": "2026-12-25",
     "n": 23
+   },
+   {
+    "date": "2026-12-26",
+    "n": 10
    }
   ],
   "dates": [
-   "2026-12-25"
+   "2026-12-25",
+   "2026-12-26"
   ],
   "first_seen": "2026-12-25",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "id": "s-2026-12-25-c6",
-  "headline": "Walmart expands its ad tech arsenal for 2027 to challenge Amazon retail media dominance on 25 Dec",
+  "headline": "Walmart expands its ad tech arsenal for 2027 to challenge Amazon retail media dominance",
   "tldr": "Walmart expands its ad tech arsenal for 2027 to challenge Amazon retail media dominance on 25 Dec.",
   "terms": [
    "amazon_towers",
@@ -10109,8 +10141,8 @@
    "tech_arsenal",
    "retail_media",
    "towers",
-   "arsenal",
    "closing",
+   "arsenal",
    "walmart"
   ],
   "events": [
@@ -10121,7 +10153,7 @@
    },
    {
     "date": "26 Dec",
-    "text": "Digiday details the specific 2027 ad tech capabilities deployed by Walmart.",
+    "text": "Walmart expands its ad tech arsenal for 2027 to challenge Amazon retail media dominance.",
     "cites": []
    }
   ],
@@ -10300,7 +10332,7 @@
    },
    {
     "date": "2026-12-26",
-    "n": 5
+    "n": 4
    }
   ],
   "dates": [
@@ -10336,7 +10368,7 @@
    },
    {
     "date": "26 Dec",
-    "text": "Shattered.io links the 7th-gen TPU rollout directly to search revenue pressure.",
+    "text": "Google deploys 7th-generation Tensor Processing Units to protect search margins.",
     "cites": []
    }
   ],
@@ -10443,26 +10475,31 @@
  },
  {
   "id": "s-2026-12-25-c387",
-  "headline": "Meta spends over $100 million annually licensing news content for artificial intelligence training",
-  "tldr": "Meta spends over $100 million annually to license news content for AI, court filings show.",
+  "headline": "Meta spends over $100 million annually licensing news content for AI training",
+  "tldr": "Meta spends over $100 million annually licensing news content for AI training.",
   "terms": [
-   "$100_million",
-   "$100",
    "license_content",
    "content_court",
-   "million",
+   "$100_million",
    "license",
-   "filing",
-   "meta",
-   "meta_spends",
-   "spends_$100",
-   "million_licensing",
-   "licensing_filing"
+   "$100",
+   "content",
+   "court",
+   "million",
+   "meta_pays",
+   "pays_$100",
+   "million_annually",
+   "annually_license"
   ],
   "events": [
    {
     "date": "25 Dec",
     "text": "Meta spends over $100 million annually to license news content for AI, court filings show.",
+    "cites": []
+   },
+   {
+    "date": "26 Dec",
+    "text": "Court filings provide precise figures confirming Meta's annual news licensing expenditure exceeds $100 million.",
     "cites": []
    }
   ],
@@ -10470,13 +10507,18 @@
    {
     "date": "2026-12-25",
     "n": 3
+   },
+   {
+    "date": "2026-12-26",
+    "n": 4
    }
   ],
   "dates": [
-   "2026-12-25"
+   "2026-12-25",
+   "2026-12-26"
   ],
   "first_seen": "2026-12-25",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-26"
  },
  {
   "id": "s-2026-12-25-c210",
@@ -10554,8 +10596,8 @@
  },
  {
   "id": "s-2026-12-26-c62",
-  "headline": "Advertisers Shift Budgets Toward Artificial Intelligence Conversations and Retail Media Channels",
-  "tldr": "MarkHub24 reported on 25 December 2026 that advertisers shift budgets toward AI conversations and retail media.",
+  "headline": "Advertisers shift budgets toward artificial intelligence conversations and retail media channels on 25 Dec",
+  "tldr": "MarkHub24 reported on 25 Dec 2026 that advertisers shift budgets toward AI conversations and retail media.",
   "terms": [
    "advertisers_shift",
    "shift_budgets",
@@ -10563,17 +10605,17 @@
    "toward_conversations",
    "conversations_retail",
    "retail_media",
-   "toward",
-   "conversations",
    "shift",
    "budgets",
+   "conversations",
+   "toward",
    "advertisers",
    "retail"
   ],
   "events": [
    {
     "date": "26 Dec",
-    "text": "MarkHub24 reported on 25 December 2026 that advertisers shift budgets toward AI conversations and retail media.",
+    "text": "MarkHub24 reported on 25 Dec 2026 that advertisers shift budgets toward AI conversations and retail media.",
     "cites": []
    }
   ],
@@ -10591,21 +10633,21 @@
  },
  {
   "id": "s-2026-12-26-c210",
-  "headline": "Amazon Weighs Access for OpenAI and Meta Artificial Intelligence Agents to Shop Store",
+  "headline": "Amazon discusses talks on 25 Dec to let OpenAI and Meta AI agents shop its store",
   "tldr": "Amazon is in talks on 25 December 2026 to let OpenAI and Meta AI agents shop its store.",
   "terms": [
    "amazon_reportedly",
    "reportedly",
    "openai_meta",
    "meta_agents",
-   "reportedly_talks",
    "amazon",
    "openai",
-   "talks",
+   "agents",
    "meta",
-   "reportedly_weighs",
-   "weighs_access",
-   "access_openai"
+   "meta_openai",
+   "reportedly_talks",
+   "weighs",
+   "talks"
   ],
   "events": [
    {
@@ -10617,7 +10659,7 @@
   "outlets": [
    {
     "date": "2026-12-26",
-    "n": 3
+    "n": 5
    }
   ],
   "dates": [
@@ -10628,21 +10670,20 @@
  },
  {
   "id": "s-2026-12-26-c366",
-  "headline": "OpenAI reports 181,000 to 185,000 advertisers on ChatGPT Ads as US growth stalls",
+  "headline": "OpenAI reaches 185,000 advertisers on ChatGPT Ads as US growth stalls",
   "tldr": "OpenAI reached between 181,000 and 185,000 advertisers on ChatGPT Ads by 25 December 2026.",
   "terms": [
-   "growth_stalled",
-   "stalled",
-   "advertisers",
    "chatgpt_ads",
    "ads_reach",
    "reach_advertisers",
    "advertisers_growth",
+   "growth_stalled",
+   "stalled",
+   "reach",
+   "advertisers",
+   "chatgpt",
    "growth",
-   "ads",
-   "chat_gpt",
-   "gpt_ads",
-   "ads_passed"
+   "ads"
   ],
   "events": [
    {
@@ -10654,7 +10695,7 @@
   "outlets": [
    {
     "date": "2026-12-26",
-    "n": 2
+    "n": 1
    }
   ],
   "dates": [
@@ -10766,6 +10807,154 @@
    {
     "date": "2026-12-26",
     "n": 2
+   }
+  ],
+  "dates": [
+   "2026-12-26"
+  ],
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26"
+ },
+ {
+  "id": "s-2026-12-26-c290",
+  "headline": "Google Search news-site traffic halved in two years, according to Globe analysis",
+  "tldr": "Google Search's share of news-site traffic halved in two years.",
+  "terms": [
+   "google_search",
+   "search_share",
+   "share_news-site",
+   "news-site_traffic",
+   "traffic_halved",
+   "halved_two",
+   "two_globe",
+   "globe_finds",
+   "news-site",
+   "halved",
+   "globe",
+   "finds"
+  ],
+  "events": [
+   {
+    "date": "26 Dec",
+    "text": "Google Search's share of news-site traffic halved in two years.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-26",
+    "n": 1
+   }
+  ],
+  "dates": [
+   "2026-12-26"
+  ],
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26"
+ },
+ {
+  "id": "s-2026-12-26-c72",
+  "headline": "Amazon rewrites digital advertising around the buy button on 26 Dec",
+  "tldr": "Amazon rewrites digital advertising around the buy button on 26 Dec.",
+  "terms": [
+   "amazon_stock",
+   "stock_rewriting",
+   "rewriting_digital",
+   "digital_advertising",
+   "advertising_around",
+   "around_buy",
+   "buy_button",
+   "rewriting",
+   "around",
+   "button",
+   "buy",
+   "advertising"
+  ],
+  "events": [
+   {
+    "date": "26 Dec",
+    "text": "Amazon rewrites digital advertising around the buy button on 26 Dec.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-26",
+    "n": 1
+   }
+  ],
+  "dates": [
+   "2026-12-26"
+  ],
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26"
+ },
+ {
+  "id": "s-2026-12-26-c23",
+  "headline": "AppLovin shares rise 1.8 percent on 25 Dec amid investor focus on AI ad growth",
+  "tldr": "AppLovin shares rise 1.8 percent on 25 Dec amid investor focus on AI ad growth.",
+  "terms": [
+   "applovin_app",
+   "applovin",
+   "app",
+   "app_1.8%",
+   "1.8%_still",
+   "still_undervalued",
+   "investors_reacting",
+   "reacting_applovin",
+   "app_growth",
+   "growth_ahead",
+   "ahead_earnings",
+   "1.8%"
+  ],
+  "events": [
+   {
+    "date": "26 Dec",
+    "text": "AppLovin shares rise 1.8 percent on 25 Dec amid investor focus on AI ad growth.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-26",
+    "n": 3
+   }
+  ],
+  "dates": [
+   "2026-12-26"
+  ],
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26"
+ },
+ {
+  "id": "s-2026-12-26-c507",
+  "headline": "RBI enforces new cyber fraud rules on 1 Jan 2027 with ₹25,000 caps",
+  "tldr": "The RBI launches new cyber fraud rules on 1 January 2027, introducing mandatory bank refunds and penalties.",
+  "terms": [
+   "cyber_fraud",
+   "bank",
+   "cyber",
+   "refund",
+   "fraud",
+   "introduces_cyber",
+   "fraud_rules",
+   "rules_full",
+   "full_refund",
+   "refund_bank",
+   "bank_errors",
+   "errors_january"
+  ],
+  "events": [
+   {
+    "date": "26 Dec",
+    "text": "The RBI launches new cyber fraud rules on 1 January 2027, introducing mandatory bank refunds and penalties.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-26",
+    "n": 4
    }
   ],
   "dates": [
