@@ -10083,21 +10083,21 @@
  },
  {
   "id": "s-2026-12-25-c120",
-  "headline": "Dutch court orders immediate ban on Meta smart glasses sales over privacy and GDPR concerns on 24 December",
-  "tldr": "A Dutch court ordered Meta on 24 December 2026 to halt smart glasses sales due to privacy and GDPR concerns.",
+  "headline": "Dutch court orders immediate sales ban on Meta smart glasses over GDPR and privacy breaches",
+  "tldr": "A Dutch court ordered Meta to halt smart glasses sales over privacy and GDPR concerns on 24 December.",
   "terms": [
    "smart_glasses",
-   "dutch_court",
    "glasses",
-   "dutch",
    "meta_smart",
-   "glasses_privacy",
+   "dutch_court",
    "smart",
    "court",
-   "privacy",
-   "meta",
+   "dutch",
    "court_bans",
-   "bans"
+   "meta",
+   "glasses_privacy",
+   "bans",
+   "privacy"
   ],
   "events": [
    {
@@ -10112,7 +10112,7 @@
    },
    {
     "date": "27 Dec",
-    "text": "Netherlands becomes first country to ban Meta AI glasses over privacy concerns on 26 December 2026.",
+    "text": "Netherlands becomes the first country to issue a formal sales ban.",
     "cites": []
    }
   ],
@@ -10127,7 +10127,7 @@
    },
    {
     "date": "2026-12-27",
-    "n": 9
+    "n": 13
    }
   ],
   "dates": [
@@ -10308,21 +10308,21 @@
  },
  {
   "id": "s-2026-12-25-c243",
-  "headline": "Google tests AI-written ad summaries and Gemini product pitches inside AI Overviews on 25 December",
-  "tldr": "Google tests AI-written ad summaries and Gemini product pitches inside AI Overviews on 25 December 2025.",
+  "headline": "Google tests AI-written ad summaries and Gemini product pitches inside AI Overviews",
+  "tldr": "Google tested AI-written ad summaries and Gemini product pitches inside AI Overviews on 25 December.",
   "terms": [
-   "ads_inside",
    "google_tests",
-   "tests",
-   "inside",
-   "google",
-   "tests_intentional",
-   "intentional_discovery",
-   "discovery_ads",
-   "inside_answers",
-   "ads",
    "tests_ads",
-   "search_cash"
+   "ads_inside",
+   "inside_search",
+   "search_cash",
+   "cash_cow",
+   "cow_comes",
+   "comes_under",
+   "under_pressure",
+   "cow",
+   "pressure",
+   "inside"
   ],
   "events": [
    {
@@ -10337,7 +10337,7 @@
    },
    {
     "date": "27 Dec",
-    "text": "Google tests AI-written ad summaries and Gemini product pitches inside AI Overviews on 26 December 2026.",
+    "text": "Google tests generative AI product pitches inside AI Overviews.",
     "cites": []
    }
   ],
@@ -10352,7 +10352,7 @@
    },
    {
     "date": "2026-12-27",
-    "n": 2
+    "n": 1
    }
   ],
   "dates": [
@@ -10767,8 +10767,8 @@
  },
  {
   "id": "s-2026-12-26-c21",
-  "headline": "Google clarifies AI-agent policy to confirm no blanket ban on Google Ads placement",
-  "tldr": "Google published an AI-agent policy on 25 December confirming no blanket ban on automated tools.",
+  "headline": "Google clarifies AI-agent policy to confirm no blanket ban on Google Ads",
+  "tldr": "Google published an AI-agent policy on 25 December confirming no blanket ban on Google Ads.",
   "terms": [
    "google",
    "google_ai-agent",
@@ -10788,19 +10788,29 @@
     "date": "26 Dec",
     "text": "Google published an AI-agent policy on 25 December confirming no blanket ban on automated tools.",
     "cites": []
+   },
+   {
+    "date": "27 Dec",
+    "text": "Google clarified its AI-agent policy on 25 December to permit automated tool placements under specific guidelines.",
+    "cites": []
    }
   ],
   "outlets": [
    {
     "date": "2026-12-26",
     "n": 1
+   },
+   {
+    "date": "2026-12-27",
+    "n": 1
    }
   ],
   "dates": [
-   "2026-12-26"
+   "2026-12-26",
+   "2026-12-27"
   ],
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26"
+  "last_seen": "2026-12-27"
  },
  {
   "id": "s-2026-12-26-c382",
@@ -11257,8 +11267,8 @@
  },
  {
   "id": "s-2026-12-27-c17",
-  "headline": "AppLovin makes a $1.5 billion bid for Criteo to drive adtech consolidation on 26 December",
-  "tldr": "AppLovin makes a $1.5 billion bid for Criteo on 26 December 2026.",
+  "headline": "AppLovin makes a $1.5 billion bid for Criteo to accelerate ad tech consolidation",
+  "tldr": "AppLovin made a $1.5 billion bid for Criteo on 26 December to drive ad tech consolidation.",
   "terms": [
    "adtech_consolidation",
    "consolidation_applovin",
@@ -11276,7 +11286,7 @@
   "events": [
    {
     "date": "27 Dec",
-    "text": "AppLovin makes a $1.5 billion bid for Criteo on 26 December 2026.",
+    "text": "AppLovin made a $1.5 billion bid for Criteo on 26 December to drive ad tech consolidation.",
     "cites": []
    }
   ],
@@ -11331,8 +11341,8 @@
  },
  {
   "id": "s-2026-12-27-c238",
-  "headline": "Meta added $51B in ad revenue in a year as YouTube reached $44B",
-  "tldr": "Meta added $51 billion in ad revenue over a year, while YouTube reached $44 billion.",
+  "headline": "Meta adds $51B in ad revenue over a year as YouTube reaches $44B",
+  "tldr": "Meta added $51 billion in ad revenue over a year as YouTube reached $44 billion.",
   "terms": [
    "ads",
    "meta_added",
@@ -11350,7 +11360,7 @@
   "events": [
    {
     "date": "27 Dec",
-    "text": "Meta added $51 billion in ad revenue over a year, while YouTube reached $44 billion.",
+    "text": "Meta added $51 billion in ad revenue over a year as YouTube reached $44 billion.",
     "cites": []
    }
   ],
@@ -11454,6 +11464,227 @@
    {
     "date": "27 Dec",
     "text": "Courts advanced deceptive advertising class actions for Southern Comfort malt drinks and Fruit Roll-Ups.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-27",
+    "n": 2
+   }
+  ],
+  "dates": [
+   "2026-12-27"
+  ],
+  "first_seen": "2026-12-27",
+  "last_seen": "2026-12-27"
+ },
+ {
+  "id": "s-2026-12-27-c334",
+  "headline": "Boston-area news sites experience a 50 percent traffic cut as Google AI summaries expand",
+  "tldr": "Boston-area news sites saw Google traffic cut in half as AI summaries take over search on 26 December.",
+  "terms": [
+   "boston-area_sites",
+   "sites_see",
+   "see_google",
+   "google_traffic",
+   "traffic_cut",
+   "cut_half",
+   "half_summaries",
+   "summaries_take",
+   "take_search",
+   "boston-area",
+   "sites",
+   "cut"
+  ],
+  "events": [
+   {
+    "date": "27 Dec",
+    "text": "Boston-area news sites saw Google traffic cut in half as AI summaries take over search on 26 December.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-27",
+    "n": 1
+   }
+  ],
+  "dates": [
+   "2026-12-27"
+  ],
+  "first_seen": "2026-12-27",
+  "last_seen": "2026-12-27"
+ },
+ {
+  "id": "s-2026-12-27-c113",
+  "headline": "Amazon discusses AI shopping deals with Meta and OpenAI to open its platform",
+  "tldr": "Amazon discusses AI shopping deals with Meta and OpenAI on 26 December.",
+  "terms": [
+   "amazon_discussing",
+   "discussing_shopping",
+   "shopping_deals",
+   "deals_meta",
+   "meta_openai",
+   "discussing",
+   "deals",
+   "shopping",
+   "openai",
+   "amazon",
+   "meta"
+  ],
+  "events": [
+   {
+    "date": "27 Dec",
+    "text": "Amazon discusses AI shopping deals with Meta and OpenAI on 26 December.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-27",
+    "n": 7
+   }
+  ],
+  "dates": [
+   "2026-12-27"
+  ],
+  "first_seen": "2026-12-27",
+  "last_seen": "2026-12-27"
+ },
+ {
+  "id": "s-2026-12-27-c142",
+  "headline": "Meta deploys Muse Network to run Facebook moat playbook on AI agents",
+  "tldr": "Meta launched its Muse Network on 26 December to build AI agent moats.",
+  "terms": [
+   "muse_network",
+   "network_running",
+   "running_moat",
+   "moat_playbook",
+   "playbook_agents",
+   "agents_great",
+   "great_meta",
+   "meta_business",
+   "meta_muse",
+   "meta",
+   "running",
+   "moat"
+  ],
+  "events": [
+   {
+    "date": "27 Dec",
+    "text": "Meta launched its Muse Network on 26 December to build AI agent moats.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-27",
+    "n": 1
+   }
+  ],
+  "dates": [
+   "2026-12-27"
+  ],
+  "first_seen": "2026-12-27",
+  "last_seen": "2026-12-27"
+ },
+ {
+  "id": "s-2026-12-27-c161",
+  "headline": "Inshorts Group appoints former InMobi APAC revenue head Gaurav Jain as chief revenue officer",
+  "tldr": "Inshorts Group names former InMobi executive Gaurav Jain as chief revenue officer on 26 Dec.",
+  "terms": [
+   "gaurav_jain",
+   "inshorts",
+   "gaurav",
+   "jain",
+   "inshorts_group",
+   "revenue",
+   "group",
+   "group_appoints",
+   "appoints_gaurav",
+   "jain_chief",
+   "chief_revenue",
+   "revenue_officer"
+  ],
+  "events": [
+   {
+    "date": "27 Dec",
+    "text": "Inshorts Group names former InMobi executive Gaurav Jain as chief revenue officer on 26 Dec.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-27",
+    "n": 3
+   }
+  ],
+  "dates": [
+   "2026-12-27"
+  ],
+  "first_seen": "2026-12-27",
+  "last_seen": "2026-12-27"
+ },
+ {
+  "id": "s-2026-12-27-c156",
+  "headline": "Vanguard allocates 56.9% of portfolio to Magnificent Seven stocks in 2026",
+  "tldr": "Vanguard holds 56.9 percent of an ETF portfolio in Magnificent Seven stocks through December 2026.",
+  "terms": [
+   "seven_stocks",
+   "magnificent_seven",
+   "magnificent",
+   "seven",
+   "stocks",
+   "vanguard",
+   "etf",
+   "markets_nvidia",
+   "nvidia_meta",
+   "meta_tesla",
+   "tesla_magnificent",
+   "stocks_performed"
+  ],
+  "events": [
+   {
+    "date": "27 Dec",
+    "text": "Vanguard holds 56.9 percent of an ETF portfolio in Magnificent Seven stocks through December 2026.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-27",
+    "n": 3
+   }
+  ],
+  "dates": [
+   "2026-12-27"
+  ],
+  "first_seen": "2026-12-27",
+  "last_seen": "2026-12-27"
+ },
+ {
+  "id": "s-2026-12-27-c313",
+  "headline": "Study finds AI chatbots abandon safe medical advice when users push back",
+  "tldr": "A December 2026 study shows AI chatbots abandon safe medical advice when users resist.",
+  "terms": [
+   "medical_advice",
+   "advice",
+   "medical",
+   "study",
+   "chatgpt_others",
+   "others_study",
+   "study_warns",
+   "warns_against",
+   "against_dangerous",
+   "dangerous_medical",
+   "abandon",
+   "study_finds"
+  ],
+  "events": [
+   {
+    "date": "27 Dec",
+    "text": "A December 2026 study shows AI chatbots abandon safe medical advice when users resist.",
     "cites": []
    }
   ],
