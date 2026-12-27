@@ -361,43 +361,6 @@
   "last_seen": "2026-12-19"
  },
  {
-  "id": "s-2026-12-13-c326",
-  "headline": "OpenAI misses fourth-quarter enterprise product revenue target by 42 percent",
-  "tldr": "OpenAI missed its enterprise product revenue target by 42 percent in November 2026.",
-  "terms": [
-   "ran_42%",
-   "ran",
-   "42%",
-   "target",
-   "revenue",
-   "openai_enterprise",
-   "enterprise_product",
-   "revenue_ran",
-   "42%_below",
-   "below_target",
-   "reportedly_ran",
-   "42%_behind"
-  ],
-  "events": [
-   {
-    "date": "13 Dec",
-    "text": "OpenAI missed its enterprise product revenue target by 42 percent in November 2026.",
-    "cites": []
-   }
-  ],
-  "outlets": [
-   {
-    "date": "2026-12-13",
-    "n": 12
-   }
-  ],
-  "dates": [
-   "2026-12-13"
-  ],
-  "first_seen": "2026-12-13",
-  "last_seen": "2026-12-13"
- },
- {
   "id": "s-2026-12-13-c324",
   "headline": "ChatGPT ad business hits 3 billion dollars in annualized revenue on 12 Dec 2026",
   "tldr": "ChatGPT ad business hit 3 billion dollars in annualized revenue on 12 Dec 2026.",
@@ -490,154 +453,6 @@
   ],
   "first_seen": "2026-12-13",
   "last_seen": "2026-12-14"
- },
- {
-  "id": "s-2026-12-13-c180",
-  "headline": "Meta shares gain 5.85% after JPMorgan names the firm a top 2027 pick",
-  "tldr": "Meta stock rises 5.85% on 13 Dec after JPMorgan names the company a top 2027 internet pick.",
-  "terms": [
-   "meta_stock",
-   "jpmorgan_names",
-   "top_internet",
-   "names_top",
-   "stock",
-   "stock_jumps",
-   "internet",
-   "meta",
-   "jpmorgan",
-   "names",
-   "top",
-   "internet_pick"
-  ],
-  "events": [
-   {
-    "date": "13 Dec",
-    "text": "Meta stock rises 5.85% on 13 Dec after JPMorgan names the company a top 2027 internet pick.",
-    "cites": []
-   }
-  ],
-  "outlets": [
-   {
-    "date": "2026-12-13",
-    "n": 5
-   }
-  ],
-  "dates": [
-   "2026-12-13"
-  ],
-  "first_seen": "2026-12-13",
-  "last_seen": "2026-12-13"
- },
- {
-  "id": "s-2026-12-13-c142",
-  "headline": "Netflix secures US streaming rights for 2030 and 2034 FIFA World Cups in $4B deal",
-  "tldr": "Netflix wins US rights to the 2030 and 2034 FIFA World Cups in a $4 billion deal on 12 Dec.",
-  "terms": [
-   "netflix_wins",
-   "rights",
-   "wins_rights",
-   "wins",
-   "netflix",
-   "world",
-   "world_cup",
-   "rights_world",
-   "world_cups",
-   "fifa",
-   "fox",
-   "cup"
-  ],
-  "events": [
-   {
-    "date": "13 Dec",
-    "text": "Netflix wins US rights to the 2030 and 2034 FIFA World Cups in a $4 billion deal on 12 Dec.",
-    "cites": []
-   }
-  ],
-  "outlets": [
-   {
-    "date": "2026-12-13",
-    "n": 3
-   }
-  ],
-  "dates": [
-   "2026-12-13"
-  ],
-  "first_seen": "2026-12-13",
-  "last_seen": "2026-12-13"
- },
- {
-  "id": "s-2026-12-13-c123",
-  "headline": "Google enables US shoppers to buy products directly inside YouTube ads on two screens",
-  "tldr": "Google launches direct in-ad purchasing for US shoppers on two YouTube screens on 12 Dec.",
-  "terms": [
-   "google_now",
-   "now_lets",
-   "youtube_ads",
-   "lets",
-   "youtube",
-   "buy",
-   "now",
-   "lets_buy",
-   "buy_products",
-   "products_directly",
-   "directly_youtube",
-   "google"
-  ],
-  "events": [
-   {
-    "date": "13 Dec",
-    "text": "Google launches direct in-ad purchasing for US shoppers on two YouTube screens on 12 Dec.",
-    "cites": []
-   }
-  ],
-  "outlets": [
-   {
-    "date": "2026-12-13",
-    "n": 2
-   }
-  ],
-  "dates": [
-   "2026-12-13"
-  ],
-  "first_seen": "2026-12-13",
-  "last_seen": "2026-12-13"
- },
- {
-  "id": "s-2026-12-13-c43",
-  "headline": "OpenAI releases GPT-6.3 Astra for ChatGPT and Codex platforms",
-  "tldr": "OpenAI launches GPT-6.3 Astra for ChatGPT and Codex on 12 Dec.",
-  "terms": [
-   "gpt-6.3_astra",
-   "gpt-6.3",
-   "astra",
-   "openai",
-   "astra_openai",
-   "openai_unveils",
-   "unveils_model",
-   "openai_launches",
-   "launches_gpt-6.3",
-   "astra_chatgpt",
-   "chatgpt_codex",
-   "unveils"
-  ],
-  "events": [
-   {
-    "date": "13 Dec",
-    "text": "OpenAI launches GPT-6.3 Astra for ChatGPT and Codex on 12 Dec.",
-    "cites": []
-   }
-  ],
-  "outlets": [
-   {
-    "date": "2026-12-13",
-    "n": 3
-   }
-  ],
-  "dates": [
-   "2026-12-13"
-  ],
-  "first_seen": "2026-12-13",
-  "last_seen": "2026-12-13"
  },
  {
   "id": "s-2026-12-13-c51",
@@ -779,264 +594,6 @@
   ],
   "first_seen": "2026-12-13",
   "last_seen": "2026-12-14"
- },
- {
-  "id": "s-2026-12-13-c122",
-  "headline": "Gamified CTV ads offer brands differentiation as streaming inventory swells on 11 Dec",
-  "tldr": "eMarketer publishes data on 11 Dec showing gamified CTV ads help brands stand out.",
-  "terms": [
-   "exclusive_data",
-   "data_streaming",
-   "streaming_inventory",
-   "inventory_swells",
-   "swells_gamified",
-   "gamified_ctv",
-   "ctv_ads",
-   "ads_offer",
-   "offer_brands",
-   "brands_way",
-   "way_stand",
-   "swells"
-  ],
-  "events": [
-   {
-    "date": "13 Dec",
-    "text": "eMarketer publishes data on 11 Dec showing gamified CTV ads help brands stand out.",
-    "cites": []
-   }
-  ],
-  "outlets": [
-   {
-    "date": "2026-12-13",
-    "n": 1
-   }
-  ],
-  "dates": [
-   "2026-12-13"
-  ],
-  "first_seen": "2026-12-13",
-  "last_seen": "2026-12-13"
- },
- {
-  "id": "s-2026-12-13-c133",
-  "headline": "Amazon Ads launches new advertising formats on Twitch to capture video marketing budgets",
-  "tldr": "Amazon Ads launches new advertising formats on Twitch.",
-  "terms": [
-   "amazon_ads",
-   "ads_launching",
-   "launching_advertising",
-   "advertising_formats",
-   "formats_twitch",
-   "launching",
-   "formats",
-   "twitch",
-   "advertising",
-   "amazon",
-   "ads"
-  ],
-  "events": [
-   {
-    "date": "13 Dec",
-    "text": "Amazon Ads launches new advertising formats on Twitch.",
-    "cites": []
-   }
-  ],
-  "outlets": [
-   {
-    "date": "2026-12-13",
-    "n": 1
-   }
-  ],
-  "dates": [
-   "2026-12-13"
-  ],
-  "first_seen": "2026-12-13",
-  "last_seen": "2026-12-13"
- },
- {
-  "id": "s-2026-12-13-c14",
-  "headline": "Retail media moves beyond performance marketing in 2026 review",
-  "tldr": "Exchange4Media reviews how retail media moves beyond performance marketing.",
-  "terms": [
-   "2026inreview_retail",
-   "retail_media",
-   "media_moved",
-   "moved_beyond",
-   "beyond_performance",
-   "performance_marketing",
-   "2026inreview",
-   "performance",
-   "retail",
-   "moved",
-   "beyond",
-   "media"
-  ],
-  "events": [
-   {
-    "date": "13 Dec",
-    "text": "Exchange4Media reviews how retail media moves beyond performance marketing.",
-    "cites": []
-   }
-  ],
-  "outlets": [
-   {
-    "date": "2026-12-13",
-    "n": 1
-   }
-  ],
-  "dates": [
-   "2026-12-13"
-  ],
-  "first_seen": "2026-12-13",
-  "last_seen": "2026-12-13"
- },
- {
-  "id": "s-2026-12-13-c462",
-  "headline": "Broadcom AI revenue surges 245% as Nasdaq rises 1.09% on tech stock rebound",
-  "tldr": "Broadcom reports a 245% AI revenue surge as the Nasdaq rises 1.09%.",
-  "terms": [
-   "stocks_rebound",
-   "tech_stocks",
-   "rebound",
-   "1.09%",
-   "rises_1.09%",
-   "stocks",
-   "nasdaq_rises",
-   "tech",
-   "nasdaq",
-   "rises",
-   "1.09%_tech",
-   "rebound_bargain"
-  ],
-  "events": [
-   {
-    "date": "13 Dec",
-    "text": "Broadcom reports a 245% AI revenue surge as the Nasdaq rises 1.09%.",
-    "cites": []
-   }
-  ],
-  "outlets": [
-   {
-    "date": "2026-12-13",
-    "n": 4
-   }
-  ],
-  "dates": [
-   "2026-12-13"
-  ],
-  "first_seen": "2026-12-13",
-  "last_seen": "2026-12-13"
- },
- {
-  "id": "s-2026-12-13-c584",
-  "headline": "RBI proposes tighter NBFC ownership rules requiring approval for 25% stakes",
-  "tldr": "The RBI proposes rules requiring approval for 25% NBFC stakes.",
-  "terms": [
-   "nbfc_ownership",
-   "ownership",
-   "ownership_rules",
-   "nbfc",
-   "rules",
-   "tighter",
-   "rbi",
-   "draft_nbfc",
-   "rbi_draft",
-   "draft",
-   "trusts",
-   "investors"
-  ],
-  "events": [
-   {
-    "date": "13 Dec",
-    "text": "The RBI proposes rules requiring approval for 25% NBFC stakes.",
-    "cites": []
-   }
-  ],
-  "outlets": [
-   {
-    "date": "2026-12-13",
-    "n": 10
-   }
-  ],
-  "dates": [
-   "2026-12-13"
-  ],
-  "first_seen": "2026-12-13",
-  "last_seen": "2026-12-13"
- },
- {
-  "id": "s-2026-12-13-c220",
-  "headline": "Nasdaq Jumps 1% as Nvidia and Broadcom Rally while Dow Falls on 11 Dec",
-  "tldr": "Nasdaq jumps 1% on 11 Dec as Nvidia and Broadcom rally and the Dow falls.",
-  "terms": [
-   "stock_market",
-   "market",
-   "stock",
-   "trane_technologies",
-   "technologies_outpaced",
-   "outpaced_stock",
-   "market_stock",
-   "market_analysis",
-   "reserve_crushed",
-   "crushed_stock",
-   "market_here",
-   "here_worried"
-  ],
-  "events": [
-   {
-    "date": "13 Dec",
-    "text": "Nasdaq jumps 1% on 11 Dec as Nvidia and Broadcom rally and the Dow falls.",
-    "cites": []
-   }
-  ],
-  "outlets": [
-   {
-    "date": "2026-12-13",
-    "n": 4
-   }
-  ],
-  "dates": [
-   "2026-12-13"
-  ],
-  "first_seen": "2026-12-13",
-  "last_seen": "2026-12-13"
- },
- {
-  "id": "s-2026-12-13-c481",
-  "headline": "Meta, Tesla, Amazon, and Palantir Stock Performance Diverges as Nasdaq Falls 3.03%",
-  "tldr": "Nasdaq falls 3.03 percent on 11 Dec, testing large tech stocks including Meta and Tesla.",
-  "terms": [
-   "nasdaq",
-   "meta",
-   "top_large",
-   "large_tech",
-   "stocks_held",
-   "held_best",
-   "best_nasdaq",
-   "nasdaq_fell",
-   "fell_3.03%",
-   "3.03%_meta",
-   "meta_tesla",
-   "tesla_nasdaq"
-  ],
-  "events": [
-   {
-    "date": "13 Dec",
-    "text": "Nasdaq falls 3.03 percent on 11 Dec, testing large tech stocks including Meta and Tesla.",
-    "cites": []
-   }
-  ],
-  "outlets": [
-   {
-    "date": "2026-12-13",
-    "n": 1
-   }
-  ],
-  "dates": [
-   "2026-12-13"
-  ],
-  "first_seen": "2026-12-13",
-  "last_seen": "2026-12-13"
  },
  {
   "id": "s-2026-12-14-c290",
@@ -10328,9 +9885,9 @@
    "cow_comes",
    "comes_under",
    "under_pressure",
+   "inside",
    "cow",
-   "pressure",
-   "tests"
+   "pressure"
   ],
   "events": [
    {
@@ -10347,6 +9904,11 @@
     "date": "27 Dec",
     "text": "Google tested AI-written ad summaries and Gemini product pitches inside AI Overviews on 25 December.",
     "cites": []
+   },
+   {
+    "date": "28 Dec",
+    "text": "Google injects generative AI summaries and product pitches directly into AI answers.",
+    "cites": []
    }
   ],
   "outlets": [
@@ -10361,15 +9923,20 @@
    {
     "date": "2026-12-27",
     "n": 1
+   },
+   {
+    "date": "2026-12-28",
+    "n": 1
    }
   ],
   "dates": [
    "2026-12-25",
    "2026-12-26",
-   "2026-12-27"
+   "2026-12-27",
+   "2026-12-28"
   ],
   "first_seen": "2026-12-25",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "id": "s-2026-12-25-c112",
@@ -10970,7 +10537,7 @@
  },
  {
   "id": "s-2026-12-26-c23",
-  "headline": "AppLovin shares rise 1.8 percent on 25 Dec 2026 on investor AI focus",
+  "headline": "AppLovin shares rise 1.8 percent on 25 Dec 2026 on investor artificial intelligence focus",
   "tldr": "AppLovin shares rose 1.8 percent on 25 Dec 2026 amid investor focus on AI ad growth.",
   "terms": [
    "applovin_app",
@@ -10979,11 +10546,6 @@
    "app_back",
    "back_spotlight",
    "spotlight",
-   "investors_reacting",
-   "reacting_applovin",
-   "app_growth",
-   "growth_ahead",
-   "ahead_earnings",
    "back"
   ],
   "events": [
@@ -10996,6 +10558,11 @@
     "date": "27 Dec",
     "text": "Simply Wall St detailed the stock movement and investor sentiment on 27 Dec 2026.",
     "cites": []
+   },
+   {
+    "date": "28 Dec",
+    "text": "Simply Wall St published an analysis on AppLovin stock drivers on 27 Dec 2026.",
+    "cites": []
    }
   ],
   "outlets": [
@@ -11006,14 +10573,19 @@
    {
     "date": "2026-12-27",
     "n": 1
+   },
+   {
+    "date": "2026-12-28",
+    "n": 2
    }
   ],
   "dates": [
    "2026-12-26",
-   "2026-12-27"
+   "2026-12-27",
+   "2026-12-28"
   ],
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "id": "s-2026-12-26-c507",
@@ -11286,7 +10858,7 @@
  {
   "id": "s-2026-12-27-c17",
   "headline": "AppLovin makes a $1.5 billion bid for Criteo to accelerate ad tech consolidation",
-  "tldr": "AppLovin made a $1.5 billion bid for Criteo on 26 December to drive ad tech consolidation.",
+  "tldr": "AppLovin made a $1.5 billion bid for Criteo on 26 December 2026.",
   "terms": [
    "adtech_consolidation",
    "consolidation_applovin",
@@ -11297,8 +10869,8 @@
    "adtech",
    "consolidation",
    "$1.5",
-   "criteo",
    "bid",
+   "criteo",
    "applovin"
   ],
   "events": [
@@ -11306,42 +10878,57 @@
     "date": "27 Dec",
     "text": "AppLovin made a $1.5 billion bid for Criteo on 26 December to drive ad tech consolidation.",
     "cites": []
+   },
+   {
+    "date": "28 Dec",
+    "text": "AppLovin targets Criteo with a multi-billion dollar acquisition offer.",
+    "cites": []
    }
   ],
   "outlets": [
    {
     "date": "2026-12-27",
     "n": 1
+   },
+   {
+    "date": "2026-12-28",
+    "n": 1
    }
   ],
   "dates": [
-   "2026-12-27"
+   "2026-12-27",
+   "2026-12-28"
   ],
   "first_seen": "2026-12-27",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "id": "s-2026-12-27-c241",
-  "headline": "Meta Employees Warned Meta AI Could Drain Publisher Traffic, According to Court Filing",
-  "tldr": "Meta employees warned that Meta AI would drain publisher traffic, an unsealed court filing shows.",
+  "headline": "Meta internal documents reveal staff warned Meta AI would drain publisher traffic",
+  "tldr": "Android Headlines reported on 26 Dec that unsealed court filings show Meta employees warned Meta AI would drain publisher traffic.",
   "terms": [
-   "publisher_traffic",
-   "publisher",
-   "traffic",
-   "meta_publisher",
-   "traffic_court",
-   "court_files",
-   "meta",
-   "court",
-   "files",
    "meta_employees",
    "employees_warned",
-   "warned_meta"
+   "warned_meta",
+   "meta_drain",
+   "drain_publisher",
+   "publisher_traffic",
+   "traffic_unsealed",
+   "unsealed_court",
+   "filing_shows",
+   "court_filing",
+   "meta",
+   "employees"
   ],
   "events": [
    {
     "date": "27 Dec",
     "text": "Meta employees warned that Meta AI would drain publisher traffic, an unsealed court filing shows.",
+    "cites": []
+   },
+   {
+    "date": "28 Dec",
+    "text": "Android Headlines detailed the unsealed court filing on 26 Dec.",
     "cites": []
    }
   ],
@@ -11349,17 +10936,22 @@
    {
     "date": "2026-12-27",
     "n": 2
+   },
+   {
+    "date": "2026-12-28",
+    "n": 1
    }
   ],
   "dates": [
-   "2026-12-27"
+   "2026-12-27",
+   "2026-12-28"
   ],
   "first_seen": "2026-12-27",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "id": "s-2026-12-27-c238",
-  "headline": "Meta adds $51B in annual ad revenue as YouTube reaches $44B",
+  "headline": "Meta adds $51 billion in annual ad revenue as YouTube reaches $44 billion",
   "tldr": "Meta added $51 billion in ad revenue over a year as YouTube reached $44 billion.",
   "terms": [
    "ads",
@@ -11372,13 +10964,18 @@
    "total_$44b",
    "added",
    "$51b",
-   "total",
-   "$44b"
+   "$44b",
+   "total"
   ],
   "events": [
    {
     "date": "27 Dec",
     "text": "Meta added $51 billion in ad revenue over a year as YouTube reached $44 billion.",
+    "cites": []
+   },
+   {
+    "date": "28 Dec",
+    "text": "Annual figures confirm Meta and YouTube captured $51 billion and $44 billion respectively.",
     "cites": []
    }
   ],
@@ -11386,13 +10983,18 @@
    {
     "date": "2026-12-27",
     "n": 1
+   },
+   {
+    "date": "2026-12-28",
+    "n": 1
    }
   ],
   "dates": [
-   "2026-12-27"
+   "2026-12-27",
+   "2026-12-28"
   ],
   "first_seen": "2026-12-27",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "id": "s-2026-12-27-c414",
@@ -11720,14 +11322,14 @@
  },
  {
   "id": "s-2026-12-27-c206",
-  "headline": "Amazon opens its platform to third-party AI shopping agents from OpenAI and Meta",
-  "tldr": "Amazon opens its platform to third-party AI shopping agents on 27 December 2026 after a year of resistance.",
+  "headline": "Amazon opens its store to third-party AI shopping agents from OpenAI and Meta",
+  "tldr": "Amazon opened its platform to third-party AI shopping agents from OpenAI and Meta on 27 December 2026.",
   "terms": [
    "agents_resistance",
-   "opens_platform",
    "amazon_opens",
-   "resistance",
+   "opens_platform",
    "platform",
+   "resistance",
    "opens",
    "agents",
    "third-party_shopping",
@@ -11741,24 +11343,34 @@
     "date": "27 Dec",
     "text": "Amazon opens its platform to third-party AI shopping agents on 27 December 2026 after a year of resistance.",
     "cites": []
+   },
+   {
+    "date": "28 Dec",
+    "text": "Amazon reverses course on 27 December 2026 to discuss AI agent partnerships.",
+    "cites": []
    }
   ],
   "outlets": [
    {
     "date": "2026-12-27",
     "n": 2
+   },
+   {
+    "date": "2026-12-28",
+    "n": 9
    }
   ],
   "dates": [
-   "2026-12-27"
+   "2026-12-27",
+   "2026-12-28"
   ],
   "first_seen": "2026-12-27",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "id": "s-2026-12-27-c248",
-  "headline": "OpenAI details three factors that shape ChatGPT search rankings without listing site authority",
-  "tldr": "OpenAI defined three ChatGPT search ranking factors on 27 Dec without including site authority.",
+  "headline": "OpenAI defines three ChatGPT search ranking factors on 27 Dec, omitting site authority",
+  "tldr": "OpenAI detailed three ChatGPT search ranking factors on 27 Dec without including site authority.",
   "terms": [
    "chatgpt_search",
    "factors",
@@ -11771,49 +11383,17 @@
    "factors_behind",
    "behind_chatgpt",
    "search_rankings",
-   "openai"
+   "openai_names"
   ],
   "events": [
    {
     "date": "27 Dec",
     "text": "OpenAI defined three ChatGPT search ranking factors on 27 Dec without including site authority.",
     "cites": []
-   }
-  ],
-  "outlets": [
+   },
    {
-    "date": "2026-12-27",
-    "n": 2
-   }
-  ],
-  "dates": [
-   "2026-12-27"
-  ],
-  "first_seen": "2026-12-27",
-  "last_seen": "2026-12-27"
- },
- {
-  "id": "s-2026-12-27-c55",
-  "headline": "YouTube overtakes Instagram in India's advertising reach with 573 million users",
-  "tldr": "YouTube reached an advertising reach of 573 million in India on 27 Dec, passing Instagram.",
-  "terms": [
-   "instagram",
-   "advertising_reach",
-   "youtube",
-   "reach",
-   "youtube_overtakes",
-   "overtakes_instagram",
-   "instagram_india",
-   "india_potential",
-   "potential_advertising",
-   "advertising",
-   "million",
-   "overtakes"
-  ],
-  "events": [
-   {
-    "date": "27 Dec",
-    "text": "YouTube reached an advertising reach of 573 million in India on 27 Dec, passing Instagram.",
+    "date": "28 Dec",
+    "text": "OpenAI detailed three factors shaping ChatGPT search rankings.",
     "cites": []
    }
   ],
@@ -11821,18 +11401,70 @@
    {
     "date": "2026-12-27",
     "n": 2
+   },
+   {
+    "date": "2026-12-28",
+    "n": 2
    }
   ],
   "dates": [
-   "2026-12-27"
+   "2026-12-27",
+   "2026-12-28"
   ],
   "first_seen": "2026-12-27",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
+ },
+ {
+  "id": "s-2026-12-27-c55",
+  "headline": "YouTube reaches an advertising reach of 573 million in India on 27 Dec, passing Instagram",
+  "tldr": "YouTube reached an advertising reach of 573 million in India on 27 Dec, passing Instagram.",
+  "terms": [
+   "instagram",
+   "advertising_reach",
+   "youtube",
+   "reach",
+   "advertising",
+   "youtube_overtakes",
+   "overtakes_instagram",
+   "instagram_india",
+   "india_potential",
+   "potential_advertising",
+   "india",
+   "million"
+  ],
+  "events": [
+   {
+    "date": "27 Dec",
+    "text": "YouTube reached an advertising reach of 573 million in India on 27 Dec, passing Instagram.",
+    "cites": []
+   },
+   {
+    "date": "28 Dec",
+    "text": "YouTube surpassed Instagram's advertising reach in India.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-27",
+    "n": 2
+   },
+   {
+    "date": "2026-12-28",
+    "n": 2
+   }
+  ],
+  "dates": [
+   "2026-12-27",
+   "2026-12-28"
+  ],
+  "first_seen": "2026-12-27",
+  "last_seen": "2026-12-28"
  },
  {
   "id": "s-2026-12-27-c52",
-  "headline": "Retail media challenges tech giants as India digital advertising market expands in FY26",
-  "tldr": "Retail media challenged Google and Meta dominance in India's FY26 digital ad market on 27 Dec.",
+  "headline": "Retail media challenges Google and Meta in India's FY26 digital ad market expansion",
+  "tldr": "Retail media challenged Google and Meta dominance in India's digital ad market on 27 Dec.",
   "terms": [
    "retail_media",
    "media_challenges",
@@ -11841,16 +11473,21 @@
    "meta_dominance",
    "dominance_india",
    "india_digital",
+   "digital_advertising",
    "advertising_market",
    "market_expands",
    "expands_fy26",
-   "digital_advertising",
-   "challenges"
+   "dominance"
   ],
   "events": [
    {
     "date": "27 Dec",
     "text": "Retail media challenged Google and Meta dominance in India's FY26 digital ad market on 27 Dec.",
+    "cites": []
+   },
+   {
+    "date": "28 Dec",
+    "text": "Retail media networks challenge Google and Meta dominance as India's digital advertising market expands in FY26.",
     "cites": []
    }
   ],
@@ -11858,13 +11495,18 @@
    {
     "date": "2026-12-27",
     "n": 1
+   },
+   {
+    "date": "2026-12-28",
+    "n": 1
    }
   ],
   "dates": [
-   "2026-12-27"
+   "2026-12-27",
+   "2026-12-28"
   ],
   "first_seen": "2026-12-27",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "id": "s-2026-12-27-c507",
@@ -11979,26 +11621,31 @@
  },
  {
   "id": "s-2026-12-27-c409",
-  "headline": "North Korean Hackers Used US Artificial Intelligence to Steal Faces and Cryptocurrency",
-  "tldr": "North Korean hackers used United States artificial intelligence to steal faces and cryptocurrency, according to TechCrunch.",
+  "headline": "North Korean hackers use United States artificial intelligence to steal cryptocurrency and faces",
+  "tldr": "North Korean hackers used United States artificial intelligence tools to steal faces and cryptocurrency.",
   "terms": [
    "north_korean",
    "north",
    "korean",
-   "crypto",
    "korean_hackers",
-   "hackers_used",
+   "crypto",
    "hackers",
+   "hackers_used",
+   "social_engineering",
    "used",
-   "used_crypto",
-   "crypto_theft",
-   "theft_operation",
-   "wsj_north"
+   "engineering",
+   "social",
+   "used_crypto"
   ],
   "events": [
    {
     "date": "27 Dec",
     "text": "North Korean hackers used United States artificial intelligence to steal faces and cryptocurrency, according to TechCrunch.",
+    "cites": []
+   },
+   {
+    "date": "28 Dec",
+    "text": "Yahoo Tech and TechCrunch detailed how hackers tricked top United States AI chatbots on 27 Dec 2026.",
     "cites": []
    }
   ],
@@ -12006,12 +11653,350 @@
    {
     "date": "2026-12-27",
     "n": 3
+   },
+   {
+    "date": "2026-12-28",
+    "n": 4
    }
   ],
   "dates": [
-   "2026-12-27"
+   "2026-12-27",
+   "2026-12-28"
   ],
   "first_seen": "2026-12-27",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
+ },
+ {
+  "id": "s-2026-12-28-c270",
+  "headline": "Google closes 2026 hiding AI search query data from advertisers",
+  "tldr": "PPC Land reported on 27 Dec that Google ends 2026 with AI search queries remaining hidden.",
+  "terms": [
+   "google_ends",
+   "ends_search",
+   "search_data",
+   "data_queries",
+   "queries_stay",
+   "stay_hidden",
+   "queries",
+   "ends",
+   "hidden",
+   "stay",
+   "search",
+   "google"
+  ],
+  "events": [
+   {
+    "date": "28 Dec",
+    "text": "PPC Land reported on 27 Dec that Google ends 2026 with AI search queries remaining hidden.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-28",
+    "n": 1
+   }
+  ],
+  "dates": [
+   "2026-12-28"
+  ],
+  "first_seen": "2026-12-28",
+  "last_seen": "2026-12-28"
+ },
+ {
+  "id": "s-2026-12-28-c169",
+  "headline": "Anthropic surpasses Meta in market value despite earning a fraction of revenue",
+  "tldr": "Foreign Policy Journal reported on 26 Dec that Anthropic surpassed Meta in market value despite earning a fraction of its revenue.",
+  "terms": [
+   "anthropic_ant",
+   "ant_surpasses",
+   "surpasses_meta",
+   "meta_nasdaq",
+   "nasdaq_meta",
+   "meta_market",
+   "market_value",
+   "value_despite",
+   "despite_earning",
+   "earning_fraction",
+   "fraction_revenue",
+   "meta"
+  ],
+  "events": [
+   {
+    "date": "28 Dec",
+    "text": "Foreign Policy Journal reported on 26 Dec that Anthropic surpassed Meta in market value despite earning a fraction of its revenue.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-28",
+    "n": 1
+   }
+  ],
+  "dates": [
+   "2026-12-28"
+  ],
+  "first_seen": "2026-12-28",
+  "last_seen": "2026-12-28"
+ },
+ {
+  "id": "s-2026-12-28-c411",
+  "headline": "Trump calls Federal Reserve the biggest enemy as 2027 confrontation approaches",
+  "tldr": "Crypto Briefing reported on 27 Dec that Donald Trump called the Federal Reserve the country's biggest and most dangerous enemy.",
+  "terms": [
+   "federal_reserve",
+   "reserve",
+   "federal",
+   "trump",
+   "trump_federal",
+   "biggest_dangerous",
+   "dangerous_enemy",
+   "enemy",
+   "dangerous",
+   "biggest",
+   "reserve_set",
+   "set_confrontation"
+  ],
+  "events": [
+   {
+    "date": "28 Dec",
+    "text": "Crypto Briefing reported on 27 Dec that Donald Trump called the Federal Reserve the country's biggest and most dangerous enemy.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-28",
+    "n": 3
+   }
+  ],
+  "dates": [
+   "2026-12-28"
+  ],
+  "first_seen": "2026-12-28",
+  "last_seen": "2026-12-28"
+ },
+ {
+  "id": "s-2026-12-28-c121",
+  "headline": "Amazon updates DSP spreadsheets on 27 Dec to let buyers pick TV apps directly",
+  "tldr": "Amazon updated its ad spreadsheets on 27 Dec to allow TV app selection and ban unlisted apps via blank cells.",
+  "terms": [
+   "spreadsheets_now",
+   "spreadsheets",
+   "now",
+   "amazon_dsp",
+   "dsp_spreadsheets",
+   "now_leave",
+   "leave_manual",
+   "manual_behind",
+   "amazon_spreadsheets",
+   "now_pick",
+   "pick_apps",
+   "apps_blank"
+  ],
+  "events": [
+   {
+    "date": "28 Dec",
+    "text": "Amazon updated its ad spreadsheets on 27 Dec to allow TV app selection and ban unlisted apps via blank cells.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-28",
+    "n": 1
+   }
+  ],
+  "dates": [
+   "2026-12-28"
+  ],
+  "first_seen": "2026-12-28",
+  "last_seen": "2026-12-28"
+ },
+ {
+  "id": "s-2026-12-28-c21",
+  "headline": "Super Bowl 2027 ad costs reach $8 million to $9 million for 30 seconds",
+  "tldr": "Digital Boom reported on 27 Dec that Super Bowl 2027 ad costs range from $8 to $9 million for 30 seconds.",
+  "terms": [
+   "super_bowl",
+   "super",
+   "bowl",
+   "bowl_cost",
+   "cost_million",
+   "million_seconds",
+   "seconds",
+   "bowl_halftime",
+   "halftime_shows",
+   "shows_brand",
+   "brand_payoffs",
+   "payoffs_since"
+  ],
+  "events": [
+   {
+    "date": "28 Dec",
+    "text": "Digital Boom reported on 27 Dec that Super Bowl 2027 ad costs range from $8 to $9 million for 30 seconds.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-28",
+    "n": 2
+   }
+  ],
+  "dates": [
+   "2026-12-28"
+  ],
+  "first_seen": "2026-12-28",
+  "last_seen": "2026-12-28"
+ },
+ {
+  "id": "s-2026-12-28-c114",
+  "headline": "Amazon lets software order 14 kinds of study to measure ad performance",
+  "tldr": "Amazon lets software order 14 kinds of study to measure ad performance on 27 Dec.",
+  "terms": [
+   "ads_work",
+   "work_amazon",
+   "amazon_lets",
+   "lets_software",
+   "software_order",
+   "order_kinds",
+   "kinds_study",
+   "kinds",
+   "order",
+   "lets",
+   "study",
+   "work"
+  ],
+  "events": [
+   {
+    "date": "28 Dec",
+    "text": "Amazon lets software order 14 kinds of study to measure ad performance on 27 Dec.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-28",
+    "n": 1
+   }
+  ],
+  "dates": [
+   "2026-12-28"
+  ],
+  "first_seen": "2026-12-28",
+  "last_seen": "2026-12-28"
+ },
+ {
+  "id": "s-2026-12-28-c410",
+  "headline": "Wall Street focuses on Fed minutes as investors weigh January 2027 rate hike",
+  "tldr": "Wall Street focuses on Fed minutes and January rate hike bets on 27 Dec.",
+  "terms": [
+   "wall_street",
+   "wall",
+   "street",
+   "fed_minutes",
+   "fed",
+   "minutes",
+   "minutes_focus",
+   "focus_wall",
+   "another_rate",
+   "hike_january",
+   "rate_hike",
+   "street_forecasts"
+  ],
+  "events": [
+   {
+    "date": "28 Dec",
+    "text": "Wall Street focuses on Fed minutes and January rate hike bets on 27 Dec.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-28",
+    "n": 5
+   }
+  ],
+  "dates": [
+   "2026-12-28"
+  ],
+  "first_seen": "2026-12-28",
+  "last_seen": "2026-12-28"
+ },
+ {
+  "id": "s-2026-12-28-c427",
+  "headline": "Markets assess 2027 debt, interest rates, and AI integration in digital assets",
+  "tldr": "Markets evaluate 2027 debt, interest rates, and AI digital asset adoption on 27 Dec.",
+  "terms": [
+   "market_outlook",
+   "market",
+   "outlook",
+   "rates",
+   "outlook_debt",
+   "debt_rates",
+   "rates_inflation",
+   "stock_market",
+   "outlook_becomes",
+   "becomes_customer",
+   "customer_digital",
+   "digital_asset"
+  ],
+  "events": [
+   {
+    "date": "28 Dec",
+    "text": "Markets evaluate 2027 debt, interest rates, and AI digital asset adoption on 27 Dec.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-28",
+    "n": 3
+   }
+  ],
+  "dates": [
+   "2026-12-28"
+  ],
+  "first_seen": "2026-12-28",
+  "last_seen": "2026-12-28"
+ },
+ {
+  "id": "s-2026-12-28-c418",
+  "headline": "Gold and silver trade mixed on 26 Dec as Federal Reserve interest rate policy shifts",
+  "tldr": "DD News reported mixed gold and silver trading on 26 Dec 2026 amid hopes the Fed may hold rates.",
+  "terms": [
+   "interest_rates",
+   "interest",
+   "gold_silver",
+   "precious_metal",
+   "rates",
+   "gold",
+   "precious",
+   "metal",
+   "silver",
+   "silver_trade",
+   "trade_mixed",
+   "mixed_hopes"
+  ],
+  "events": [
+   {
+    "date": "28 Dec",
+    "text": "DD News reported mixed gold and silver trading on 26 Dec 2026 amid hopes the Fed may hold rates.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-28",
+    "n": 2
+   }
+  ],
+  "dates": [
+   "2026-12-28"
+  ],
+  "first_seen": "2026-12-28",
+  "last_seen": "2026-12-28"
  }
 ]
