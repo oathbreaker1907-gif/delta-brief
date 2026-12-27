@@ -6151,24 +6151,22 @@
  {
   "id": "s-2026-12-20-c467",
   "headline": "OpenAI launches ChatGPT for Marketing with 50 connectors on 24 Dec 2026",
-  "tldr": "OpenAI launched ChatGPT for Marketing with 50 tool connectors on 24 Dec 2026.",
+  "tldr": "OpenAI launched ChatGPT for Marketing on 24 Dec 2026 with 50 tool connectors for enterprise users.",
   "terms": [
-   "openai_launches",
    "launches_chatgpt",
    "chatgpt_marketing",
    "marketing_plugin",
+   "plugin_connect",
+   "connect_campaign",
+   "campaign_tools",
+   "tools_data",
+   "openai_launches",
    "plugin",
-   "launches",
-   "chatgpt",
-   "marketing",
-   "openai"
+   "connect",
+   "tools",
+   "campaign"
   ],
   "events": [
-   {
-    "date": "20 Dec",
-    "text": "OpenAI launched ChatGPT for Marketing on 18 Dec 2026 with 48 app connectors.",
-    "cites": []
-   },
    {
     "date": "21 Dec",
     "text": "OpenAI expanded ChatGPT capabilities into specialized marketing workflows with 50 tool connectors.",
@@ -6192,6 +6190,11 @@
    {
     "date": "25 Dec",
     "text": "Emergent detailed new plugin integrations expanding ChatGPT for Marketing across campaign management tools on 24 Dec 2026.",
+    "cites": []
+   },
+   {
+    "date": "27 Dec",
+    "text": "Small Business Trends reported on the plugin launch on 26 Dec 2026.",
     "cites": []
    }
   ],
@@ -6219,6 +6222,10 @@
    {
     "date": "2026-12-25",
     "n": 1
+   },
+   {
+    "date": "2026-12-27",
+    "n": 1
    }
   ],
   "dates": [
@@ -6227,10 +6234,11 @@
    "2026-12-22",
    "2026-12-23",
    "2026-12-24",
-   "2026-12-25"
+   "2026-12-25",
+   "2026-12-27"
   ],
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25"
+  "last_seen": "2026-12-27"
  },
  {
   "id": "s-2026-12-20-c692",
@@ -10084,20 +10092,20 @@
  {
   "id": "s-2026-12-25-c120",
   "headline": "Dutch court orders immediate sales ban on Meta smart glasses over GDPR and privacy breaches",
-  "tldr": "A Dutch court ordered Meta to halt smart glasses sales over privacy and GDPR concerns on 24 December.",
+  "tldr": "A Dutch court ordered Meta on 24 December to halt smart glasses sales over privacy and GDPR concerns.",
   "terms": [
    "smart_glasses",
    "glasses",
    "meta_smart",
    "dutch_court",
    "smart",
-   "court",
    "dutch",
-   "court_bans",
-   "meta",
    "glasses_privacy",
-   "bans",
-   "privacy"
+   "court",
+   "meta",
+   "court_bans",
+   "privacy",
+   "bans"
   ],
   "events": [
    {
@@ -10127,7 +10135,7 @@
    },
    {
     "date": "2026-12-27",
-    "n": 13
+    "n": 11
    }
   ],
   "dates": [
@@ -10322,7 +10330,7 @@
    "under_pressure",
    "cow",
    "pressure",
-   "inside"
+   "tests"
   ],
   "events": [
    {
@@ -10337,7 +10345,7 @@
    },
    {
     "date": "27 Dec",
-    "text": "Google tests generative AI product pitches inside AI Overviews.",
+    "text": "Google tested AI-written ad summaries and Gemini product pitches inside AI Overviews on 25 December.",
     "cites": []
    }
   ],
@@ -10674,21 +10682,21 @@
  },
  {
   "id": "s-2026-12-26-c210",
-  "headline": "Amazon discusses plans on 25 December to let OpenAI and Meta AI agents shop its store",
-  "tldr": "Amazon discusses plans on 25 December 2026 to let OpenAI and Meta AI agents shop its store.",
+  "headline": "Amazon discusses plans to let OpenAI and Meta AI agents shop its store",
+  "tldr": "Amazon discussed plans on 25 December 2026 to let OpenAI and Meta AI agents shop its store.",
   "terms": [
-   "amazon",
    "meta_openai",
-   "agents",
-   "openai",
-   "amazon_reportedly",
-   "meta",
    "talks",
-   "reportedly",
-   "meta_agents",
-   "openai_meta",
+   "shopping",
+   "amazon",
+   "openai",
+   "talks_meta",
+   "meta",
+   "agents",
+   "shopping_talks",
    "amazon_talks",
-   "talks_meta"
+   "talks_openai",
+   "openai_meta"
   ],
   "events": [
    {
@@ -10698,7 +10706,7 @@
    },
    {
     "date": "27 Dec",
-    "text": "Amazon discusses plans on 25 December 2026 to let OpenAI and Meta AI agents shop its store.",
+    "text": "Amazon discussed plans on 25 December 2026 to let OpenAI and Meta AI agents shop its store.",
     "cites": []
    }
   ],
@@ -10709,7 +10717,7 @@
    },
    {
     "date": "2026-12-27",
-    "n": 10
+    "n": 7
    }
   ],
   "dates": [
@@ -10962,26 +10970,31 @@
  },
  {
   "id": "s-2026-12-26-c23",
-  "headline": "AppLovin shares rise 1.8 percent on 25 Dec amid investor focus on AI ad growth",
-  "tldr": "AppLovin shares rise 1.8 percent on 25 Dec amid investor focus on AI ad growth.",
+  "headline": "AppLovin shares rise 1.8 percent on 25 Dec 2026 on investor AI focus",
+  "tldr": "AppLovin shares rose 1.8 percent on 25 Dec 2026 amid investor focus on AI ad growth.",
   "terms": [
    "applovin_app",
-   "applovin",
    "app",
-   "app_1.8%",
-   "1.8%_still",
-   "still_undervalued",
+   "applovin",
+   "app_back",
+   "back_spotlight",
+   "spotlight",
    "investors_reacting",
    "reacting_applovin",
    "app_growth",
    "growth_ahead",
    "ahead_earnings",
-   "1.8%"
+   "back"
   ],
   "events": [
    {
     "date": "26 Dec",
     "text": "AppLovin shares rise 1.8 percent on 25 Dec amid investor focus on AI ad growth.",
+    "cites": []
+   },
+   {
+    "date": "27 Dec",
+    "text": "Simply Wall St detailed the stock movement and investor sentiment on 27 Dec 2026.",
     "cites": []
    }
   ],
@@ -10989,13 +11002,18 @@
    {
     "date": "2026-12-26",
     "n": 3
+   },
+   {
+    "date": "2026-12-27",
+    "n": 1
    }
   ],
   "dates": [
-   "2026-12-26"
+   "2026-12-26",
+   "2026-12-27"
   ],
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-26"
+  "last_seen": "2026-12-27"
  },
  {
   "id": "s-2026-12-26-c507",
@@ -11279,8 +11297,8 @@
    "adtech",
    "consolidation",
    "$1.5",
-   "bid",
    "criteo",
+   "bid",
    "applovin"
   ],
   "events": [
@@ -11341,7 +11359,7 @@
  },
  {
   "id": "s-2026-12-27-c238",
-  "headline": "Meta adds $51B in ad revenue over a year as YouTube reaches $44B",
+  "headline": "Meta adds $51B in annual ad revenue as YouTube reaches $44B",
   "tldr": "Meta added $51 billion in ad revenue over a year as YouTube reached $44 billion.",
   "terms": [
    "ads",
@@ -11628,33 +11646,33 @@
  },
  {
   "id": "s-2026-12-27-c156",
-  "headline": "Vanguard allocates 56.9% of portfolio to Magnificent Seven stocks in 2026",
-  "tldr": "Vanguard holds 56.9 percent of an ETF portfolio in Magnificent Seven stocks through December 2026.",
+  "headline": "Vanguard allocates 56.9 percent of portfolio to Magnificent Seven stocks in 2026",
+  "tldr": "Vanguard held 56.9 percent of an ETF portfolio in Magnificent Seven stocks through December 2026.",
   "terms": [
-   "seven_stocks",
    "magnificent_seven",
-   "magnificent",
+   "seven_stocks",
    "seven",
+   "magnificent",
    "stocks",
-   "vanguard",
-   "etf",
    "markets_nvidia",
    "nvidia_meta",
-   "meta_tesla",
    "tesla_magnificent",
-   "stocks_performed"
+   "stocks_performed",
+   "performed_scrutiny",
+   "meta_tesla",
+   "vanguard_tech"
   ],
   "events": [
    {
     "date": "27 Dec",
-    "text": "Vanguard holds 56.9 percent of an ETF portfolio in Magnificent Seven stocks through December 2026.",
+    "text": "Vanguard held 56.9 percent of an ETF portfolio in Magnificent Seven stocks through December 2026.",
     "cites": []
    }
   ],
   "outlets": [
    {
     "date": "2026-12-27",
-    "n": 3
+    "n": 2
    }
   ],
   "dates": [
@@ -11692,6 +11710,302 @@
    {
     "date": "2026-12-27",
     "n": 2
+   }
+  ],
+  "dates": [
+   "2026-12-27"
+  ],
+  "first_seen": "2026-12-27",
+  "last_seen": "2026-12-27"
+ },
+ {
+  "id": "s-2026-12-27-c206",
+  "headline": "Amazon opens its platform to third-party AI shopping agents from OpenAI and Meta",
+  "tldr": "Amazon opens its platform to third-party AI shopping agents on 27 December 2026 after a year of resistance.",
+  "terms": [
+   "agents_resistance",
+   "opens_platform",
+   "amazon_opens",
+   "resistance",
+   "platform",
+   "opens",
+   "agents",
+   "third-party_shopping",
+   "resistance_hokanews",
+   "platform_third-party",
+   "amazon",
+   "platform_agents"
+  ],
+  "events": [
+   {
+    "date": "27 Dec",
+    "text": "Amazon opens its platform to third-party AI shopping agents on 27 December 2026 after a year of resistance.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-27",
+    "n": 2
+   }
+  ],
+  "dates": [
+   "2026-12-27"
+  ],
+  "first_seen": "2026-12-27",
+  "last_seen": "2026-12-27"
+ },
+ {
+  "id": "s-2026-12-27-c248",
+  "headline": "OpenAI details three factors that shape ChatGPT search rankings without listing site authority",
+  "tldr": "OpenAI defined three ChatGPT search ranking factors on 27 Dec without including site authority.",
+  "terms": [
+   "chatgpt_search",
+   "factors",
+   "three",
+   "search",
+   "chatgpt",
+   "openai_defines",
+   "defines_three",
+   "three_factors",
+   "factors_behind",
+   "behind_chatgpt",
+   "search_rankings",
+   "openai"
+  ],
+  "events": [
+   {
+    "date": "27 Dec",
+    "text": "OpenAI defined three ChatGPT search ranking factors on 27 Dec without including site authority.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-27",
+    "n": 2
+   }
+  ],
+  "dates": [
+   "2026-12-27"
+  ],
+  "first_seen": "2026-12-27",
+  "last_seen": "2026-12-27"
+ },
+ {
+  "id": "s-2026-12-27-c55",
+  "headline": "YouTube overtakes Instagram in India's advertising reach with 573 million users",
+  "tldr": "YouTube reached an advertising reach of 573 million in India on 27 Dec, passing Instagram.",
+  "terms": [
+   "instagram",
+   "advertising_reach",
+   "youtube",
+   "reach",
+   "youtube_overtakes",
+   "overtakes_instagram",
+   "instagram_india",
+   "india_potential",
+   "potential_advertising",
+   "advertising",
+   "million",
+   "overtakes"
+  ],
+  "events": [
+   {
+    "date": "27 Dec",
+    "text": "YouTube reached an advertising reach of 573 million in India on 27 Dec, passing Instagram.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-27",
+    "n": 2
+   }
+  ],
+  "dates": [
+   "2026-12-27"
+  ],
+  "first_seen": "2026-12-27",
+  "last_seen": "2026-12-27"
+ },
+ {
+  "id": "s-2026-12-27-c52",
+  "headline": "Retail media challenges tech giants as India digital advertising market expands in FY26",
+  "tldr": "Retail media challenged Google and Meta dominance in India's FY26 digital ad market on 27 Dec.",
+  "terms": [
+   "retail_media",
+   "media_challenges",
+   "challenges_google",
+   "google_meta",
+   "meta_dominance",
+   "dominance_india",
+   "india_digital",
+   "advertising_market",
+   "market_expands",
+   "expands_fy26",
+   "digital_advertising",
+   "challenges"
+  ],
+  "events": [
+   {
+    "date": "27 Dec",
+    "text": "Retail media challenged Google and Meta dominance in India's FY26 digital ad market on 27 Dec.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-27",
+    "n": 1
+   }
+  ],
+  "dates": [
+   "2026-12-27"
+  ],
+  "first_seen": "2026-12-27",
+  "last_seen": "2026-12-27"
+ },
+ {
+  "id": "s-2026-12-27-c507",
+  "headline": "Dell becomes best-performing S&P 500 tech stock in 2026 amid rally tests",
+  "tldr": "Dell became the best-performing tech stock in the S&P 500 in 2026.",
+  "terms": [
+   "rally_continue",
+   "nasdaq_forecast",
+   "rally",
+   "continue",
+   "forecast",
+   "forecast_rally",
+   "nasdaq",
+   "dell_best-performing",
+   "best-performing_tech",
+   "tech_stock",
+   "stock_rally",
+   "tech"
+  ],
+  "events": [
+   {
+    "date": "27 Dec",
+    "text": "Dell became the best-performing tech stock in the S&P 500 in 2026.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-27",
+    "n": 3
+   }
+  ],
+  "dates": [
+   "2026-12-27"
+  ],
+  "first_seen": "2026-12-27",
+  "last_seen": "2026-12-27"
+ },
+ {
+  "id": "s-2026-12-27-c638",
+  "headline": "India's Startup Funding Holds Steady at $11.9 Billion in 2026 Despite Fewer Deals",
+  "tldr": "Indian startups raised $11.9 billion in 2026 across fewer deals, according to Bold News.",
+  "terms": [
+   "startup_funding",
+   "funding",
+   "india_startup",
+   "startup",
+   "$11.9_billion",
+   "india",
+   "$11.9",
+   "billion",
+   "india_$11.9",
+   "billion_startup",
+   "funding_flat",
+   "flat_$11.9bn"
+  ],
+  "events": [
+   {
+    "date": "27 Dec",
+    "text": "Indian startups raised $11.9 billion in 2026 across fewer deals, according to Bold News.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-27",
+    "n": 7
+   }
+  ],
+  "dates": [
+   "2026-12-27"
+  ],
+  "first_seen": "2026-12-27",
+  "last_seen": "2026-12-27"
+ },
+ {
+  "id": "s-2026-12-27-c251",
+  "headline": "Anthropic Surpasses Meta in Market Value Despite Lower Revenue Scale",
+  "tldr": "Anthropic surpassed Meta in market value while earning a fraction of its revenue, according to Foreign Policy Journal.",
+  "terms": [
+   "meta_nasdaq",
+   "nasdaq_meta",
+   "meta",
+   "nasdaq",
+   "long-term_strong",
+   "strong_buy",
+   "buy_bull",
+   "bull_case",
+   "case_meta",
+   "long-term",
+   "bull",
+   "anthropic_ant"
+  ],
+  "events": [
+   {
+    "date": "27 Dec",
+    "text": "Anthropic surpassed Meta in market value while earning a fraction of its revenue, according to Foreign Policy Journal.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-27",
+    "n": 2
+   }
+  ],
+  "dates": [
+   "2026-12-27"
+  ],
+  "first_seen": "2026-12-27",
+  "last_seen": "2026-12-27"
+ },
+ {
+  "id": "s-2026-12-27-c409",
+  "headline": "North Korean Hackers Used US Artificial Intelligence to Steal Faces and Cryptocurrency",
+  "tldr": "North Korean hackers used United States artificial intelligence to steal faces and cryptocurrency, according to TechCrunch.",
+  "terms": [
+   "north_korean",
+   "north",
+   "korean",
+   "crypto",
+   "korean_hackers",
+   "hackers_used",
+   "hackers",
+   "used",
+   "used_crypto",
+   "crypto_theft",
+   "theft_operation",
+   "wsj_north"
+  ],
+  "events": [
+   {
+    "date": "27 Dec",
+    "text": "North Korean hackers used United States artificial intelligence to steal faces and cryptocurrency, according to TechCrunch.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-27",
+    "n": 3
    }
   ],
   "dates": [
