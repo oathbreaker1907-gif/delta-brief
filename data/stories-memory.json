@@ -95,28 +95,23 @@
  },
  {
   "id": "s-2026-12-09-c659",
-  "headline": "Federal Reserve raises interest rates by 25 basis points with two more hikes signaled for 2027",
-  "tldr": "The Federal Reserve raised interest rates by 25 basis points, signaling two more hikes in 2027.",
+  "headline": "The Federal Reserve raises interest rates by 25 basis points and signals two 2027 hikes",
+  "tldr": "The Federal Reserve raised interest rates by 25 basis points and signaled two hikes for 2027.",
   "terms": [
-   "interest_rates",
-   "rates",
-   "federal_reserve",
    "raises_interest",
-   "persistent_inflation",
-   "interest",
-   "reserve",
-   "federal",
-   "persistent",
    "raises",
-   "inflation",
-   "reserve_raises"
+   "reserve_raises",
+   "rates",
+   "interest_rates",
+   "federal_reserve",
+   "interest",
+   "yen_recover",
+   "recover_boj",
+   "boj_raises",
+   "federal",
+   "reserve"
   ],
   "events": [
-   {
-    "date": "18 Dec",
-    "text": "The Bank of England keeps interest rates unchanged at 4% on 17 Dec 2026, diverging from the Federal Reserve.",
-    "cites": []
-   },
    {
     "date": "20 Dec",
     "text": "Federal Reserve officials confirm two additional rate hikes for 2027 following the December increase.",
@@ -141,13 +136,14 @@
     "date": "27 Dec",
     "text": "Reports confirm persistent inflation drives expectations of further hikes in 2027.",
     "cites": []
+   },
+   {
+    "date": "28 Dec",
+    "text": "Reports confirmed persistent inflation drove the December rate action.",
+    "cites": []
    }
   ],
   "outlets": [
-   {
-    "date": "2026-12-16",
-    "n": 10
-   },
    {
     "date": "2026-12-18",
     "n": 10
@@ -171,6 +167,10 @@
    {
     "date": "2026-12-27",
     "n": 4
+   },
+   {
+    "date": "2026-12-28",
+    "n": 3
    }
   ],
   "dates": [
@@ -184,10 +184,11 @@
    "2026-12-21",
    "2026-12-23",
    "2026-12-26",
-   "2026-12-27"
+   "2026-12-27",
+   "2026-12-28"
   ],
   "first_seen": "2026-12-09",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "id": "s-2026-12-10-c814",
@@ -5707,9 +5708,10 @@
  },
  {
   "id": "s-2026-12-20-c467",
-  "headline": "OpenAI launches ChatGPT for Marketing with 50 connectors on 24 Dec 2026",
+  "headline": "OpenAI launches ChatGPT for Marketing on 24 Dec 2026 with 50 tool connectors",
   "tldr": "OpenAI launched ChatGPT for Marketing on 24 Dec 2026 with 50 tool connectors for enterprise users.",
   "terms": [
+   "openai_launches",
    "launches_chatgpt",
    "chatgpt_marketing",
    "marketing_plugin",
@@ -5717,18 +5719,12 @@
    "connect_campaign",
    "campaign_tools",
    "tools_data",
-   "openai_launches",
    "plugin",
    "connect",
    "tools",
-   "campaign"
+   "launches"
   ],
   "events": [
-   {
-    "date": "21 Dec",
-    "text": "OpenAI expanded ChatGPT capabilities into specialized marketing workflows with 50 tool connectors.",
-    "cites": []
-   },
    {
     "date": "22 Dec",
     "text": "Supermetrics joined as a launch partner on 22 Dec 2026, and outlets detailed the campaign desk tool integrations.",
@@ -5753,13 +5749,14 @@
     "date": "27 Dec",
     "text": "Small Business Trends reported on the plugin launch on 26 Dec 2026.",
     "cites": []
+   },
+   {
+    "date": "28 Dec",
+    "text": "OpenAI launched ChatGPT for Marketing on 24 Dec 2026 with 50 tool connectors for enterprise users.",
+    "cites": []
    }
   ],
   "outlets": [
-   {
-    "date": "2026-12-20",
-    "n": 9
-   },
    {
     "date": "2026-12-21",
     "n": 8
@@ -5783,6 +5780,10 @@
    {
     "date": "2026-12-27",
     "n": 1
+   },
+   {
+    "date": "2026-12-28",
+    "n": 1
    }
   ],
   "dates": [
@@ -5792,10 +5793,11 @@
    "2026-12-23",
    "2026-12-24",
    "2026-12-25",
-   "2026-12-27"
+   "2026-12-27",
+   "2026-12-28"
   ],
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "id": "s-2026-12-20-c692",
@@ -10249,21 +10251,21 @@
  },
  {
   "id": "s-2026-12-26-c210",
-  "headline": "Amazon discusses plans to let OpenAI and Meta AI agents shop its store",
+  "headline": "Amazon opens its platform to AI shopping agents after a year of resistance",
   "tldr": "Amazon discussed plans on 25 December 2026 to let OpenAI and Meta AI agents shop its store.",
   "terms": [
+   "amazon",
+   "amazon_opens",
+   "opens_platform",
+   "shopping",
+   "agents",
+   "opens",
+   "platform",
    "meta_openai",
    "talks",
-   "shopping",
-   "amazon",
-   "openai",
-   "talks_meta",
    "meta",
-   "agents",
-   "shopping_talks",
-   "amazon_talks",
-   "talks_openai",
-   "openai_meta"
+   "talks_meta",
+   "openai"
   ],
   "events": [
    {
@@ -10275,6 +10277,11 @@
     "date": "27 Dec",
     "text": "Amazon discussed plans on 25 December 2026 to let OpenAI and Meta AI agents shop its store.",
     "cites": []
+   },
+   {
+    "date": "28 Dec",
+    "text": "Reports confirmed Amazon is reassessing its ad business following talks with OpenAI and Meta.",
+    "cites": []
    }
   ],
   "outlets": [
@@ -10285,14 +10292,19 @@
    {
     "date": "2026-12-27",
     "n": 7
+   },
+   {
+    "date": "2026-12-28",
+    "n": 7
    }
   ],
   "dates": [
    "2026-12-26",
-   "2026-12-27"
+   "2026-12-27",
+   "2026-12-28"
   ],
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-28"
  },
  {
   "id": "s-2026-12-26-c366",
@@ -10975,7 +10987,7 @@
    },
    {
     "date": "28 Dec",
-    "text": "Annual figures confirm Meta and YouTube captured $51 billion and $44 billion respectively.",
+    "text": "Meta added $51 billion in ad revenue over a year as YouTube reached $44 billion.",
     "cites": []
    }
   ],
@@ -11369,8 +11381,8 @@
  },
  {
   "id": "s-2026-12-27-c248",
-  "headline": "OpenAI defines three ChatGPT search ranking factors on 27 Dec, omitting site authority",
-  "tldr": "OpenAI detailed three ChatGPT search ranking factors on 27 Dec without including site authority.",
+  "headline": "OpenAI defines three ChatGPT search ranking factors on 27 Dec without site authority",
+  "tldr": "OpenAI defined three ChatGPT search ranking factors on 27 Dec without including site authority.",
   "terms": [
    "chatgpt_search",
    "factors",
@@ -11393,7 +11405,7 @@
    },
    {
     "date": "28 Dec",
-    "text": "OpenAI detailed three factors shaping ChatGPT search rankings.",
+    "text": "OpenAI defined three ChatGPT search ranking factors on 27 Dec, omitting site authority.",
     "cites": []
    }
   ],
@@ -11463,8 +11475,8 @@
  },
  {
   "id": "s-2026-12-27-c52",
-  "headline": "Retail media challenges Google and Meta in India's FY26 digital ad market expansion",
-  "tldr": "Retail media challenged Google and Meta dominance in India's digital ad market on 27 Dec.",
+  "headline": "Retail media networks challenge Google and Meta in India's FY26 digital ad market",
+  "tldr": "Retail media networks challenge Google and Meta dominance in India's FY26 digital ad market.",
   "terms": [
    "retail_media",
    "media_challenges",
@@ -11477,7 +11489,7 @@
    "advertising_market",
    "market_expands",
    "expands_fy26",
-   "dominance"
+   "fy26"
   ],
   "events": [
    {
@@ -11742,33 +11754,33 @@
  },
  {
   "id": "s-2026-12-28-c411",
-  "headline": "Trump calls Federal Reserve the biggest enemy as 2027 confrontation approaches",
-  "tldr": "Crypto Briefing reported on 27 Dec that Donald Trump called the Federal Reserve the country's biggest and most dangerous enemy.",
+  "headline": "Donald Trump calls the Federal Reserve the country's most dangerous enemy and demands rate cuts",
+  "tldr": "Donald Trump called the Federal Reserve America's most dangerous enemy on 28 December 2026.",
   "terms": [
-   "federal_reserve",
-   "reserve",
-   "federal",
-   "trump",
-   "trump_federal",
-   "biggest_dangerous",
-   "dangerous_enemy",
    "enemy",
+   "trump",
+   "dangerous_enemy",
+   "federal_reserve",
+   "trump_calls",
    "dangerous",
    "biggest",
-   "reserve_set",
-   "set_confrontation"
+   "federal",
+   "reserve",
+   "calls_federal",
+   "calls",
+   "biggest_dangerous"
   ],
   "events": [
    {
     "date": "28 Dec",
-    "text": "Crypto Briefing reported on 27 Dec that Donald Trump called the Federal Reserve the country's biggest and most dangerous enemy.",
+    "text": "Donald Trump called the Federal Reserve America's most dangerous enemy on 28 December 2026.",
     "cites": []
    }
   ],
   "outlets": [
    {
     "date": "2026-12-28",
-    "n": 3
+    "n": 26
    }
   ],
   "dates": [
@@ -11779,12 +11791,13 @@
  },
  {
   "id": "s-2026-12-28-c121",
-  "headline": "Amazon updates DSP spreadsheets on 27 Dec to let buyers pick TV apps directly",
+  "headline": "Amazon updates DSP spreadsheets on 27 Dec to allow TV app selection and ban unlisted apps",
   "tldr": "Amazon updated its ad spreadsheets on 27 Dec to allow TV app selection and ban unlisted apps via blank cells.",
   "terms": [
    "spreadsheets_now",
    "spreadsheets",
    "now",
+   "amazon",
    "amazon_dsp",
    "dsp_spreadsheets",
    "now_leave",
@@ -11792,8 +11805,7 @@
    "manual_behind",
    "amazon_spreadsheets",
    "now_pick",
-   "pick_apps",
-   "apps_blank"
+   "pick_apps"
   ],
   "events": [
    {
@@ -11853,21 +11865,21 @@
  },
  {
   "id": "s-2026-12-28-c114",
-  "headline": "Amazon lets software order 14 kinds of study to measure ad performance",
+  "headline": "Amazon lets software order 14 study types on 27 Dec to measure ad performance",
   "tldr": "Amazon lets software order 14 kinds of study to measure ad performance on 27 Dec.",
   "terms": [
-   "ads_work",
-   "work_amazon",
-   "amazon_lets",
    "lets_software",
    "software_order",
-   "order_kinds",
-   "kinds_study",
-   "kinds",
+   "amazon_lets",
+   "amazon",
+   "software",
    "order",
    "lets",
-   "study",
-   "work"
+   "ads_work",
+   "work_amazon",
+   "order_kinds",
+   "kinds_study",
+   "order_studies"
   ],
   "events": [
    {
@@ -11991,6 +12003,265 @@
    {
     "date": "2026-12-28",
     "n": 2
+   }
+  ],
+  "dates": [
+   "2026-12-28"
+  ],
+  "first_seen": "2026-12-28",
+  "last_seen": "2026-12-28"
+ },
+ {
+  "id": "s-2026-12-28-c93",
+  "headline": "MeitY proposes algorithm audits and children targeted ad bans in new consultation paper",
+  "tldr": "MeitY proposed algorithm audits and curbs on targeted ads for children in a December 2026 paper.",
+  "terms": [
+   "meity_consultation",
+   "consultation_paper",
+   "meity",
+   "consultation",
+   "paper",
+   "dedicated_law",
+   "law_accountability",
+   "accountability_key",
+   "key_takeaways",
+   "takeaways_meity",
+   "paper_proposes",
+   "proposes_algorithm"
+  ],
+  "events": [
+   {
+    "date": "28 Dec",
+    "text": "MeitY proposed algorithm audits and curbs on targeted ads for children in a December 2026 paper.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-28",
+    "n": 2
+   }
+  ],
+  "dates": [
+   "2026-12-28"
+  ],
+  "first_seen": "2026-12-28",
+  "last_seen": "2026-12-28"
+ },
+ {
+  "id": "s-2026-12-28-c192",
+  "headline": "Amazon demands a fair fee from Meta and OpenAI shopping agents, creating a new toll",
+  "tldr": "Amazon demanded a fair fee from Meta and OpenAI shopping agents on December 27, 2026.",
+  "terms": [
+   "amazon_reportedly",
+   "reportedly_wants",
+   "wants_fair",
+   "fair_fee",
+   "fee_meta",
+   "openai_shopping",
+   "agents_turns",
+   "turns_threat",
+   "threat_toll",
+   "shopping_agents",
+   "meta_openai",
+   "fair"
+  ],
+  "events": [
+   {
+    "date": "28 Dec",
+    "text": "Amazon demanded a fair fee from Meta and OpenAI shopping agents on December 27, 2026.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-28",
+    "n": 1
+   }
+  ],
+  "dates": [
+   "2026-12-28"
+  ],
+  "first_seen": "2026-12-28",
+  "last_seen": "2026-12-28"
+ },
+ {
+  "id": "s-2026-12-28-c380",
+  "headline": "OpenAI faces a $1 trillion IPO test as slowing revenue forces accelerated commercialization",
+  "tldr": "OpenAI accelerated commercialization for a $1 trillion IPO amid slowing revenue on December 28, 2026.",
+  "terms": [
+   "openai_trillion",
+   "trillion_ipo",
+   "ipo_faces",
+   "faces_test",
+   "test_slowing",
+   "slowing_revenue",
+   "revenue_forces",
+   "forces_accelerated",
+   "accelerated_commercialization",
+   "slowing",
+   "accelerated",
+   "commercialization"
+  ],
+  "events": [
+   {
+    "date": "28 Dec",
+    "text": "OpenAI accelerated commercialization for a $1 trillion IPO amid slowing revenue on December 28, 2026.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-28",
+    "n": 1
+   }
+  ],
+  "dates": [
+   "2026-12-28"
+  ],
+  "first_seen": "2026-12-28",
+  "last_seen": "2026-12-28"
+ },
+ {
+  "id": "s-2026-12-28-c201",
+  "headline": "Amazon lets an external AI agent suggest products without payment, risking $78 billion in ads",
+  "tldr": "Amazon permitted external AI product suggestions without payment access, risking $78 billion in ads.",
+  "terms": [
+   "lets_outside",
+   "outside_agent",
+   "agent_suggest",
+   "suggest_products",
+   "products_pay",
+   "pay_$78",
+   "$78_billion",
+   "billion_ads",
+   "ads_stake",
+   "amazon_lets",
+   "suggest",
+   "$78"
+  ],
+  "events": [
+   {
+    "date": "28 Dec",
+    "text": "Amazon permitted external AI product suggestions without payment access, risking $78 billion in ads.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-28",
+    "n": 1
+   }
+  ],
+  "dates": [
+   "2026-12-28"
+  ],
+  "first_seen": "2026-12-28",
+  "last_seen": "2026-12-28"
+ },
+ {
+  "id": "s-2026-12-28-c27",
+  "headline": "WPP Media's Jason Wescott says human prompts drive brand recommendations in AI",
+  "tldr": "WPP Media's Jason Wescott states human prompts secure brand recommendations in AI.",
+  "terms": [
+   "want_recommend",
+   "recommend_brand",
+   "brand_get",
+   "get_humans",
+   "humans_ask",
+   "ask_wpp",
+   "wpp_media",
+   "media_jason",
+   "jason_wescott",
+   "want",
+   "recommend",
+   "wpp"
+  ],
+  "events": [
+   {
+    "date": "28 Dec",
+    "text": "WPP Media's Jason Wescott states human prompts secure brand recommendations in AI.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-28",
+    "n": 1
+   }
+  ],
+  "dates": [
+   "2026-12-28"
+  ],
+  "first_seen": "2026-12-28",
+  "last_seen": "2026-12-28"
+ },
+ {
+  "id": "s-2026-12-28-c175",
+  "headline": "Soros Fund Management boosts Meta stake 596 percent while cutting Apple holding",
+  "tldr": "Soros Fund Management boosts its Meta stake 596 percent while reducing Apple holdings by 26 percent.",
+  "terms": [
+   "soros_fund",
+   "soros",
+   "fund",
+   "apple",
+   "george_soros",
+   "fund_picks",
+   "picks_meta",
+   "meta_apple",
+   "apple_investment",
+   "meta",
+   "fund_boosts",
+   "boosts_meta"
+  ],
+  "events": [
+   {
+    "date": "28 Dec",
+    "text": "Soros Fund Management boosts its Meta stake 596 percent while reducing Apple holdings by 26 percent.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-28",
+    "n": 2
+   }
+  ],
+  "dates": [
+   "2026-12-28"
+  ],
+  "first_seen": "2026-12-28",
+  "last_seen": "2026-12-28"
+ },
+ {
+  "id": "s-2026-12-28-c397",
+  "headline": "OpenAI claims artificial intelligence proved the stronger Birch and Swinnerton-Dyer conjecture",
+  "tldr": "OpenAI claims its artificial intelligence proved the stronger Birch and Swinnerton-Dyer conjecture on 27 Dec.",
+  "terms": [
+   "birch_swinnerton-dyer",
+   "birch",
+   "swinnerton-dyer",
+   "swinnerton-dyer_conjecture",
+   "proved",
+   "conjecture",
+   "openai",
+   "announces_full",
+   "full_birch",
+   "swinnerton-dyer_formula",
+   "openai_announces",
+   "openai_claims"
+  ],
+  "events": [
+   {
+    "date": "28 Dec",
+    "text": "OpenAI claims its artificial intelligence proved the stronger Birch and Swinnerton-Dyer conjecture on 27 Dec.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-28",
+    "n": 3
    }
   ],
   "dates": [
