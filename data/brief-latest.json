@@ -1,433 +1,260 @@
 {
- "generated_at": "2026-12-29T07:22:07.833Z",
- "edition_date": "2026-12-29",
+ "generated_at": "2026-12-29T20:08:51.917Z",
+ "edition_date": "2026-12-30",
  "sample": false,
  "model": "gemini-flash-lite-latest",
  "refresh_hours": 6,
  "funnel": {
-  "feeds_ok": 45,
+  "feeds_ok": 47,
   "feeds_total": 49,
-  "fetched": 1320,
-  "in_window": 1116,
-  "unique": 921,
-  "clusters": 762,
-  "multi_outlet_clusters": 56,
-  "triaged": 49,
+  "fetched": 1612,
+  "in_window": 1333,
+  "unique": 1123,
+  "clusters": 924,
+  "multi_outlet_clusters": 66,
+  "triaged": 56,
   "summarized": 18,
-  "outlets": 400
+  "outlets": 465
  },
  "cost": {
   "gemini_calls": 7,
-  "naive_calls": 1116,
-  "actual_tokens": 36002,
-  "naive_tokens": 1171800,
-  "actual_usd": 0.0534,
-  "naive_usd": 0.7198,
+  "naive_calls": 1333,
+  "actual_tokens": 36760,
+  "naive_tokens": 1399650,
+  "actual_usd": 0.0524,
+  "naive_usd": 0.8598,
   "price_note": "Illustrative at Gemini Flash paid-tier list price; this prototype runs on the free tier."
  },
- "runtime_seconds": 488,
+ "runtime_seconds": 508,
  "grounded": true,
  "digests": {
   "ceo": {
-   "big_picture": "OpenAI tests ChatGPT ads and AppLovin buys Criteo, reshaping market competition. These shifts impact contextual display ads and programmatic ad tech for Media.net.",
+   "big_picture": "OpenAI tested conversational ads and Türkiye launched six probes against Google's AI. These shifts reshape search ads syndicated through Yahoo and Bing as AI interfaces displace browsers.",
    "themes": [
     {
-     "name": "AI platform ad expansion",
-     "take": "OpenAI tests ChatGPT ads to cover free user costs by 2027, creating new publisher competition.",
-     "ids": [
-      "s-2026-12-29-c489",
-      "s-2026-12-29-c491"
-     ]
+     "name": "Generative AI Disruption",
+     "take": "OpenAI tests ChatGPT ads while Amazon opens stores to AI agents, challenging traditional search ads syndicated through Yahoo and Bing.",
+     "ids": []
     },
     {
-     "name": "Ad tech consolidation",
-     "take": "AppLovin agrees to buy Criteo following a revenue surge, altering programmatic ad tech competition.",
-     "ids": [
-      "s-2026-12-29-c348",
-      "s-2026-12-29-c33"
-     ]
+     "name": "Ad Tech Consolidation",
+     "take": "AppLovin acquires Criteo and The Trade Desk falls 60 percent, altering programmatic ad tech competitive dynamics.",
+     "ids": []
     },
     {
-     "name": "Regulatory compliance",
-     "take": "MeitY proposes digital advertising oversight and artificial intelligence laws, changing Indian market operations.",
-     "ids": [
-      "s-2026-12-29-c121",
-      "s-2026-12-29-c674"
-     ]
+     "name": "Regulatory Intervention",
+     "take": "Türkiye opens six antitrust probes into Google's AI, creating openings for compliant search channels.",
+     "ids": []
     }
    ],
    "moves": [
-    "Review OpenAI ad rollout plans with the product team by Friday.",
-    "Assess programmatic ad tech positioning following AppLovin's Criteo acquisition by Wednesday.",
-    "Brief the compliance team on MeitY digital advertising proposals by Friday."
+    "Review programmatic ad tech competitive positioning against AppLovin by Friday.",
+    "Brief the executive team on OpenAI conversational ad tests by Wednesday.",
+    "Assess compliance readiness for search syndication markets by Friday."
    ],
    "move_ids": [
-    "s-2026-12-29-c489",
     "s-2026-12-29-c348",
-    "s-2026-12-29-c121"
+    "s-2026-12-29-c489",
+    "s-2026-12-30-c5"
    ],
    "tea": [
     {
      "id": "s-2026-12-29-c489",
      "line": "OpenAI tested advertising in ChatGPT on 28 December 2026 to cover free user costs by 2027.",
-     "so_what": "OpenAI enters contextual display ads and programmatic ad tech, challenging Media.net."
+     "so_what": "Search ads syndicated through Yahoo and Bing face direct competition from generative AI interfaces."
     },
     {
-     "id": "s-2026-12-29-c348",
-     "line": "AppLovin agrees to buy Criteo and reports a 55% third-quarter revenue rise on 28 December 2026.",
-     "so_what": "AppLovin buying Criteo reshapes competition in programmatic ad tech."
-    },
-    {
-     "id": "s-2026-12-29-c121",
-     "line": "MeitY proposes tighter oversight of digital advertising and recommendation algorithms on 29 December 2026.",
-     "so_what": "MeitY oversight affects contextual display ads and the publisher network in India."
-    },
-    {
-     "id": "s-2026-12-29-c674",
-     "line": "MeitY seeks views on a dedicated AI law and mandatory safety tests for frontier models on 28 December 2026.",
-     "so_what": "MeitY AI law consultation impacts contextual display ads and publisher network algorithms in India."
+     "id": "s-2026-12-30-c5",
+     "line": "Türkiye launched six antitrust probes into Google's AI on 29 December 2026.",
+     "so_what": "Regulatory pressure on Google's search ads syndicated through Yahoo and Bing creates opening for compliant competitors."
     },
     {
      "id": "s-2026-12-26-c210",
      "line": "Amazon discussed plans on 25 December 2026 to let OpenAI and Meta AI agents shop its store.",
-     "so_what": "Amazon agent integration changes retail brand ad spend across programmatic ad tech."
+     "so_what": "Contextual display and search ads face structural shifts as agentic commerce bypasses browser sessions."
+    },
+    {
+     "id": "s-2026-12-29-c348",
+     "line": "AppLovin agrees to buy Criteo after reporting a 55% third-quarter revenue rise on 28 December 2026.",
+     "so_what": "AppLovin scales its programmatic ad tech business through the Criteo acquisition."
+    },
+    {
+     "id": "s-2026-12-29-c502",
+     "line": "OpenAI explored custom AI chip sales on 28 December 2026 ahead of a $1 trillion IPO.",
+     "so_what": "Programmatic ad tech costs depend on server hardware pricing influenced by chip supply."
     }
    ]
   },
   "sales": {
-   "big_picture": "OpenAI tests ChatGPT ads while Amazon reports massive ad revenue, altering advertiser budgets. These changes shift display spend across publisher networks and programmatic ad tech.",
+   "big_picture": "Amazon posted $19.6 billion in ad revenue and measurement data showed 50 percent of YouTube Connected TV ads play to empty rooms. Advertisers shift budgets from traditional publisher network placements to verified retail media.",
    "themes": [
     {
-     "name": "AI publisher competition",
-     "take": "OpenAI tests ads in ChatGPT, creating a competing inventory pool for publisher network budgets.",
-     "ids": [
-      "s-2026-12-29-c489",
-      "s-2026-12-29-c491"
-     ]
+     "name": "Retail Media Growth",
+     "take": "Amazon posts $19.6 billion in quarterly ad revenue, drawing budgets away from contextual display.",
+     "ids": []
     },
     {
-     "name": "Retail media growth",
-     "take": "Amazon reports $19.6 billion in quarterly ad revenue as retail media draws advertiser budgets.",
-     "ids": [
-      "s-2026-12-29-c255",
-      "s-2026-12-28-c114"
-     ]
+     "name": "CTV Verification Demands",
+     "take": "Measurement data reveals 50 percent of YouTube CTV ads play to empty rooms, prompting strict advertiser demands.",
+     "ids": []
     },
     {
-     "name": "Consolidation and rules",
-     "take": "AppLovin buys Criteo and agencies adjust targeting parameters as MeitY proposes new digital rules.",
-     "ids": [
-      "s-2026-12-29-c348",
-      "s-2026-12-29-c121"
-     ]
+     "name": "Conversational Inventory",
+     "take": "OpenAI tests ChatGPT ads, giving advertisers a new conversational channel that competes with publisher network placements.",
+     "ids": []
     }
    ],
    "moves": [
-    "Warn top agency clients about new OpenAI inventory competition by Wednesday.",
-    "Adjust campaign targeting parameters for Indian accounts following MeitY proposals by Friday.",
-    "Pitch brand clients on programmatic differentiation after AppLovin buys Criteo by Friday."
+    "Pitch verified view rates to key CTV clients by Friday.",
+    "Update agency partners on retail media budget shifts by Thursday.",
+    "Present conversational ad options to enterprise advertisers by Wednesday."
    ],
    "move_ids": [
-    "s-2026-12-29-c489",
-    "s-2026-12-29-c121",
-    "s-2026-12-29-c348"
+    "s-2026-12-30-c219",
+    "s-2026-12-29-c255",
+    "s-2026-12-29-c489"
    ],
    "tea": [
     {
      "id": "s-2026-12-29-c489",
      "line": "OpenAI tested advertising in ChatGPT on 28 December 2026 to cover free user costs by 2027.",
-     "so_what": "OpenAI creates a competing inventory pool for contextual display ads and publisher network budgets."
+     "so_what": "Advertisers gain a new conversational inventory channel, competing with publisher network placements."
     },
     {
-     "id": "s-2026-12-29-c348",
-     "line": "AppLovin agrees to buy Criteo and reports a 55% third-quarter revenue rise on 28 December 2026.",
-     "so_what": "Agency clients reevaluate programmatic vendor rosters following the AppLovin acquisition."
-    },
-    {
-     "id": "s-2026-12-29-c121",
-     "line": "MeitY proposes tighter oversight of digital advertising and recommendation algorithms on 29 December 2026.",
-     "so_what": "Agencies adjust campaign targeting parameters as MeitY rules take shape."
-    },
-    {
-     "id": "s-2026-12-26-c210",
-     "line": "Amazon discussed plans on 25 December 2026 to let OpenAI and Meta AI agents shop its store.",
-     "so_what": "Amazon agent integration changes retail brand ad spend across programmatic ad tech."
+     "id": "s-2026-12-30-c219",
+     "line": "US measurement data shows over half of YouTube Connected TV ads play to empty rooms.",
+     "so_what": "Advertisers demand verified viewership for CTV campaigns across our publisher network."
     },
     {
      "id": "s-2026-12-29-c255",
-     "line": "Amazon reported $19.6 billion in quarterly ad revenue as AI agents alter shopping dynamics.",
-     "so_what": "Advertisers shift budgets toward retail media networks, reducing available display spend."
+     "line": "Amazon posts $19.6 billion in quarterly ad revenue on 29 December 2026.",
+     "so_what": "Retail media budgets expand at the expense of traditional contextual display."
+    },
+    {
+     "id": "s-2026-12-30-c290",
+     "line": "Amazon integrated default ads into the Echo Show 16 smart display.",
+     "so_what": "Advertisers gain direct contextual placement options inside connected home device screens."
+    },
+    {
+     "id": "s-2026-12-30-c220",
+     "line": "The CTV Dossier 2026 review highlights strong advertiser attention and ongoing measurement hurdles.",
+     "so_what": "Advertisers require clear attribution models before committing larger budgets to publisher networks."
     }
    ]
   },
   "cfo": {
-   "big_picture": "Donald Trump demands rate cuts while platforms face a massive artificial intelligence capex test. These macro and infrastructure factors drive funding costs for search ads syndicated through Yahoo and Bing.",
+   "big_picture": "AppLovin bought Criteo after a 55 percent revenue rise and the US 10-year Treasury yield topped 5 percent. Capital constraints and programmatic ad tech consolidation require strict cost controls across operations.",
    "themes": [
     {
-     "name": "Macroeconomic pressure",
-     "take": "Donald Trump demands rate cuts and gold prices fall below $3,600, driving funding costs.",
-     "ids": [
-      "s-2026-12-28-c411",
-      "s-2026-12-29-c644"
-     ]
+     "name": "Programmatic Consolidation",
+     "take": "AppLovin acquires Criteo and The Trade Desk falls 60 percent, altering ad tech valuation benchmarks.",
+     "ids": []
     },
     {
-     "name": "Platform capex and funding",
-     "take": "OpenAI explores custom chip sales ahead of a $1 trillion IPO amid a $1.2 trillion capex test.",
-     "ids": [
-      "s-2026-12-29-c502",
-      "s-2026-12-29-c32"
-     ]
+     "name": "Macroeconomic Headwinds",
+     "take": "The US 10-year Treasury yield tops 5 percent, raising the cost of capital for digital advertising operations.",
+     "ids": []
     },
     {
-     "name": "Ad tech margins",
-     "take": "AppLovin reports a 55% quarterly revenue rise, setting a benchmark for programmatic ad tech margins.",
-     "ids": [
-      "s-2026-12-29-c348",
-      "s-2026-12-29-c255"
-     ]
+     "name": "Hardware and Infrastructure Costs",
+     "take": "OpenAI explores custom chip sales ahead of a $1 trillion IPO, shifting vendor costs.",
+     "ids": []
     }
    ],
    "moves": [
-    "Recalculate search syndication margin projections based on Federal Reserve rate expectations by Friday.",
-    "Benchmark programmatic ad tech margins against AppLovin's reported 55% revenue rise by Wednesday.",
-    "Analyze hosting cost impacts from platform artificial intelligence infrastructure spending by Friday."
+    "Recalculate programmatic ad tech valuation multiples against Criteo terms by Friday.",
+    "Model the impact of a 5 percent Treasury yield on corporate borrowing by Wednesday.",
+    "Audit server hardware pricing models against OpenAI chip developments by Friday."
    ],
    "move_ids": [
-    "s-2026-12-28-c411",
     "s-2026-12-29-c348",
-    "s-2026-12-29-c32"
+    "s-2026-12-30-c756",
+    "s-2026-12-29-c502"
    ],
    "tea": [
     {
-     "id": "s-2026-12-28-c411",
-     "line": "Donald Trump called the Federal Reserve America's most dangerous enemy on 28 December 2026 and demanded rate cuts.",
-     "so_what": "Interest rates drive funding costs and macroeconomic risk for search ads syndicated through Yahoo and Bing."
+     "id": "s-2026-12-29-c348",
+     "line": "AppLovin agrees to buy Criteo after reporting a 55% third-quarter revenue rise on 28 December 2026.",
+     "so_what": "Evaluate transaction terms and combined cash flows for programmatic ad tech operations."
     },
     {
-     "id": "s-2026-12-29-c489",
-     "line": "OpenAI tested advertising in ChatGPT on 28 December 2026 to cover free user costs by 2027.",
-     "so_what": "OpenAI ad monetization alters customer acquisition costs and publisher network margins."
+     "id": "s-2026-12-30-c756",
+     "line": "The US 10-year Treasury yield topped 5 percent on 29 December 2026.",
+     "so_what": "A 5 percent 10-year yield raises the cost of capital for corporate operations and M&A."
     },
     {
      "id": "s-2026-12-29-c502",
-     "line": "OpenAI explored custom AI chip sales on 28 December 2026 to boost revenue ahead of a $1 trillion IPO.",
-     "so_what": "OpenAI funding rounds set valuation benchmarks impacting capital markets for programmatic ad tech."
+     "line": "OpenAI explored custom AI chip sales on 28 December 2026 ahead of a $1 trillion IPO.",
+     "so_what": "Hardware diversification alters capital expenditure cycles and partner vendor costs for programmatic ad tech."
     },
     {
-     "id": "s-2026-12-29-c32",
-     "line": "Meta, Amazon, and Google face a $1.2 trillion capex test in 2027 for artificial intelligence.",
-     "so_what": "Hosting and data center costs shift alongside platform infrastructure spending."
+     "id": "s-2026-12-30-c18",
+     "line": "The Trade Desk stock fell about 60% in 2026, creating potential buyout speculation for 2027.",
+     "so_what": "Lower valuations across ad tech peers shift market multiples for Media.net's financial planning."
     },
     {
-     "id": "s-2026-12-29-c348",
-     "line": "AppLovin agrees to buy Criteo and reports a 55% third-quarter revenue rise on 28 December 2026.",
-     "so_what": "AppLovin's 55% revenue growth sets a benchmark for programmatic ad tech margins."
+     "id": "s-2026-12-29-c491",
+     "line": "OpenAI missed internal Q4 revenue targets amid slowing growth ahead of an IPO.",
+     "so_what": "Valuation benchmarks for AI market comparables face downward pressure across the sector."
     }
    ]
   }
  },
  "stories": [
   {
-   "id": "s-2026-12-28-c411",
-   "headline": "Donald Trump labels the Federal Reserve the country's most dangerous enemy and demands rate cuts",
-   "one_liner": "Donald Trump called the Federal Reserve America's most dangerous enemy on 28 December 2026 and demanded rate cuts.",
-   "tldr": "Donald Trump called the Federal Reserve America's most dangerous enemy on 28 December 2026 and demanded rate cuts.",
-   "dek": "Donald Trump calls the Federal Reserve America's most dangerous enemy on 28 December 2026. He demands immediate interest rate cuts to lower borrowing costs.",
-   "what_happened": [
-    {
-     "text": "Donald Trump calls the Federal Reserve America's most dangerous enemy on 28 December 2026.",
-     "cites": [
-      6
-     ]
-    },
-    {
-     "text": "Donald Trump demands immediate interest rate cuts to lower mounting borrowing costs on 29 December 2026.",
-     "cites": [
-      1
-     ]
-    }
-   ],
-   "bullets": [
-    {
-     "text": "Donald Trump calls the Federal Reserve America's most dangerous enemy on 28 December 2026.",
-     "cites": [
-      6
-     ]
-    },
-    {
-     "text": "Donald Trump demands immediate interest rate cuts to lower mounting borrowing costs on 29 December 2026.",
-     "cites": [
-      1
-     ]
-    }
-   ],
-   "numbers": [],
-   "context": "Donald Trump exerts continuous pressure on the Federal Reserve to reduce interest rates, framing monetary policy as hostile to economic growth.",
-   "before": "Donald Trump called the Federal Reserve America's most dangerous enemy on 28 December 2026.",
-   "watch_next": "The next Federal Open Market Committee rate decision.",
-   "timeline": [
-    {
-     "date": "28 Dec",
-     "text": "Donald Trump called the Federal Reserve America's most dangerous enemy.",
-     "cites": [
-      6
-     ]
-    },
-    {
-     "date": "29 Dec",
-     "text": "Donald Trump renewed pressure for interest rate cuts.",
-     "cites": [
-      1
-     ]
-    }
-   ],
-   "sides": [],
-   "perspectives": [],
-   "terms": [],
-   "opinion_cites": [],
-   "trend": "rising",
-   "why": {
-    "ceo": "Rate pressure impacts macroeconomic stability, affecting search ads syndicated through Yahoo and Bing. Review capital allocation plans with the board.",
-    "sales": "High borrowing costs suppress advertiser demand in programmatic ad tech. Direct the sales team to secure multi-quarter commitments.",
-    "cfo": "Federal Reserve rate policy alters cost of capital and foreign exchange rates. Model scenarios assuming flat rates through Q1."
-   },
-   "topic": "Macro",
-   "iab": "Business and Finance",
-   "importance": 70,
-   "relevance": {
-    "ceo": 75,
-    "sales": 50,
-    "cfo": 80
-   },
-   "novelty": 65,
-   "day": 2,
-   "new_today": "Donald Trump renewed demands for lower interest rates on 29 December 2026.",
-   "consensus": "consistent",
-   "consensus_note": null,
-   "entities": [
-    "Donald Trump",
-    "Federal Reserve"
-   ],
-   "sentiment": "negative",
-   "so_what": {
-    "ceo": "High interest rates constrain M&A and platform shifts across search ads syndicated through Yahoo and Bing.",
-    "sales": "High borrowing costs reduce advertiser budgets in the publisher network and programmatic ad tech.",
-    "cfo": "Interest rates drive funding costs and macroeconomic risk for search ads syndicated through Yahoo and Bing."
-   },
-   "ask_team": {
-    "ceo": "How does Federal Reserve rate pressure alter our M&A timeline for search ads syndicated through Yahoo and Bing?",
-    "sales": "Which enterprise clients in programmatic ad tech report budget cuts due to borrowing costs?",
-    "cfo": "What is our exact cash yield sensitivity if the Federal Reserve holds rates steady?"
-   },
-   "outlet_count": 38,
-   "article_count": 39,
-   "sources": [
-    {
-     "outlet": "BigGo Finance",
-     "title": "Trump Calls Fed \"Biggest and Most Dangerous Enemy,\" Renews Pressure for Rate Cuts",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9YT1FBcGw0LVZjTUtXbV9WM1c1U28zQlM2ejdqTUtlMGxpQzRleFdnWENzdHRJR1UtdUxoYnY3NkRiajdVemVzaVdjX21MeWRuVjNCOGxvQ0VXYkFfdXVZX09KOTFlZjRkbzcyd3dqRWdhcUdYcUE?oc=5",
-     "published": "2026-12-29T05:55:00.000Z"
-    },
-    {
-     "outlet": "Longbridge",
-     "title": "Trump calls the Fed America's biggest enemy. Here's why - and why he can't stop rate hikes.",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBEaWI5VGI1Ujcwa0ltbjRPUVF6aWxETldWaG1ZZjBCVnotb3JzTFJYcVRvNVY0V3ZsME95UnJxTmhrS0xfaEhBS1gxVzJ4QlZfLWc?oc=5",
-     "published": "2026-12-29T01:59:00.000Z"
-    },
-    {
-     "outlet": "TheStreet",
-     "title": "Trump called the Fed the ‘most dangerous enemy of the U.S.’ — then sent investors a stark warning",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5vUC1RQzNaUVRNbXowZzJoTExoZTZzZlZSWW1RbXVDUW9mMnYzSDlOV1N6QXhPV25VTlgtSnRvYVhqX2ZYbUFaMExpU0xWWlRpSk1iTFpnMUQ5Q09oWHdLLTR3c182dnFoOGd6UmlR?oc=5",
-     "published": "2026-12-29T01:33:00.000Z"
-    },
-    {
-     "outlet": "헤럴드경제",
-     "title": "Trump calls Federal Reserve 'biggest and most dangerous enemy,' renews rate-cut pressure",
-     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9jYnU1bngwZThua19DYl9UVm9saWJDcXdCTjcxMVhhQjlDOFNzU0xLN3NvdUNnUmZxcHR4RXhJNUpSOHVST0VtUlozQ3k2ZnFqS0RTNlhWMA?oc=5",
-     "published": "2026-12-29T00:43:15.000Z"
-    },
-    {
-     "outlet": "news.sbs.co.kr",
-     "title": "Trump Calls Fed, Not China or Russia, 'Biggest and Most Dangerous Enemy'",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9DZVFVTHR4WERQTlRNakVGOWh3cXNwbHIzcF80aDVpc3pUQXF6bkdFOGhtNlhRSWxLSndZZGc0empjUEtSZTYzT1VpUUFULXl0M2tIRHU2YmJScjVYUXJCc0ltWHhZVldRYU8zaFBR?oc=5",
-     "published": "2026-12-29T00:14:34.000Z"
-    },
-    {
-     "outlet": "ABC News - Breaking News, Latest News and Videos",
-     "title": "Trump says Federal Reserve is the 'biggest and most dangerous enemy' of the US - ABC News",
-     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPSW9VWDRaVjBWaTlZeVZTd0tEaFJvaXVmdkI4X2hRenlaQzYzTHR2Z2IyYU5RaFN4N1RxanZmRUtUMkpGSzlVVXp1V2ZYV2syVXZJTEtZSFZVT0NYd3BWN2VlUGRLN2xqb3VyVGZ0ekhhR0Vha2tBTkNONUFYQnBfZHI4T2U2NzhWTkNkeW5rcW1wNFI2QVNhVmpUODHSAaIBQVVfeXFMTXprS1FCQUxHV0w4c2hjUkpvN2pDb0Q0UG93eVVSTEVPdDVMMG50OWQ1VC1GRVZWYk1mMlQyeUdKS0dVYm9kS3JZZVdoT20wVGpRUTZoUnJneFJYVV9yQ2hHUGFoQnJRek9fSHN0SlhZY3NWM1VoNEVRY0dNMmxiNE9OcFFjcndZWm82Y3dXbDVlOTJlUjh3N193THRRZzFtcTV3?oc=5",
-     "published": "2026-12-28T23:40:29.000Z"
-    },
-    {
-     "outlet": "astig.ph",
-     "title": "Trump calls the Fed the ‘biggest and most dangerous enemy’ and demands lower rates",
-     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxONjVpUDFNYnFPdjFROU1vSFY2WldSRFlDSmhiR3VLVE5JMUxFRF9UQ1BiZG9BYVQ3T0gxbUxTemViUGl0QzNON004VU1nbjVicG90SmVZb0t4dHdYMWNLMEw4ZHBhTnI2aWdsOHZVSjgyLTRLbHdlbkRfdEZCYk9HRDJtWQ?oc=5",
-     "published": "2026-12-28T22:12:52.000Z"
-    },
-    {
-     "outlet": "The Wealth Advisor",
-     "title": "Trump Calls The Federal Reserve America’s ‘Most Dangerous Enemy’ As Borrowing Costs Mount",
-     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNWU1CZVNQMjUzbGtnMy1fU0V4NFlDdGNhWU1pSnpueXZYRm9YTWhDT1JfZFZ4cVhFeEpjZXltQV9QRXpaaTc0YmQtUEQ4STBKM0JlVzRfZzFrMEJOQUpUaWhGQkttZWZoUzFuSVNNc1lFcnZoZ0ZFcTFoTnQtNFM5ZWR0bzhfZGotSlN6T18tUEpNV0VjekpoSUhSUlZOSlVSclZPT3ktQmY3Z0ZYZ3Z3ckxLSWR2Z1JRdTg5Yw?oc=5",
-     "published": "2026-12-28T21:49:13.000Z"
-    }
-   ],
-   "is_bubble_candidate": false
-  },
-  {
    "id": "s-2026-12-29-c489",
-   "headline": "OpenAI tests advertising in ChatGPT to cover free user costs by 2027",
+   "headline": "OpenAI tests ChatGPT ads on 28 December 2026 to cover free user costs by 2027",
    "one_liner": "OpenAI tested advertising in ChatGPT on 28 December 2026 to cover free user costs by 2027.",
    "tldr": "OpenAI tested advertising in ChatGPT on 28 December 2026 to cover free user costs by 2027.",
-   "dek": "OpenAI tests advertising inside ChatGPT on 28 December 2026. The company expects ads to cover free user costs by 2027.",
+   "dek": "OpenAI tested ads in ChatGPT on 28 December 2026 to offset free user expenses by 2027. This shift changes search and contextual ad inventory competition.",
    "what_happened": [
     {
-     "text": "OpenAI tests advertising in ChatGPT on 28 December 2026.",
+     "text": "OpenAI tested advertising inside ChatGPT on 28 December 2026 to generate revenue.",
      "cites": [
       1
      ]
     },
     {
-     "text": "OpenAI expects ad revenue to cover the cost of all free users by 2027.",
+     "text": "OpenAI expects ad revenue to cover the cost of free users by 2027.",
      "cites": [
-      4
+      2
      ]
     }
    ],
    "bullets": [
     {
-     "text": "OpenAI tests advertising in ChatGPT on 28 December 2026.",
+     "text": "OpenAI tested advertising inside ChatGPT on 28 December 2026 to generate revenue.",
      "cites": [
       1
      ]
     },
     {
-     "text": "OpenAI expects ad revenue to cover the cost of all free users by 2027.",
+     "text": "OpenAI expects ad revenue to cover the cost of free users by 2027.",
      "cites": [
-      4
+      2
      ]
     }
    ],
    "numbers": [
     {
      "value": "2027",
-     "label": "Ad rollout target year"
+     "label": "Target year for ad coverage"
     }
    ],
-   "context": "OpenAI expands monetization options as infrastructure costs for large language models scale across consumer tiers.",
-   "before": "OpenAI operated ChatGPT without traditional advertising, relying on subscriptions and enterprise licensing.",
-   "watch_next": "OpenAI ad platform rollout details in 2027.",
+   "context": "OpenAI operates chat interfaces with massive user counts, creating a new destination for ad budgets currently spent on search and contextual display.",
+   "before": "OpenAI provided free ChatGPT tiers without ads, relying on subscriptions and funding.",
+   "watch_next": "OpenAI official rollout announcement of ad formats in 2027.",
    "timeline": [
     {
      "date": "28 Dec",
-     "text": "OpenAI tests advertising in ChatGPT.",
+     "text": "OpenAI tested advertising in ChatGPT.",
      "cites": [
       1
      ]
     },
     {
      "date": "29 Dec",
-     "text": "Reports confirm OpenAI plans ads for free users by 2027.",
+     "text": "Reports confirmed OpenAI expects ads to cover free user costs by 2027.",
      "cites": [
       2
      ]
@@ -435,25 +262,30 @@
    ],
    "sides": [],
    "perspectives": [],
-   "terms": [],
+   "terms": [
+    {
+     "term": "Contextual ads",
+     "meaning": "Advertisements placed alongside relevant content based on keywords or user prompts."
+    }
+   ],
    "opinion_cites": [],
    "trend": "rising",
    "why": {
-    "ceo": "OpenAI entering advertising impacts contextual display ads. Audit publisher network exclusivity clauses immediately.",
-    "sales": "OpenAI introduces a direct competitor to our publisher network. Offer guaranteed yield minimums to key publishers this week.",
-    "cfo": "OpenAI monetization shifts margin expectations in contextual display ads. Recalculate publisher payout models against AI-driven inventory."
+    "ceo": "OpenAI adds ad inventory to free queries, drawing budgets away from syndicated search networks. Audit our Yahoo and Bing distribution agreements for conversational search overlap.",
+    "sales": "Brands test conversational ad placements instead of traditional publisher network inventory. Pitch advertisers on our established publisher network reach.",
+    "cfo": "Free user infrastructure costs get defrayed by ad revenue, lowering OpenAI cash burn risks. Model potential yield compression in our search monetization lines."
    },
    "topic": "AI & search",
-   "iab": "Advertising",
-   "importance": 85,
+   "iab": "Technology & Computing",
+   "importance": 90,
    "relevance": {
     "ceo": 90,
-    "sales": 85,
-    "cfo": 80
+    "sales": 80,
+    "cfo": 70
    },
-   "novelty": 100,
-   "day": 1,
-   "new_today": null,
+   "novelty": 65,
+   "day": 2,
+   "new_today": "OpenAI tested advertising in ChatGPT on 28 December 2026.",
    "consensus": "consistent",
    "consensus_note": null,
    "entities": [
@@ -462,29 +294,35 @@
    ],
    "sentiment": "mixed",
    "so_what": {
-    "ceo": "OpenAI enters contextual display ads and programmatic ad tech, challenging Media.net's publisher network.",
-    "sales": "OpenAI creates a competing inventory pool for contextual display ads and publisher network budgets.",
-    "cfo": "OpenAI ad monetization alters customer acquisition costs and publisher network margins."
+    "ceo": "Search ads syndicated through Yahoo and Bing face direct competition from generative AI interfaces.",
+    "sales": "Advertisers gain a new conversational inventory channel, competing with publisher network placements.",
+    "cfo": "Margin profiles shift as conversational AI ad monetization scales into 2027."
    },
    "ask_team": {
-    "ceo": "How does OpenAI's ad test change our defensive strategy in contextual display ads?",
-    "sales": "Which publisher network partners express interest in OpenAI's ad platform?",
-    "cfo": "What margin impact do we project if OpenAI captures 5 percent of contextual display ad spend?"
+    "ceo": "How does OpenAI's ad testing impact our search syndication renewal terms with Yahoo and Bing?",
+    "sales": "Which enterprise clients are actively shifting budgets from contextual display to conversational AI trials?",
+    "cfo": "What is our projected revenue impact if OpenAI captures 5 percent of contextual display budgets in 2027?"
    },
-   "outlet_count": 5,
-   "article_count": 5,
+   "outlet_count": 6,
+   "article_count": 6,
    "sources": [
     {
      "outlet": "Brief IA",
      "title": "OpenAI Tests Advertising in ChatGPT",
-     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB6M05KR2Q5azh5ZmZsM3QtX1BaQjBoQUYzOEd2WXN1ZVB1RmdHMUgxQkJBclRJWk9PNHM4bE1QZEpIMnRjcGhTZDVUSmhBSW5ZLVItTHlPWm9pVkVzazFUcGxLUVdkSTd0QzFMYnZsWWluekVSQ1JQNHNKNG8?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5SSkNwNENQamVzZzNkcEY0OWhKVDc5YndlYm03MDNvZndNX0VHbWZKbGFLcHYyTHQxZlVNMGJKeW1RVF9qNjlxMVVfd2FVTEg1aklubVNUVFpURmE3UDRZVXBpZ3JZVy12TVJYUzVmbnBqbEtmOVhaMg?oc=5",
      "published": "2026-12-28T22:11:28.000Z"
+    },
+    {
+     "outlet": "OpenTools",
+     "title": "OpenAI expects ads to cover the cost of free ChatGPT users in 2027, FT reports",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNUVY3Rk5hLWFhS1V6bzV4R0xBSmY3WWlUTE84S1hiSS1OOENPYTFSSWZaaG05REk0MjlnZ1pGY2M5bUR4M1JQM19LSi1zNWU4ZHhkWjN5bHJtdlRoWUFlY2xkTDE4V2RpUElfZDY0V01UaHQ0UHk5TW9idnhLazlhQ2xR?oc=5",
+     "published": "2026-12-29T18:17:56.000Z"
     },
     {
      "outlet": "MarkHub24",
      "title": "OpenAI Counts on Ads to Cover Free ChatGPT Users in 2027",
      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQc2ZUZWRaYWM3TFVRNUF1OEN5aUF0MVdyVEZEZENWdWZ4RzZOOThQSnZod2Y1WTA4ejdyNWJMTXZ4ekJvMTV4Y3lCS2lMQm93NUp5NWpXaHZ2MUE0LUNnMHBQSWFzOG04NmY3ZUYydGxNRG41OTZQQW5RdjVmVGRjWlZRTkJjQnJiZHRoQ0xzYzE?oc=5",
-     "published": "2026-12-29T04:43:47.000Z"
+     "published": "2026-12-29T04:45:49.000Z"
     },
     {
      "outlet": "the deep dive",
@@ -508,147 +346,14 @@
    "is_bubble_candidate": false
   },
   {
-   "id": "s-2026-12-26-c210",
-   "headline": "Amazon discusses plans to let OpenAI and Meta AI agents shop its store",
-   "one_liner": "Amazon discussed plans on 25 December 2026 to let OpenAI and Meta AI agents shop its store.",
-   "tldr": "Amazon discussed plans on 25 December 2026 to let OpenAI and Meta AI agents shop its store.",
-   "dek": "Amazon discusses plans on 25 December 2026 to let OpenAI and Meta AI agents shop its store. The move shifts Amazon's stance on external AI platforms.",
-   "what_happened": [
-    {
-     "text": "Amazon discusses plans on 25 December 2026 to let OpenAI and Meta AI agents shop its store.",
-     "cites": [
-      3
-     ]
-    },
-    {
-     "text": "Reports confirm Amazon reassesses its ad business following talks with OpenAI and Meta on 28 December 2026.",
-     "cites": [
-      2
-     ]
-    }
-   ],
-   "bullets": [
-    {
-     "text": "Amazon discusses plans on 25 December 2026 to let OpenAI and Meta AI agents shop its store.",
-     "cites": [
-      3
-     ]
-    },
-    {
-     "text": "Reports confirm Amazon reassesses its ad business following talks with OpenAI and Meta on 28 December 2026.",
-     "cites": [
-      2
-     ]
-    }
-   ],
-   "numbers": [],
-   "context": "Retail platforms integrate generative AI agents to capture transactional traffic and reshape product discovery loops.",
-   "before": "Amazon restricted external AI agents from transacting directly within its retail platform.",
-   "watch_next": "Amazon partnership announcements with OpenAI and Meta in Q1 2027.",
-   "timeline": [
-    {
-     "date": "25 Dec",
-     "text": "Amazon discusses plans to let OpenAI and Meta AI agents shop its store.",
-     "cites": [
-      3
-     ]
-    },
-    {
-     "date": "26 Dec",
-     "text": "Amazon discusses plans on 25 December 2026 to let OpenAI and Meta AI agents shop its store.",
-     "cites": []
-    },
-    {
-     "date": "27 Dec",
-     "text": "Amazon discussed plans on 25 December 2026 to let OpenAI and Meta AI agents shop its store.",
-     "cites": []
-    },
-    {
-     "date": "28 Dec",
-     "text": "Reports confirm Amazon reassesses its ad business after talks.",
-     "cites": [
-      2
-     ]
-    }
-   ],
-   "sides": [],
-   "perspectives": [],
-   "terms": [],
-   "opinion_cites": [],
-   "trend": "fading",
-   "why": {
-    "ceo": "Amazon opening its platform to OpenAI and Meta alters search ads syndicated through Yahoo and Bing. Engage retail partners on agent-driven search readiness.",
-    "sales": "Retail advertisers reallocate budgets toward Amazon AI shopping agents away from programmatic ad tech. Secure annual contracts now.",
-    "cfo": "Amazon's platform shift alters commerce ad yields. Adjust revenue forecasts for search ads syndicated through Yahoo and Bing."
-   },
-   "topic": "AI & search",
-   "iab": "Technology & Computing",
-   "importance": 75,
-   "relevance": {
-    "ceo": 80,
-    "sales": 70,
-    "cfo": 60
-   },
-   "novelty": 65,
-   "day": 4,
-   "new_today": "Amazon discusses integrating OpenAI and Meta AI shopping agents on its platform.",
-   "consensus": "consistent",
-   "consensus_note": null,
-   "entities": [
-    "Amazon",
-    "OpenAI",
-    "Meta"
-   ],
-   "sentiment": "positive",
-   "so_what": {
-    "ceo": "Amazon partners with AI platforms, altering search ads syndicated through Yahoo and Bing and ecommerce advertising.",
-    "sales": "Amazon agent integration changes retail brand ad spend across programmatic ad tech.",
-    "cfo": "Amazon retail traffic shifts impact gross margins in search ads syndicated through Yahoo and Bing."
-   },
-   "ask_team": {
-    "ceo": "Do Amazon's talks with OpenAI and Meta threaten our search ads syndicated through Yahoo and Bing distribution?",
-    "sales": "Are retail clients shifting ad budgets toward Amazon AI shopping agents?",
-    "cfo": "What revenue exposure do we carry from retail advertisers shifting spend to Amazon's platform?"
-   },
-   "outlet_count": 4,
-   "article_count": 4,
-   "sources": [
-    {
-     "outlet": "Borsatek",
-     "title": "Amazon, Meta ve OpenAI ile ortaklık kuracak mı?",
-     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9PcTRzQ1ZHWThqU1JlTGtRZUxpd3JDeUpXRG9pcGJqQ0xtVVRrWGEtbHhIMnlCd2k3c2RqT2JZM1Y2S0NhSFM2TjJZeHZSdEdOMHBrdHllSkFfaUVRQ0s2SWhDV0NYakFiejYyaW1JWEVNV1ZzMEZR?oc=5",
-     "published": "2026-12-28T20:14:10.000Z"
-    },
-    {
-     "outlet": "Yahoo Finance",
-     "title": "Amazon sends unexpected message to Meta and OpenAI",
-     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOTGRQbEpYUUNOYl94ZnJnNVAxUFludF91eFh4a2gxZHRDVDFZa1FLRlVFZDJrNWVzaUpuNjQ1WGR5Q04xc1FIb19nQms5VkM3bEwzYzBMaDFBR3JvY3d4MHFyZ0MweVdDWmpjejRmM2hKUUUxdjRoQVJDSUtLbjk0bkVBdEtKQkFseG1ZdTAybkphekx1dkpwQk9vaWI2WEQ3M2c?oc=5",
-     "published": "2026-12-28T19:17:00.000Z"
-    },
-    {
-     "outlet": "AskTraders.com",
-     "title": "Amazon in Talks With Meta, OpenAI Over AI Shopping Agents, FT Says",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQaGRmcFBvd2tKTi1YMFZNVHZtQUxjeTBQX2xEMWdhZ1Z1UU43WFlNNlYxRG9pam1xSWFZeWdYbk91bldWOTBTbERNOFpYRFVubnF2NVU2ODQxaWJZU0dBbnJCVUlMTGtoWlhycE5qM0Y2N3VFZ3JiNjVHcHhxYU5Velh2M3M4cFNFNW9DUFJ1bkRMS1hmRHE0cTEtMEZEYVBNSlJN?oc=5",
-     "published": "2026-12-28T08:21:51.000Z"
-    },
-    {
-     "outlet": "The Defiant",
-     "title": "Amazon in AI Shopping Talks With Meta and OpenAI: FT",
-     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQZk91MnZSalUwcDV5aDdWLW1vb0x0VFNuUS1sa1pUTjJmNWdYREt5WTBBcWJ4UVFSVldZd3FPMl8teEJYMjRaRlVEZWxVOG9mNUFqUVk5cEtsNzFCakZsam9fbFBnempGQ1hnMVBSUXdxdDVUSHE5NkY3dnhDQTJKdjVyT0hmYm5KcUFjM1dn?oc=5",
-     "published": "2026-12-27T22:46:05.000Z"
-    }
-   ],
-   "is_bubble_candidate": false
-  },
-  {
    "id": "s-2026-12-29-c502",
-   "headline": "OpenAI eyes custom AI chip sales to boost revenue ahead of $1 trillion IPO",
-   "one_liner": "OpenAI explored custom AI chip sales on 28 December 2026 to boost revenue ahead of a $1 trillion IPO.",
-   "tldr": "OpenAI explored custom AI chip sales on 28 December 2026 to boost revenue ahead of a $1 trillion IPO.",
-   "dek": "OpenAI explores custom AI chip sales to boost revenue. The company targets an initial public offering valued at over $1 trillion.",
+   "headline": "OpenAI explores custom AI chip sales on 28 December 2026 to fund a $1 trillion IPO",
+   "one_liner": "OpenAI explored custom AI chip sales on 28 December 2026 ahead of a $1 trillion IPO.",
+   "tldr": "OpenAI explored custom AI chip sales on 28 December 2026 ahead of a $1 trillion IPO.",
+   "dek": "OpenAI explored custom AI chip sales on 28 December 2026. The move aims to boost revenue ahead of a $1 trillion IPO.",
    "what_happened": [
     {
-     "text": "OpenAI eyes custom AI chip sales to boost revenue on 28 December 2026.",
+     "text": "OpenAI explored custom AI chip sales on 28 December 2026 to increase revenue.",
      "cites": [
       1
      ]
@@ -662,7 +367,7 @@
    ],
    "bullets": [
     {
-     "text": "OpenAI eyes custom AI chip sales to boost revenue on 28 December 2026.",
+     "text": "OpenAI explored custom AI chip sales on 28 December 2026 to increase revenue.",
      "cites": [
       1
      ]
@@ -677,57 +382,67 @@
    "numbers": [
     {
      "value": "$1 trillion",
-     "label": "Target IPO valuation"
+     "label": "IPO valuation target"
     }
    ],
-   "context": "OpenAI scales hardware and software revenue streams to support infrastructure expansion ahead of public markets.",
-   "before": "OpenAI relied primarily on software subscriptions, enterprise licensing, and cloud partnerships for revenue.",
-   "watch_next": "OpenAI IPO filing details and chip division announcements.",
+   "context": "AI infrastructure costs require massive capital, pushing software developers into hardware and chip design ventures.",
+   "before": "OpenAI relied primarily on software subscriptions, enterprise API fees, and venture funding.",
+   "watch_next": "OpenAI IPO filings in 2027.",
    "timeline": [
     {
      "date": "28 Dec",
-     "text": "OpenAI eyes custom AI chip sales ahead of a $1 trillion IPO.",
+     "text": "OpenAI explored custom AI chip sales ahead of a $1 trillion IPO.",
      "cites": [
       1
      ]
+    },
+    {
+     "date": "29 Dec",
+     "text": "OpenAI explored custom AI chip sales on 28 December 2026 to boost revenue ahead of a $1 trillion IPO.",
+     "cites": []
     }
    ],
    "sides": [],
    "perspectives": [],
-   "terms": [],
+   "terms": [
+    {
+     "term": "IPO",
+     "meaning": "Initial public offering of stock to public investors."
+    }
+   ],
    "opinion_cites": [],
-   "trend": "new",
+   "trend": "steady",
    "why": {
-    "ceo": "OpenAI pursuing hardware sales alters competitive dynamics in contextual display ads. Monitor their infrastructure supply chain costs.",
-    "sales": "OpenAI enterprise expansion opens new corporate technology budgets. Pitch programmatic ad tech integrations to enterprise hardware buyers.",
-    "cfo": "OpenAI's $1 trillion IPO valuation changes software sector valuation multiples. Benchmark our programmatic ad tech margins against public comparables."
+    "ceo": "OpenAI expands into hardware to secure compute capacity and valuation multiples. Track if chip development diverts capital from software platform features.",
+    "sales": "Chip ventures do not affect our publisher network or advertiser relationships.",
+    "cfo": "Hardware investments increase capital expenditure intensity before public markets access. Review our data center hosting costs for shifts in GPU pricing."
    },
-   "topic": "AI & search",
+   "topic": "Big Tech",
    "iab": "Business and Finance",
    "importance": 75,
    "relevance": {
     "ceo": 80,
-    "sales": 40,
-    "cfo": 75
+    "sales": 30,
+    "cfo": 80
    },
-   "novelty": 100,
-   "day": 1,
-   "new_today": null,
+   "novelty": 65,
+   "day": 2,
+   "new_today": "OpenAI explored custom chip sales on 28 December 2026 to support valuation targets.",
    "consensus": "consistent",
    "consensus_note": null,
    "entities": [
     "OpenAI"
    ],
-   "sentiment": "positive",
+   "sentiment": "neutral",
    "so_what": {
-    "ceo": "OpenAI scales capital deployment, altering contextual display ads and programmatic ad tech competition.",
-    "sales": "OpenAI hardware ventures create new enterprise technology budgets intersecting with publisher network clients.",
-    "cfo": "OpenAI funding rounds set valuation benchmarks impacting capital markets for programmatic ad tech."
+    "ceo": "Programmatic ad tech costs depend on server hardware pricing influenced by chip supply.",
+    "sales": "No direct impact on client advertising deals.",
+    "cfo": "Hardware diversification alters capital expenditure cycles and partner vendor costs."
    },
    "ask_team": {
-    "ceo": "How does OpenAI's hardware expansion impact our infrastructure costs for contextual display ads?",
-    "sales": "Do enterprise clients shifting budgets to OpenAI hardware affect our programmatic ad tech pipeline?",
-    "cfo": "What valuation multiple applies to our programmatic ad tech business given OpenAI's $1 trillion benchmark?"
+    "ceo": "Does OpenAI's hardware expansion change our compute cost assumptions for programmatic ad tech?",
+    "sales": "Are publishers asking about OpenAI's hardware strategy during monetization talks?",
+    "cfo": "What capital expenditure exposure do we have to server components affected by custom AI chips?"
    },
    "outlet_count": 2,
    "article_count": 2,
@@ -748,133 +463,20 @@
    "is_bubble_candidate": false
   },
   {
-   "id": "s-2026-12-29-c121",
-   "headline": "MeitY proposes tighter oversight of digital advertising and recommendation algorithms in December 2026",
-   "one_liner": "MeitY proposes tighter oversight of digital advertising and recommendation algorithms on 29 December 2026.",
-   "tldr": "MeitY proposes tighter oversight of digital advertising and recommendation algorithms on 29 December 2026.",
-   "dek": "MeitY puts targeted advertising and recommendation algorithms under scrutiny through a consultation paper on online safety. This regulatory push changes compliance requirements for digital ad delivery.",
+   "id": "s-2026-12-29-c491",
+   "headline": "OpenAI misses internal Q4 revenue targets amid slowing growth ahead of an IPO",
+   "one_liner": "OpenAI missed internal Q4 revenue targets amid slowing growth ahead of an IPO.",
+   "tldr": "OpenAI missed internal Q4 revenue targets amid slowing growth ahead of an IPO.",
+   "dek": "OpenAI missed internal Q4 revenue targets due to slowing growth. This miss complicates financial preparations for an upcoming IPO.",
    "what_happened": [
     {
-     "text": "MeitY proposes tighter oversight of digital advertising and recommendation algorithms on 29 December 2026.",
+     "text": "OpenAI missed internal Q4 revenue targets.",
      "cites": [
       1
      ]
     },
     {
-     "text": "Centre puts targeted advertising and recommendation algorithms under scrutiny with a consultation paper on online safety.",
-     "cites": [
-      2
-     ]
-    }
-   ],
-   "bullets": [
-    {
-     "text": "MeitY proposes tighter oversight of digital advertising and recommendation algorithms on 29 December 2026.",
-     "cites": [
-      1
-     ]
-    },
-    {
-     "text": "Centre puts targeted advertising and recommendation algorithms under scrutiny with a consultation paper on online safety.",
-     "cites": [
-      2
-     ]
-    }
-   ],
-   "numbers": [
-    {
-     "value": "29 Dec 2026",
-     "label": "Proposal date"
-    }
-   ],
-   "context": "MeitY regulates technology standards in India and issues consultation papers to establish new rules for digital platforms and advertisers.",
-   "before": "MeitY operated without specific consultation papers targeting digital advertising and recommendation algorithms.",
-   "watch_next": "Review the MeitY consultation paper on online safety for compliance deadlines.",
-   "timeline": [
-    {
-     "date": "28 Dec 2026",
-     "text": "Centre puts targeted advertising under scrutiny with Consultation Paper on Online Safety.",
-     "cites": [
-      2
-     ]
-    },
-    {
-     "date": "29 Dec 2026",
-     "text": "MeitY proposes tighter oversight of digital advertising and recommendation algorithms.",
-     "cites": [
-      1
-     ]
-    }
-   ],
-   "sides": [],
-   "perspectives": [],
-   "terms": [
-    {
-     "term": "MeitY",
-     "meaning": "Ministry of Electronics and Information Technology in India."
-    }
-   ],
-   "opinion_cites": [],
-   "trend": "new",
-   "why": {
-    "ceo": "MeitY's consultation paper alters the compliance rules for contextual display ads and the publisher network. Audit data collection practices and consult local counsel immediately.",
-    "sales": "New oversight rules for targeted ads change client campaign strategies in India. Brief agency partners on compliance readiness this week.",
-    "cfo": "Regulatory compliance increases operational costs for the publisher network in India. Allocate legal budget for consultation submissions."
-   },
-   "topic": "Regulation",
-   "iab": "Law, Government & Politics",
-   "importance": 75,
-   "relevance": {
-    "ceo": 80,
-    "sales": 70,
-    "cfo": 60
-   },
-   "novelty": 100,
-   "day": 1,
-   "new_today": null,
-   "consensus": "consistent",
-   "consensus_note": "Reports agree on MeitY proposing oversight.",
-   "entities": [
-    "MeitY"
-   ],
-   "sentiment": "negative",
-   "so_what": {
-    "ceo": "MeitY oversight affects contextual display ads and the publisher network in India.",
-    "sales": "Agencies adjust campaign targeting parameters as MeitY rules take shape.",
-    "cfo": "Compliance costs rise for publisher network operations in India."
-   },
-   "ask_team": {
-    "ceo": "What is our compliance exposure under the MeitY online safety consultation paper?",
-    "sales": "How are our Indian agency clients responding to the MeitY ad oversight proposal?",
-    "cfo": "What legal budget do we need for the MeitY consultation response?"
-   },
-   "outlet_count": 2,
-   "article_count": 2,
-   "sources": [
-    {
-     "outlet": "MediaNews4U",
-     "title": "MeitY Proposes Tighter Oversight of Digital Advertising and Recommendation Algorithms",
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNTV9NeWxEY1lpWG5ZWF9qbjdPQmZJREtBRmVNMzdnS2xKbVJKbjFWTGZuTGtZZ0h4OElNcHBSbU5pdUtOTWxhOVRhdmlKNWFjcjZBZ1lRQkd1VW90S0k3QnFQN19HVUltUkpRWk9nWGtuTHk4YW9VWkZqQlc0VW90VTBhWmlYajU5TDJCNHVkZHo4U2F5TUppTDdyOTR3cnVxVE5ubkNidWZvQ1MtREpTZnpGcmk?oc=5",
-     "published": "2026-12-29T03:47:26.000Z"
-    },
-    {
-     "outlet": "BMI",
-     "title": "Centre puts targeted advertising, recommendation algorithms under scrutiny with Consultation Paper on Online Safety",
-     "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxObkoxOGp0cnVGcnNHUDhZa25lZWQxR0tQTFd2UTJfT2x5a0hzT3EzNEJVZlNza0hGcDAxUnViaUxqZml6LWdYTEZUOFV1V2lqd0hhSzg5OHlMLXpyYU1pVlZaU0tFV25QYXVINVlRQ2d4bXZCbmFVdFNVSms4SjZzWVZYcE9QTEFPazd6RUZpbUthRnN6SkxtbzZIckxPUk9xOVZ0bnlUY042R240b013UktsN2FnNTBCbkt5WVoyUHI5V0V1b3o0YmlrZWd5VHZYRGQ0enRCRjhSRVdISy1OWnJ0UnlRZGNJMHZ3N2J1U2FCQXVkSnItVUdONHJzb3Izc0cwekR1MErSAYgCQVVfeXFMTm5KMThqdHJ1RnJzR1A4WWtuZWVkMUdLUExXdlEyX09seWtIc09xMzRCVWZTc2tIRnAwMVJ1YmlMamZpei1nWExGVDhVdVdpandIYUs4OTh5TC16cmFNaVZWWlNLRVduUGF1SDVZUUNneG12Qm5hVXRTVUprOEo2c1lWWHBPUExBT2s3ekVGaW1LYUZzekpMbW82SHJMT1JPcTlWdG55VGNONkduNG9Nd1JLbDdhZzUwQm5LeVlaMlByOVdFdW96NGJpa2VneVR2WERkNHp0QkY4UkVXSEstTlpydFJ5UWRjSTB2dzdidVNhQkF1ZEpyLVVHTjRyc29yM3NHMHpEdTBK?oc=5",
-     "published": "2026-12-28T04:08:54.000Z"
-    }
-   ],
-   "is_bubble_candidate": false
-  },
-  {
-   "id": "s-2026-12-29-c32",
-   "headline": "Meta, Amazon, and Google face a $1.2T capex test in 2027 for AI infrastructure",
-   "one_liner": "Meta, Amazon, and Google face a $1.2 trillion capex test in 2027 for artificial intelligence.",
-   "tldr": "Meta, Amazon, and Google face a $1.2 trillion capex test in 2027 for artificial intelligence.",
-   "dek": "Meta, Amazon, and Google test a $1.2 trillion capex spend on artificial intelligence in 2027. This spending changes platform infrastructure investments.",
-   "what_happened": [
-    {
-     "text": "Meta, Amazon, and Google enter a $1.2 trillion capex test in 2027 for artificial intelligence trade.",
+     "text": "Growth slowed for OpenAI ahead of its planned public market debut.",
      "cites": [
       1
      ]
@@ -882,50 +484,47 @@
    ],
    "bullets": [
     {
-     "text": "Meta, Amazon, and Google enter a $1.2 trillion capex test in 2027 for artificial intelligence trade.",
+     "text": "OpenAI missed internal Q4 revenue targets.",
      "cites": [
       1
      ]
-    }
-   ],
-   "numbers": [
-    {
-     "value": "$1.2T",
-     "label": "Capex test"
     },
     {
-     "value": "2027",
-     "label": "Capex test year"
-    }
-   ],
-   "context": "Major technology platforms invest capital into artificial intelligence hardware and data centers.",
-   "before": "Tech platforms invested heavily in AI infrastructure without a quantified $1.2 trillion 2027 capex test benchmark.",
-   "watch_next": "Track platform capital expenditure disclosures in Q1 2027 earnings reports.",
-   "timeline": [
-    {
-     "date": "28 Dec 2026",
-     "text": "Reports detail Meta, Amazon, and Google AI trade and $1.2T capex test.",
+     "text": "Growth slowed for OpenAI ahead of its planned public market debut.",
      "cites": [
       1
      ]
+    }
+   ],
+   "numbers": [],
+   "context": "High valuation expectations require sustained hypergrowth across software and emerging monetization channels.",
+   "before": "OpenAI experienced rapid scaling across consumer and enterprise subscription tiers.",
+   "watch_next": "OpenAI financial disclosures in upcoming public filings.",
+   "timeline": [
+    {
+     "date": "28 Dec",
+     "text": "Reports revealed OpenAI missed Q4 revenue targets.",
+     "cites": [
+      1
+     ]
+    },
+    {
+     "date": "29 Dec",
+     "text": "OpenAI misses internal Q4 revenue targets amid slowing growth ahead of an IPO.",
+     "cites": []
     }
    ],
    "sides": [],
    "perspectives": [],
-   "terms": [
-    {
-     "term": "Capex",
-     "meaning": "Capital expenditure on physical assets and infrastructure."
-    }
-   ],
+   "terms": [],
    "opinion_cites": [],
-   "trend": "new",
+   "trend": "fading",
    "why": {
-    "ceo": "Infrastructure spending by Meta, Amazon, and Google impacts search ads syndicated through the Yahoo/Bing network and programmatic ad tech. Monitor partner API pricing and infrastructure costs.",
-    "sales": "Platform capex influences partner monetization capabilities. Verify pricing stability with syndication partners.",
-    "cfo": "Massive capital expenditure by tech giants influences cloud and server hosting costs. Review our infrastructure vendor contracts."
+    "ceo": "Missed targets force OpenAI to prioritize high-margin monetization streams like advertising. Prepare our search and contextual sales teams for aggressive pricing competition.",
+    "sales": "OpenAI needs immediate revenue to fix growth deceleration, making ad sales launches more urgent. Emphasize our publisher network stability to skittish advertisers.",
+    "cfo": "Slowing top-line growth impacts public market pricing multiples for AI peers. Adjust our valuation models for ad tech market comparables."
    },
-   "topic": "AI & search",
+   "topic": "Big Tech",
    "iab": "Business and Finance",
    "importance": 75,
    "relevance": {
@@ -933,54 +532,189 @@
     "sales": 40,
     "cfo": 80
    },
-   "novelty": 100,
-   "day": 1,
-   "new_today": null,
+   "novelty": 65,
+   "day": 2,
+   "new_today": "OpenAI missed internal Q4 revenue targets.",
    "consensus": "single-source",
-   "consensus_note": "Single report outlines the AI capex test.",
+   "consensus_note": null,
    "entities": [
-    "Meta",
-    "Amazon",
-    "Google"
+    "OpenAI"
    ],
-   "sentiment": "neutral",
+   "sentiment": "negative",
    "so_what": {
-    "ceo": "Platform capex shifts affect search ads syndicated through the Yahoo/Bing network and programmatic ad tech infrastructure.",
-    "sales": "Advertiser budgets adjust as platform partners fund massive infrastructure investments.",
-    "cfo": "Hosting and data center costs shift alongside platform infrastructure spending."
+    "ceo": "Search ads syndicated through Yahoo and Bing remain insulated from OpenAI top-line fluctuations.",
+    "sales": "Slowing growth at OpenAI may push them to accelerate aggressive ad monetization.",
+    "cfo": "Valuation benchmarks for AI market comparables face downward pressure."
    },
    "ask_team": {
-    "ceo": "How does partner capex affect our infrastructure and syndication terms?",
-    "sales": "Are partner platform price adjustments impacting our advertiser margins?",
-    "cfo": "What is our exposure to cloud hosting cost fluctuations in 2027?"
+    "ceo": "How does OpenAI's revenue shortfall alter their timeline for commercial ad network launches?",
+    "sales": "Are advertisers mentioning OpenAI revenue metrics when negotiating publisher network commitments?",
+    "cfo": "Which AI sector valuation multiples should we apply after OpenAI's Q4 miss?"
    },
    "outlet_count": 1,
    "article_count": 1,
    "sources": [
     {
-     "outlet": "shattered.io",
-     "title": "Meta, Amazon, Google AI Trade: $1.2T Capex Test in 2027",
-     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNaWx6QW0zeUlEV2FDUEZsb1pKRGVCYjVnUXBDbUxEdlU1R01kYTRiZE03cUNaaEFkVHl3RkZrV3M0SWVzcFpNWWFjYXJBQ3FIVjdTSTJMUjEtNkJZZnJ5aUthZ0QtdG9lY2IxWEV2Q1FkY056bER0bWoyT2JMdktramhVVkNOUTBhdGJVaEFWVQ?oc=5",
-     "published": "2026-12-28T17:29:10.000Z"
+     "outlet": "Around Prague",
+     "title": "OpenAI Misses Revenue Targets: What It Means for ChatGPT and Its IPO Plans",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOYmpMY1A5bV9ZREtWYTdVZ19kM0JLaVpJYXNyUXh2VEo3aV9LSDl3R3lhZDE5NUdxU29sb3Y1dlVnaU9sVFJ1bkM0QXVQOVJOWlB0bjhxTW0zTEJ4ZGp6b2NLS2NVUm5mb1JBWHU3NjJyQ2pTeGRfbEdVdHB2M1V5a1JtTjJOSVF5bmNyNmRVSkJ4UnFsYWlxaUlXRXNOV0JsV3A3RXhSX1B6cWtO?oc=5",
+     "published": "2026-12-28T10:46:29.000Z"
+    }
+   ],
+   "is_bubble_candidate": false
+  },
+  {
+   "id": "s-2026-12-26-c210",
+   "headline": "Amazon discusses plans on 25 December 2026 to let OpenAI and Meta AI agents shop",
+   "one_liner": "Amazon discussed plans on 25 December 2026 to let OpenAI and Meta AI agents shop its store.",
+   "tldr": "Amazon discussed plans on 25 December 2026 to let OpenAI and Meta AI agents shop its store.",
+   "dek": "Amazon discussed plans on 25 December 2026 to let OpenAI and Meta AI agents shop its store. Amazon is reassessing its ad business following these talks.",
+   "what_happened": [
+    {
+     "text": "Amazon discussed plans on 25 December 2026 to let OpenAI and Meta AI agents shop its store.",
+     "cites": [
+      3
+     ]
+    },
+    {
+     "text": "Amazon reassessed its ad business following talks with OpenAI and Meta.",
+     "cites": [
+      3
+     ]
+    }
+   ],
+   "bullets": [
+    {
+     "text": "Amazon discussed plans on 25 December 2026 to let OpenAI and Meta AI agents shop its store.",
+     "cites": [
+      3
+     ]
+    },
+    {
+     "text": "Amazon reassessed its ad business following talks with OpenAI and Meta.",
+     "cites": [
+      3
+     ]
+    }
+   ],
+   "numbers": [],
+   "context": "AI shopping agents disintermediate traditional retail search advertising by completing transactions directly inside conversational bots.",
+   "before": "Amazon restricted marketplace access to direct customer interfaces and approved third-party applications.",
+   "watch_next": "Amazon partner agreements regarding AI agent data fees in 2027.",
+   "timeline": [
+    {
+     "date": "25 Dec",
+     "text": "Amazon discussed plans to let OpenAI and Meta AI agents shop its store.",
+     "cites": [
+      3
+     ]
+    },
+    {
+     "date": "26 Dec",
+     "text": "Amazon discusses plans on 25 December 2026 to let OpenAI and Meta AI agents shop its store.",
+     "cites": []
+    },
+    {
+     "date": "27 Dec",
+     "text": "Amazon discussed plans on 25 December 2026 to let OpenAI and Meta AI agents shop its store.",
+     "cites": []
+    },
+    {
+     "date": "28 Dec",
+     "text": "Reports confirmed Amazon is reassessing its ad business following talks.",
+     "cites": [
+      3
+     ]
+    },
+    {
+     "date": "29 Dec",
+     "text": "Amazon discusses integrating OpenAI and Meta AI shopping agents on its platform.",
+     "cites": []
+    }
+   ],
+   "sides": [],
+   "perspectives": [],
+   "terms": [
+    {
+     "term": "AI agents",
+     "meaning": "Autonomous software programs that execute tasks and purchases for users."
+    }
+   ],
+   "opinion_cites": [],
+   "trend": "fading",
+   "why": {
+    "ceo": "Amazon opens its catalog to external AI agents, changing how retail intent is captured and monetized. Re-evaluate our contextual retail ad placements against agentic shopping flows.",
+    "sales": "Retail brands reallocate ad spend toward agent platforms and away from standard publisher displays. Pitch retail clients on our contextual network to capture non-agent intent.",
+    "cfo": "Retail media network margins adjust if transaction fees replace traditional sponsored product ads. Model the revenue risk to our publisher network retail verticals."
+   },
+   "topic": "AI & search",
+   "iab": "Technology & Computing",
+   "importance": 70,
+   "relevance": {
+    "ceo": 80,
+    "sales": 60,
+    "cfo": 60
+   },
+   "novelty": 65,
+   "day": 5,
+   "new_today": "Amazon discussed integrating OpenAI and Meta AI shopping agents on its platform.",
+   "consensus": "consistent",
+   "consensus_note": null,
+   "entities": [
+    "Amazon",
+    "OpenAI",
+    "Meta"
+   ],
+   "sentiment": "mixed",
+   "so_what": {
+    "ceo": "Contextual display and search ads face structural shifts as agentic commerce bypasses browser sessions.",
+    "sales": "Retail advertisers shift budgets from on-site sponsored products to agentic placement fees.",
+    "cfo": "Marketplace ad revenue models face disruption as AI agents handle product discovery."
+   },
+   "ask_team": {
+    "ceo": "How do Amazon's agent talks affect retailer demand for our contextual display inventory?",
+    "sales": "Are retail brand clients reallocating budgets toward OpenAI and Meta shopping integrations?",
+    "cfo": "What margin impact do agent-based commerce fees have on retail vertical ad yields?"
+   },
+   "outlet_count": 3,
+   "article_count": 3,
+   "sources": [
+    {
+     "outlet": "Simply Wall St",
+     "title": "What Could Amazon.com (AMZN) Gain From AI Shopping Fee And Data Talks?",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOY0l2SjVONXlSejMzN2IwZWVIbTV4OFZwWHNUVkVpRjRqYlJOMWFadlJJR3FsTkpjQkRfRTg4d3lGOVhMTEoyWWZYbXBvMkRtR3Z2eUYxX3M2UTVIalBoRF8tLVBQTmpxWkZkXzdPRWlWNDRKZTRzc1JYc3d2a0tmVWEzQjRHZ1pMUVdQMGtDNklTeGQzVHc4OUJaNElmMHRfWEE0VWw1X3FVUHVpMmdIVjZEOFFBMl9hU1FjR0lRVmJMeU0t0gHKAUFVX3lxTE00X0U3Sk43Y082bEExRV9YZ2RLQTU5SUxrMTFUZGNCTmdGNlNyRGlIcjFlQVVFdDVVWnRXNDRfYmxBOWFvVl83SmxXbnFXeU1hNmJhMGE2ZS1qdXY4U3VOc2kyVHJWY183TzFBeDlJWW5wSW8yOVVaWDlJTHl1eEFZM0FoRHQtdHhJeEJOYzdYc01iRGxmNGhXcENDVndKUTFOWHd2VnVkSnRDcnBrbmkwdFBpbHdLbkkxRUFPSWJQVHNCaHZwQnQ4R3c?oc=5",
+     "published": "2026-12-28T23:13:51.000Z"
+    },
+    {
+     "outlet": "Yahoo Finance",
+     "title": "What Could Amazon.com (AMZN) Lose If AI Shopping Agents Reshape Its Marketplace?",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQN0tlekpvcGxRT2JkZEhfRWdlU2hWRmRxcTI3WnZIOVFHSTJuZmoydi0yWjBGOGRrdUJ0V1R3cUI3dTdnUjlaUWRNWW5aRl9iaXZuNUJtd1NZY3ZfcWl0dFZKZWE2ZkJ2VHF5U29GUjYtR0JDYjdpdS1oMHB2RFg1MzlXS3YyNmJqN2FGMVJqWjdKdmJ5?oc=5",
+     "published": "2026-12-28T23:11:47.000Z"
+    },
+    {
+     "outlet": "AskTraders.com",
+     "title": "Amazon in Talks With Meta, OpenAI Over AI Shopping Agents, FT Says",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQaGRmcFBvd2tKTi1YMFZNVHZtQUxjeTBQX2xEMWdhZ1Z1UU43WFlNNlYxRG9pam1xSWFZeWdYbk91bldWOTBTbERNOFpYRFVubnF2NVU2ODQxaWJZU0dBbnJCVUlMTGtoWlhycE5qM0Y2N3VFZ3JiNjVHcHhxYU5Velh2M3M4cFNFNW9DUFJ1bkRMS1hmRHE0cTEtMEZEYVBNSlJN?oc=5",
+     "published": "2026-12-28T08:21:51.000Z"
     }
    ],
    "is_bubble_candidate": false
   },
   {
    "id": "s-2026-12-29-c348",
-   "headline": "AppLovin agrees to buy Criteo as third-quarter revenue rises 55% in December 2026",
-   "one_liner": "AppLovin agrees to buy Criteo and reports a 55% third-quarter revenue rise on 28 December 2026.",
-   "tldr": "AppLovin agrees to buy Criteo and reports a 55% third-quarter revenue rise on 28 December 2026.",
-   "dek": "AppLovin agrees to buy Criteo while reporting a 55% rise in third-quarter revenue. This transaction changes market consolidation in ad tech.",
+   "headline": "AppLovin buys Criteo as third-quarter revenue climbs 55% in December 2026",
+   "one_liner": "AppLovin agrees to buy Criteo after reporting a 55% third-quarter revenue rise on 28 December 2026.",
+   "tldr": "AppLovin agrees to buy Criteo after reporting a 55% third-quarter revenue rise on 28 December 2026.",
+   "dek": "AppLovin agrees to acquire Criteo following a 55% jump in third-quarter revenue. The deal alters the programmatic ad tech market.",
    "what_happened": [
     {
-     "text": "AppLovin agrees to buy Criteo in a weekly recap published on 28 December 2026.",
+     "text": "AppLovin agrees to buy Criteo on 28 December 2026.",
      "cites": [
       1
      ]
     },
     {
-     "text": "AppLovin reports third-quarter revenue rises 55% in a weekly recap published on 28 December 2026.",
+     "text": "AppLovin reports a 55% third-quarter revenue rise in December 2026.",
      "cites": [
       1
      ]
@@ -988,13 +722,13 @@
    ],
    "bullets": [
     {
-     "text": "AppLovin agrees to buy Criteo in a weekly recap published on 28 December 2026.",
+     "text": "AppLovin agrees to buy Criteo on 28 December 2026.",
      "cites": [
       1
      ]
     },
     {
-     "text": "AppLovin reports third-quarter revenue rises 55% in a weekly recap published on 28 December 2026.",
+     "text": "AppLovin reports a 55% third-quarter revenue rise in December 2026.",
      "cites": [
       1
      ]
@@ -1003,19 +737,28 @@
    "numbers": [
     {
      "value": "55%",
-     "label": "Q3 revenue rise"
+     "label": "Third-quarter revenue rise"
+    },
+    {
+     "value": "28 Dec 2026",
+     "label": "Agreement date"
     }
    ],
-   "context": "AppLovin operates ad tech platforms and competes across programmatic advertising markets.",
-   "before": "AppLovin operated independently of Criteo prior to the acquisition agreement.",
-   "watch_next": null,
+   "context": "AppLovin expands its programmatic ad tech footprint by acquiring Criteo amid strong quarterly growth.",
+   "before": "AppLovin agreed to buy Criteo and posted a 55% third-quarter revenue increase.",
+   "watch_next": "Review the regulatory filings and closing timeline for the Criteo acquisition.",
    "timeline": [
     {
      "date": "28 Dec 2026",
-     "text": "AppLovin agrees to buy Criteo and reports third-quarter revenue rises 55%.",
+     "text": "AppLovin agrees to buy Criteo and posts a 55% third-quarter revenue rise.",
      "cites": [
       1
      ]
+    },
+    {
+     "date": "29 Dec",
+     "text": "AppLovin agrees to buy Criteo and reports a 55% third-quarter revenue rise on 28 December 2026.",
+     "cites": []
     }
    ],
    "sides": [],
@@ -1027,39 +770,39 @@
     }
    ],
    "opinion_cites": [],
-   "trend": "new",
+   "trend": "steady",
    "why": {
-    "ceo": "AppLovin's acquisition of Criteo alters market power in programmatic ad tech. Audit our competitive positioning against the combined entity immediately.",
-    "sales": "The AppLovin and Criteo combination alters agency vendor discussions. Pitch our programmatic ad tech alternatives to affected clients.",
-    "cfo": "AppLovin's 55% revenue growth highlights expansion in ad tech. Benchmark our organic growth rates against their reported metrics."
+    "ceo": "AppLovin's purchase of Criteo strengthens a major programmatic ad tech competitor, increasing pricing pressure on publisher monetization. Audit publisher contracts where Criteo competes directly against Media.net.",
+    "sales": "Consolidated buying power gives AppLovin leverage with major agency holding companies. Secure long-term publisher deals before integration disruptions occur.",
+    "cfo": "Larger tech entities command higher margins through bundled programmatic services. Track market multiples for ad tech assets."
    },
    "topic": "Ad tech",
    "iab": "Business and Finance",
-   "importance": 75,
+   "importance": 70,
    "relevance": {
     "ceo": 80,
-    "sales": 70,
+    "sales": 60,
     "cfo": 80
    },
-   "novelty": 100,
-   "day": 1,
-   "new_today": null,
+   "novelty": 65,
+   "day": 2,
+   "new_today": "AppLovin confirms the Criteo acquisition agreement alongside its third-quarter financial results.",
    "consensus": "single-source",
-   "consensus_note": "TradingView recap confirms the acquisition and revenue figures.",
+   "consensus_note": "Sources report the acquisition agreement and revenue figures without contradiction.",
    "entities": [
     "AppLovin",
     "Criteo"
    ],
    "sentiment": "positive",
    "so_what": {
-    "ceo": "AppLovin buying Criteo reshapes competition in programmatic ad tech.",
-    "sales": "Agency clients reevaluate programmatic vendor rosters following the AppLovin acquisition.",
-    "cfo": "AppLovin's 55% revenue growth sets a benchmark for programmatic ad tech margins."
+    "ceo": "AppLovin scales its programmatic ad tech business through the Criteo acquisition.",
+    "sales": "Competitor consolidation in programmatic ad tech alters agency budget allocations.",
+    "cfo": "Evaluate transaction terms and combined cash flows for programmatic ad tech operations."
    },
    "ask_team": {
-    "ceo": "What is our strategic response to AppLovin acquiring Criteo?",
-    "sales": "Which client accounts are reviewing vendors due to the AppLovin-Criteo deal?",
-    "cfo": "How do our growth margins compare to AppLovin's 55% revenue increase?"
+    "ceo": "How does the combined AppLovin and Criteo entity impact our publisher renewal rates?",
+    "sales": "Which agency accounts are shifting spend toward AppLovin this quarter?",
+    "cfo": "What is our valuation exposure relative to current ad tech transaction multiples?"
    },
    "outlet_count": 1,
    "article_count": 1,
@@ -1074,54 +817,49 @@
    "is_bubble_candidate": false
   },
   {
-   "id": "s-2026-12-29-c674",
-   "headline": "MeitY seeks views on dedicated AI law, training data, and safety tests on 28 December 2026",
-   "one_liner": "MeitY seeks views on a dedicated AI law and mandatory safety tests for frontier models on 28 December 2026.",
-   "tldr": "MeitY seeks views on a dedicated AI law and mandatory safety tests for frontier models on 28 December 2026.",
-   "dek": "MeitY seeks public views on a dedicated artificial intelligence law, training data regulation, and mandatory safety tests for frontier models. This inquiry changes compliance obligations for artificial intelligence deployment.",
+   "id": "s-2026-12-30-c5",
+   "headline": "Türkiye opens six antitrust probes into Google's artificial intelligence practices on 29 December 2026",
+   "one_liner": "Türkiye launches six antitrust probes into Google's AI on 29 December 2026.",
+   "tldr": "Türkiye launches six antitrust probes into Google's AI on 29 December 2026.",
+   "dek": "Türkiye launches six separate antitrust investigations targeting Google's AI operations. The scrutiny tests regulatory boundaries for search platforms.",
    "what_happened": [
     {
-     "text": "MeitY seeks views on regulating artificial intelligence training data, user privacy, and copyright on 28 December 2026.",
+     "text": "Türkiye opens six antitrust probes into Google's AI on 29 December 2026.",
      "cites": [
-      1
-     ]
-    },
-    {
-     "text": "MeitY seeks views on a dedicated artificial intelligence law and mandatory safety tests for frontier models on 28 December 2026.",
-     "cites": [
+      1,
       2
      ]
     }
    ],
    "bullets": [
     {
-     "text": "MeitY seeks views on regulating artificial intelligence training data, user privacy, and copyright on 28 December 2026.",
+     "text": "Türkiye opens six antitrust probes into Google's AI on 29 December 2026.",
      "cites": [
-      1
-     ]
-    },
-    {
-     "text": "MeitY seeks views on a dedicated artificial intelligence law and mandatory safety tests for frontier models on 28 December 2026.",
-     "cites": [
+      1,
       2
      ]
     }
    ],
    "numbers": [
     {
-     "value": "28 Dec 2026",
-     "label": "Consultation date"
+     "value": "6",
+     "label": "Antitrust probes"
+    },
+    {
+     "value": "29 Dec 2026",
+     "label": "Probe announcement date"
     }
    ],
-   "context": "MeitY establishes regulatory frameworks for emerging technologies and artificial intelligence models in India.",
-   "before": "MeitY operated without a dedicated artificial intelligence law or mandatory safety testing framework for frontier models.",
-   "watch_next": "Submit feedback to MeitY on the proposed artificial intelligence law and safety tests.",
+   "context": "Antitrust regulators globally increase scrutiny on search and AI integration, affecting major syndication networks.",
+   "before": "Google operated its search and AI products in Türkiye without these six active antitrust probes.",
+   "watch_next": null,
    "timeline": [
     {
-     "date": "28 Dec 2026",
-     "text": "MeitY seeks views on regulating AI training data, copyright, and dedicated AI law.",
+     "date": "29 Dec 2026",
+     "text": "Türkiye opens six antitrust probes into Google's AI.",
      "cites": [
-      1
+      1,
+      2
      ]
     }
    ],
@@ -1129,171 +867,72 @@
    "perspectives": [],
    "terms": [
     {
-     "term": "Frontier models",
-     "meaning": "Advanced artificial intelligence models with broad capabilities."
+     "term": "Antitrust probe",
+     "meaning": "Government investigation into anticompetitive market behavior."
     }
    ],
    "opinion_cites": [],
    "trend": "new",
    "why": {
-    "ceo": "MeitY's push for a dedicated AI law affects contextual display ads and publisher network algorithms. Review our generative AI and machine learning usage with legal counsel.",
-    "sales": "AI training data and safety rules alter automated ad optimization features. Inform clients about upcoming compliance requirements for AI tools.",
-    "cfo": "Mandatory safety tests and training data rules add compliance expenses for AI deployments. Budget for regulatory filing costs."
+    "ceo": "Turkish probes target Google's AI integration within search, directly touching the search ads syndicated through the Yahoo and Bing network. Prepare contingency positioning for regional search partners.",
+    "sales": "Uncertainty around Google's compliance gives sales teams an entry to pitch reliable search monetization to regional publishers.",
+    "cfo": "Regulatory penalties in secondary markets affect partner payout structures and regional compliance expenditures."
    },
    "topic": "Regulation",
-   "iab": "Law, Government & Politics",
-   "importance": 70,
-   "relevance": {
-    "ceo": 80,
-    "sales": 60,
-    "cfo": 60
-   },
-   "novelty": 100,
-   "day": 1,
-   "new_today": null,
-   "consensus": "consistent",
-   "consensus_note": "Reports confirm MeitY's consultation on AI law and safety tests.",
-   "entities": [
-    "MeitY"
-   ],
-   "sentiment": "negative",
-   "so_what": {
-    "ceo": "MeitY's AI law consultation impacts contextual display ads and publisher network algorithms in India.",
-    "sales": "AI model regulations change how automated advertising campaigns deploy machine learning tools.",
-    "cfo": "Compliance mandates for AI training data increase legal and operational costs in India."
-   },
-   "ask_team": {
-    "ceo": "How do MeitY's proposed AI safety tests affect our algorithmic ad delivery?",
-    "sales": "Are clients asking about AI training data compliance in our ad campaigns?",
-    "cfo": "What reserves are needed for AI regulatory compliance in India?"
-   },
-   "outlet_count": 2,
-   "article_count": 2,
-   "sources": [
-    {
-     "outlet": "MediaNama",
-     "title": "MeitY seeks views on regulating AI training data, user privacy and copyright",
-     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPaXlvX0VnODBaUTFZZi1mYzdZcklDMUJ4SGxZWGl3QlgyRWNqRGRLelZPUF9jVC1TeWhJQnZzc192STVLeFlmQzF6dm1IVUtWQ2I1aFpKWHdZQVRabUFWamlBYVhqdl9YV3hwNzBCNkhRLTlNbEZVMGVYSmUxbzdCdE14QnZwNkkzVDltX3VqSE5EMEQ4TzVR?oc=5",
-     "published": "2026-12-28T08:19:40.000Z"
-    },
-    {
-     "outlet": "Tech Observer Magazine",
-     "title": "MeitY seeks views on dedicated AI law, mandatory safety tests for frontier models",
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNZjRBM3FzVHJuc2tHcmhIc3F1MFlqRnhkMG9vSVlya3FUYl9fSEIySjZwVzQxN2E1cW1GR3dKLWJUMWFnODZwbi1vcW11bkR4LWc1NXRQUWx5R0htZEtraGxDQlJiRmJGSkwwRWFuTUdUVWE4cTI5NGllVTJlUDhjbjF4S0dXVDNMbm9DM0NmM3RNQk0?oc=5",
-     "published": "2026-12-28T07:18:51.000Z"
-    }
-   ],
-   "is_bubble_candidate": false
-  },
-  {
-   "id": "s-2026-12-29-c33",
-   "headline": "FTC and DOJ require HSR filings for reverse acquihires, altering antitrust rules",
-   "one_liner": "FTC and DOJ state that reverse acquihires can trigger HSR filings.",
-   "tldr": "FTC and DOJ state that reverse acquihires can trigger HSR filings.",
-   "dek": "Federal antitrust agencies now mandate Hart-Scott-Rodino filings for reverse acquihires. This change alters M&A compliance standards for tech buyers.",
-   "what_happened": [
-    {
-     "text": "FTC and DOJ state that reverse acquihires can trigger HSR filings.",
-     "cites": [
-      1
-     ]
-    }
-   ],
-   "bullets": [
-    {
-     "text": "FTC and DOJ state that reverse acquihires can trigger HSR filings.",
-     "cites": [
-      1
-     ]
-    }
-   ],
-   "numbers": [],
-   "context": "Federal regulators monitor talent acquisitions that function like traditional corporate mergers to prevent evasion of merger review thresholds.",
-   "before": "Reverse acquihires avoided standard antitrust reporting requirements.",
-   "watch_next": "Review upcoming FTC and DOJ guidance on HSR filing thresholds for acquihires.",
-   "timeline": [
-    {
-     "date": "28 Dec 2026",
-     "text": "FTC and DOJ state reverse acquihires can trigger HSR filings.",
-     "cites": [
-      1
-     ]
-    }
-   ],
-   "sides": [],
-   "perspectives": [],
-   "terms": [
-    {
-     "term": "Reverse Acquirhire",
-     "meaning": "Hiring a company's team while structuring the deal to avoid traditional merger controls."
-    },
-    {
-     "term": "HSR Filing",
-     "meaning": "Hart-Scott-Rodino pre-merger notification submitted to the FTC and DOJ."
-    }
-   ],
-   "opinion_cites": [],
-   "trend": "new",
-   "why": {
-    "ceo": "Stricter antitrust enforcement reaches corporate development and talent acquisitions. Audit pending corporate transactions for potential HSR filing triggers.",
-    "sales": "No direct impact on sales operations.",
-    "cfo": "Regulatory changes increase transaction expenses. Budget for legal review on future talent acquisitions."
-   },
-   "topic": "Regulation",
-   "iab": "Law, Government & Politics",
+   "iab": "Law, Gov & Politics",
    "importance": 65,
    "relevance": {
-    "ceo": 75,
+    "ceo": 80,
     "sales": 30,
     "cfo": 50
    },
    "novelty": 100,
    "day": 1,
    "new_today": null,
-   "consensus": "single-source",
-   "consensus_note": "Agencies align on enforcement rules.",
+   "consensus": "consistent",
+   "consensus_note": "Reports agree on the six antitrust investigations opened by Türkiye.",
    "entities": [
-    "FTC",
-    "DOJ"
+    "Google",
+    "Türkiye"
    ],
-   "sentiment": "neutral",
+   "sentiment": "negative",
    "so_what": {
-    "ceo": "M&A strategy in programmatic ad tech now requires legal review for acquihires.",
-    "sales": "No direct impact on client deals or publisher contracts.",
-    "cfo": "Legal compliance costs for corporate transactions increase under new HSR rules."
+    "ceo": "Regulatory pressure on Google's search ads syndicated through Yahoo and Bing creates opening for compliant competitors.",
+    "sales": "Advertisers in regulated regions seek alternative search syndication channels.",
+    "cfo": "Compliance costs across international search markets could rise as probes spread."
    },
    "ask_team": {
-    "ceo": "Which planned talent acquisitions fall under the new HSR filing mandate?",
-    "sales": null,
-    "cfo": "What is our projected legal cost increase for upcoming M&A filings?"
+    "ceo": "What is our exposure in regional search syndication if Google restricts AI features in Türkiye?",
+    "sales": "Are Turkish publishers asking about alternative search monetization options?",
+    "cfo": "Do we carry any compliance reserves for regional regulatory shifts in search ads?"
    },
-   "outlet_count": 1,
-   "article_count": 3,
+   "outlet_count": 2,
+   "article_count": 2,
    "sources": [
     {
-     "outlet": "Legal 500",
-     "title": "FTC And DOJ Say ‘reverse Acquihires’ Can Trigger HSR Filings",
-     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNbW9rV2NqNjBoclppcFQ5aHN4aGppSnJ5UE5WazNGa0xoRTA3MlRfWjJFb0dTNkVFbDFpTkF0VWFrVnY0aVFaSnhpV0hfLTdUY0tydXhpSTBJMk5zWUFaTzlnVkxHYTdKQUMwT0ZhX1FkaUpTWEZRMnFWa2xNaFhJM2p6d09KZnNLWFBwNDk1NjdfYlJpZ1paN3Bjd3Y0WXJZa3MxTG9IYjlCaGVzeV9BRFNQbHJBQVRFcVVwQ2J0WlU4djFrMWFlRmlVVkszNU9lWlE?oc=5",
-     "published": "2026-12-28T09:38:23.000Z"
+     "outlet": "TechnoSports Media Group",
+     "title": "Türkiye Opens Six Antitrust Probes Into Google’s AI",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPSmxzWmU1aUUzSUM5NVdUN3FmSWV4MjdEd0QtVUlWbFBnay14eVZoRjY2bWUwcmxWV2RiZThPSWc2WGU3c2dZejJCdU9kQ04zc3dnS0lqQXZFUy1UZE0wQ0FJekVTYmZES19fT2RvOTZMVHltbkxwbktnQnJtXzRZUHZKX1N0eThUMXY5WVpmTFdldnR6NkJKeg?oc=5",
+     "published": "2026-12-29T09:29:39.000Z"
+    },
+    {
+     "outlet": "Hürriyet Daily News",
+     "title": "Google faces six antitrust probes in Türkiye",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQVVo5N0Myb1ItRG1zaVNlcXhUSGRvMjFiN2U1ci1iNkhiQjZhT04yQVAyN0RhaXlSZzVTWVVnWVdPSDNFWlVxUnhNZnoxRTJxUzE3MUZ2bmtmbWJLTzNjWHBVMlJvLWpGa29zVHdjcHpkby1pMGtUdi1fRFZ2YzF1Y1VkNUJTRE93ZmRGWEZn?oc=5",
+     "published": "2026-12-29T02:57:54.000Z"
     }
    ],
    "is_bubble_candidate": false
   },
   {
-   "id": "s-2026-12-29-c255",
-   "headline": "Amazon posts $19.6 billion in quarterly ad revenue as AI agents threaten ad value",
-   "one_liner": "Amazon reported $19.6 billion in quarterly ad revenue as AI agents alter shopping dynamics.",
-   "tldr": "Amazon reported $19.6 billion in quarterly ad revenue as AI agents alter shopping dynamics.",
-   "dek": "Amazon earned $19.6 billion from advertising in a single quarter. AI shopping agents could drive sales while diminishing ad values.",
+   "id": "s-2026-12-30-c374",
+   "headline": "OpenAI targets 2027 initial public offering built on custom chips, models, and advertising",
+   "one_liner": "OpenAI plans a 2027 IPO driven by chips, custom models, and ads.",
+   "tldr": "OpenAI plans a 2027 IPO driven by chips, custom models, and ads.",
+   "dek": "OpenAI plans a 2027 IPO backed by custom-built chips, custom models, and an ad model. The move reshapes Microsoft's strategic position.",
    "what_happened": [
     {
-     "text": "Amazon made $19.6 billion from advertising in a single quarter.",
-     "cites": [
-      1
-     ]
-    },
-    {
-     "text": "Spiros Margaris notes AI shopping agents could bring more sales while making ads less valuable.",
+     "text": "OpenAI plans a 2027 IPO built on chips, custom-built models, and ads.",
      "cites": [
       1
      ]
@@ -1301,13 +940,7 @@
    ],
    "bullets": [
     {
-     "text": "Amazon made $19.6 billion from advertising in a single quarter.",
-     "cites": [
-      1
-     ]
-    },
-    {
-     "text": "Spiros Margaris notes AI shopping agents could bring more sales while making ads less valuable.",
+     "text": "OpenAI plans a 2027 IPO built on chips, custom-built models, and ads.",
      "cites": [
       1
      ]
@@ -1315,17 +948,138 @@
    ],
    "numbers": [
     {
-     "value": "$19.6B",
-     "label": "Quarterly ad revenue"
+     "value": "2027",
+     "label": "Target IPO year"
     }
    ],
-   "context": "Retail media networks capture ad budgets from search and display channels while artificial intelligence alters consumer purchasing behavior.",
-   "before": "Amazon operated as a dominant retail media network with expanding digital ad sales.",
-   "watch_next": "Track Amazon earnings reports for retail media growth metrics.",
+   "context": "AI infrastructure developers expand into contextual display and ad monetization, entering traditional ad tech domains.",
+   "before": "OpenAI operated as a private entity developing AI models without a publicly scheduled 2027 IPO or stated ad business.",
+   "watch_next": "Track OpenAI's filings for the 2027 IPO and ad product launches.",
    "timeline": [
     {
      "date": "29 Dec 2026",
-     "text": "Amazon recorded $19.6 billion in quarterly ad revenue.",
+     "text": "OpenAI outlines plans for a 2027 IPO driven by chips, custom models, and ads.",
+     "cites": [
+      1
+     ]
+    }
+   ],
+   "sides": [],
+   "perspectives": [
+    {
+     "stance": "nuanced",
+     "who": "Kalkine",
+     "text": "OpenAI's 2027 IPO drive reshapes the investment case for Microsoft.",
+     "cite": 1
+    }
+   ],
+   "terms": [
+    {
+     "term": "Initial public offering",
+     "meaning": "First sale of stock issued by a company to the public."
+    }
+   ],
+   "opinion_cites": [
+    1
+   ],
+   "trend": "new",
+   "why": {
+    "ceo": "OpenAI building an ad business directly challenges contextual display and publisher monetization lines. Accelerate differentiation through our publisher network relationships.",
+    "sales": "Brands allocating budgets to OpenAI's upcoming ad network will test new formats. Emphasize our scale in publisher monetization.",
+    "cfo": "OpenAI's capital raise changes competitive dynamics and valuation multiples across ad tech."
+   },
+   "topic": "Big Tech",
+   "iab": "Business and Finance",
+   "importance": 65,
+   "relevance": {
+    "ceo": 70,
+    "sales": 40,
+    "cfo": 70
+   },
+   "novelty": 100,
+   "day": 1,
+   "new_today": null,
+   "consensus": "single-source",
+   "consensus_note": "Sources analyze OpenAI's upcoming IPO and expansion into advertising.",
+   "entities": [
+    "OpenAI",
+    "Microsoft"
+   ],
+   "sentiment": "neutral",
+   "so_what": {
+    "ceo": "OpenAI's entry into ads impacts contextual display and publisher monetization markets.",
+    "sales": "Advertisers gain a new ad channel as OpenAI builds monetization tools.",
+    "cfo": "Capital markets will reprice AI sector valuations ahead of the 2027 IPO."
+   },
+   "ask_team": {
+    "ceo": "How do we position publisher monetization against OpenAI's planned ad network?",
+    "sales": "What are advertisers saying about early budget allocations for AI-driven ad platforms?",
+    "cfo": "How does an OpenAI IPO affect funding costs across the ad tech sector?"
+   },
+   "outlet_count": 1,
+   "article_count": 1,
+   "sources": [
+    {
+     "outlet": "Kalkine",
+     "title": "Could OpenAI's 2027 IPO Drive, Built on Chips, Custom-Built Models and Ads, Reshape the Case for Microsoft (NASDAQ:MSFT)?",
+     "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQTTA0RVhCRWZqcmxrYUtxUHFXanZoNVc0eVk5T19LWHZKc2VIdHN2ejU3akczdmZUejFnS1phem5kQWd3SElsWlJ1RFZ6Wi1wdkpEUHhodTBXU0wwV0ZqNkl3bF9CX1AyR3hxdWJWYWZycGk5cHVUYVZTbjJvTHFrVTB3S09kSnlHV0lRX0lYcml5V1FVWGFnTHEwQjllU09hSVZHaHpuejNfSTVoaXFRMk4xeFJMa2NlNkU2bE5ldlZ6Wml6akwwajdBREZJSzJlUHZJYlBTbDlFSUdjM09NVUZZUEV4NGQ4MDN4NGVEQmtzWm9OY2pkbA?oc=5",
+     "published": "2026-12-29T18:23:00.000Z"
+    }
+   ],
+   "is_bubble_candidate": false
+  },
+  {
+   "id": "s-2026-12-29-c255",
+   "headline": "Amazon posts $19.6 billion in quarterly ad revenue as AI shopping agents alter shopping",
+   "one_liner": "Amazon posts $19.6 billion in quarterly ad revenue on 29 December 2026.",
+   "tldr": "Amazon posts $19.6 billion in quarterly ad revenue on 29 December 2026.",
+   "dek": "Amazon reports $19.6 billion in quarterly ad revenue. Meanwhile, AI shopping agents threaten traditional ad value according to Spiros Margaris.",
+   "what_happened": [
+    {
+     "text": "Amazon posts $19.6 billion in quarterly ad revenue on 29 December 2026.",
+     "cites": [
+      1
+     ]
+    },
+    {
+     "text": "Spiros Margaris notes AI shopping agents could bring more sales while making ads less valuable on 29 December 2026.",
+     "cites": [
+      1
+     ]
+    }
+   ],
+   "bullets": [
+    {
+     "text": "Amazon posts $19.6 billion in quarterly ad revenue on 29 December 2026.",
+     "cites": [
+      1
+     ]
+    },
+    {
+     "text": "Spiros Margaris notes AI shopping agents could bring more sales while making ads less valuable on 29 December 2026.",
+     "cites": [
+      1
+     ]
+    }
+   ],
+   "numbers": [
+    {
+     "value": "$19.6 billion",
+     "label": "Quarterly ad revenue"
+    }
+   ],
+   "context": "Retail media networks scale rapidly even as AI agents alter how consumers discover products.",
+   "before": "Amazon reported quarterly ad revenue figures without factoring in AI shopping agent disruptions.",
+   "watch_next": "Review Amazon's next quarterly earnings release for ad revenue growth trends.",
+   "timeline": [
+    {
+     "date": "29 Dec",
+     "text": "Amazon reported $19.6 billion in quarterly ad revenue as AI agents alter shopping dynamics.",
+     "cites": []
+    },
+    {
+     "date": "29 Dec 2026",
+     "text": "Amazon reports $19.6 billion in quarterly ad revenue.",
      "cites": [
       1
      ]
@@ -1342,46 +1096,46 @@
    ],
    "terms": [
     {
-     "term": "AI Shopping Agent",
-     "meaning": "Software that automates purchasing decisions for consumers."
+     "term": "AI shopping agent",
+     "meaning": "Autonomous software that finds and purchases products for users."
     }
    ],
    "opinion_cites": [
     1
    ],
-   "trend": "new",
+   "trend": "steady",
    "why": {
-    "ceo": "Amazon's ad revenue expansion pressures publisher monetization networks. Audit publisher yields against retail media growth.",
-    "sales": "Retail media captures brand budgets. Pitch direct publisher value propositions against closed ecosystems.",
-    "cfo": "Competitor revenue scale alters market pricing. Protect margins in publisher network payouts."
+    "ceo": "Amazon capturing $19.6 billion in a single quarter shifts advertiser spend away from standard contextual display and publisher networks. Optimize our publisher monetization yields to retain premium inventory.",
+    "sales": "Brands pouring billions into Amazon require clear return metrics on contextual display. Contrast our broad publisher network reach with closed retail media silos.",
+    "cfo": "Amazon's ad revenue margins set high benchmarks for profitability across digital advertising."
    },
-   "topic": "Ad tech",
-   "iab": "Advertising",
-   "importance": 70,
+   "topic": "AI & search",
+   "iab": "Technology & Computing",
+   "importance": 65,
    "relevance": {
     "ceo": 70,
     "sales": 70,
-    "cfo": 70
+    "cfo": 50
    },
-   "novelty": 100,
-   "day": 1,
-   "new_today": null,
+   "novelty": 65,
+   "day": 2,
+   "new_today": "Amazon records $19.6 billion in quarterly ad revenue while analysts warn of AI agent impacts.",
    "consensus": "single-source",
-   "consensus_note": "Revenue figures match reported earnings.",
+   "consensus_note": "Sources report Amazon's revenue figure and analyst commentary on AI agents.",
    "entities": [
     "Amazon",
     "Spiros Margaris"
    ],
    "sentiment": "mixed",
    "so_what": {
-    "ceo": "Amazon's retail media growth challenges contextual display ads and search ad syndication.",
-    "sales": "Advertisers shift budgets toward retail media networks, reducing available display spend.",
-    "cfo": "High retail media margins increase competitive pricing pressure on publisher monetization."
+    "ceo": "Amazon's $19.6 billion ad revenue validates retail media growth, affecting contextual display monetization.",
+    "sales": "Retail media budgets expand at the expense of traditional contextual display.",
+    "cfo": "High-margin ad revenue bolsters Amazon's financial flexibility in ad tech markets."
    },
    "ask_team": {
-    "ceo": "How do we counter retail media growth across our publisher network?",
-    "sales": "Which advertiser accounts reallocated display budgets to Amazon?",
-    "cfo": "What is our margin exposure from retail media pricing pressure?"
+    "ceo": "How do we counter retail media growth in our publisher monetization pitches?",
+    "sales": "Which enterprise clients are shifting display budgets to Amazon's retail network?",
+    "cfo": "What margin impact do we see from competing against $19.6 billion quarterly ad platforms?"
    },
    "outlet_count": 1,
    "article_count": 1,
@@ -1396,20 +1150,168 @@
    "is_bubble_candidate": false
   },
   {
-   "id": "s-2026-12-28-c114",
-   "headline": "Amazon lets software order 14 ad studies to measure performance directly",
-   "one_liner": "Amazon lets software order 14 kinds of study to measure ad performance.",
-   "tldr": "Amazon lets software order 14 kinds of study to measure ad performance.",
-   "dek": "Amazon enables software to order 14 study types to measure ad performance. The measurer may be Amazon itself.",
+   "id": "s-2026-12-30-c18",
+   "headline": "The Trade Desk stock fell 60% in 2026, sparking buyout speculation for 2027",
+   "one_liner": "The Trade Desk stock fell about 60% in 2026, creating potential buyout speculation for 2027.",
+   "tldr": "The Trade Desk stock fell about 60% in 2026, creating potential buyout speculation for 2027.",
+   "dek": "The Trade Desk shares dropped 60% through 2026, raising buyout speculation for 2027. Investors now track support at $14.38 amid bearish technical setups.",
    "what_happened": [
     {
-     "text": "Amazon lets software order 14 study types to measure ad performance.",
+     "text": "The Trade Desk shares fell about 60% in 2026, according to Pluang reporting on December 29, 2026.",
      "cites": [
-      1
+      3
      ]
     },
     {
-     "text": "The measurer may be Amazon itself.",
+     "text": "Traders Union identified a bearish technical setup for The Trade Desk with support at $14.38 on December 29, 2026.",
+     "cites": [
+      2
+     ]
+    },
+    {
+     "text": "Analysts discuss potential buyout scenarios for The Trade Desk in 2027, though no formal offer exists.",
+     "cites": [
+      3
+     ]
+    }
+   ],
+   "bullets": [
+    {
+     "text": "The Trade Desk shares fell about 60% in 2026, according to Pluang reporting on December 29, 2026.",
+     "cites": [
+      3
+     ]
+    },
+    {
+     "text": "Traders Union identified a bearish technical setup for The Trade Desk with support at $14.38 on December 29, 2026.",
+     "cites": [
+      2
+     ]
+    },
+    {
+     "text": "Analysts discuss potential buyout scenarios for The Trade Desk in 2027, though no formal offer exists.",
+     "cites": [
+      3
+     ]
+    }
+   ],
+   "numbers": [
+    {
+     "value": "60%",
+     "label": "Share price drop in 2026"
+    },
+    {
+     "value": "$14.38",
+     "label": "Technical support level"
+    }
+   ],
+   "context": "The Trade Desk competes in programmatic ad tech, where publisher monetization and demand-side platforms face shifting market valuations and consolidation pressures.",
+   "before": "The Trade Desk traded as a high-growth independent demand-side platform in the programmatic ad tech sector.",
+   "watch_next": "Potential acquisition announcements or earnings reports in early 2027.",
+   "timeline": [
+    {
+     "date": "29 Dec 2026",
+     "text": "Traders Union notes a bearish technical setup with support at $14.38.",
+     "cites": [
+      2
+     ]
+    }
+   ],
+   "sides": [],
+   "perspectives": [
+    {
+     "stance": "nuanced",
+     "who": "Pluang",
+     "text": "The Trade Desk shares fell about 60% in 2026, making a buyout possible, but no offer has been reported.",
+     "cite": 3
+    }
+   ],
+   "terms": [
+    {
+     "term": "Demand-Side Platform",
+     "meaning": "Software that lets buyers purchase video, search, and display ad inventory."
+    }
+   ],
+   "opinion_cites": [
+    1,
+    3
+   ],
+   "trend": "rising",
+   "why": {
+    "ceo": "Shifts in major demand-side platforms alter market power in programmatic ad tech. Audit partner exposure to consolidated ad tech vendors.",
+    "sales": "Agencies utilizing The Trade Desk may reallocate spend if corporate structure changes. Confirm client campaign continuity.",
+    "cfo": "Public market declines impact sector valuation multiples. Benchmark Media.net financial performance against peer valuation compression."
+   },
+   "topic": "Competitors",
+   "iab": "Business and Finance",
+   "importance": 60,
+   "relevance": {
+    "ceo": 70,
+    "sales": 50,
+    "cfo": 80
+   },
+   "novelty": 100,
+   "day": 1,
+   "new_today": null,
+   "consensus": "consistent",
+   "consensus_note": "Sources agree on the stock decline and market speculation.",
+   "entities": [
+    "The Trade Desk",
+    "AppLovin",
+    "Pluang",
+    "Traders Union"
+   ],
+   "sentiment": "negative",
+   "so_what": {
+    "ceo": "Consolidation in programmatic ad tech alters competitive dynamics for Media.net's programmatic ad tech line.",
+    "sales": "Agency clients managing budgets across demand-side platforms adjust spend based on platform stability.",
+    "cfo": "Lower valuations across ad tech peers shift market multiples for Media.net's financial planning."
+   },
+   "ask_team": {
+    "ceo": "How does a potential buyout of The Trade Desk alter our programmatic ad tech distribution strategy?",
+    "sales": "Are clients shifting budgets away from The Trade Desk due to its 2026 stock decline?",
+    "cfo": "What valuation discount do public ad tech drops imply for our programmatic division?"
+   },
+   "outlet_count": 3,
+   "article_count": 4,
+   "sources": [
+    {
+     "outlet": "The Motley Fool",
+     "title": "AppLovin vs. Trade Desk: Which Stock Is a Better Buy for 2027?",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOTXJ6YlRyZUc1NWhfSkZCa0pFXzQ2bUJ5SDhkRS1MbHJNQ2hQbWFkeUEyTS1BVnh0QUtGYzJ4R3pKYV9wVUdlSlhidmVRRlMxQ2w5TDhPcXNrcGFnZDExRE9Ed0M3c1M4d3gyRldPNWltTFN1algwTXhaLTViODBLWU12R2RmbHVJUV80UTYwOG5TbXVkeDJKMTVDVzJod0dfeTQwR1dKY1A1NW92RGpBUENR?oc=5",
+     "published": "2026-12-29T19:30:02.000Z"
+    },
+    {
+     "outlet": "Traders Union",
+     "title": "The Trade Desk shares technical analysis: Eyes on $14.38 support in bearish setup",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPRGk4ZW5WRjRSTnc0TFFuTVJ5emtJQVhaLUxGZENaNFctMTFoZDFjX2dodllKVWp5OE1vY0pISE9QbldGbUY2TFN3bEVKUEFsanBlWEEySWJmSURMVGtZdDdYY3oyTC1DUllpMFRnWk9kdlBvZjFRb2pVZzE1QTFIMERXNXZVZTJ6SDAtNw?oc=5",
+     "published": "2026-12-29T17:06:45.000Z"
+    },
+    {
+     "outlet": "Pluang",
+     "title": "The Trade Desk shares fell about 60% in 2026; a buyout is possible, but no offer has been reported.",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNTkJFWFA4WTRiZFNDM3VxZ2dsS042UHBadVZuOURPb2w0YTRKREgtUk9IZkFHYkFCZ3ZSRHJPN0ZnYnhyQmlWR1Q0aXBGWWRJMzNUYnhoX2ctRUNPVXE1RFZjYUp2TmhPcEhQSXg0Mk9YUllEV0NSQ3Z3ZWhKUFBLYUZSOHI1UWxRUFIxamF1NEpBV2s?oc=5",
+     "published": "2026-12-29T16:53:45.000Z"
+    }
+   ],
+   "is_bubble_candidate": false
+  },
+  {
+   "id": "s-2026-12-30-c219",
+   "headline": "More than half of YouTube Connected TV ads play to empty rooms",
+   "one_liner": "US measurement data shows over half of YouTube Connected TV ads play to empty rooms.",
+   "tldr": "US measurement data shows over half of YouTube Connected TV ads play to empty rooms.",
+   "dek": "US measurement data shows over 50% of YouTube Connected TV ads play without viewers in the room. This challenges CTV ad efficiency.",
+   "what_happened": [
+    {
+     "text": "More than half of YouTube TV ads play to an empty room, according to US data published on December 29, 2026.",
+     "cites": [
+      1,
+      2
+     ]
+    },
+    {
+     "text": "A rival metering service reported the empty room metric for YouTube Connected TV ads.",
      "cites": [
       1
      ]
@@ -1417,13 +1319,14 @@
    ],
    "bullets": [
     {
-     "text": "Amazon lets software order 14 study types to measure ad performance.",
+     "text": "More than half of YouTube TV ads play to an empty room, according to US data published on December 29, 2026.",
      "cites": [
-      1
+      1,
+      2
      ]
     },
     {
-     "text": "The measurer may be Amazon itself.",
+     "text": "A rival metering service reported the empty room metric for YouTube Connected TV ads.",
      "cites": [
       1
      ]
@@ -1431,97 +1334,105 @@
    ],
    "numbers": [
     {
-     "value": "14",
-     "label": "Study types available"
+     "value": "50%",
+     "label": "CTV ads playing to empty rooms"
     }
    ],
-   "context": "Closed-loop measurement tools allow retail media networks to attribute sales directly to ad placements within their ecosystems.",
-   "before": "Amazon required manual requests for ad performance measurement studies.",
-   "watch_next": "Review Amazon DSP feature updates for measurement API expansions.",
+   "context": "Connected TV budgets capture significant advertiser spend, but verification and measurement remain key hurdles for publishers and platforms.",
+   "before": "Connected TV advertising grew rapidly as brands shifted budgets from linear television to streaming platforms.",
+   "watch_next": "Publisher responses and updated measurement standards in Connected TV advertising.",
    "timeline": [
     {
-     "date": "27 Dec 2026",
-     "text": "Amazon lets software order 14 study types to measure ad performance.",
+     "date": "29 Dec 2026",
+     "text": "US data reveals half of YouTube TV ads play to empty rooms.",
      "cites": [
-      1
-     ]
-    },
-    {
-     "date": "28 Dec",
-     "text": "Amazon lets software order 14 kinds of study to measure ad performance on 27 Dec.",
-     "cites": []
-    },
-    {
-     "date": "28 Dec 2026",
-     "text": "PPC Land reports Amazon allows software to order ad studies.",
-     "cites": [
-      1
+      1,
+      2
      ]
     }
    ],
    "sides": [],
-   "perspectives": [],
+   "perspectives": [
+    {
+     "stance": "nuanced",
+     "who": "Storyboard18",
+     "text": "While YouTube wins CTV budgets, more than half its ads play to empty rooms, US data shows.",
+     "cite": 2
+    }
+   ],
    "terms": [
     {
-     "term": "Ad Study",
-     "meaning": "An analysis measuring the effectiveness of digital ad campaigns."
+     "term": "Connected TV",
+     "meaning": "Digital video streamed on television sets via internet connections."
     }
    ],
    "opinion_cites": [],
-   "trend": "steady",
+   "trend": "new",
    "why": {
-    "ceo": "Walled gardens cement market share via proprietary measurement. Build transparent third-party measurement options for publisher network clients.",
-    "sales": "Brands expect automated attribution. Offer comparable reporting metrics to agencies.",
-    "cfo": "Automated measurement tools require engineering investment. Allocate resources to attribution reporting."
+    "ceo": "Unviewed impressions threaten advertiser trust in video inventory, impacting Media.net's publisher network monetization. Audit video inventory verification standards.",
+    "sales": "Clients scrutinize CTV delivery metrics. Emphasize verified audience presence in publisher network sales decks.",
+    "cfo": "Advertisers demand refunds or lower CPMs for unverified impressions. Model potential yield adjustments for video inventory."
    },
-   "topic": "Ad tech",
-   "iab": "Advertising",
-   "importance": 65,
+   "topic": "CTV & video",
+   "iab": "Streaming Video",
+   "importance": 60,
    "relevance": {
     "ceo": 60,
-    "sales": 70,
-    "cfo": 50
+    "sales": 80,
+    "cfo": 40
    },
-   "novelty": 65,
-   "day": 2,
+   "novelty": 100,
+   "day": 1,
    "new_today": null,
-   "consensus": "single-source",
-   "consensus_note": "Platform capabilities verified by publisher reports.",
+   "consensus": "consistent",
+   "consensus_note": "Reporting aligns on the percentage of unviewed CTV ads.",
    "entities": [
-    "Amazon"
+    "YouTube"
    ],
-   "sentiment": "neutral",
+   "sentiment": "negative",
    "so_what": {
-    "ceo": "Proprietary measurement tools strengthen walled gardens against independent programmatic ad tech.",
-    "sales": "Advertisers demand similar automated attribution for contextual display campaigns.",
-    "cfo": "Measurement integration costs rise as platforms automate attribution analytics."
+    "ceo": "Measurement flaws in Connected TV affect publisher monetization strategies across Media.net's publisher network.",
+    "sales": "Advertisers demand verified viewership for CTV campaigns. Use verified view rates in client pitches.",
+    "cfo": "Impression waste reduces publisher yield efficiency and impacts revenue margins."
    },
    "ask_team": {
-    "ceo": "How do we match closed-loop measurement features in programmatic ad tech?",
-    "sales": "What attribution requirements do top agencies demand for campaigns?",
-    "cfo": "What is the engineering cost to build automated ad studies for publishers?"
+    "ceo": "What verification technology protects Media.net publisher network video inventory from unviewed delivery?",
+    "sales": "How do advertisers respond to empty room data when allocating Connected TV budgets?",
+    "cfo": "What revenue percentage relies on video inventory subject to unviewed impression risk?"
    },
-   "outlet_count": 1,
+   "outlet_count": 2,
    "article_count": 2,
    "sources": [
     {
      "outlet": "PPC Land",
-     "title": "Amazon lets software order ad studies. The measurer may be Amazon itself",
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQXzkxM1VCMm1HTGIxVEhsSnNsMEpCUVNCZHJ2dXZkdDI5SVdiMENMcGN3RUJNbWR3WEFqRWhkSjJZVC0zVTRhMUl4MHFPYWtUcU1BT09SRUp5azZzNlJJQVVIdExDbHVXWEJqRzVSbTJQRmhLWXpIUVFhT1NBUTRXOVRVTDdxcGRndDRFbGh0al9aNk0?oc=5",
-     "published": "2026-12-28T05:46:56.000Z"
+     "title": "Half of YouTube's TV ads play to an empty room, says the rival with the meter",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQdWR5WVYxYnNkbGhPSEY5LWpWdFdvQ3p0bE11Q0NoS3ZPQk9lclYxaU9temdfckRCSVVRSE1XenRLQU1Oam11VUdrYUtoS0p1cVkzb2RnSTNLbDhvWDZZWEhNRTJNRW1namF3WDRqc0o2dnR0MlJOS01wVHBEb0JtZ3lZMmxmUlMzSGRGRFI0QjVHQ0VyeXQtUw?oc=5",
+     "published": "2026-12-29T19:27:51.000Z"
+    },
+    {
+     "outlet": "Storyboard18",
+     "title": "While YouTube wins CTV budgets, more than half its ads play to empty rooms, US data shows",
+     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQT3dfcm9rVzFGMXRKU0NJNzlmR2VBT1JuWUNieXdfd29IVk5wNVB5ZC1wTnB6U0lfOUpqMEZGM3hjal8zYkJNUVAxcjJHdHAzQkU4TlYzUFJRNnA2NURrdkFDVGkwRGVTYlVDbFFMNldMdlZIWXp2alB0TUFYM0pwNDhIaWJFallIZ2xUeXFIcjVIaEZJZk1pdjExSUJKZjM4amNScmZVeXRmNHpzMHdtUWJTQmhYVnRacEpHSE50UDVJYVJvVEVGZE1vX1NYQdIB0wFBVV95cUxPa0NNeXVacV9mSFd3ekE0TVFxdWtPUEVoTXV1OGJ2aVo3Wm9PcUNlc1JnT0RlZEQzOVVGb004SUVTdDEzanIxbTFuYXJCUEFrV25lZ3c3UFJMYzIxZURTNlAxWmh3T1lkUWllRnBZVTloUU82NVlGUHJJYkZJWVRCZC1oOFdmU2lKVDUtODVOa2FBTjhldjlkeVA3VmRIUVZxcGN5cmtHQzYwWkpqRy1jTnBEUjZUcFpUbTlhVkdQeUhCQVpVdWdGZy1uaGpfN3MxaVRn?oc=5",
+     "published": "2026-12-29T05:56:27.000Z"
     }
    ],
    "is_bubble_candidate": false
   },
   {
-   "id": "s-2026-12-28-c121",
-   "headline": "Amazon updates DSP spreadsheets to allow TV app selection and ban unlisted apps",
-   "one_liner": "Amazon updated DSP spreadsheets on 27 Dec to allow TV app selection and ban unlisted apps via blank cells.",
-   "tldr": "Amazon updated DSP spreadsheets on 27 Dec to allow TV app selection and ban unlisted apps via blank cells.",
-   "dek": "Amazon updated DSP spreadsheets to allow TV app selection. A blank cell bans unlisted apps.",
+   "id": "s-2026-12-30-c220",
+   "headline": "CTV Dossier 2026 review shows continued advertiser demand despite measurement hurdles",
+   "one_liner": "The CTV Dossier 2026 review highlights strong advertiser attention and ongoing measurement hurdles.",
+   "tldr": "The CTV Dossier 2026 review highlights strong advertiser attention and ongoing measurement hurdles.",
+   "dek": "The CTV Dossier 2026 review highlights strong advertiser attention alongside persistent measurement challenges. Five structural shifts will define 2027.",
    "what_happened": [
     {
-     "text": "Amazon updated its DSP spreadsheets on 27 Dec to allow TV app selection and ban unlisted apps via blank cells.",
+     "text": "ET BrandEquity published the CTV Dossier 2026 Review on December 29, 2026, outlining opportunities and challenges.",
+     "cites": [
+      1
+     ]
+    },
+    {
+     "text": "The review identifies five structural shifts and notes that measurement remains a primary hurdle despite winning advertiser attention.",
      "cites": [
       1
      ]
@@ -1529,114 +1440,26 @@
    ],
    "bullets": [
     {
-     "text": "Amazon updated its DSP spreadsheets on 27 Dec to allow TV app selection and ban unlisted apps via blank cells.",
-     "cites": [
-      1
-     ]
-    }
-   ],
-   "numbers": [],
-   "context": "DSP inventory controls allow buyers to target or exclude connected TV applications through bulk spreadsheet uploads.",
-   "before": "Amazon DSP users managed TV app inventory through manual input methods.",
-   "watch_next": null,
-   "timeline": [
-    {
-     "date": "27 Dec 2026",
-     "text": "Amazon updated DSP spreadsheets to allow TV app selection and ban unlisted apps via blank cells.",
+     "text": "ET BrandEquity published the CTV Dossier 2026 Review on December 29, 2026, outlining opportunities and challenges.",
      "cites": [
       1
      ]
     },
     {
-     "date": "28 Dec",
-     "text": "Amazon updated its ad spreadsheets on 27 Dec to allow TV app selection and ban unlisted apps via blank cells.",
-     "cites": []
-    }
-   ],
-   "sides": [],
-   "perspectives": [],
-   "terms": [
-    {
-     "term": "DSP",
-     "meaning": "Demand-Side Platform used by advertisers to buy digital ad inventory."
-    }
-   ],
-   "opinion_cites": [],
-   "trend": "steady",
-   "why": {
-    "ceo": "Granular CTV app controls increase buyer trust in closed platforms. Ensure our programmatic ad tech offers equivalent exclusion tools for CTV publishers.",
-    "sales": "Advertisers require strict app-level transparency. Highlight our app exclusion features to agency buyers.",
-    "cfo": "App filtering changes inventory yield. Model the revenue impact of stricter publisher inclusion rules."
-   },
-   "topic": "Ad tech",
-   "iab": "Advertising",
-   "importance": 65,
-   "relevance": {
-    "ceo": 60,
-    "sales": 70,
-    "cfo": 50
-   },
-   "novelty": 65,
-   "day": 2,
-   "new_today": null,
-   "consensus": "single-source",
-   "consensus_note": "Platform feature updates confirmed across sources.",
-   "entities": [
-    "Amazon"
-   ],
-   "sentiment": "neutral",
-   "so_what": {
-    "ceo": "Amazon tightens CTV inventory controls in programmatic ad tech.",
-    "sales": "Media buyers utilize granular app controls to optimize connected TV spend.",
-    "cfo": "Inventory filtering reduces low-quality impressions, impacting gross programmatic volume."
-   },
-   "ask_team": {
-    "ceo": "Do our CTV programmatic offerings provide app-level exclusion controls?",
-    "sales": "Are agency clients asking for spreadsheet-based inventory curation?",
-    "cfo": "What is the revenue variance from filtering unlisted CTV apps?"
-   },
-   "outlet_count": 1,
-   "article_count": 2,
-   "sources": [
-    {
-     "outlet": "PPC Land",
-     "title": "Amazon's ad spreadsheets can now pick TV apps. A blank cell bans them",
-     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQbXdWaE91LU5KUVMxZDdISDZCMXIyRHFRTGFnMV8yTWZGdndHTGh3MUN4VFI0Y3doWmttT0p3dGF6WHpBcDRxNzNYbHVRMmNObVo5WHhFX3IyR3NBTm42eEJJenUzd1EzdlhkMXptYW1HdlAxSkdBOTBjT1loZTVIeDR2ODBHZVEzRnU5NTdB?oc=5",
-     "published": "2026-12-27T21:26:55.000Z"
-    }
-   ],
-   "is_bubble_candidate": false
-  },
-  {
-   "id": "s-2026-12-29-c290",
-   "headline": "Bradley Tusk asserts OpenAI cannot compete with Meta and Google in agents or ads",
-   "one_liner": "Bradley Tusk states OpenAI cannot compete with Meta and Google in agents or ads.",
-   "tldr": "Bradley Tusk states OpenAI cannot compete with Meta and Google in agents or ads.",
-   "dek": "OpenAI trails Meta and Google in agents and advertising capabilities, according to Bradley Tusk. This dynamic shapes the competitive landscape for search and contextual ads.",
-   "what_happened": [
-    {
-     "text": "Bradley Tusk states OpenAI cannot really compete with Meta and Google in agents or ads.",
-     "cites": [
-      1
-     ]
-    }
-   ],
-   "bullets": [
-    {
-     "text": "Bradley Tusk states OpenAI cannot really compete with Meta and Google in agents or ads.",
+     "text": "The review identifies five structural shifts and notes that measurement remains a primary hurdle despite winning advertiser attention.",
      "cites": [
       1
      ]
     }
    ],
    "numbers": [],
-   "context": "OpenAI faces competitive pressure from established giants Meta and Google in the artificial intelligence agent and advertising sectors.",
-   "before": null,
-   "watch_next": "OpenAI product announcements in 2027.",
+   "context": "Connected TV represents a fast-growing segment of digital advertising, requiring standardized attribution and tracking for publishers and agencies.",
+   "before": "Advertisers increased Connected TV budgets while navigating fragmented measurement tools across platforms.",
+   "watch_next": "Implementation of the five structural shifts outlined for 2027.",
    "timeline": [
     {
-     "date": "28 Dec 2026",
-     "text": "Bradley Tusk releases analysis on OpenAI competition.",
+     "date": "29 Dec 2026",
+     "text": "ET BrandEquity publishes the CTV Dossier 2026 Review.",
      "cites": [
       1
      ]
@@ -1645,9 +1468,9 @@
    "sides": [],
    "perspectives": [
     {
-     "stance": "for",
-     "who": "Bradley Tusk",
-     "text": "OpenAI cannot really compete with Meta and Google in agents or ads.",
+     "stance": "nuanced",
+     "who": "ET BrandEquity",
+     "text": "CTV wins advertiser attention but measurement remains a hurdle that will define 2027.",
      "cite": 1
     }
    ],
@@ -1657,339 +1480,65 @@
    ],
    "trend": "new",
    "why": {
-    "ceo": "OpenAI's lag in ads protects the Yahoo and Bing search syndication revenue stream from sudden displacement. Audit search partnership exclusivity terms.",
-    "sales": "Advertisers continue buying through existing channels on Google and Meta. Reassure publisher clients about stable search syndication yields.",
-    "cfo": "Delayed ad monetization by OpenAI preserves Media.net margin structures in search ads. Monitor publisher payout rates closely."
+    "ceo": "Measurement friction limits budget expansion into video formats across Media.net's publisher network. Invest in attribution partnerships.",
+    "sales": "Address measurement hurdles directly in client negotiations by offering transparent reporting frameworks.",
+    "cfo": "Unmeasured inventory attracts lower pricing. Budget for third-party measurement integrations to support higher CPMs."
    },
-   "topic": "AI & search",
-   "iab": "Advertising",
+   "topic": "CTV & video",
+   "iab": "Streaming Video",
    "importance": 60,
    "relevance": {
-    "ceo": 60,
-    "sales": 60,
+    "ceo": 50,
+    "sales": 80,
     "cfo": 40
    },
    "novelty": 100,
    "day": 1,
    "new_today": null,
    "consensus": "single-source",
-   "consensus_note": "",
+   "consensus_note": "ET BrandEquity review consistently highlights growth paired with measurement barriers.",
    "entities": [
-    "OpenAI",
-    "Meta",
-    "Google",
-    "Bradley Tusk"
+    "ET BrandEquity"
    ],
-   "sentiment": "neutral",
+   "sentiment": "mixed",
    "so_what": {
-    "ceo": "Search ads syndicated through Yahoo and Bing face stable competition as OpenAI struggles in ads.",
-    "sales": "Advertiser budgets remain with Google and Meta rather than shifting to OpenAI.",
-    "cfo": "Publisher network monetization partners face less disruption from OpenAI ad products."
+    "ceo": "Measurement gaps in Connected TV impact growth in Media.net's publisher network and contextual display ads.",
+    "sales": "Advertisers require clear attribution models before committing larger budgets.",
+    "cfo": "Investment in measurement infrastructure requires capital allocation to protect margins."
    },
    "ask_team": {
-    "ceo": "How does OpenAI's agent delay affect our search syndication renewal talks?",
-    "sales": "Are advertisers pausing budgets for OpenAI ad formats?",
-    "cfo": "Do we need to adjust our publisher payout forecasts given OpenAI's ad lag?"
+    "ceo": "How does our publisher network address CTV measurement hurdles highlighted in the 2026 dossier?",
+    "sales": "What attribution tools do advertisers request most for CTV campaigns?",
+    "cfo": "What is the cost of integrating third-party measurement solutions into our ad tech stack?"
    },
    "outlet_count": 1,
-   "article_count": 1,
-   "sources": [
-    {
-     "outlet": "TIKR.com",
-     "title": "OpenAI “Can’t Really Compete With Meta and Google” in Agents or Ads, per Bradley Tusk. That’s Great News for Meta",
-     "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOVWR5ZXFVckV4aTE5aTR5b1l0aXJ1SnlZLTlnU1p0eFdoVjE4NnFWNnFobEY1TXdFd2hQMVREeHNkR0FVeXV1U0p5WVREeENhRk9kU19NWFhpOWtNd29BdnM4ODV0U0h6MkhKRG9XbGhUS182eDBvcE53U1l6c2VLd0NYcVBnR3ppWUJIWVFRUGgxQ2tRRWZnWXVtaVNranRXRmxuajdDWUFXZmJXUE50SjlrZjl3aXozZC1VX0t5WV9DWi00U2c1Sk5kYjdUZThRYzVNMDl1YVUtVEt2LVg4?oc=5",
-     "published": "2026-12-28T06:22:30.000Z"
-    }
-   ],
-   "is_bubble_candidate": false
-  },
-  {
-   "id": "s-2026-12-29-c644",
-   "headline": "Gold price falls below $3,600 on 28 Dec 2026 as worst year since 2013 unfolds",
-   "one_liner": "Gold prices fall below $3,600 on 28 Dec 2026, heading for the worst year since 2013.",
-   "tldr": "Gold prices fall below $3,600 on 28 Dec 2026, heading for the worst year since 2013.",
-   "dek": "Gold drops below $3,600 amid rising January Fed rate hike bets. The metal heads toward its worst annual performance since 2013.",
-   "what_happened": [
-    {
-     "text": "Gold price falls below $3,600 on 28 Dec 2026 despite a US strike on Cuba.",
-     "cites": [
-      1
-     ]
-    },
-    {
-     "text": "Gold heads for its worst year since 2013 following a slide from record highs.",
-     "cites": [
-      2,
-      4
-     ]
-    },
-    {
-     "text": "January Fed rate hike bets drive gold down toward $3,426.",
-     "cites": [
-      3
-     ]
-    }
-   ],
-   "bullets": [
-    {
-     "text": "Gold price falls below $3,600 on 28 Dec 2026 despite a US strike on Cuba.",
-     "cites": [
-      1
-     ]
-    },
-    {
-     "text": "Gold heads for its worst year since 2013 following a slide from record highs.",
-     "cites": [
-      2,
-      4
-     ]
-    },
-    {
-     "text": "January Fed rate hike bets drive gold down toward $3,426.",
-     "cites": [
-      3
-     ]
-    }
-   ],
-   "numbers": [
-    {
-     "value": "$3,600",
-     "label": "Gold price threshold"
-    },
-    {
-     "value": "$3,426",
-     "label": "Emerging gold forecast"
-    },
-    {
-     "value": "2013",
-     "label": "Worst year comparison"
-    },
-    {
-     "value": "28 Dec 2026",
-     "text": "Date of price drop",
-     "label": "Date of price drop"
-    }
-   ],
-   "context": "Precious metals face macroeconomic headwinds as investors price in Federal Reserve interest rate actions.",
-   "before": null,
-   "watch_next": "Federal Reserve January rate decision in 2027.",
-   "timeline": [
-    {
-     "date": "28 Dec 2026",
-     "text": "Gold falls below $3,600 per ounce.",
-     "cites": [
-      1
-     ]
-    }
-   ],
-   "sides": [],
-   "perspectives": [],
-   "terms": [],
-   "opinion_cites": [],
-   "trend": "rising",
-   "why": {
-    "ceo": "Falling commodity prices signal broader macroeconomic shifts that influence advertiser demand across programmatic ad tech. Review quarterly regional spend allocations.",
-    "sales": "Clients in commodity-linked sectors pull back on programmatic display budgets. Shift outreach to resilient verticals.",
-    "cfo": "Interest rate hike expectations alter cash yield assumptions and currency hedging costs. Rebalance short-term cash holdings."
-   },
-   "topic": "Macro",
-   "iab": "Business and Finance",
-   "importance": 65,
-   "relevance": {
-    "ceo": 60,
-    "sales": 30,
-    "cfo": 80
-   },
-   "novelty": 100,
-   "day": 1,
-   "new_today": null,
-   "consensus": "consistent",
-   "consensus_note": "",
-   "entities": [
-    "Federal Reserve"
-   ],
-   "sentiment": "negative",
-   "so_what": {
-    "ceo": "Macro volatility impacts programmatic ad tech spending globally.",
-    "sales": "Advertisers adjust campaign budgets as macroeconomic conditions shift.",
-    "cfo": "Foreign exchange and financing costs fluctuate with macroeconomic market movements."
-   },
-   "ask_team": {
-    "ceo": "How do macro rate expectations affect our programmatic ad tech pipeline?",
-    "sales": "Which ad categories show budget contraction following the gold price drop?",
-    "cfo": "What is our exposure to currency fluctuations driven by Fed rate bets?"
-   },
-   "outlet_count": 4,
-   "article_count": 4,
-   "sources": [
-    {
-     "outlet": "International Business Times Australia",
-     "title": "Gold Price Today Falls Below $3,600 Despite US Strike on Cuba as Metal Heads for Its Worst Year Since 2013",
-     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8tSHVCNGg5VkFZTl9CNUo0dU9FcUNnaXZoQktwWWJWQk1YX0lUVGdoT3RaNkJ3SXBaalNmOXhlSE1PN2p2ZmVGS3R2WGxvRV9RR0gxYWRodDM3dkZMRW10VlBkeWs0V2dNY24xbHQ3ZmZ6dnJUSHppODBSZW0xdXM?oc=5",
-     "published": "2026-12-28T16:40:30.000Z"
-    },
-    {
-     "outlet": "qz.com",
-     "title": "Gold's 2026 slide from a record high to its worst year since 2013",
-     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBlZ214emt0eGF1UFVpWDBpSnBTODFRRFZqOVJpaUpnelpqQWpabzFhNWJqZkNxOE9CRmE1Zlh4Q3hqeUVzcGFabHhwQlVqSmxXNGNYYm9Wd01XckVTLUE2WDVaVlBxdGtQX29tT3VaVjVzRlQ0cG9iRXRqcTlRRlU?oc=5",
-     "published": "2026-12-28T15:54:04.000Z"
-    },
-    {
-     "outlet": "The Economic Times",
-     "title": "Gold price forecast: Why gold falls below $3,600 as January Fed rate hike bets rise, with $3,426 emerging",
-     "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxNYTNaLVd2RDVjYmFFNTVHRVhpa2RQX0txSnRuWEpvcDZDV3VGeGhvRzBoMFB0ZW54NVZ4eEpBRVBnNUtkN1VEdHEweHpLYXROX09tZjRyVFZ2VzF0cjMwc2pFOEp5SUVwWXBraXcwX3lTNG5GRmVfeFdDSXJnSGVuVUxlVFpwVmtyZDE5LUtiQ1RJSFQ5LXZ1UXNkZVptR3FfRnI2OUloMHV5NG9rLU5qbkZLYV85MGVHcTR6Nm8wM1ctS29VQ3M0ZldOZmZKMTBsUG9Wc0l4V0VVdEI0QV83UklScW9RZEw4RWJzMWpGV1ZvVlAtY3EtcFNrN2pfWWJaQUxsa0lYXzlGbUxXSU5jR3V0SVl1RXpZdUJ4WEZB0gGjAkFVX3lxTE0ycnpiMHNsX2NXaDBjbzFrc1BjWi1jV2hQWF81bjBZN3ZjTnBjY1AzMENBLWp3Y0NaV3l6blEySl9uUTZQYXRWcGh0Z3VZRTdzdm1rMFhkVVI5NThYU0lGd3ZzRlcyQ1dxcVpSaUdONWJDd0pGc0NEZGNDQzI4M0o4LVg1S2xhZ3VFUXpDTVBkeGdVZzRRSHBPcnhMZFFMeFN0QzliMmhKSU1kVGtrcDhmVEZFSmh2NzBmdzhhX0wtaF9qX0N0TFVnRWgxN1FCczBoZl9EbTRpN0Z4SFFla2ZMM3lqS0kwdksyQ19rREFaMldvWUpkV3RBVlVXZ1k5V0VvcnROczRBQUNURnJSNHJMWDVQM1hXZmJFMTgwTHBud2xRdw?oc=5",
-     "published": "2026-12-28T12:30:16.000Z"
-    },
-    {
-     "outlet": "Anadolu Ajansı",
-     "title": "Gold falls below $3,600, heads for worst year since 2013",
-     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPQWUwMDVCRE5OQlh2Ulo1NHlpaVREU0NvRWNEUUNHaVJJenVubE5QaXZQdWRaRnZOZ2NTcHpucEdVSzB1bXJncUhnX2dzTkF6TkRZSmx5VlY2dlI5aEtSRHRUNjhmc0pvcXhfbVp0MS1zdDhOQWN3R3BCS0R6dHdDeHprTHJFYkNTRjB5UTVkSkxGM3A2V1E?oc=5",
-     "published": "2026-12-28T12:25:49.000Z"
-    }
-   ],
-   "is_bubble_candidate": false
-  },
-  {
-   "id": "s-2026-12-29-c397",
-   "headline": "US military strikes on Cuba on 28 Dec 2026 cause Nasdaq to decline 0.73%",
-   "one_liner": "Nasdaq declines 0.73% on 28 Dec 2026 after US military strikes on Cuba.",
-   "tldr": "Nasdaq declines 0.73% on 28 Dec 2026 after US military strikes on Cuba.",
-   "dek": "US markets trade lower following military strikes on Cuba. CBS News breaks the story first among US TV networks.",
-   "what_happened": [
-    {
-     "text": "US military conducts strikes on Cuba on 28 Dec 2026.",
-     "cites": [
-      1
-     ]
-    },
-    {
-     "text": "CBS News breaks the news first among US TV news outlets.",
-     "cites": [
-      2
-     ]
-    },
-    {
-     "text": "US markets trade lower, with the Nasdaq declining 0.73%.",
-     "cites": [
-      3
-     ]
-    }
-   ],
-   "bullets": [
-    {
-     "text": "US military conducts strikes on Cuba on 28 Dec 2026.",
-     "cites": [
-      1
-     ]
-    },
-    {
-     "text": "CBS News breaks the news first among US TV news outlets.",
-     "cites": [
-      2
-     ]
-    },
-    {
-     "text": "US markets trade lower, with the Nasdaq declining 0.73%.",
-     "cites": [
-      3
-     ]
-    }
-   ],
-   "numbers": [
-    {
-     "value": "0.73%",
-     "label": "Nasdaq decline"
-    },
-    {
-     "value": "28 Dec 2026",
-     "label": "Strike date"
-    }
-   ],
-   "context": "Geopolitical events trigger immediate reactions across US equity markets and media reporting channels.",
-   "before": null,
-   "watch_next": "US market open on the next trading day.",
-   "timeline": [
-    {
-     "date": "28 Dec 2026",
-     "text": "US military strikes Cuba and Nasdaq declines 0.73%.",
-     "cites": [
-      1,
-      3
-     ]
-    }
-   ],
-   "sides": [],
-   "perspectives": [],
-   "terms": [],
-   "opinion_cites": [],
-   "trend": "rising",
-   "why": {
-    "ceo": "Geopolitical conflict prompts brand safety pauses across contextual display ads. Verify automated keyword exclusion filters with publishing partners.",
-    "sales": "News publishers experience traffic spikes from Cuba strike coverage. Pitch breaking news inventory to brand advertisers.",
-    "cfo": "Equity market declines alter cost of capital calculations. Stress-test liquidity reserves against sudden market drops."
-   },
-   "topic": "Macro",
-   "iab": "News",
-   "importance": 70,
-   "relevance": {
-    "ceo": 60,
-    "sales": 30,
-    "cfo": 70
-   },
-   "novelty": 100,
-   "day": 1,
-   "new_today": null,
-   "consensus": "consistent",
-   "consensus_note": "",
-   "entities": [
-    "Nasdaq",
-    "CBS News",
-    "US Military"
-   ],
-   "sentiment": "negative",
-   "so_what": {
-    "ceo": "Geopolitical shocks introduce volatility into programmatic ad tech marketplaces.",
-    "sales": "News publisher network traffic surges while brand safety filters pause contextual display ads.",
-    "cfo": "Market pullbacks impact short-term liquidity management and valuation metrics."
-   },
-   "ask_team": {
-    "ceo": "Did brand safety blocks spike across our contextual display network after the Cuba strikes?",
-    "sales": "Can we monetize the traffic surge on news publisher sites covering Cuba?",
-    "cfo": "Do equity market drops impact our credit facilities or cash yields?"
-   },
-   "outlet_count": 3,
    "article_count": 3,
    "sources": [
     {
-     "outlet": "Shoreline Media Group",
-     "title": "Here's what to know about the US military strikes on Cuba",
-     "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNakozNVdETDJ4MlcydjIzVVhuZHZOdzhqaGRkeXZIdzlFVjE1ZHJpY1pXOXlGcXJNbDFSaDhEemJIbjdjdHMxTGFiLWR5WVZnV2tNOHgweWYxZnh4T0R0MnBYdmpKcVNzbnVLRzhHVGRkRWFaallaNkkzd0VwTE9tYlZMMkZ1UTVQYThvbzYxdk8zN0JYWm1aQTJEanVXTUZLeFZicVlmak5CdGNyanFjUGNvNUFSa3dXd0ZDbEpRNHhBLVp5YnRlSEFCbUxNLWNVOHhrSl9xLTJKSXRiWVhBTkxDNHhRU3ZMd2JCSFVZSWYtOElQcUE?oc=5",
-     "published": "2026-12-28T16:29:01.000Z"
-    },
-    {
-     "outlet": "adweek.com",
-     "title": "How News Networks Covered the Military Strikes in Cuba",
-     "url": "https://www.adweek.com/tvnewser/how-news-networks-covered-the-military-strikes-in-cuba/",
-     "published": "2026-12-28T15:16:48.000Z"
-    },
-    {
-     "outlet": "ANI News",
-     "title": "US markets trade lower after US military strikes on Cuba; Nasdaq declines 0.73%",
-     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOM2tCV2p3M21mSjZ5Uk13UkFWX204T3RYTklGbzh1VHJRSDR0WVFPLVViZ25ycjV3aEhJMkRKcmdNUkxOczhQdkF5ZXVSZVd6Vl9XeDdiMmdDVzNhdDhxWDg0VWdBVXlNdGNoeHpXaC1udEpqWG1HYkZzbnBYNDJTdmQ2QkdkZkRrWTNkTl9DTXRXT2J3dDc4T01CSUNNQm1MbjY1NFczYlJtbXlUSlZBR21DT1hFSlVFLTlhdmpRdldhS1B6UFZj?oc=5",
-     "published": "2026-12-28T14:45:00.000Z"
+     "outlet": "ET BrandEquity",
+     "title": "CTV Dossier 2026 Review: The opportunities and challenges that will define 2027",
+     "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNek9ZNEZRVGFyajNVdEVjYnE1YUU3ZW1nZk9POExTaFJVVmpIU2JwRWREVU5TTzNPVE1RVHMzOExBblQ4MzR6VHNFRmpIT1gzTEowUUVad0hqWDBJYkdZNHlCeExncXVvOW1SS3A4NFd3VkVDZnBDbmRFMFZwUzdnOWQ1Y0o2d3ZjU0E3V0tUQjFiaV9fUF9FN093OWxCamhid2F1eldMMjBqTDl1S1lDQlRhRms3YWZDZHhfWDBmcDZpc3pidDdlMlNDRE12VkZTS05qRWJrOUZCN2h2ZGxGdWd30gHnAUFVX3lxTE9XLXMtVXVsdU92a18tNmFLZ2pScDJBQU5IWUtYWFFvdWhBb1RmQkdhb0ZWNHk0a21TQ3ctS1FxNnRHRUt3M0FiV1ktOUx0OWdIMnkwR1Jzd1dTLW96Y0ExSXhLTmkweTJqWDlQV1Vsd2w1LWdNckJST3dnX0J1S2U0RHhSOHY0R21kdnB3MlhYVUJ5b21IUWNfd1RVUmR2UktncnpMYTFfTUxKaTlCaHd2ZlZELTJ6M01na01UbkxGZWE2b3A2QlpBOF9DTGQ2WHd4TVRNOWFTeHZTNnJQYUdHb0NMOUJoOA?oc=5",
+     "published": "2026-12-29T08:36:52.000Z"
     }
    ],
    "is_bubble_candidate": false
   },
   {
-   "id": "s-2026-12-29-c491",
-   "headline": "OpenAI misses internal Q4 revenue targets as growth slows ahead of IPO",
-   "one_liner": "OpenAI misses internal Q4 revenue targets amid slowing growth ahead of an IPO.",
-   "tldr": "OpenAI misses internal Q4 revenue targets amid slowing growth ahead of an IPO.",
-   "dek": "OpenAI misses internal Q4 revenue targets as growth slows. The shortfall arrives ahead of planned IPO activities.",
+   "id": "s-2026-12-30-c138",
+   "headline": "ARCON tightens digital advertising regulations with new compliance rules for SMEs",
+   "one_liner": "ARCON tightened digital advertising regulations, imposing compliance rules on SMEs and influencers.",
+   "tldr": "ARCON tightened digital advertising regulations, imposing compliance rules on SMEs and influencers.",
+   "dek": "ARCON implemented stricter digital advertising regulations on December 28, 2026. Small businesses and influencers face compliance mandates.",
    "what_happened": [
     {
-     "text": "OpenAI misses internal Q4 revenue targets as growth slows ahead of an IPO.",
+     "text": "ARCON tightened digital advertising regulations for SMEs and influencers on December 28 and 29, 2026.",
+     "cites": [
+      1,
+      2
+     ]
+    },
+    {
+     "text": "New compliance rules require strict adherence from small and medium enterprises operating digital campaigns.",
      "cites": [
       1,
       2
@@ -1998,7 +1547,14 @@
    ],
    "bullets": [
     {
-     "text": "OpenAI misses internal Q4 revenue targets as growth slows ahead of an IPO.",
+     "text": "ARCON tightened digital advertising regulations for SMEs and influencers on December 28 and 29, 2026.",
+     "cites": [
+      1,
+      2
+     ]
+    },
+    {
+     "text": "New compliance rules require strict adherence from small and medium enterprises operating digital campaigns.",
      "cites": [
       1,
       2
@@ -2006,15 +1562,133 @@
     }
    ],
    "numbers": [],
-   "context": "OpenAI scales its commercial operations and prepares for public market entry while managing growth expectations.",
-   "before": null,
-   "watch_next": "OpenAI IPO filings in 2027.",
+   "context": "Regulatory bodies increase oversight of digital advertising, impacting how publishers and advertisers execute campaigns across regional markets.",
+   "before": "Digital advertising operated with fewer localized regulatory oversight requirements for small enterprises.",
+   "watch_next": "Enforcement actions and compliance filings by affected SMEs and influencers.",
    "timeline": [
     {
      "date": "28 Dec 2026",
-     "text": "Reports surface that OpenAI missed internal Q4 revenue targets.",
+     "text": "ARCON tightens grip on digital advertising with new compliance rules.",
      "cites": [
       2
+     ]
+    },
+    {
+     "date": "29 Dec 2026",
+     "text": "ARCON enforces digital ad regulations for SMEs and influencers.",
+     "cites": [
+      1
+     ]
+    }
+   ],
+   "sides": [],
+   "perspectives": [
+    {
+     "stance": "for",
+     "who": "ARCON",
+     "text": "ARCON tightens digital advertising regulations, requiring SMEs and influencers to follow new compliance rules.",
+     "cite": 1
+    }
+   ],
+   "terms": [
+    {
+     "term": "ARCON",
+     "meaning": "Advertising Regulatory Council of Nigeria."
+    }
+   ],
+   "opinion_cites": [],
+   "trend": "new",
+   "why": {
+    "ceo": "Regulatory enforcement by ARCON restricts non-compliant ad spend across Media.net's publisher network. Audit regional compliance processes.",
+    "sales": "Inform regional agency clients about ARCON compliance requirements to prevent campaign pauses.",
+    "cfo": "Regulatory penalties risk profit margins. Review legal exposure for campaigns in affected regions."
+   },
+   "topic": "Regulation",
+   "iab": "Advertising",
+   "importance": 55,
+   "relevance": {
+    "ceo": 60,
+    "sales": 70,
+    "cfo": 40
+   },
+   "novelty": 100,
+   "day": 1,
+   "new_today": null,
+   "consensus": "consistent",
+   "consensus_note": "Sources agree on the tightening of digital advertising rules by ARCON.",
+   "entities": [
+    "ARCON"
+   ],
+   "sentiment": "negative",
+   "so_what": {
+    "ceo": "New regulations impact publisher monetization and contextual display ads in regulated regional markets.",
+    "sales": "Advertisers and regional publishers must adapt campaigns to meet ARCON compliance standards.",
+    "cfo": "Compliance costs increase operational overhead for campaigns running in regulated jurisdictions."
+   },
+   "ask_team": {
+    "ceo": "What percentage of our publisher network traffic originates from jurisdictions enforcing ARCON rules?",
+    "sales": "How are regional clients adapting their creative workflows to meet ARCON compliance standards?",
+    "cfo": "What legal reserves do we maintain for regulatory compliance across our operating markets?"
+   },
+   "outlet_count": 2,
+   "article_count": 2,
+   "sources": [
+    {
+     "outlet": "MSME Africa",
+     "title": "ARCON Tightens Digital Advertising Regulations, SMEs and Influencers Face New Compliance Rules",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPRTVEd3U2ZXV6cDRnNEVLakkzMUNBZmV6N2ljUVIyMDZnT1ZfZ1MwZjRObUQ5RzF2YTBaSTdjN0NTc0JSc1VGX0tmaEdjZzBQM01IVDJZYllQU19VMFBvMXdvelRwY2h4UU5Na3lma0ZwQ0lEaVdReHRSbFdEVmstYWVVcVBvR0JMTnhJdmhDX1dJb2ROWHhDY0ZIUWxsT2VTWmFhaVd5NGVZcTE4aFRPYkc3NVlmNGg3YzJLRW1FMlM?oc=5",
+     "published": "2026-12-29T13:45:33.000Z"
+    },
+    {
+     "outlet": "Brand Icon Image",
+     "title": "ARCON Tightens Grip on Digital Advertising, SMEs, Influencers Face New Compliance Rules",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5BRlNyd01pR2hJb2RSRTl0R1l6ODN2NGs4RmtVRGxYdWdkMUtfc2xMQTZWYllwVVl5WHl1VkNTQmFLeWhlSDRzaTREVnRMUkstT04zZWNsN3JUam81Y0xQZHY1a3lwZHVWY3dCRTdsRzR3WnpRWHB4OGZQNGJ1QkU?oc=5",
+     "published": "2026-12-28T14:29:00.000Z"
+    }
+   ],
+   "is_bubble_candidate": false
+  },
+  {
+   "id": "s-2026-12-30-c290",
+   "headline": "Amazon adds default advertisements to the Echo Show 16 smart display",
+   "one_liner": "Amazon integrated default ads into the Echo Show 16 smart display.",
+   "tldr": "Amazon integrated default ads into the Echo Show 16 smart display.",
+   "dek": "Amazon deploys default ads on the Echo Show 16. This changes home screen monetization for device hardware.",
+   "what_happened": [
+    {
+     "text": "Amazon released the Echo Show 16 featuring default ads on the smart display.",
+     "cites": [
+      1,
+      2
+     ]
+    }
+   ],
+   "bullets": [
+    {
+     "text": "Amazon released the Echo Show 16 featuring default ads on the smart display.",
+     "cites": [
+      1,
+      2
+     ]
+    }
+   ],
+   "numbers": [],
+   "context": "Hardware manufacturers increasingly monetize smart home device interfaces through native display advertising.",
+   "before": "Smart displays operated primarily without prominent default commercial placements on home interfaces.",
+   "watch_next": "Amazon hardware software updates in Q1 2027",
+   "timeline": [
+    {
+     "date": "28 Dec 2026",
+     "text": "The Verge reviewed the Amazon Echo Show 16.",
+     "cites": [
+      2
+     ]
+    },
+    {
+     "date": "29 Dec 2026",
+     "text": "Dosya Haber published a review highlighting default ads.",
+     "cites": [
+      1
      ]
     }
    ],
@@ -2024,64 +1698,65 @@
    "opinion_cites": [],
    "trend": "new",
    "why": {
-    "ceo": "OpenAI revenue deceleration reduces competitive pressure on Yahoo and Bing search syndication revenues. Evaluate long-term search partnership terms.",
-    "sales": "Advertisers question the immediate commercial return of generative AI tools. Emphasize performance stability in search ads.",
-    "cfo": "Softening AI sector metrics affect broader ad tech sector valuations. Re-evaluate internal growth targets for programmatic ad tech."
+    "ceo": "Amazon embedding ads in the Echo Show 16 opens new connected-device inventory paths. Evaluate partnerships with hardware makers to syndicate contextual display inventory.\n\nAudit our device-targeting capabilities for smart home placements.",
+    "sales": "Hardware manufacturers opening default ad slots on devices like the Echo Show 16 creates fresh inventory for brand campaigns. Pitch connected home placements to brand advertisers.\n\nMap out direct agency pitches for hardware screen ad slots.",
+    "cfo": "Connected-display advertising on hardware diversifies revenue away from pure web traffic, lowering publisher concentration risk. Track hardware ad yield metrics.\n\nReview projected CPMs for smart display inventory."
    },
-   "topic": "AI & search",
-   "iab": "Business and Finance",
-   "importance": 70,
+   "topic": "Ad tech",
+   "iab": "Consumer Electronics",
+   "importance": 50,
    "relevance": {
-    "ceo": 75,
-    "sales": 40,
-    "cfo": 70
+    "ceo": 50,
+    "sales": 70,
+    "cfo": 40
    },
    "novelty": 100,
    "day": 1,
    "new_today": null,
    "consensus": "consistent",
-   "consensus_note": "",
+   "consensus_note": "Reviews confirm default ads on the hardware.",
    "entities": [
-    "OpenAI"
+    "Amazon",
+    "Echo Show 16"
    ],
-   "sentiment": "negative",
+   "sentiment": "neutral",
    "so_what": {
-    "ceo": "Slowing growth at OpenAI alters the competitive dynamics in search ads and contextual display.",
-    "sales": "Brand and agency clients reallocate AI tool budgets based on market adoption rates.",
-    "cfo": "Venture capital sentiment shifts valuation benchmarks for AI-adjacent ad tech assets."
+    "ceo": "Smart display ads expand publisher network surface areas into consumer hardware interfaces.",
+    "sales": "Advertisers gain direct contextual placement options inside connected home device screens.",
+    "cfo": "New hardware ad inventories create alternative margin streams outside browser traffic."
    },
    "ask_team": {
-    "ceo": "How does OpenAI's revenue miss impact our search syndication strategy?",
-    "sales": "Are clients altering tech budgets following news of OpenAI's slowdown?",
-    "cfo": "Does OpenAI's valuation adjustment change our financial planning assumptions?"
+    "ceo": "How do we integrate contextual display ads into hardware operating systems like Amazon's?",
+    "sales": "Which brand advertisers want home screen ad slots on smart displays?",
+    "cfo": "What margin do hardware makers take on device-level contextual display inventory?"
    },
    "outlet_count": 2,
    "article_count": 2,
    "sources": [
     {
-     "outlet": "Around Prague",
-     "title": "OpenAI Misses Revenue Targets: What It Means for ChatGPT and Its IPO Plans",
-     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOYmpMY1A5bV9ZREtWYTdVZ19kM0JLaVpJYXNyUXh2VEo3aV9LSDl3R3lhZDE5NUdxU29sb3Y1dlVnaU9sVFJ1bkM0QXVQOVJOWlB0bjhxTW0zTEJ4ZGp6b2NLS2NVUm5mb1JBWHU3NjJyQ2pTeGRfbEdVdHB2M1V5a1JtTjJOSVF5bmNyNmRVSkJ4UnFsYWlxaUlXRXNOV0JsV3A3RXhSX1B6cWtO?oc=5",
-     "published": "2026-12-28T10:46:29.000Z"
+     "outlet": "Dosya Haber",
+     "title": "Amazon Echo Show 16 Review: Smarter Display With Default Ads",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNb2tycGRZazh3Yy1ZOEl5TDEySEludl9XOV9uQXFlWWhldDF0MGJpN3RFbzE5VmxHZlg4eVFtMkR6bzZuT1pvV3plZjVseDFqbEpyMlZtNWpxZmZWTzFSYmNteTNlU193TWNiWWFIQ3ZoM0l5Y1JRRElaUVBhVTFRdHFpVVFzOVdNaFhNcDRfaHZhTmQzM3I5QWNKblZxMlhrTmlFbw?oc=5",
+     "published": "2026-12-29T10:11:30.000Z"
     },
     {
-     "outlet": "TradingView",
-     "title": "OpenAI misses internal Q4 revenue targets as growth slows ahead of IPO - report",
-     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNV3U1dFF0M05MSll3cUlHd2ZJcE03M1k5bTZoUVpaX2Z3WGs2eVF2bE9LeFNPbm1tZGpEdDRtMU4zMVZTalREZ1FZajA0aVBucGk2S25FUTBpVGk0ZjY0OUVSMHV2aG9Oam5fUnIxTnF4RF9ETl9kY2l2OXRXWTZpX2tOUHBfNktzc1pfRVNSalZHN0JZdjBjbEFoZklQazBoaTNYMkFMQTlLMDVhY0VfdHl0ckNDZ2ZIQWFJN2dlOU1kd092SElpZHRPOHppdUl4UmgwaENxQQ?oc=5",
-     "published": "2026-12-28T07:28:00.000Z"
+     "outlet": "The Verge",
+     "title": "Amazon’s Echo Show 16 is the most useful smart display I’ve tested",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPR2RHOFZvRTJpQURKMnBXUTl0UW85ZHFrOUFWenhXQzZaemVpVUwyZFFxeFpVek5VcTI5N01GQTVMdGNGWE1ZaXZBWFdKREM2a3J5MUFtdUtvMDlOS0hDR2loU2FlTkVqbTFvSXVCRHV4S0lSTXJsU0ZKU0pMYy1ick9ENVhxdkZrbG84NENzODh6dVk?oc=5",
+     "published": "2026-12-28T14:00:00.000Z"
     }
    ],
    "is_bubble_candidate": false
   },
   {
-   "id": "s-2026-12-29-c640",
-   "headline": "Wall Street investors eye Federal Reserve minutes to close out volatile US stocks year",
-   "one_liner": "Investors eye Federal Reserve minutes to close out the US stock market year on 29 Dec 2026.",
-   "tldr": "Investors eye Federal Reserve minutes to close out the US stock market year on 29 Dec 2026.",
-   "dek": "Investors await Federal Reserve minutes as US stocks finish a volatile year. Market participants search for monetary policy paths.",
+   "id": "s-2026-12-30-c10",
+   "headline": "Wunderkind Ads launches programmatic CTV home screen hero ads for brand awareness",
+   "one_liner": "WunderKind Ads launched programmatic CTV home screen hero ads.",
+   "tldr": "WunderKind Ads launched programmatic CTV home screen hero ads.",
+   "dek": "WunderKind Ads introduces programmatic CTV home screen hero ads. This expands connected TV monetization options.",
    "what_happened": [
     {
-     "text": "Investors eye Federal Reserve minutes as the US stock market closes out the year.",
+     "text": "WunderKind Ads deployed programmatic connected TV home screen hero ads to drive brand awareness.",
      "cites": [
       1
      ]
@@ -2089,161 +1764,300 @@
    ],
    "bullets": [
     {
-     "text": "Investors eye Federal Reserve minutes as the US stock market closes out the year.",
+     "text": "WunderKind Ads deployed programmatic connected TV home screen hero ads to drive brand awareness.",
      "cites": [
       1
      ]
     }
    ],
    "numbers": [],
-   "context": "US stock market participants monitor Federal Reserve decisions and minutes to gauge monetary policy direction at the close of 2026.",
-   "before": null,
-   "watch_next": "Federal Reserve minutes release date.",
+   "context": "Programmatic ad tech providers target connected TV home screens to capture television marketing budgets.",
+   "before": "Connected TV home screens relied mostly on direct-sold static promotional placements.",
+   "watch_next": "WunderKind Ads quarterly CTV campaign performance data",
    "timeline": [
     {
      "date": "28 Dec 2026",
-     "text": "Reuters reports investors eye Federal Reserve minutes for year-end market direction.",
+     "text": "Demand Gen Report detailed WunderKind Ads programmatic CTV offerings.",
      "cites": [
-      3
+      1
      ]
     }
    ],
    "sides": [],
    "perspectives": [],
    "terms": [],
-   "opinion_cites": [
-    3
-   ],
-   "trend": "rising",
+   "opinion_cites": [],
+   "trend": "new",
    "why": {
-    "ceo": "Federal Reserve decisions alter macroeconomic liquidity and enterprise marketing budgets. Review annual partnership minimums for publisher network monetization.",
-    "sales": "Advertisers adjust quarterly ad spend based on Federal Reserve borrowing costs. Audit direct-to-brand client commitments on programmatic ad tech.",
-    "cfo": "Federal Reserve rate expectations impact yield on cash reserves and capital costs. Stress-test publisher payout schedules against macro volatility."
+    "ceo": "WunderKind Ads scaling programmatic CTV home screen hero ads proves television interface monetization is shifting to real-time bidding. Align our programmatic ad tech roadmap with CTV home screen formats.\n\nAssess acquisition targets in the CTV ad tech space.",
+    "sales": "Advertisers demand high-impact video inventory on connected television screens. Pitch WunderKind-style programmatic CTV hero units to enterprise brand budgets.\n\nBundle CTV inventory into existing agency master service agreements.",
+    "cfo": "Programmatic CTV ad units carry higher production margins than display traffic. Model the revenue contribution of CTV home screen inventory for 2027.\n\nReview tech vendor costs for CTV bid-stream integration."
    },
-   "topic": "Macro",
-   "iab": "Business and Finance",
-   "importance": 60,
+   "topic": "CTV & video",
+   "iab": "Streaming Video",
+   "importance": 40,
    "relevance": {
-    "ceo": 60,
-    "sales": 30,
-    "cfo": 70
+    "ceo": 30,
+    "sales": 70,
+    "cfo": 30
    },
    "novelty": 100,
    "day": 1,
    "new_today": null,
-   "consensus": "consistent",
-   "consensus_note": null,
+   "consensus": "single-source",
+   "consensus_note": "Reports detail the programmatic CTV launch.",
    "entities": [
-    "Federal Reserve",
-    "Wall Street"
+    "WunderKind Ads"
    ],
-   "sentiment": "neutral",
+   "sentiment": "positive",
    "so_what": {
-    "ceo": "Federal Reserve rate paths affect contextual display ads budgets across publisher networks.",
-    "sales": "Advertiser budgets shift with Federal Reserve policy changes affecting publisher network revenue.",
-    "cfo": "Interest rate expectations shift currency and funding costs for search ads syndicated through Yahoo and Bing."
+    "ceo": "Programmatic CTV home screen ads validate our expansion into television ad tech formats.",
+    "sales": "Sales teams can offer programmatic CTV hero ad placements to brand clients.",
+    "cfo": "CTV programmatic formats yield higher CPMs than standard display inventory."
    },
    "ask_team": {
-    "ceo": "How do Federal Reserve rate expectations alter publisher network monetization yields for next quarter?",
-    "sales": "Which enterprise advertisers plan budget cuts if Federal Reserve rates stay elevated?",
-    "cfo": "What is the currency risk exposure on search ads syndicated through Yahoo and Bing under current Fed guidance?"
+    "ceo": "Can our programmatic ad tech stack bid on connected TV home screen inventory?",
+    "sales": "What agency budgets are currently allocated to CTV home screen hero ads?",
+    "cfo": "What is the expected net margin on programmatic CTV ad placements?"
    },
-   "outlet_count": 3,
-   "article_count": 3,
+   "outlet_count": 1,
+   "article_count": 1,
    "sources": [
     {
-     "outlet": "IDNFinancials",
-     "title": "Investors eye Fed minutes as US stock market closes out year",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQM0JDMVJjOXFnejhnZk82RTlRSm1rUUVHVDI4VVMyc1BzX1kwLTNWX1BBSUNlVEdBNXZsYy1lcEhKZnE4WU5iajlGbWdXNUtqWDQyNjZCVnJTc0xTUE53X0tFS2RjRzZ3STlXWmQxVUJFUlAtUGxMWVUtT0R5dXQwWFZGUGE5Q2ZYUVhReEtFY0FOZENEZ1dXME5pNTFlcmllTFRz?oc=5",
-     "published": "2026-12-29T02:20:00.000Z"
-    },
-    {
-     "outlet": "Hilton Head Island Packet",
-     "title": "Investors eye Fed minutes to close out volatile US stocks year",
-     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOUmVCNFNMMkhiLWo0NFRIN1VhRXVhc09mbGcycnZjcXVGSWViV28wRG5tZ2U3azA2ZlBYVTZkSlhGTjRmWEh4WDlERDJZZHFrLUNpdkdZYWc1ZFkzTEJaN0dIaGNIN0ZsOG53X2pLUlZGYXVlTHJDbElScDVnVWUxLXZVaw?oc=5",
-     "published": "2026-12-28T01:58:06.000Z"
-    },
-    {
-     "outlet": "Reuters",
-     "title": "Wall St Week Ahead Investors eye Fed minutes to close out volatile US stocks year",
-     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQaEVOMlNKclRQcGxOSU1fTkhrQmRvc2FiQ2FiQ2c1TTNUUy1JcUR5QndOMHZhSFFjQ2JUNXFJMUhRQjdSVG50WjJySFVQcy1sUzZXRTU1NUJqQ0ZXazhSN0p1NXRTLV9VS2ZiLXBEMTdUbF90cTlXWEFfc0RXaXFBdGJIX2FqZ3BUcFc1emlKd0E1MEtVbnpaVTZpTEJqR1d1clZWaXBIUmZhNGJDS2N3QUJxMFg4SmNlWnBTSnpkOHY?oc=5",
-     "published": "2026-12-28T01:28:50.000Z"
+     "outlet": "Demand Gen Report",
+     "title": "WunderKIND Ads’ Programmatic CTV Home Screen Hero Ads Drive Brand Awareness",
+     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPNU9td3VQUE1VQVNnMzZkRG1OS0dWeG9zZ2pHWHJpODNyZzhOZnlBSk9UenI1cTRDcjdvUEY1c3p3bDd0LUFkSUFUSE9jQ0liQXUydUV4UE8wLWp2UHpIM0hVQ0FjUHpac0Zldzk1emh1UVdhVUFnNnRKRFE5V0o5TUVHVGp3NDR6U1ZheUhnSTVyN3NtbFNhMFoyN0ZaNmxjOEZJcm0xZG52c1p6TXlDbU1FMm1STTUyTUtJM0RLdlNBbHNfcDctZE5Ea0x1aUlzdzZyeQ?oc=5",
+     "published": "2026-12-28T17:05:42.000Z"
     }
    ],
    "is_bubble_candidate": false
   },
   {
-   "id": "s-2026-12-29-c713",
-   "headline": "Reserve Bank of India sets rules stopping bank SMS alerts for payments under Rs 500",
-   "one_liner": "Reserve Bank of India implements rules stopping bank SMS alerts for payments up to Rs 500.",
-   "tldr": "Reserve Bank of India implements rules stopping bank SMS alerts for payments up to Rs 500.",
-   "dek": "Banks halt SMS alerts for payments under Rs 500 under Reserve Bank of India directives. Rules clarify compensation for failed transactions.",
+   "id": "s-2026-12-28-c411",
+   "headline": "Donald Trump labels the Federal Reserve the nation's most dangerous enemy amid rate demands",
+   "one_liner": "Donald Trump branded the Federal Reserve the country's most dangerous enemy on 28 December 2026.",
+   "tldr": "Donald Trump branded the Federal Reserve the country's most dangerous enemy on 28 December 2026.",
+   "dek": "Donald Trump called the Federal Reserve America's most dangerous enemy on 28 December 2026. This intensifies pressure on interest rates.",
    "what_happened": [
     {
-     "text": "Reserve Bank of India establishes rules to stop bank SMS alerts for payments of Rs 500 and under.",
+     "text": "Donald Trump called the Federal Reserve the nation's most dangerous enemy on 28 December 2026.",
      "cites": [
-      3
+      1,
+      6
      ]
     },
     {
-     "text": "Business Standard explains Reserve Bank of India rules requiring banks to pay Rs 100 per day for failed transactions.",
+     "text": "Donald Trump renewed demands for lower interest rates following rate hikes under Fed Chair Kevin Warsh.",
      "cites": [
-      2
-     ]
-    },
-    {
-     "text": "Bank-wise dates determine when bank SMS alerts stop for transactions up to Rs 500.",
-     "cites": [
-      1
+      3,
+      4
      ]
     }
    ],
    "bullets": [
     {
-     "text": "Reserve Bank of India establishes rules to stop bank SMS alerts for payments of Rs 500 and under.",
+     "text": "Donald Trump called the Federal Reserve the nation's most dangerous enemy on 28 December 2026.",
      "cites": [
-      3
+      1,
+      6
      ]
     },
     {
-     "text": "Business Standard explains Reserve Bank of India rules requiring banks to pay Rs 100 per day for failed transactions.",
+     "text": "Donald Trump renewed demands for lower interest rates following rate hikes under Fed Chair Kevin Warsh.",
+     "cites": [
+      3,
+      4
+     ]
+    }
+   ],
+   "numbers": [],
+   "context": "Political pressure on central bank monetary policy creates volatility in treasury yields and broader financial markets.",
+   "before": "Donald Trump criticized the Federal Reserve and demanded rate cuts.",
+   "watch_next": "Federal Reserve monetary policy meeting announcements",
+   "timeline": [
+    {
+     "date": "28 Dec",
+     "text": "Donald Trump called the Federal Reserve America's most dangerous enemy on 28 December 2026.",
+     "cites": []
+    },
+    {
+     "date": "28 Dec 2026",
+     "text": "Donald Trump called the Federal Reserve the biggest and most dangerous enemy.",
+     "cites": [
+      6
+     ]
+    },
+    {
+     "date": "29 Dec",
+     "text": "Donald Trump renewed demands for lower interest rates on 29 December 2026.",
+     "cites": []
+    },
+    {
+     "date": "29 Dec 2026",
+     "text": "Donald Trump renewed rate-cut demands.",
+     "cites": [
+      4
+     ]
+    }
+   ],
+   "sides": [],
+   "perspectives": [
+    {
+     "stance": "nuanced",
+     "who": "Paul Krugman",
+     "text": "Analyzed political attacks on the central bank independence.",
+     "cite": 2
+    }
+   ],
+   "terms": [],
+   "opinion_cites": [
+    2
+   ],
+   "trend": "fading",
+   "why": {
+    "ceo": "Political attacks on the Federal Reserve threaten central bank independence, driving interest rate uncertainty that impacts corporate advertising budgets. Monitor macroeconomic indicators for ad spend contractions across search ads syndicated through Yahoo and Bing.\n\nReview exposure to rate-sensitive advertiser verticals.",
+    "sales": "Clients react to macroeconomic instability driven by interest rate disputes by freezing quarterly campaign commitments. Reassure agency partners with flexible budgeting options.\n\nTarget resilient advertiser verticals unaffected by central bank disputes.",
+    "cfo": "Uncertain monetary policy impacts treasury yields above 5 percent and increases capital costs. Audit cash reserves and foreign exchange exposures against interest rate volatility.\n\nStress-test cash flow models under delayed rate cuts."
+   },
+   "topic": "Macro",
+   "iab": "Business and Finance",
+   "importance": 50,
+   "relevance": {
+    "ceo": 40,
+    "sales": 20,
+    "cfo": 60
+   },
+   "novelty": 65,
+   "day": 3,
+   "new_today": "Donald Trump escalated rhetoric by calling the Federal Reserve a more dangerous enemy than China or Russia.",
+   "consensus": "consistent",
+   "consensus_note": "Outlets report Trump's remarks about the Federal Reserve.",
+   "entities": [
+    "Donald Trump",
+    "Federal Reserve",
+    "Kevin Warsh"
+   ],
+   "sentiment": "negative",
+   "so_what": {
+    "ceo": "Central bank friction creates macroeconomic volatility affecting global advertising demand.",
+    "sales": "Advertisers pull back ad spend if rate uncertainty depresses consumer retail categories.",
+    "cfo": "Interest rate shifts alter corporate borrowing costs and foreign exchange hedges."
+   },
+   "ask_team": {
+    "ceo": "How does central bank volatility affect our search ads syndicated through Yahoo and Bing?",
+    "sales": "Are advertisers pausing search campaigns due to interest rate uncertainty?",
+    "cfo": "What is our current exposure to floating-rate debt given Federal Reserve friction?"
+   },
+   "outlet_count": 23,
+   "article_count": 23,
+   "sources": [
+    {
+     "outlet": "NewsBreak: Local News & Alerts",
+     "title": "Trump calls Federal Reserve nation’s ‘biggest and most dangerous enemy’",
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPeDR0NXFyLU91aExhVjd5cHNqMTNDUExkaHY4NnhPWnl0Y0poV0ZJaDVSVVlKbm1zNUQ5R0pmZHBhZk93REZGaGZSVEtGay1YektBZjB1dTYyTDZDSkZPZERfRWxiNGdUdlZuUk5MVkxlQkU1MTZoSlhpbVdCdmNtQ0ZERC1yQVUxZVJFTGM1cW5tcWhvazBaRDlaRVVpWEJFQ2x5Y3UzYzJvQ1luYWtNS0ZsdVBJRGlSNGxvY1Rwam5vSmRnZF9zcDlR?oc=5",
+     "published": "2026-12-29T16:09:15.000Z"
+    },
+    {
+     "outlet": "Paul Krugman | Substack",
+     "title": "Will Trump Bomb the Federal Reserve?",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBFWVdsTk01UDlKU1pLVU4wQkI5VExUNkU1c2pRZzZMNktDbFJBMXZhUkZ5cm1KNGVaa0hFNnY2WkhxZGNlVTEwb0x5TjcxVkU3bVpUUTdtdElNYlh0V3h6Q0E4QmhjbnF5WjRxZWI2OGI1RW9ZU1VqdGV3?oc=5",
+     "published": "2026-12-29T11:28:08.000Z"
+    },
+    {
+     "outlet": "International Business Times UK",
+     "title": "Donald Trump Brands Federal Reserve 'Most Dangerous Enemy' After Two Rate Hikes Under His Chosen Chair",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxORHZZZk1ScFhuajVJWW5VaUZQR0tpbzFyYkszN2lLVjlaTm1rclItdlQ5eVpzNjFnWXNfUnZXTC1XcS1EaWhHcWdTWjlaTllBUUlPVGN0OXl4YUlXbE9CR2hsTm1HRVhUSW1heWRha2FtSmswaWxGcW9nczM4R0lORzZXeUg1RW5YcnFWVVdSdmRpT2lGS1ZJ?oc=5",
+     "published": "2026-12-29T11:15:38.000Z"
+    },
+    {
+     "outlet": "헤럴드경제",
+     "title": "Trump calls Federal Reserve 'biggest and most dangerous enemy,' renews rate-cut pressure",
+     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9jYnU1bngwZThua19DYl9UVm9saWJDcXdCTjcxMVhhQjlDOFNzU0xLN3NvdUNnUmZxcHR4RXhJNUpSOHVST0VtUlozQ3k2ZnFqS0RTNlhWMA?oc=5",
+     "published": "2026-12-29T00:43:15.000Z"
+    },
+    {
+     "outlet": "news.sbs.co.kr",
+     "title": "Trump Calls Fed, Not China or Russia, 'Biggest and Most Dangerous Enemy'",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9DZVFVTHR4WERQTlRNakVGOWh3cXNwbHIzcF80aDVpc3pUQXF6bkdFOGhtNlhRSWxLSndZZGc0empjUEtSZTYzT1VpUUFULXl0M2tIRHU2YmJScjVYUXJCc0ltWHhZVldRYU8zaFBR?oc=5",
+     "published": "2026-12-29T00:14:34.000Z"
+    },
+    {
+     "outlet": "ABC News - Breaking News, Latest News and Videos",
+     "title": "Trump says Federal Reserve is the 'biggest and most dangerous enemy' of the US - ABC News",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPSW9VWDRaVjBWaTlZeVZTd0tEaFJvaXVmdkI4X2hRenlaQzYzTHR2Z2IyYU5RaFN4N1RxanZmRUtUMkpGSzlVVXp1V2ZYV2syVXZJTEtZSFZVT0NYd3BWN2VlUGRLN2xqb3VyVGZ0ekhhR0Vha2tBTkNONUFYQnBfZHI4T2U2NzhWTkNkeW5rcW1wNFI2QVNhVmpUODHSAaIBQVVfeXFMTXprS1FCQUxHV0w4c2hjUkpvN2pDb0Q0UG93eVVSTEVPdDVMMG50OWQ1VC1GRVZWYk1mMlQyeUdKS0dVYm9kS3JZZVdoT20wVGpRUTZoUnJneFJYVV9yQ2hHUGFoQnJRek9fSHN0SlhZY3NWM1VoNEVRY0dNMmxiNE9OcFFjcndZWm82Y3dXbDVlOTJlUjh3N193THRRZzFtcTV3?oc=5",
+     "published": "2026-12-28T23:40:29.000Z"
+    },
+    {
+     "outlet": "Cointribune",
+     "title": "Trump Calls the Fed His Worst Enemy, Demands Rate Cuts",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOTzc4blNmYnhvMG1iNWItWngwcEtsZVRvWVZjc1hHeGNFSU1rWFlOdXNXc21Gd3pNWFRUYUYtZkJ4c1hBaHdoa2ZRcWo5VDZraTlnVF9MeThKYTBkUTZuWDJDcjVmWVpoY2dTa3B4NVdlNjhJYy1QTFJOTlB0YVZzdUJDUVV6LVdXYU4yRktn?oc=5",
+     "published": "2026-12-28T19:32:36.000Z"
+    },
+    {
+     "outlet": "Deseret News",
+     "title": "Trump says Fed more dangerous enemy than China or Russia",
+     "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQWXFDamFZZ3NsSTluOFBwUExFT19HdGVib3hiVVhGR1RZMGppTVBNNHlQeUc4TTc1alNIazU1bG1ucjBLMWhmOXdOOGxnMlUzTDFucW5wczFVX1JvVFZqOGFHN0FZbk9LNlYzV2NOa3BiSEwzUS1YRkwtWjJjS0g5ZGY4cHJiX2UwUndLcjI3S19GRElHNlRUQl9JSXN2OXdRdjc4ODBTR0JfdUlWblRtSXJyWnpoWjlyRVZRMVVMTjlSU0ljNm9DY19TQm9YU2tKc3d3eFNZVWtSQm5ZdjdySkx2bDlUaXEwZHA2SzNYc2ZZSUdLb1hV?oc=5",
+     "published": "2026-12-28T19:10:38.000Z"
+    }
+   ],
+   "is_bubble_candidate": false
+  },
+  {
+   "id": "s-2026-12-30-c756",
+   "headline": "US stock market trades flat as 10-year Treasury yield tops 5 percent",
+   "one_liner": "The US 10-year Treasury yield topped 5 percent on 29 December 2026.",
+   "tldr": "The US 10-year Treasury yield topped 5 percent on 29 December 2026.",
+   "dek": "US stock markets trade flat while the 10-year Treasury yield exceeds 5 percent. This highlights ongoing stagflation and yield concerns.",
+   "what_happened": [
+    {
+     "text": "The 10-year Treasury yield topped 5 percent while major US stock indices traded flat.",
      "cites": [
       2
      ]
     },
     {
-     "text": "Bank-wise dates determine when bank SMS alerts stop for transactions up to Rs 500.",
+     "text": "US stocks previously sank following airstrikes against Cuba.",
      "cites": [
-      1
+      7
+     ]
+    }
+   ],
+   "bullets": [
+    {
+     "text": "The 10-year Treasury yield topped 5 percent while major US stock indices traded flat.",
+     "cites": [
+      2
+     ]
+    },
+    {
+     "text": "US stocks previously sank following airstrikes against Cuba.",
+     "cites": [
+      7
      ]
     }
    ],
    "numbers": [
     {
-     "value": "Rs 500",
-     "label": "SMS Alert Limit"
-    },
-    {
-     "value": "Rs 100",
-     "label": "Daily Penalty"
+     "value": "5%",
+     "label": "10-year Treasury yield"
     }
    ],
-   "context": "The Reserve Bank of India regulates digital banking notifications and sets financial compensation rules for failed banking transactions.",
-   "before": null,
-   "watch_next": "Bank-wise implementation dates for halting SMS alerts under Rs 500.",
+   "context": "Treasury yields above 5 percent increase borrowing costs across capital markets and pressure equity valuations.",
+   "before": "Equities experienced volatility driven by geopolitical events and inflation warnings.",
+   "watch_next": "Year-end 2026 stock market closing figures",
    "timeline": [
     {
      "date": "28 Dec 2026",
-     "text": "Business Standard explains Reserve Bank of India rules for failed transactions.",
+     "text": "US stocks sank following airstrikes against Cuba.",
      "cites": [
-      2
+      7
      ]
     },
     {
      "date": "29 Dec 2026",
-     "text": "RVCJ Media outlines bank-wise dates to stop bank SMS alerts for transactions up to Rs 500.",
+     "text": "The 10-year Treasury yield topped 5 percent.",
      "cites": [
-      1
+      2
      ]
     }
    ],
@@ -2251,66 +2065,360 @@
    "perspectives": [],
    "terms": [
     {
-     "term": "SMS alert",
-     "meaning": "Text message sent by banks to confirm debit or credit transactions."
+     "term": "Stagflation",
+     "meaning": "An economic condition characterized by stagnant growth, high unemployment, and high inflation."
     }
    ],
-   "opinion_cites": [],
+   "opinion_cites": [
+    1,
+    5
+   ],
    "trend": "rising",
    "why": {
-    "ceo": "Reserve Bank of India regulatory shifts impact digital transaction user experience across publisher network monetization. Monitor Indian publisher traffic metrics.",
-    "sales": "Banks updating transaction alert flows alter financial sector digital ad spend. Verify campaign schedules with regional banking clients.",
-    "cfo": "Reserve Bank of India compliance rules modify transaction processing liabilities. Review regional payment gateway vendor contracts."
+    "ceo": "Treasury yields topping 5 percent signal prolonged high capital costs, restricting publisher network expansion funding. Prioritize profitable monetization lines over high-burn acquisitions.\n\nReview capital allocation for search ads syndicated through Yahoo and Bing.",
+    "sales": "Advertisers facing high borrowing costs demand immediate performance proof from publisher network campaigns. Emphasize conversion-driven search ads over brand awareness.\n\nProvide case studies proving ROI to cautious agencies.",
+    "cfo": "A 5 percent 10-year Treasury yield increases our cost of debt and lowers equity valuations across ad tech peers. Lock in operating cash requirements now.\n\nModel cash yield returns on short-term treasury holdings."
    },
-   "topic": "Macro",
+   "topic": "Markets",
    "iab": "Business and Finance",
-   "importance": 40,
+   "importance": 50,
    "relevance": {
-    "ceo": 20,
-    "sales": 10,
-    "cfo": 40
+    "ceo": 40,
+    "sales": 20,
+    "cfo": 70
    },
    "novelty": 100,
    "day": 1,
    "new_today": null,
    "consensus": "consistent",
-   "consensus_note": null,
+   "consensus_note": "Financial reports confirm the 10-year Treasury yield level.",
    "entities": [
-    "Reserve Bank of India",
-    "Business Standard",
-    "RVCJ Media"
+    "Dow Jones",
+    "S&P 500",
+    "Nasdaq"
    ],
-   "sentiment": "neutral",
+   "sentiment": "mixed",
    "so_what": {
-    "ceo": "Reserve Bank of India notification rules alter consumer engagement patterns in publisher network monetization.",
-    "sales": "Indian banking clients adjust campaign messaging around transaction alerts in contextual display ads.",
-    "cfo": "Bank penalty rules alter transaction processing cost projections in regional operations."
+    "ceo": "High Treasury yields reflect tight capital conditions that constrain digital advertising expansion.",
+    "sales": "High borrowing costs prompt enterprise advertisers to scrutinize campaign ROI strictly.",
+    "cfo": "A 5 percent 10-year yield raises the cost of capital for corporate operations and M&A."
    },
    "ask_team": {
-    "ceo": "Do Reserve Bank of India alert rule changes impact engagement on publisher network monetization in India?",
-    "sales": "How do Indian banking advertisers respond to Reserve Bank of India notification rule changes?",
-    "cfo": "What financial liabilities arise from Reserve Bank of India transaction failure rules for regional operations?"
+    "ceo": "How do 5 percent Treasury yields alter our 2027 M&A strategy?",
+    "sales": "Which client categories are cutting ad budgets due to high borrowing costs?",
+    "cfo": "What is the exact yield on our cash equivalents held against 5 percent Treasuries?"
    },
-   "outlet_count": 3,
-   "article_count": 3,
+   "outlet_count": 8,
+   "article_count": 8,
    "sources": [
     {
-     "outlet": "RVCJ Media",
-     "title": "Bank SMS Alerts Up to Rs 500 to Stop: Bank-Wise Dates",
-     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1nNEphemhUWWtpbGQ5LTI1LUlDNHd6NllMdEhiSG1mRENrR2VnS3lVV3RKNWVCXzFtS0JNUHJ6T2RuSXljenZmRjNLV3pGZmJmWlYxcmpUTHJqdlFLdFE?oc=5",
-     "published": "2026-12-29T03:51:17.000Z"
+     "outlet": "Nasdaq",
+     "title": "A Stagflation Warning Just Hit the Stock Market. 1 Stock Better Built to Handle It, and 1 to Avoid Adding To",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNN2xlcW83dTY5SGNzXzJNWTdqcDVPMzZQQmVPOVFYX2s0dlZlOTl6TG9qZ2dFVDRSV0kxOFVxM3ZRa0Rod04xM2h0aEZHakVGOE1rZGpCeFJnVlAxVk5PTDRDWUNOVlYyMFZHQzgteUQzMEZxbzB2QlhubmlwRjIwTUJZYU9UZ2pNb05UbWNJTlFQZ0FST053Z0RaaUJTc0FfU1hMc1JTT1VIeU1YcEhhOF9IdENtOHc?oc=5",
+     "published": "2026-12-29T18:55:00.000Z"
     },
     {
-     "outlet": "Business Standard",
-     "title": "When do banks pay Rs 100/day for failed transactions? RBI rules explained",
-     "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNRVh0OHVtaGk3QU4wbFVET2Z1LXhfc2dBM3JNeDdSeU4ydkdwQTFIclhBLW1TWDdOMDlCUF9nd0JYNE1vdl8tTVBrRHlhS0NuTzdWdzdScmNveFI0dmQ1c29id1JpRUw2MXJuTHV6QVFoQVd3bFZPaEZUSXNhVnFHRlNMYU1qY2twaGF2MDg4WlY5MEFpaHlSZ0J6eHpVSzA4VHlVdTlFakswMjlReWY4OGhOWlNPTGltZFRpZDdld1R2QUt1RkdTSkRrV0tUcjdya3plRmI3TEkyUGozajZmOVBMNXg0QdIB6wFBVV95cUxNZWpsZ25nXzZRR2hDVWlMa010Vlg5aERMQzJBd0ZVaFAxQ0tJa0JZNDNOdW5LVEdUeGpNRFROaHBBTU5PZktHR29xQU5aZGU3bU9ZQVhLbC1fZDdYRmdOS2syel95aUFSOW1jS1ZOdldQT21tLTVuY3pYM20yeEJ6Z3JaRmRQdFlQdmtsNDVtZm5YN2xvRmt2NnJaWE0wRUhBUk5DLWFzRzZHeE5qZUxHRTE1N1BHdzFMc01QZkdvWkgtU3VjVzZ6YzVaRzU1S1Rid0VrQXJ6MVFxbFVkYlRvX3lYY0YtcUFpVElV?oc=5",
-     "published": "2026-12-28T07:45:57.000Z"
+     "outlet": "CNBC TV18",
+     "title": "US Stock Market Today: Dow Jones, S&P 500, Nasdaq trade flat; 10-year Treasury yield tops 5%",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxORlpidU9vZTQxUk1hcEduYzJhNnNTaVJJb1Z5MU9pNEhpZ1QwMzdMVE91OXVSM3I5cGtWVkZRWUo4dU1zcjhseHcxYThWNktIaWpZT3phcURkV3h4MGRNRmxkb1RJUnJSWDdWYktmNFd2THZCNEFCWG10Q1Qyc25nRndlSmxWN2pPWkVIRmJQN2RDaU9xeV90NXhtazI2NkFwZG9Zdk5OS3BfcFox0gGyAUFVX3lxTE5XNU9IVHZucE9nblpoSC1qZ1JyR21laXF1V0lvY0tzWjZaVG9LUXNibTZIYnJQYzdDZ3dXN3Y5SkwxUWJHcFVqMTgzQURuQU9lNGZ6QUdVTEpEV3d6QW5OZi01XzRqcnVtZm5KUFRKMlRfZjFzNE56djhFYzI1cE1KcUM4M3haNWQ3WDFfSURMQkxLZHR5NDB2aldETTkxYTJsVnRhLVBQNmJkUUZFaTU1RWc?oc=5",
+     "published": "2026-12-29T14:59:51.000Z"
     },
     {
-     "outlet": "The Daily Jagran",
-     "title": "No More Bank SMS Alerts For Payments Of ₹500 And Under? RBI's New Rules Explained",
-     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOQ0d2RUMxNnZyTl9Ia2JQUGdtLXlVQjN0Ymx4M25lR3p0UnBYSlVzRVpaNU9tWWZoUlJnM1NyWkw0ZEthcGNpZXRWZVpfbnhrb0ZZS2pZeFJXN0hqZFdBWWdzVmZIY0VBOHdUN2hfTXduVkFpMXFDZDI5amNDa0dNS0JoRVVtU1ZYY3REVUM1UV9UN2NIZ2RJbWxPX3ZTRzNCUEw2SXY4YXF2eENIQmNGajh2TkNWTlBxdUt1TnhHakFqRVlSMFY0YW1TanFhUTTSAdYBQVVfeXFMTWY4SVBSVERzWUxUMndyNUJkQmFEOG0ycjEtc2FzSnI0TXZiU0c2VkpjOUFPTmJLMm94Z2xRWjhwN0I5WjU1VFJvTFdtYi0xQmJZRnZLWmZKbjJ6Z0dnbW9pM2RtUkVGRURhN25VeG5sYW9uRkp2ZmUwMzd4cnF0WFhjb1h6bGwwcVh0YnI1NnFGSlhlMVRoRXdmb3ladkNMa1RLREY5TUZZRHVQWHVlS1prUnpoYS1kR1RqRkpmNm50VkpiQWItN1JIZk16Zm9mTjlwS0VjZw?oc=5",
-     "published": "2026-12-28T05:34:00.000Z"
+     "outlet": "24/7 Wall St.",
+     "title": "Stock Market Today: Dow, S&P 500, and Nasdaq in Focus at the Opening Bell",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNWGFTZGhseXZOU3dIWVJPbUhQQjQxT0JzSXNRYk1JTDJrNzduNG1pVEtyZnZTaVAwNWkyUlZLMk92MUJhWVFUWDVqNm1DMGZuWGpTMmZ1X1o1VWtKRHUwSVo3R1M0ejhsU242RG5GdHA5aVNEbUdBNC13Snp2WUFJdURSandyYTJrX2hyMnlJQ2N0QkRXYV80Y1NKTjJJeEh6eDRrSjFHNzR0d3lPNVpsUFQtX2piTlU?oc=5",
+     "published": "2026-12-29T14:18:00.000Z"
+    },
+    {
+     "outlet": "The Motley Fool",
+     "title": "What Is the Dow Jones Industrial Average Stock Market Index?",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4wSDFyTkJvaFo1OFNrT2xLeTdLZnVIUGRobGRXdlVKSzU4MnNDNUpRc3MtODcxVjQyYWUzUU5KbnRsMjF2cHl2LXhnZVBSMHM4YnFzSlBxRjlpMmE0UjBKbllZdXRjUExnT1ZSMzIwcw?oc=5",
+     "published": "2026-12-28T22:31:00.000Z"
+    },
+    {
+     "outlet": "MarketWise",
+     "title": "3 Stock Market Signals Investors Should Watch Heading Into 2027",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNWm1vSFRFanZwT3NWWWxraVVSdi1lN1JwR3B0Q1JnM1lDZUJ6bEFNTnRxbDFUS1FMMEQ5MWZzWV96akFuck13SE1WTTJ3NHZlYzNQVGQ2SDRiSTBCSC1tU1hrdmFaeHY2MVFueWRiZTZsWHB4ejF4Y25xRVhPZlJNWU9yUlg5SUx1TmJhSXBvYzlDa2hCWTE4XzM5a0d3X0EyNHlHaXE3dXo?oc=5",
+     "published": "2026-12-28T20:00:00.000Z"
+    },
+    {
+     "outlet": "Investor's Business Daily",
+     "title": "Stock Market Today: Stock Market News And Analysis",
+     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE8zdGl1MmxTM2JJa2pLNlFSWVhuZUd1ekRIeVpDcGVqckVJcloxaWlnRHJ3b0hqb291NXk4dlo0SmRQNlhDaGpubDh6ZWNTUHZiYVhjOVJINUxSYXE0NHRiNVE2OW51R2h4N1daaXRIdzVBR1UxT0g4?oc=5",
+     "published": "2026-12-28T15:40:00.000Z"
+    },
+    {
+     "outlet": "CBS News",
+     "title": "Stock market sinks after U.S. airstrikes against Cuba",
+     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5qLTdYMFlMSk1pN1RfZlhFRFZmaFg0b2pKaE9RZkg2dFBnQkJtTjlwUWROdTZ0TnJDRWNRZmIxZjlsT2Z3Ylg4UWtjNWVTdDlqWTNGTFc3WEs2Ujk4dFMxbDAwM1dPb1dVbjFIai1FcFBfVXc0LUFhUWNnUzNVQQ?oc=5",
+     "published": "2026-12-28T13:50:00.000Z"
+    },
+    {
+     "outlet": "investingLive",
+     "title": "European stock market open: A cautious start to the final trading week of the year",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPTTJodnZaWUtGTVpmRHhHLXhhM1RNaU4tbWlzaDBwVTZFcGZVd3BCaHZtV3RHUmVrZ1lhMElkaWNEUkFHaXpNdEQ4RVhWQ2tVYXlxUGFJM1VSVF9qckdRWVc3V21JNGVDX1JmQ3Blc3lqWEhTUTA4dFhzWkxLTVBoTmUtSFkyZW1EQUpvX3l5bzQ5QnRUd2ZyTlJHYVJZOGFBcTFiYVZGOHJ5bjB6Q2ZOaUV6RHMxdw?oc=5",
+     "published": "2026-12-28T08:27:10.000Z"
+    }
+   ],
+   "is_bubble_candidate": false
+  },
+  {
+   "id": "s-2026-12-30-c246",
+   "headline": "The Trade Desk faces falling share prices as digital ad guidance turns cautious on 29 Dec",
+   "one_liner": "Kalkine reported on 29 Dec that The Trade Desk faces falling share prices as guidance turns cautious.",
+   "tldr": "Kalkine reported on 29 Dec that The Trade Desk faces falling share prices as guidance turns cautious.",
+   "dek": "Kalkine reports that The Trade Desk faces downward stock pressure as guidance turns cautious. This shift affects programmatic ad tech valuations across the sector.",
+   "what_happened": [
+    {
+     "text": "Kalkine reported on 29 Dec that The Trade Desk faces falling share prices as guidance turns cautious.",
+     "cites": [
+      1
+     ]
+    }
+   ],
+   "bullets": [
+    {
+     "text": "Kalkine reported on 29 Dec that The Trade Desk faces falling share prices as guidance turns cautious.",
+     "cites": [
+      1
+     ]
+    }
+   ],
+   "numbers": [
+    {
+     "value": "29 Dec 2026",
+     "label": "Report date"
+    }
+   ],
+   "context": "Digital advertising firms face changing market valuations as financial analysts review quarterly guidance numbers across programmatic ad tech platforms.",
+   "before": "The Trade Desk traded alongside other digital advertising firms while market participants weighed growth forecasts.",
+   "watch_next": null,
+   "timeline": [
+    {
+     "date": "29 Dec 2026",
+     "text": "Kalkine published a report on falling valuations for The Trade Desk.",
+     "cites": [
+      1
+     ]
+    }
+   ],
+   "sides": [],
+   "perspectives": [
+    {
+     "stance": "nuanced",
+     "who": "Kalkine",
+     "text": "The Trade Desk shares could keep falling as guidance turns cautious.",
+     "cite": 1
+    }
+   ],
+   "terms": [
+    {
+     "term": "Guidance",
+     "meaning": "Company projections of future revenue and earnings provided to investors."
+    }
+   ],
+   "opinion_cites": [
+    1
+   ],
+   "trend": "new",
+   "why": {
+    "ceo": "Lower sector valuations signal tighter budgets across programmatic ad tech partners. Audit current publisher yield commitments and platform exposure this week.",
+    "sales": "Cautious guidance alters agency spending forecasts in programmatic channels. Review upcoming campaign allocations with major media buyers today.",
+    "cfo": "Valuation shifts in programmatic ad tech affect borrowing terms and capital allocation. Recalculate working capital buffers against softer market multiples."
+   },
+   "topic": "Competitors",
+   "iab": "Business and Finance",
+   "importance": 55,
+   "relevance": {
+    "ceo": 60,
+    "sales": 40,
+    "cfo": 70
+   },
+   "novelty": 100,
+   "day": 1,
+   "new_today": null,
+   "consensus": "single-source",
+   "consensus_note": "Analysts note cautious guidance across digital ad names.",
+   "entities": [
+    "The Trade Desk",
+    "Kalkine"
+   ],
+   "sentiment": "negative",
+   "so_what": {
+    "ceo": "Programmatic ad tech valuations contract as market guidance turns cautious.",
+    "sales": "Agency clients tighten digital ad spend expectations following sector guidance revisions.",
+    "cfo": "Sector-wide multiple contraction impacts overall digital advertising valuation benchmarks."
+   },
+   "ask_team": {
+    "ceo": "How does The Trade Desk's valuation drop impact our programmatic ad tech pricing discussions?",
+    "sales": "Which agency partners are adjusting their programmatic ad budgets following the 29 Dec guidance reports?",
+    "cfo": "What is our exposure to market multiple contractions in programmatic ad tech?"
+   },
+   "outlet_count": 1,
+   "article_count": 2,
+   "sources": [
+    {
+     "outlet": "Kalkine",
+     "title": "Could The Trade Desk (NASDAQ:TTD), QXO (NYSE:QXO) and Zillow (NASDAQ:Z) Keep Falling as Guidance Turns Cautious?",
+     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNT25kbGVaVFVNWjU1dm1WMThTUTFNdjNVS2cwVUgzcmF1eWJQZ2d5blBJOG1VTFV1VkpwLXlLN0NVZElGemRDYlR1RVpzR1Z0aFJoczlvdlpOdzRSaUhoYkNtZXF4N1p5VHh0c3FlOGgwRUswODd4ZU5NN2RSMHVOdzhCa0dPT1FEc1QxSmZ4MEZ3WHNoX3FTa09LSWFvM0VWSDRRTl9xRXRwMlpscFVoTDEtQ29vMHNkMlJlLVViTHdSSEE5V1oxNTZXa19pWjZHWTFmUE5ENTEtQQ?oc=5",
+     "published": "2026-12-29T17:41:00.000Z"
+    }
+   ],
+   "is_bubble_candidate": false
+  },
+  {
+   "id": "s-2026-12-30-c677",
+   "headline": "Dunnes Stores suffers a cyberattack on 29 Dec as the Data Protection Commission investigates",
+   "one_liner": "The Irish Independent reported on 29 Dec that Dunnes Stores suffered a cyberattack under Data Protection Commission investigation.",
+   "tldr": "The Irish Independent reported on 29 Dec that Dunnes Stores suffered a cyberattack under Data Protection Commission investigation.",
+   "dek": "The Irish Independent reports that Dunnes Stores suffered a cyberattack, prompting a Data Protection Commission investigation. This incident accelerates enterprise focus on data security guardrails.",
+   "what_happened": [
+    {
+     "text": "The Irish Independent reported on 29 Dec that Dunnes Stores suffered a cyberattack.",
+     "cites": [
+      3
+     ]
+    },
+    {
+     "text": "The Data Protection Commission launched an investigation into the Dunnes Stores cyberattack on 29 Dec.",
+     "cites": [
+      3
+     ]
+    }
+   ],
+   "bullets": [
+    {
+     "text": "The Irish Independent reported on 29 Dec that Dunnes Stores suffered a cyberattack.",
+     "cites": [
+      3
+     ]
+    },
+    {
+     "text": "The Data Protection Commission launched an investigation into the Dunnes Stores cyberattack on 29 Dec.",
+     "cites": [
+      3
+     ]
+    }
+   ],
+   "numbers": [
+    {
+     "value": "29 Dec 2026",
+     "label": "Investigation date"
+    }
+   ],
+   "context": "Data protection watchdogs monitor commercial data handling practices amid rising cybersecurity incidents across retail and enterprise networks.",
+   "before": "Enterprise security markets prioritized AI guardrails and agent authorization heading into 2027.",
+   "watch_next": "Track the Data Protection Commission findings on the Dunnes Stores security breach.",
+   "timeline": [
+    {
+     "date": "29 Dec 2026",
+     "text": "Dunnes Stores suffered a cyberattack and the Data Protection Commission launched an investigation.",
+     "cites": [
+      3
+     ]
+    }
+   ],
+   "sides": [],
+   "perspectives": [
+    {
+     "stance": "nuanced",
+     "who": "Irish Independent",
+     "text": "Dunnes Stores became the latest entity to suffer from a cyberattack.",
+     "cite": 3
+    }
+   ],
+   "terms": [
+    {
+     "term": "Data Protection Commission",
+     "meaning": "Statutory body responsible for upholding data privacy and security regulations."
+    }
+   ],
+   "opinion_cites": [],
+   "trend": "rising",
+   "why": {
+    "ceo": "Data breaches trigger immediate regulatory enforcement that affects publisher network data flows. Audit data collection practices across publisher monetization assets today.",
+    "sales": "Publishers face heightened compliance pressure following retail data breaches. Reassure publisher clients regarding data security standards across contextual display ads.",
+    "cfo": "Regulatory investigations increase liabilities related to data processing compliance. Review legal indemnity clauses for publisher network agreements."
+   },
+   "topic": "Privacy",
+   "iab": "Law, Gov & Politics",
+   "importance": 30,
+   "relevance": {
+    "ceo": 20,
+    "sales": 10,
+    "cfo": 20
+   },
+   "novelty": 100,
+   "day": 1,
+   "new_today": null,
+   "consensus": "consistent",
+   "consensus_note": "Reporting confirms the Dunnes Stores breach and regulatory investigation.",
+   "entities": [
+    "Dunnes Stores",
+    "Data Protection Commission",
+    "Irish Independent"
+   ],
+   "sentiment": "negative",
+   "so_what": {
+    "ceo": "Regulatory scrutiny over data protection impacts publisher network data handling practices.",
+    "sales": "Publisher clients demand stricter data compliance assurances across contextual display ads.",
+    "cfo": "Regulatory fines and security remediation costs increase compliance overhead for the publisher network."
+   },
+   "ask_team": {
+    "ceo": "What changes must we make to publisher network data processing following the Dunnes Stores investigation?",
+    "sales": "Are publisher clients asking about data protection compliance in contextual display ads?",
+    "cfo": "What financial reserves do we hold for regulatory compliance reviews in our publisher network?"
+   },
+   "outlet_count": 10,
+   "article_count": 13,
+   "sources": [
+    {
+     "outlet": "Technology For You",
+     "title": "AI Security Market Accelerates as Guardrails, Agent Authorization, and Data Protection Become Enterprise Priorities",
+     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPZ1M1TjRoUzc1TWF6bF9taUpWaTJGUDEyMmdlV3lHZGRZdE9iTXp5d2xCU2hLUlFBTHNUT0NsTHV0ekxCYlVKelJjMkFJN0pzVXJYQmVtZmVjaTc0MmN2Wk9ycktBck8yTnE2VnBfa1lNeGVINVJBU1FjSTF1d2IyUHg0T1VJMGVVZjJfd1VlbDloeEZBLTN1U3IzTl9CM3R6SFpYanNzRzlWbWVFelQwNHVLRGkzdGJuVWpkdkduNExTeTE4V1F3UDB2OXIxZTUzd3pVMW8tc3Mzc3dnT0NlRA?oc=5",
+     "published": "2026-12-29T19:20:49.000Z"
+    },
+    {
+     "outlet": "TechTarget",
+     "title": "3 data protection and identity security predictions for 2027",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPQWxMcmpaTmxjN3paVWlhbWZSVW1mZnhYeHkyd1BmYThnOG1uZkxqX2JFekYwUUR5aG9FTURxS0Nrb2dlTS1GZl9xd20td3VoMS1ycXJLQTY1ZEFWY2ltTURoQkJnbk9lTXl0d054aDNfRDhkYVZUUGIzYzJiVWpkcWJaSmhGZnlMRWtNMzhXSzRKbVhXZUducHFvYmZaUnoyWEE?oc=5",
+     "published": "2026-12-29T18:06:27.000Z"
+    },
+    {
+     "outlet": "Irish Independent",
+     "title": "Dunnes Stores become latest to suffer from cyberattack as Data Protection Commission launch investigation",
+     "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxObTJMQV8wTU1uQXdIN3p5SkhDRXFDU291bU9IWUQ5SzFCc0xZbEZpNEV4Qm9HRkowZnFTc0xjOFNONHF1MUs3TXBZdUt4SlMwbGRzSWZqRGJlbEExTi1WcEdKVjVLMk1QYU1KWTZ0ME9LcG1rQjlMcU8zdDRUVjlCM3Z4djg1THBJZEtVNWhlWUpVbVpEQnJoemJGOWVFR1ZOVzNfX3BEQnlIUWpmMGNqS3JxQS10VUs4MzE2QXpmam92Rm13dmR2ZlJ6LTVzdGQxSXI5UnE2djBqLWx3S0l4ck5kNUVlOU9ZcU15YndTS3RVZw?oc=5",
+     "published": "2026-12-29T16:36:29.000Z"
+    },
+    {
+     "outlet": "PPC Land",
+     "title": "Data protection authority",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBlanRoVzRhdzFma0tUa0JkcVNvZ3M0TzlId2tLWkxuc2NDNUk3eUptY3pBdDAzQmg1NzA1ZDhPLWRlMzBCWXhXbHFqWlVGVktkeE9Qam13?oc=5",
+     "published": "2026-12-29T14:57:51.000Z"
+    },
+    {
+     "outlet": "ByteStart",
+     "title": "Data protection for the self-employed – what you need to know",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5KSThCcTFZNEM2NFRFTlhDZ2NWUmxNMm9PaENjTTJKTG11LTM2V2lHYTJCcV9ZUTRsQWc2cFZ0ZjMwcG5OV051Q05RSHJQT1dQOW9kZjJqZ1B4djhDZ3JTbkFCeVNYYlAySnVtQnh3?oc=5",
+     "published": "2026-12-29T12:40:00.000Z"
+    },
+    {
+     "outlet": "todoalicante.es",
+     "title": "Spanish data protection watchdog admits it cannot ban sale of AI smart glasses with cameras",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNckxFZnVoaVZsZHlkdVR4Q2ZFbVhlbEYtRHBQbHRaVmZGMUlrMWRudDhmSGhEWFZmSmZQLXRmakxOU2lCUVBNZHFBbU9WTXR2Nm5LdXhsTHNWMGl4MFZDMHdESHpwVEZNRjZ2Y3czRDFEc0NtTlN6R3FELWp5T3FBRk43bUpfa0xCQnNCS1FhZmg0Mmt1RmfSAZsBQVVfeXFMTnlYaFhpdWwzTk1HN3ZaNkZxWkVOLS1Gc1g0QzlVY2kwR3ZYQ05TcjI2MlJTRDAzY001TkhXeDNfdThTalZud3NIVHM3Smp5MkxsbVJDcEdaMTNzajFCbF9LZkFwYlhsUmV5N0p6T0Y2dU5rdkwyOWQwRndjaG9vSTZyNXFJaVdNMFZxdVBJYjdlTTZFdDBjN3gtdE0?oc=5",
+     "published": "2026-12-29T11:30:36.000Z"
+    },
+    {
+     "outlet": "The 420.in",
+     "title": "Home Security Cameras and Commercial CCTV Face Uncertainty Under India's Data Protection Law",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBaTDVPMjg4MFd1djlQS3NjaUFKZVAyYXNsUlROM0dXSDRJNWdTNDBKM0dSM1RWcjktWVphOHBuYl9zOWtvMWlhQVFlX0h4Qk5obS0zSnlvdnhMZWdybjBJVExpbUNpdXp6MThucXFNMA?oc=5",
+     "published": "2026-12-29T11:17:41.000Z"
+    },
+    {
+     "outlet": "Live Law",
+     "title": "Where India's Data Protection Law Falls Short On CCTV Processing",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQSEpWNHE3ajU5bkMxY2VDN3RUaV9JVHBYUk9oWnRoZUFLMWlUdHdwcHh6bkQxV1RfWlZmZy1rUW0xYi1OOUxVdjRqTUpublVGVnJEXzZWa2EwUzZ2dHBtSE05VVc4WFlybXJweFVEaURHNGlsTDNDMDNnYnNTVmhQZVVtQTNUZUs1MXBCamFndEZYb2JhNkd3?oc=5",
+     "published": "2026-12-29T09:30:25.000Z"
     }
    ],
    "is_bubble_candidate": true
