@@ -95,28 +95,23 @@
  },
  {
   "id": "s-2026-12-09-c659",
-  "headline": "The Federal Reserve raises interest rates by 25 basis points and signals two 2027 hikes",
-  "tldr": "The Federal Reserve raised interest rates by 25 basis points and signaled two hikes for 2027.",
+  "headline": "Federal Reserve signals further interest rate hikes in 2027 as inflation persists",
+  "tldr": "The Federal Reserve signals further interest rate hikes in 2027, citing persistent inflation risks.",
   "terms": [
-   "raises_interest",
-   "raises",
-   "reserve_raises",
-   "rates",
    "interest_rates",
+   "rates",
    "federal_reserve",
    "interest",
-   "yen_recover",
-   "recover_boj",
-   "boj_raises",
+   "reserve",
    "federal",
-   "reserve"
+   "inflation_interest",
+   "inflation",
+   "reserve_test",
+   "test_inflation",
+   "rates_jobs",
+   "reserve_raises"
   ],
   "events": [
-   {
-    "date": "20 Dec",
-    "text": "Federal Reserve officials confirm two additional rate hikes for 2027 following the December increase.",
-    "cites": []
-   },
    {
     "date": "21 Dec",
     "text": "Federal Reserve confirms two rate hikes for 2027 following the December increase.",
@@ -141,13 +136,14 @@
     "date": "28 Dec",
     "text": "Reports confirmed persistent inflation drove the December rate action.",
     "cites": []
+   },
+   {
+    "date": "31 Dec",
+    "text": "Federal Reserve meeting minutes point to more and potentially faster rate hikes as inflation progress stalls.",
+    "cites": []
    }
   ],
   "outlets": [
-   {
-    "date": "2026-12-18",
-    "n": 10
-   },
    {
     "date": "2026-12-20",
     "n": 4
@@ -171,6 +167,10 @@
    {
     "date": "2026-12-28",
     "n": 3
+   },
+   {
+    "date": "2026-12-31",
+    "n": 36
    }
   ],
   "dates": [
@@ -185,10 +185,11 @@
    "2026-12-23",
    "2026-12-26",
    "2026-12-27",
-   "2026-12-28"
+   "2026-12-28",
+   "2026-12-31"
   ],
   "first_seen": "2026-12-09",
-  "last_seen": "2026-12-28"
+  "last_seen": "2026-12-31"
  },
  {
   "id": "s-2026-12-11-c700",
@@ -360,100 +361,6 @@
   ],
   "first_seen": "2026-12-15",
   "last_seen": "2026-12-17"
- },
- {
-  "id": "s-2026-12-15-c547",
-  "headline": "Brands test ChatGPT ad performance against Google Search benchmarks in early trials",
-  "tldr": "Campaign Asia reports brands testing ChatGPT ad performance against Google Search benchmarks on 15 Dec 2026.",
-  "terms": [
-   "ads_versus",
-   "versus_google",
-   "search_early",
-   "early_tests",
-   "tests_reveal",
-   "google_search",
-   "versus",
-   "reveal",
-   "chatgpt_ads",
-   "tests",
-   "early",
-   "search"
-  ],
-  "events": [
-   {
-    "date": "15 Dec",
-    "text": "Campaign Asia reports brands are testing ChatGPT ad performance against Google Search benchmarks as of 15 Dec.",
-    "cites": []
-   },
-   {
-    "date": "16 Dec",
-    "text": "Campaign Asia documents early brand tests comparing conversational AI ad performance directly against Google Search benchmarks.",
-    "cites": []
-   }
-  ],
-  "outlets": [
-   {
-    "date": "2026-12-15",
-    "n": 1
-   },
-   {
-    "date": "2026-12-16",
-    "n": 1
-   }
-  ],
-  "dates": [
-   "2026-12-15",
-   "2026-12-16"
-  ],
-  "first_seen": "2026-12-15",
-  "last_seen": "2026-12-16"
- },
- {
-  "id": "s-2026-12-15-c86",
-  "headline": "Microsoft ad privacy lead warns third-party cookies remain shaky for advertisers",
-  "tldr": "Microsoft's ad privacy lead evaluates third-party cookie reliability on 15 Dec 2026.",
-  "terms": [
-   "cookies_shaky",
-   "shaky_best",
-   "best_times",
-   "times_microsoft",
-   "microsoft_privacy",
-   "privacy_lead",
-   "shaky",
-   "cookies",
-   "best",
-   "lead",
-   "privacy",
-   "times"
-  ],
-  "events": [
-   {
-    "date": "15 Dec",
-    "text": "Microsoft's ad privacy lead evaluates third-party cookie reliability on 15 Dec.",
-    "cites": []
-   },
-   {
-    "date": "16 Dec",
-    "text": "Microsoft's ad privacy lead explicitly highlights the ongoing unreliability of third-party cookies for digital advertising.",
-    "cites": []
-   }
-  ],
-  "outlets": [
-   {
-    "date": "2026-12-15",
-    "n": 1
-   },
-   {
-    "date": "2026-12-16",
-    "n": 1
-   }
-  ],
-  "dates": [
-   "2026-12-15",
-   "2026-12-16"
-  ],
-  "first_seen": "2026-12-15",
-  "last_seen": "2026-12-16"
  },
  {
   "id": "s-2026-12-15-c843",
@@ -771,80 +678,6 @@
   "last_seen": "2026-12-19"
  },
  {
-  "id": "s-2026-12-16-c309",
-  "headline": "Bing Search tests sponsored ads with images across multiple positions on 15 Dec",
-  "tldr": "Bing Search tests image-based sponsored ads in multiple page positions on 15 Dec.",
-  "terms": [
-   "bing_search",
-   "search_tests",
-   "tests_sponsored",
-   "sponsored_ads",
-   "ads_images",
-   "images_above",
-   "above_below",
-   "below_right",
-   "right_ads",
-   "ads",
-   "sponsored",
-   "images"
-  ],
-  "events": [
-   {
-    "date": "16 Dec",
-    "text": "Bing Search tests image-based sponsored ads in multiple page positions on 15 Dec.",
-    "cites": []
-   }
-  ],
-  "outlets": [
-   {
-    "date": "2026-12-16",
-    "n": 1
-   }
-  ],
-  "dates": [
-   "2026-12-16"
-  ],
-  "first_seen": "2026-12-16",
-  "last_seen": "2026-12-16"
- },
- {
-  "id": "s-2026-12-16-c453",
-  "headline": "Google launches Search Profiles worldwide and updates Search Console API on 15 Dec",
-  "tldr": "Google launches Search Profiles globally and updates Search Console API traffic reporting on 15 Dec.",
-  "terms": [
-   "search_console",
-   "google_search",
-   "search",
-   "console",
-   "console_api",
-   "api_now",
-   "now_mode",
-   "mode_overviews",
-   "overviews_traffic",
-   "traffic_pull",
-   "search_profiles",
-   "profiles_worldwide"
-  ],
-  "events": [
-   {
-    "date": "16 Dec",
-    "text": "Google launches Search Profiles globally and updates Search Console API traffic reporting on 15 Dec.",
-    "cites": []
-   }
-  ],
-  "outlets": [
-   {
-    "date": "2026-12-16",
-    "n": 2
-   }
-  ],
-  "dates": [
-   "2026-12-16"
-  ],
-  "first_seen": "2026-12-16",
-  "last_seen": "2026-12-16"
- },
- {
   "id": "s-2026-12-16-c22",
   "headline": "DoubleVerify adds podcast brand suitability controls across four platforms on 16 Dec 2026",
   "tldr": "DoubleVerify launched podcast brand suitability controls for AdsWizz, SiriusXM Media, Audacy, and Spotify on 16 Dec 2026.",
@@ -890,43 +723,6 @@
   ],
   "first_seen": "2026-12-16",
   "last_seen": "2026-12-17"
- },
- {
-  "id": "s-2026-12-16-c127",
-  "headline": "Retail media networks expand beyond ecommerce sites to connect advertising across multi-channel environments",
-  "tldr": "Retail media networks expand beyond ecommerce on 14 Dec 2026 to connect advertising across channels.",
-  "terms": [
-   "media_networks",
-   "networks_expanding",
-   "expanding_beyond",
-   "beyond_ecommerce",
-   "ecommerce_connect",
-   "connect_advertising",
-   "advertising_across",
-   "across_channels",
-   "ecommerce",
-   "connect",
-   "retail_media",
-   "networks"
-  ],
-  "events": [
-   {
-    "date": "16 Dec",
-    "text": "Retail media networks expand beyond ecommerce on 14 Dec 2026 to connect advertising across channels.",
-    "cites": []
-   }
-  ],
-  "outlets": [
-   {
-    "date": "2026-12-16",
-    "n": 1
-   }
-  ],
-  "dates": [
-   "2026-12-16"
-  ],
-  "first_seen": "2026-12-16",
-  "last_seen": "2026-12-16"
  },
  {
   "id": "s-2026-12-16-c55",
@@ -994,80 +790,6 @@
   ],
   "first_seen": "2026-12-16",
   "last_seen": "2026-12-19"
- },
- {
-  "id": "s-2026-12-16-c338",
-  "headline": "Jefferies raises AppLovin price target to USD 600 as the stock rises past Culper short",
-  "tldr": "Jefferies raises AppLovin stock price target to USD 600 on 15 December 2026.",
-  "terms": [
-   "applovin_stock",
-   "applovin",
-   "stock",
-   "stock_expensive",
-   "expensive_looks",
-   "stock_rose",
-   "rose_culper",
-   "culper_short",
-   "stock_jefferies",
-   "jefferies_raises",
-   "target_usd",
-   "expensive"
-  ],
-  "events": [
-   {
-    "date": "16 Dec",
-    "text": "Jefferies raises AppLovin stock price target to USD 600 on 15 December 2026.",
-    "cites": []
-   }
-  ],
-  "outlets": [
-   {
-    "date": "2026-12-16",
-    "n": 3
-   }
-  ],
-  "dates": [
-   "2026-12-16"
-  ],
-  "first_seen": "2026-12-16",
-  "last_seen": "2026-12-16"
- },
- {
-  "id": "s-2026-12-16-c442",
-  "headline": "Maharashtra FDA registers cases against Shah Rukh Khan, Ajay Devgn, and Tiger Shroff over Vimal ads",
-  "tldr": "Maharashtra FDA registers cases against Shah Rukh Khan, Ajay Devgn, and Tiger Shroff on 15 December 2026.",
-  "terms": [
-   "ajay_devgn",
-   "devgn_tiger",
-   "tiger_shroff",
-   "ajay",
-   "devgn",
-   "tiger",
-   "fda",
-   "srk_ajay",
-   "shroff",
-   "srk",
-   "vimal_ads",
-   "maharashtra_fda"
-  ],
-  "events": [
-   {
-    "date": "16 Dec",
-    "text": "Maharashtra FDA registers cases against Shah Rukh Khan, Ajay Devgn, and Tiger Shroff on 15 December 2026.",
-    "cites": []
-   }
-  ],
-  "outlets": [
-   {
-    "date": "2026-12-16",
-    "n": 4
-   }
-  ],
-  "dates": [
-   "2026-12-16"
-  ],
-  "first_seen": "2026-12-16",
-  "last_seen": "2026-12-16"
  },
  {
   "id": "s-2026-12-17-c89",
@@ -8700,16 +8422,21 @@
  },
  {
   "id": "s-2026-12-26-c23",
-  "headline": "AppLovin shares rise 1.8 percent on 25 Dec 2026 on investor artificial intelligence focus",
-  "tldr": "AppLovin shares rose 1.8 percent on 25 Dec 2026 amid investor focus on AI ad growth.",
+  "headline": "AppLovin earns 2.7x per app install on 29 Dec 2026 as artificial intelligence drives attention",
+  "tldr": "AppLovin earns 2.7x as much per app install as in 2024 according to FourWeekMBA data on 29 Dec 2026.",
   "terms": [
    "applovin_app",
    "app",
-   "applovin",
    "app_back",
    "back_spotlight",
-   "spotlight",
-   "back"
+   "spotlight_driving",
+   "driving_attention",
+   "applovin",
+   "app_earns",
+   "earns_2.7x",
+   "2.7x_much",
+   "much_app",
+   "app_install"
   ],
   "events": [
    {
@@ -8726,6 +8453,11 @@
     "date": "28 Dec",
     "text": "Simply Wall St published an analysis on AppLovin stock drivers on 27 Dec 2026.",
     "cites": []
+   },
+   {
+    "date": "31 Dec",
+    "text": "FourWeekMBA reported on 29 Dec 2026 that AppLovin earns 2.7x as much per app install as in 2024.",
+    "cites": []
    }
   ],
   "outlets": [
@@ -8740,15 +8472,20 @@
    {
     "date": "2026-12-28",
     "n": 2
+   },
+   {
+    "date": "2026-12-31",
+    "n": 2
    }
   ],
   "dates": [
    "2026-12-26",
    "2026-12-27",
-   "2026-12-28"
+   "2026-12-28",
+   "2026-12-31"
   ],
   "first_seen": "2026-12-26",
-  "last_seen": "2026-12-28"
+  "last_seen": "2026-12-31"
  },
  {
   "id": "s-2026-12-26-c507",
@@ -11137,26 +10874,31 @@
  },
  {
   "id": "s-2026-12-30-c219",
-  "headline": "US measurement data shows more than half of YouTube Connected TV ads play to empty rooms",
-  "tldr": "US measurement data shows over half of YouTube Connected TV ads play to empty rooms.",
+  "headline": "Viant measurement data shows over half of YouTube connected TV ads play to empty rooms",
+  "tldr": "Viant states that over half of YouTube connected TV ads play to empty rooms on 30 Dec 2026.",
   "terms": [
-   "ads_play",
-   "play_empty",
-   "empty",
-   "half",
-   "play",
-   "youtube",
    "half_youtube",
    "youtube_ads",
+   "ads_play",
+   "half",
+   "youtube",
+   "play",
+   "play_empty",
    "empty_room",
    "room_rival",
    "rival_meter",
-   "ads"
+   "ads",
+   "viant_half"
   ],
   "events": [
    {
     "date": "30 Dec",
     "text": "US measurement data shows over half of YouTube Connected TV ads play to empty rooms.",
+    "cites": []
+   },
+   {
+    "date": "31 Dec",
+    "text": "Viant published measurement data on 30 Dec 2026 stating half of YouTube connected TV ads play to empty rooms.",
     "cites": []
    }
   ],
@@ -11164,13 +10906,18 @@
    {
     "date": "2026-12-30",
     "n": 2
+   },
+   {
+    "date": "2026-12-31",
+    "n": 2
    }
   ],
   "dates": [
-   "2026-12-30"
+   "2026-12-30",
+   "2026-12-31"
   ],
   "first_seen": "2026-12-30",
-  "last_seen": "2026-12-30"
+  "last_seen": "2026-12-31"
  },
  {
   "id": "s-2026-12-30-c220",
@@ -11433,26 +11180,31 @@
  },
  {
   "id": "s-2026-12-30-c464",
-  "headline": "OpenAI plans ads in ChatGPT by 2027 to cover free tier costs, FT reports",
-  "tldr": "OpenAI expects ads to cover free ChatGPT user costs in 2027.",
+  "headline": "OpenAI plans advertisements in ChatGPT by 2027 to cover free tier costs",
+  "tldr": "OpenAI plans to introduce ads in ChatGPT by 2027 to cover free tier user costs.",
   "terms": [
+   "openai_expects",
+   "expects_ads",
    "ads_cover",
+   "cover_cost",
+   "cost_free",
    "free_chatgpt",
    "chatgpt_users",
    "cover",
+   "expects",
+   "cost",
    "free",
-   "chatgpt",
-   "users",
-   "openai",
-   "openai_counts",
-   "counts_ads",
-   "cover_free",
-   "openai_expects"
+   "chatgpt"
   ],
   "events": [
    {
     "date": "30 Dec",
     "text": "OpenAI expects ads to cover free ChatGPT user costs in 2027.",
+    "cites": []
+   },
+   {
+    "date": "31 Dec",
+    "text": "Financial Times reports clarify OpenAI's timeline and commercial intent for ad integration in ChatGPT by 2027.",
     "cites": []
    }
   ],
@@ -11460,13 +11212,18 @@
    {
     "date": "2026-12-30",
     "n": 2
+   },
+   {
+    "date": "2026-12-31",
+    "n": 1
    }
   ],
   "dates": [
-   "2026-12-30"
+   "2026-12-30",
+   "2026-12-31"
   ],
   "first_seen": "2026-12-30",
-  "last_seen": "2026-12-30"
+  "last_seen": "2026-12-31"
  },
  {
   "id": "s-2026-12-30-c1",
@@ -11692,26 +11449,31 @@
  },
  {
   "id": "s-2026-12-30-c213",
-  "headline": "Equities close lower as artificial intelligence trade jitters and rising bond yields sap risk appetite",
-  "tldr": "Equities end lower as artificial intelligence worries and rising bond yields reduce risk appetite.",
+  "headline": "Equities Close Lower as Artificial Intelligence Trade Jitters and Rising Bond Yields Sap Risk Appetite",
+  "tldr": "Equities close lower on 30 Dec 2026 as artificial intelligence worries and rising bond yields reduce risk appetite.",
   "terms": [
-   "risk_appetite",
    "rising_yields",
-   "appetite",
    "worries_rising",
    "rising",
+   "risk_appetite",
+   "yields",
+   "appetite",
+   "worries",
    "risk",
    "lower",
    "wall",
-   "yields",
-   "wall_street",
-   "worries",
-   "street"
+   "equities_end",
+   "end_lower"
   ],
   "events": [
    {
     "date": "30 Dec",
     "text": "Equities end lower as artificial intelligence worries and rising bond yields reduce risk appetite.",
+    "cites": []
+   },
+   {
+    "date": "31 Dec",
+    "text": "Wall Street closes lower as artificial intelligence trade jitters and rising bond yields sap risk appetite.",
     "cites": []
    }
   ],
@@ -11719,13 +11481,18 @@
    {
     "date": "2026-12-30",
     "n": 2
+   },
+   {
+    "date": "2026-12-31",
+    "n": 2
    }
   ],
   "dates": [
-   "2026-12-30"
+   "2026-12-30",
+   "2026-12-31"
   ],
   "first_seen": "2026-12-30",
-  "last_seen": "2026-12-30"
+  "last_seen": "2026-12-31"
  },
  {
   "id": "s-2026-12-30-c77",
@@ -11763,5 +11530,335 @@
   ],
   "first_seen": "2026-12-30",
   "last_seen": "2026-12-30"
+ },
+ {
+  "id": "s-2026-12-31-c517",
+  "headline": "OpenAI launches search engine prototype to compete directly with Google",
+  "tldr": "OpenAI releases a search engine prototype to challenge Google's market position.",
+  "terms": [
+   "openai_goes",
+   "goes_google",
+   "google_search",
+   "search_engine",
+   "engine_prototype",
+   "prototype",
+   "goes",
+   "engine",
+   "search",
+   "openai",
+   "google"
+  ],
+  "events": [
+   {
+    "date": "31 Dec",
+    "text": "OpenAI releases a search engine prototype to challenge Google's market position.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-31",
+    "n": 1
+   }
+  ],
+  "dates": [
+   "2026-12-31"
+  ],
+  "first_seen": "2026-12-31",
+  "last_seen": "2026-12-31"
+ },
+ {
+  "id": "s-2026-12-31-c422",
+  "headline": "OpenAI unveils ChatGPT for marketing ahead of reported initial public offering",
+  "tldr": "OpenAI unveils ChatGPT for marketing ahead of a reported initial public offering.",
+  "terms": [
+   "openai_unveils",
+   "unveils_chatgpt",
+   "chatgpt_marketing",
+   "marketing_ahead",
+   "ahead_ipo",
+   "unveils",
+   "ipo",
+   "ahead",
+   "chatgpt",
+   "openai",
+   "marketing"
+  ],
+  "events": [
+   {
+    "date": "31 Dec",
+    "text": "OpenAI unveils ChatGPT for marketing ahead of a reported initial public offering.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-31",
+    "n": 1
+   }
+  ],
+  "dates": [
+   "2026-12-31"
+  ],
+  "first_seen": "2026-12-31",
+  "last_seen": "2026-12-31"
+ },
+ {
+  "id": "s-2026-12-31-c574",
+  "headline": "Mozilla targets $800M after EU DMA choice screens add 8 million Firefox users",
+  "tldr": "Mozilla adds 8 million Firefox users through EU DMA choice screens and targets $800 million.",
+  "terms": [
+   "million_users",
+   "firefox",
+   "million",
+   "users",
+   "mozilla",
+   "$800_million",
+   "dma",
+   "$800",
+   "firefox_gained",
+   "gained_million",
+   "firefox_million",
+   "firefox_gains"
+  ],
+  "events": [
+   {
+    "date": "31 Dec",
+    "text": "Mozilla adds 8 million Firefox users through EU DMA choice screens and targets $800 million.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-31",
+    "n": 9
+   }
+  ],
+  "dates": [
+   "2026-12-31"
+  ],
+  "first_seen": "2026-12-31",
+  "last_seen": "2026-12-31"
+ },
+ {
+  "id": "s-2026-12-31-c423",
+  "headline": "Oracle arranges up to $15.7 billion from Broadcom to purchase OpenAI chips",
+  "tldr": "Oracle arranges up to $15.7 billion from Broadcom to purchase chips for OpenAI.",
+  "terms": [
+   "openai_chips",
+   "oracle",
+   "chips",
+   "openai",
+   "broadcom",
+   "oracle_reportedly",
+   "broadcom_buy",
+   "buy_openai",
+   "billion_broadcom",
+   "borrowing",
+   "reportedly",
+   "oracle_arranges"
+  ],
+  "events": [
+   {
+    "date": "31 Dec",
+    "text": "Oracle arranges up to $15.7 billion from Broadcom to purchase chips for OpenAI.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-31",
+    "n": 4
+   }
+  ],
+  "dates": [
+   "2026-12-31"
+  ],
+  "first_seen": "2026-12-31",
+  "last_seen": "2026-12-31"
+ },
+ {
+  "id": "s-2026-12-31-c44",
+  "headline": "Google and Meta reshape digital advertising on 30 Dec 2026 as artificial intelligence dominates",
+  "tldr": "Google and Meta redraw digital advertising on 30 Dec 2026 as artificial intelligence takes over search, social and commerce.",
+  "terms": [
+   "meta_redraw",
+   "redraw_digital",
+   "digital_advertising",
+   "advertising_takes",
+   "takes_search",
+   "search_social",
+   "social_commerce",
+   "google_meta",
+   "redraw",
+   "commerce",
+   "social",
+   "takes"
+  ],
+  "events": [
+   {
+    "date": "31 Dec",
+    "text": "Google and Meta redraw digital advertising on 30 Dec 2026 as artificial intelligence takes over search, social and commerce.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-31",
+    "n": 1
+   }
+  ],
+  "dates": [
+   "2026-12-31"
+  ],
+  "first_seen": "2026-12-31",
+  "last_seen": "2026-12-31"
+ },
+ {
+  "id": "s-2026-12-31-c5",
+  "headline": "iTWire examines in-app programmatic ad mechanics on 30 Dec 2026 across SDK mediation and fraud",
+  "tldr": "iTWire details in-app programmatic ad SDK mediation, fraud vectors and attribution nuances on 30 Dec 2026.",
+  "terms": [
+   "in-app_programmatic",
+   "programmatic_ads",
+   "ads_sdk",
+   "sdk_mediation",
+   "mediation_fraud",
+   "fraud_vectors",
+   "vectors_attribution",
+   "attribution_nuances",
+   "in-app",
+   "programmatic",
+   "sdk",
+   "mediation"
+  ],
+  "events": [
+   {
+    "date": "31 Dec",
+    "text": "iTWire details in-app programmatic ad SDK mediation, fraud vectors and attribution nuances on 30 Dec 2026.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-31",
+    "n": 1
+   }
+  ],
+  "dates": [
+   "2026-12-31"
+  ],
+  "first_seen": "2026-12-31",
+  "last_seen": "2026-12-31"
+ },
+ {
+  "id": "s-2026-12-31-c162",
+  "headline": "Local CTV Ad Spend Rises 14.3% Next Year to Expand Connected Television Budgets",
+  "tldr": "Local CTV ad spend rises 14.3% next year according to reports published on 30 Dec 2026.",
+  "terms": [
+   "local_ctv",
+   "ctv_spend",
+   "spend_rise",
+   "rise_14.3%",
+   "14.3%_next",
+   "14.3%",
+   "local",
+   "ctv",
+   "spend",
+   "next",
+   "rise"
+  ],
+  "events": [
+   {
+    "date": "31 Dec",
+    "text": "Local CTV ad spend rises 14.3% next year according to reports published on 30 Dec 2026.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-31",
+    "n": 2
+   }
+  ],
+  "dates": [
+   "2026-12-31"
+  ],
+  "first_seen": "2026-12-31",
+  "last_seen": "2026-12-31"
+ },
+ {
+  "id": "s-2026-12-31-c426",
+  "headline": "Oracle Secures $15.7B Borrowing Deal to Fund OpenAI Chip Purchases",
+  "tldr": "Oracle secures a $15.7 billion borrowing deal to fund OpenAI chip purchases.",
+  "terms": [
+   "openai_chip",
+   "chip_purchases",
+   "purchases",
+   "chip",
+   "oracle",
+   "oracle_gets",
+   "gets_$15.7",
+   "billion_openai",
+   "openai",
+   "$15.7_billion",
+   "oracle_reported",
+   "reported_$15.7b"
+  ],
+  "events": [
+   {
+    "date": "31 Dec",
+    "text": "Oracle secures a $15.7 billion borrowing deal to fund OpenAI chip purchases.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-31",
+    "n": 2
+   }
+  ],
+  "dates": [
+   "2026-12-31"
+  ],
+  "first_seen": "2026-12-31",
+  "last_seen": "2026-12-31"
+ },
+ {
+  "id": "s-2026-12-31-c109",
+  "headline": "India Anti-Doping Bill Puts Advertising of Banned Substances in the Crosshairs with Jail Penalties",
+  "tldr": "India's Anti-Doping Bill exposes advertisers of banned substances to jail penalties under 30 Dec 2026 reports.",
+  "terms": [
+   "advertising_banned",
+   "banned_substances",
+   "anti-doping_bill",
+   "anti-doping",
+   "substances",
+   "bill",
+   "banned",
+   "advertising",
+   "india_anti-doping",
+   "bill_puts",
+   "puts_advertising",
+   "substances_crosshairs"
+  ],
+  "events": [
+   {
+    "date": "31 Dec",
+    "text": "India's Anti-Doping Bill exposes advertisers of banned substances to jail penalties under 30 Dec 2026 reports.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-31",
+    "n": 2
+   }
+  ],
+  "dates": [
+   "2026-12-31"
+  ],
+  "first_seen": "2026-12-31",
+  "last_seen": "2026-12-31"
  }
 ]
