@@ -10463,8 +10463,8 @@
  },
  {
   "id": "s-2026-12-29-c489",
-  "headline": "OpenAI tests ChatGPT ads on 28 December 2026 to cover free user costs by 2027",
-  "tldr": "OpenAI tested advertising in ChatGPT on 28 December 2026 to cover free user costs by 2027.",
+  "headline": "OpenAI tests ChatGPT ads to offset free user costs by 2027",
+  "tldr": "OpenAI tested advertising in ChatGPT on 28 December 2026.",
   "terms": [
    "openai_tests",
    "tests_advertising",
@@ -10482,7 +10482,7 @@
    },
    {
     "date": "30 Dec",
-    "text": "OpenAI tested advertising in ChatGPT on 28 December 2026.",
+    "text": "OpenAI runs live technical tests for ad delivery.",
     "cites": []
    }
   ],
@@ -10493,7 +10493,7 @@
    },
    {
     "date": "2026-12-30",
-    "n": 6
+    "n": 1
    }
   ],
   "dates": [
@@ -10747,8 +10747,8 @@
  },
  {
   "id": "s-2026-12-29-c255",
-  "headline": "Amazon posts $19.6 billion in quarterly ad revenue as AI shopping agents alter shopping",
-  "tldr": "Amazon posts $19.6 billion in quarterly ad revenue on 29 December 2026.",
+  "headline": "Amazon records $19.6 billion in quarterly ad revenue on 29 December 2026 as AI agents alter shopping",
+  "tldr": "Amazon posts $19.6 billion in quarterly ad revenue on 29 December 2026 amidst AI agent disruption.",
   "terms": [
    "amazon_made",
    "made_$19.6",
@@ -10771,7 +10771,7 @@
    },
    {
     "date": "30 Dec",
-    "text": "Amazon records $19.6 billion in quarterly ad revenue while analysts warn of AI agent impacts.",
+    "text": "Amazon posts $19.6 billion in quarterly ad revenue on 29 December 2026 amidst AI agent disruption.",
     "cites": []
    }
   ],
@@ -11026,8 +11026,8 @@
  },
  {
   "id": "s-2026-12-30-c5",
-  "headline": "Türkiye opens six antitrust probes into Google's artificial intelligence practices on 29 December 2026",
-  "tldr": "Türkiye launches six antitrust probes into Google's AI on 29 December 2026.",
+  "headline": "Türkiye opens six antitrust probes into Google AI practices on 29 December 2026, testing platform compliance",
+  "tldr": "Türkiye launches six antitrust probes into Google AI on 29 December 2026.",
   "terms": [
    "six_antitrust",
    "antitrust_probes",
@@ -11045,7 +11045,7 @@
   "events": [
    {
     "date": "30 Dec",
-    "text": "Türkiye launches six antitrust probes into Google's AI on 29 December 2026.",
+    "text": "Türkiye launches six antitrust probes into Google AI on 29 December 2026.",
     "cites": []
    }
   ],
@@ -11137,15 +11137,15 @@
  },
  {
   "id": "s-2026-12-30-c219",
-  "headline": "More than half of YouTube Connected TV ads play to empty rooms",
+  "headline": "US measurement data shows more than half of YouTube Connected TV ads play to empty rooms",
   "tldr": "US measurement data shows over half of YouTube Connected TV ads play to empty rooms.",
   "terms": [
    "ads_play",
    "play_empty",
-   "half",
    "empty",
-   "youtube",
+   "half",
    "play",
+   "youtube",
    "half_youtube",
    "youtube_ads",
    "empty_room",
@@ -11174,8 +11174,8 @@
  },
  {
   "id": "s-2026-12-30-c220",
-  "headline": "CTV Dossier 2026 review shows continued advertiser demand despite measurement hurdles",
-  "tldr": "The CTV Dossier 2026 review highlights strong advertiser attention and ongoing measurement hurdles.",
+  "headline": "CTV Dossier 2026 review highlights strong advertiser attention and ongoing measurement hurdles",
+  "tldr": "The CTV Dossier 2026 review highlights strong advertiser demand and ongoing measurement hurdles on 29 Dec 2026.",
   "terms": [
    "ctv_dossier",
    "dossier_review",
@@ -11193,7 +11193,7 @@
   "events": [
    {
     "date": "30 Dec",
-    "text": "The CTV Dossier 2026 review highlights strong advertiser attention and ongoing measurement hurdles.",
+    "text": "The CTV Dossier 2026 review highlights strong advertiser demand and ongoing measurement hurdles on 29 Dec 2026.",
     "cites": []
    }
   ],
@@ -11322,33 +11322,33 @@
  },
  {
   "id": "s-2026-12-30-c756",
-  "headline": "US stock market trades flat as 10-year Treasury yield tops 5 percent",
-  "tldr": "The US 10-year Treasury yield topped 5 percent on 29 December 2026.",
+  "headline": "US stocks fall as a weak $44 billion Treasury auction pushes 10-year yields to 5 percent",
+  "tldr": "US stock indices fall as a weak $44 billion Treasury auction pushes the 10-year yield above 5 percent.",
   "terms": [
-   "stock_market",
-   "market",
-   "stock",
-   "dow",
-   "market_stock",
    "market_dow",
-   "dow_jones",
-   "jones",
-   "market_analysis",
-   "market_sinks",
-   "sinks_u.s",
-   "u.s_airstrikes"
+   "stock_market",
+   "dow",
+   "dow_nasdaq",
+   "market",
+   "nasdaq",
+   "stock",
+   "nasdaq_focus",
+   "focus_opening",
+   "opening_bell",
+   "treasury",
+   "bell"
   ],
   "events": [
    {
     "date": "30 Dec",
-    "text": "The US 10-year Treasury yield topped 5 percent on 29 December 2026.",
+    "text": "US stock indices fall as a weak $44 billion Treasury auction pushes the 10-year yield above 5 percent.",
     "cites": []
    }
   ],
   "outlets": [
    {
     "date": "2026-12-30",
-    "n": 8
+    "n": 4
    }
   ],
   "dates": [
@@ -11423,6 +11423,339 @@
    {
     "date": "2026-12-30",
     "n": 10
+   }
+  ],
+  "dates": [
+   "2026-12-30"
+  ],
+  "first_seen": "2026-12-30",
+  "last_seen": "2026-12-30"
+ },
+ {
+  "id": "s-2026-12-30-c464",
+  "headline": "OpenAI plans ads in ChatGPT by 2027 to cover free tier costs, FT reports",
+  "tldr": "OpenAI expects ads to cover free ChatGPT user costs in 2027.",
+  "terms": [
+   "ads_cover",
+   "free_chatgpt",
+   "chatgpt_users",
+   "cover",
+   "free",
+   "chatgpt",
+   "users",
+   "openai",
+   "openai_counts",
+   "counts_ads",
+   "cover_free",
+   "openai_expects"
+  ],
+  "events": [
+   {
+    "date": "30 Dec",
+    "text": "OpenAI expects ads to cover free ChatGPT user costs in 2027.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-30",
+    "n": 2
+   }
+  ],
+  "dates": [
+   "2026-12-30"
+  ],
+  "first_seen": "2026-12-30",
+  "last_seen": "2026-12-30"
+ },
+ {
+  "id": "s-2026-12-30-c1",
+  "headline": "Google AI Overviews triggers antitrust probe over publisher content usage",
+  "tldr": "Google faces an antitrust probe over publisher content in AI Overviews.",
+  "terms": [
+   "google_overviews",
+   "overviews_sparks",
+   "sparks_antitrust",
+   "antitrust_probe",
+   "probe_using",
+   "using_publisher",
+   "publisher_content",
+   "overviews",
+   "sparks",
+   "probe",
+   "publisher",
+   "antitrust"
+  ],
+  "events": [
+   {
+    "date": "30 Dec",
+    "text": "Google faces an antitrust probe over publisher content in AI Overviews.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-30",
+    "n": 1
+   }
+  ],
+  "dates": [
+   "2026-12-30"
+  ],
+  "first_seen": "2026-12-30",
+  "last_seen": "2026-12-30"
+ },
+ {
+  "id": "s-2026-12-30-c473",
+  "headline": "Google tests conversational in-feed ads with Gemini following up on purchases",
+  "tldr": "Google tests conversational in-feed ads with Gemini following up on purchases.",
+  "terms": [
+   "google",
+   "answers_backfire",
+   "backfire_google",
+   "google_cash",
+   "cash_cow",
+   "cow_google",
+   "google_secretly",
+   "secretly_testing",
+   "testing_conversational",
+   "conversational_in-feed",
+   "in-feed_ads",
+   "ads_gemini"
+  ],
+  "events": [
+   {
+    "date": "30 Dec",
+    "text": "Google tests conversational in-feed ads with Gemini following up on purchases.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-30",
+    "n": 1
+   }
+  ],
+  "dates": [
+   "2026-12-30"
+  ],
+  "first_seen": "2026-12-30",
+  "last_seen": "2026-12-30"
+ },
+ {
+  "id": "s-2026-12-30-c86",
+  "headline": "OpenAI launches visual ads in ChatGPT during December 2026 rollout, altering publisher monetization",
+  "tldr": "OpenAI rolls out ChatGPT visual ads in December 2026, creating new ad inventory on chat interfaces.",
+  "terms": [
+   "ads_spot",
+   "spot_skip",
+   "skip_manage",
+   "manage_visual",
+   "visual_ads",
+   "ads",
+   "chatgpt_ads",
+   "visual",
+   "skip",
+   "manage",
+   "spot",
+   "chatgpt"
+  ],
+  "events": [
+   {
+    "date": "30 Dec",
+    "text": "OpenAI rolls out ChatGPT visual ads in December 2026, creating new ad inventory on chat interfaces.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-30",
+    "n": 1
+   }
+  ],
+  "dates": [
+   "2026-12-30"
+  ],
+  "first_seen": "2026-12-30",
+  "last_seen": "2026-12-30"
+ },
+ {
+  "id": "s-2026-12-30-c469",
+  "headline": "OpenAI begins ChatGPT ad rollout in India on 29 December 2026, pressuring regional publisher monetization",
+  "tldr": "OpenAI starts rolling out ads in ChatGPT in India on 29 December 2026.",
+  "terms": [
+   "chatgpt_now",
+   "now_ads",
+   "ads_openai",
+   "openai_begins",
+   "begins_rollout",
+   "rollout_india",
+   "begins",
+   "rollout",
+   "now",
+   "chatgpt",
+   "openai",
+   "ads"
+  ],
+  "events": [
+   {
+    "date": "30 Dec",
+    "text": "OpenAI starts rolling out ads in ChatGPT in India on 29 December 2026.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-30",
+    "n": 1
+   }
+  ],
+  "dates": [
+   "2026-12-30"
+  ],
+  "first_seen": "2026-12-30",
+  "last_seen": "2026-12-30"
+ },
+ {
+  "id": "s-2026-12-30-c515",
+  "headline": "South Korea Fair Trade Commission blocks Naver Financial and Dunamu merger, scuttling $14 billion deal",
+  "tldr": "South Korea's Fair Trade Commission blocks the Naver Financial and Dunamu merger on 30 Dec 2026.",
+  "terms": [
+   "blocks_naver",
+   "naver_financial",
+   "financial_dunamu",
+   "dunamu_merger",
+   "dunamu",
+   "naver",
+   "blocks",
+   "financial",
+   "merger",
+   "fair_trade",
+   "trade_commission",
+   "commission_blocks"
+  ],
+  "events": [
+   {
+    "date": "30 Dec",
+    "text": "South Korea's Fair Trade Commission blocks the Naver Financial and Dunamu merger on 30 Dec 2026.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-30",
+    "n": 2
+   }
+  ],
+  "dates": [
+   "2026-12-30"
+  ],
+  "first_seen": "2026-12-30",
+  "last_seen": "2026-12-30"
+ },
+ {
+  "id": "s-2026-12-30-c604",
+  "headline": "S&P 500 and Nasdaq fall on tech weakness, rising Treasury yields, and Google hack",
+  "tldr": "S&P 500 and Nasdaq fall on tech weakness, rising Treasury yields, and a Google hack on 30 Dec 2026.",
+  "terms": [
+   "treasury_yields",
+   "yields",
+   "rising_treasury",
+   "rising",
+   "treasury",
+   "nasdaq_fall",
+   "nasdaq",
+   "stocks",
+   "fall",
+   "alphabet_treasury",
+   "yields_weigh",
+   "weigh_u.s"
+  ],
+  "events": [
+   {
+    "date": "30 Dec",
+    "text": "S&P 500 and Nasdaq fall on tech weakness, rising Treasury yields, and a Google hack on 30 Dec 2026.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-30",
+    "n": 5
+   }
+  ],
+  "dates": [
+   "2026-12-30"
+  ],
+  "first_seen": "2026-12-30",
+  "last_seen": "2026-12-30"
+ },
+ {
+  "id": "s-2026-12-30-c213",
+  "headline": "Equities close lower as artificial intelligence trade jitters and rising bond yields sap risk appetite",
+  "tldr": "Equities end lower as artificial intelligence worries and rising bond yields reduce risk appetite.",
+  "terms": [
+   "risk_appetite",
+   "rising_yields",
+   "appetite",
+   "worries_rising",
+   "rising",
+   "risk",
+   "lower",
+   "wall",
+   "yields",
+   "wall_street",
+   "worries",
+   "street"
+  ],
+  "events": [
+   {
+    "date": "30 Dec",
+    "text": "Equities end lower as artificial intelligence worries and rising bond yields reduce risk appetite.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-30",
+    "n": 2
+   }
+  ],
+  "dates": [
+   "2026-12-30"
+  ],
+  "first_seen": "2026-12-30",
+  "last_seen": "2026-12-30"
+ },
+ {
+  "id": "s-2026-12-30-c77",
+  "headline": "Autonomous driving startup Minus Zero shuts down after five years amid commercialization and funding challenges",
+  "tldr": "Autonomous driving startup Minus Zero shuts down after five years due to commercialization and funding challenges.",
+  "terms": [
+   "minus_zero",
+   "minus",
+   "zero",
+   "zero_shuts",
+   "shuts_down",
+   "shuts",
+   "zero_shutdown",
+   "shutdown_self-driving",
+   "self-driving_startup",
+   "startup_ends",
+   "down",
+   "startup"
+  ],
+  "events": [
+   {
+    "date": "30 Dec",
+    "text": "Autonomous driving startup Minus Zero shuts down after five years due to commercialization and funding challenges.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-30",
+    "n": 3
    }
   ],
   "dates": [
