@@ -259,110 +259,6 @@
   "last_seen": "2026-12-19"
  },
  {
-  "id": "s-2026-12-14-c519",
-  "headline": "Supreme Court broadens Video Privacy Protection Act scope to cover digital customers",
-  "tldr": "The Supreme Court broadened the Video Privacy Protection Act to apply broadly to customers on 17 December 2026.",
-  "terms": [
-   "video_privacy",
-   "privacy_protection",
-   "protection_act",
-   "supreme_court",
-   "supreme",
-   "court",
-   "court_broadens",
-   "broadens_video",
-   "video",
-   "privacy",
-   "act",
-   "protection"
-  ],
-  "events": [
-   {
-    "date": "14 Dec",
-    "text": "The Supreme Court expands the Video Privacy Protection Act scope and defines consumer status.",
-    "cites": []
-   },
-   {
-    "date": "17 Dec",
-    "text": "Legal analyses detail the broad application to digital customers in December 2026 reports.",
-    "cites": []
-   }
-  ],
-  "outlets": [
-   {
-    "date": "2026-12-14",
-    "n": 2
-   },
-   {
-    "date": "2026-12-17",
-    "n": 2
-   }
-  ],
-  "dates": [
-   "2026-12-14",
-   "2026-12-17"
-  ],
-  "first_seen": "2026-12-14",
-  "last_seen": "2026-12-17"
- },
- {
-  "id": "s-2026-12-15-c113",
-  "headline": "OpenAI taps Chinese ad agencies to sell ChatGPT ads ahead of 2027 initial public offering",
-  "tldr": "OpenAI engaged Chinese ad agencies BlueMedia, Meetsocial, and Tec-Do on 15 December 2026 to sell ChatGPT ads.",
-  "terms": [
-   "chinese_agencies",
-   "ipo",
-   "chinese",
-   "openai",
-   "agencies",
-   "ahead_ipo",
-   "ahead",
-   "openai_taps",
-   "taps_chinese",
-   "openai_turns",
-   "revenue_ahead",
-   "chatgpt_ads"
-  ],
-  "events": [
-   {
-    "date": "15 Dec",
-    "text": "OpenAI signed Chinese ad agencies on 15 Dec to sell ChatGPT ads to overseas markets.",
-    "cites": []
-   },
-   {
-    "date": "16 Dec",
-    "text": "OpenAI engaged Chinese ad agencies BlueMedia, Meetsocial, and Tec-Do on 15 December 2026.",
-    "cites": []
-   },
-   {
-    "date": "17 Dec",
-    "text": "Identified specific partner agencies BlueMedia, Meetsocial, and Tec-Do driving overseas ChatGPT ad sales.",
-    "cites": []
-   }
-  ],
-  "outlets": [
-   {
-    "date": "2026-12-15",
-    "n": 15
-   },
-   {
-    "date": "2026-12-16",
-    "n": 21
-   },
-   {
-    "date": "2026-12-17",
-    "n": 12
-   }
-  ],
-  "dates": [
-   "2026-12-15",
-   "2026-12-16",
-   "2026-12-17"
-  ],
-  "first_seen": "2026-12-15",
-  "last_seen": "2026-12-17"
- },
- {
   "id": "s-2026-12-15-c843",
   "headline": "Rabobank forecasts Federal Reserve interest rates will peak at 4.50% in March 2027",
   "tldr": "Rabobank forecast Federal Reserve interest rates will peak at 4.50% in March 2027.",
@@ -678,53 +574,6 @@
   "last_seen": "2026-12-19"
  },
  {
-  "id": "s-2026-12-16-c22",
-  "headline": "DoubleVerify adds podcast brand suitability controls across four platforms on 16 Dec 2026",
-  "tldr": "DoubleVerify launched podcast brand suitability controls for AdsWizz, SiriusXM Media, Audacy, and Spotify on 16 Dec 2026.",
-  "terms": [
-   "suitability",
-   "podcast",
-   "suitability_controls",
-   "expands_podcast",
-   "podcast_brand",
-   "brand_suitability",
-   "doubleverify",
-   "controls",
-   "expands",
-   "doubleverify_holdings",
-   "holdings_adds",
-   "adds_podcast"
-  ],
-  "events": [
-   {
-    "date": "16 Dec",
-    "text": "Amazon Ads integrates Triton Digital's Sounder platform on 15 Dec 2026 to add AI-powered podcast brand safety.",
-    "cites": []
-   },
-   {
-    "date": "17 Dec",
-    "text": "Expansion now covers four major audio platforms as of 16 Dec 2026.",
-    "cites": []
-   }
-  ],
-  "outlets": [
-   {
-    "date": "2026-12-16",
-    "n": 2
-   },
-   {
-    "date": "2026-12-17",
-    "n": 3
-   }
-  ],
-  "dates": [
-   "2026-12-16",
-   "2026-12-17"
-  ],
-  "first_seen": "2026-12-16",
-  "last_seen": "2026-12-17"
- },
- {
   "id": "s-2026-12-16-c55",
   "headline": "Utah golf owner reports 70% sales drop from Meta scam ads on 18 Dec 2026",
   "tldr": "Utah golf owner states Meta scam ads tank sales by 70% on 18 Dec 2026.",
@@ -884,43 +733,6 @@
   "last_seen": "2026-12-23"
  },
  {
-  "id": "s-2026-12-17-c603",
-  "headline": "Federal Reserve signals further rate hikes as January probability hits 85.8%",
-  "tldr": "The Federal Reserve signals more rate hikes, with an 85.8% probability for January 2027.",
-  "terms": [
-   "interest_rates",
-   "rates",
-   "interest",
-   "rates_january",
-   "january",
-   "fed",
-   "federal_reserve",
-   "stock_market",
-   "probability_fed",
-   "fed_raising",
-   "january_85.8%",
-   "85.8%_usd"
-  ],
-  "events": [
-   {
-    "date": "17 Dec",
-    "text": "The Federal Reserve signals more rate hikes, with an 85.8% probability for January 2027.",
-    "cites": []
-   }
-  ],
-  "outlets": [
-   {
-    "date": "2026-12-17",
-    "n": 11
-   }
-  ],
-  "dates": [
-   "2026-12-17"
-  ],
-  "first_seen": "2026-12-17",
-  "last_seen": "2026-12-17"
- },
- {
   "id": "s-2026-12-17-c660",
   "headline": "Google settles FTC probe for $1 billion and permits schools to disable AI search",
   "tldr": "Google agrees to a $1 billion FTC settlement and lets schools disable AI search features on 18 December 2026.",
@@ -976,450 +788,6 @@
   ],
   "first_seen": "2026-12-17",
   "last_seen": "2026-12-19"
- },
- {
-  "id": "s-2026-12-17-c611",
-  "headline": "Markets brace for Federal Reserve rate hike as wholesale inflation figures drop in November",
-  "tldr": "US wholesale inflation fell in November 2026 while financial markets weighed potential Federal Reserve rate hikes.",
-  "terms": [
-   "rate_hike",
-   "hike",
-   "fed_rate",
-   "rate",
-   "fed",
-   "falls",
-   "bitcoin",
-   "hike_means",
-   "means_india",
-   "repo_rate",
-   "rise",
-   "india"
-  ],
-  "events": [
-   {
-    "date": "17 Dec",
-    "text": "US wholesale inflation fell in November 2026 while financial markets weighed potential Federal Reserve rate hikes.",
-    "cites": []
-   }
-  ],
-  "outlets": [
-   {
-    "date": "2026-12-17",
-    "n": 6
-   }
-  ],
-  "dates": [
-   "2026-12-17"
-  ],
-  "first_seen": "2026-12-17",
-  "last_seen": "2026-12-17"
- },
- {
-  "id": "s-2026-12-17-c490",
-  "headline": "Anthropic, OpenAI, and Meta expose a Moscow firm running fake plumber job ads for war recruitment",
-  "tldr": "Anthropic, OpenAI, and Meta exposed a Moscow firm using fake plumber job ads paying $15,000 for Russian war recruitment.",
-  "terms": [
-   "anthropic_openai",
-   "openai_meta",
-   "anthropic",
-   "war",
-   "meta_expose",
-   "expose_russian",
-   "russian_war",
-   "war_recruitment",
-   "recruitment_scheme",
-   "openai",
-   "expose",
-   "russian"
-  ],
-  "events": [
-   {
-    "date": "17 Dec",
-    "text": "Anthropic, OpenAI, and Meta exposed a Moscow firm using fake plumber job ads paying $15,000 for Russian war recruitment.",
-    "cites": []
-   }
-  ],
-  "outlets": [
-   {
-    "date": "2026-12-17",
-    "n": 2
-   }
-  ],
-  "dates": [
-   "2026-12-17"
-  ],
-  "first_seen": "2026-12-17",
-  "last_seen": "2026-12-17"
- },
- {
-  "id": "s-2026-12-17-c109",
-  "headline": "Dollar General expands retail media ads to offsite screens near stores on 16 Dec",
-  "tldr": "Dollar General expands retail media ads to offsite screens near stores on 16 Dec.",
-  "terms": [
-   "dollar_general",
-   "general",
-   "dollar",
-   "retail_media",
-   "screens",
-   "retail",
-   "general_brings",
-   "brings_ads",
-   "ads_screens",
-   "screens_near",
-   "near_stores",
-   "general_expands"
-  ],
-  "events": [
-   {
-    "date": "17 Dec",
-    "text": "Dollar General expands retail media ads to offsite screens near stores on 16 Dec.",
-    "cites": []
-   }
-  ],
-  "outlets": [
-   {
-    "date": "2026-12-17",
-    "n": 3
-   }
-  ],
-  "dates": [
-   "2026-12-17"
-  ],
-  "first_seen": "2026-12-17",
-  "last_seen": "2026-12-17"
- },
- {
-  "id": "s-2026-12-17-c15",
-  "headline": "Political advertisers allocate 83% of digital budgets to video and 67% to CTV for 2026 U.S. elections",
-  "tldr": "Political advertisers spent 83 percent of digital budgets on video and 67 percent of programmatic on CTV for the 2026 U.S. elections.",
-  "terms": [
-   "political_advertisers",
-   "advertisers_spend",
-   "spend_83%",
-   "83%_digital",
-   "digital_budget",
-   "budget_video",
-   "video_67%",
-   "67%_programmatic",
-   "programmatic_ctv",
-   "ctv_u.s",
-   "u.s_elections",
-   "83%"
-  ],
-  "events": [
-   {
-    "date": "17 Dec",
-    "text": "Political advertisers spent 83 percent of digital budgets on video and 67 percent of programmatic on CTV for the 2026 U.S. elections.",
-    "cites": []
-   }
-  ],
-  "outlets": [
-   {
-    "date": "2026-12-17",
-    "n": 1
-   }
-  ],
-  "dates": [
-   "2026-12-17"
-  ],
-  "first_seen": "2026-12-17",
-  "last_seen": "2026-12-17"
- },
- {
-  "id": "s-2026-12-17-c244",
-  "headline": "Global streaming subscription revenue surpasses traditional pay TV for first time in 2026",
-  "tldr": "Global streaming subscription revenue surpasses traditional pay TV for the first time in 2026.",
-  "terms": [
-   "subscription_revenue",
-   "subscription",
-   "streaming",
-   "pay",
-   "revenue",
-   "streamlined_streaming",
-   "streaming_overtakes",
-   "overtakes_pay",
-   "pay_subscription",
-   "global_streaming",
-   "streaming_subscription",
-   "revenue_surpass"
-  ],
-  "events": [
-   {
-    "date": "17 Dec",
-    "text": "Global streaming subscription revenue surpasses traditional pay TV for the first time in 2026.",
-    "cites": []
-   }
-  ],
-  "outlets": [
-   {
-    "date": "2026-12-17",
-    "n": 2
-   }
-  ],
-  "dates": [
-   "2026-12-17"
-  ],
-  "first_seen": "2026-12-17",
-  "last_seen": "2026-12-17"
- },
- {
-  "id": "s-2026-12-17-c871",
-  "headline": "Mettle Capital launches a $335 million debut fund to back Indian AI startups",
-  "tldr": "Mettle Capital launches a $335 million debut fund to back Indian AI startups on 16 Dec 2026.",
-  "terms": [
-   "mettle_capital",
-   "mettle",
-   "fund",
-   "capital",
-   "debut_fund",
-   "debut",
-   "startups",
-   "$335_million",
-   "$335m",
-   "indian_startups",
-   "$335",
-   "fund_back"
-  ],
-  "events": [
-   {
-    "date": "17 Dec",
-    "text": "Mettle Capital launches a $335 million debut fund to back Indian AI startups on 16 Dec 2026.",
-    "cites": []
-   }
-  ],
-  "outlets": [
-   {
-    "date": "2026-12-17",
-    "n": 10
-   }
-  ],
-  "dates": [
-   "2026-12-17"
-  ],
-  "first_seen": "2026-12-17",
-  "last_seen": "2026-12-17"
- },
- {
-  "id": "s-2026-12-17-c212",
-  "headline": "Walmart opens stores to ChatGPT and Gemini while Amazon blocks AI shopping agents",
-  "tldr": "Walmart CEO John Furner integrated ChatGPT, Gemini, and Meta's Muse into retail stores on 16 December 2026.",
-  "terms": [
-   "ceo_john",
-   "john_furner",
-   "furner",
-   "john",
-   "walmart",
-   "ceo",
-   "agents",
-   "walmart_ceo",
-   "furner_agents",
-   "agents_reshape",
-   "reshape_retail",
-   "retail_advertising"
-  ],
-  "events": [
-   {
-    "date": "17 Dec",
-    "text": "Walmart CEO John Furner integrated ChatGPT, Gemini, and Meta's Muse into retail stores on 16 December 2026.",
-    "cites": []
-   }
-  ],
-  "outlets": [
-   {
-    "date": "2026-12-17",
-    "n": 2
-   }
-  ],
-  "dates": [
-   "2026-12-17"
-  ],
-  "first_seen": "2026-12-17",
-  "last_seen": "2026-12-17"
- },
- {
-  "id": "s-2026-12-17-c188",
-  "headline": "Mizuho predicts Trade Desk revenue will fall in 2027 after quarterly decline",
-  "tldr": "Mizuho forecasts Trade Desk revenue will fall in 2027 following its first quarterly decline.",
-  "terms": [
-   "desk_see",
-   "see_revenue",
-   "revenue_fall",
-   "fall_mizuho",
-   "mizuho_firm",
-   "firm_first",
-   "first_quarterly",
-   "quarterly_decline",
-   "decline_since",
-   "since_ipo",
-   "ipo_mounting",
-   "mounting_competitive"
-  ],
-  "events": [
-   {
-    "date": "17 Dec",
-    "text": "Mizuho forecasts Trade Desk revenue will fall in 2027 following its first quarterly decline.",
-    "cites": []
-   }
-  ],
-  "outlets": [
-   {
-    "date": "2026-12-17",
-    "n": 1
-   }
-  ],
-  "dates": [
-   "2026-12-17"
-  ],
-  "first_seen": "2026-12-17",
-  "last_seen": "2026-12-17"
- },
- {
-  "id": "s-2026-12-17-c0",
-  "headline": "DOJ and FTC initiate review of U.S. horizontal merger guidelines by 16 Dec 2026",
-  "tldr": "The DOJ and FTC announced a formal review of U.S. horizontal merger guidelines on 16 Dec 2026.",
-  "terms": [
-   "merger_guidelines",
-   "guidelines",
-   "merger",
-   "guidelines_learnings",
-   "learnings_implications",
-   "learnings",
-   "implications",
-   "antitrust_alert",
-   "alert_doj",
-   "doj_ftc",
-   "ftc_review",
-   "review_u.s"
-  ],
-  "events": [
-   {
-    "date": "17 Dec",
-    "text": "The DOJ and FTC announced a formal review of U.S. horizontal merger guidelines on 16 Dec 2026.",
-    "cites": []
-   }
-  ],
-  "outlets": [
-   {
-    "date": "2026-12-17",
-    "n": 2
-   }
-  ],
-  "dates": [
-   "2026-12-17"
-  ],
-  "first_seen": "2026-12-17",
-  "last_seen": "2026-12-17"
- },
- {
-  "id": "s-2026-12-17-c161",
-  "headline": "Google expands retail media and AI integration strategy as of 17 Dec 2026",
-  "tldr": "Google announced a 2026 push into retail media, AI shopping agents, and unified ad buying.",
-  "terms": [
-   "retail_media",
-   "retail",
-   "media",
-   "media_entering",
-   "entering_differentiation",
-   "differentiation_era",
-   "google_push",
-   "push_retail",
-   "media_unified",
-   "unified_buying",
-   "entering",
-   "differentiation"
-  ],
-  "events": [
-   {
-    "date": "17 Dec",
-    "text": "Google announced a 2026 push into retail media, AI shopping agents, and unified ad buying.",
-    "cites": []
-   }
-  ],
-  "outlets": [
-   {
-    "date": "2026-12-17",
-    "n": 4
-   }
-  ],
-  "dates": [
-   "2026-12-17"
-  ],
-  "first_seen": "2026-12-17",
-  "last_seen": "2026-12-17"
- },
- {
-  "id": "s-2026-12-17-c122",
-  "headline": "Sam’s Club launches in-store video ads and Meta retargeting on 16 Dec 2026",
-  "tldr": "Sam's Club Connect added in-store video showcases and Meta retargeting capabilities on 16 Dec 2026.",
-  "terms": [
-   "sam_club",
-   "sam",
-   "club",
-   "club_debuts",
-   "debuts_in-store",
-   "meta_retargeting",
-   "debuts",
-   "in-store",
-   "retargeting",
-   "in-store_units",
-   "units_meta",
-   "units"
-  ],
-  "events": [
-   {
-    "date": "17 Dec",
-    "text": "Sam's Club Connect added in-store video showcases and Meta retargeting capabilities on 16 Dec 2026.",
-    "cites": []
-   }
-  ],
-  "outlets": [
-   {
-    "date": "2026-12-17",
-    "n": 6
-   }
-  ],
-  "dates": [
-   "2026-12-17"
-  ],
-  "first_seen": "2026-12-17",
-  "last_seen": "2026-12-17"
- },
- {
-  "id": "s-2026-12-17-c40",
-  "headline": "Trade Desk shares jump 7% on YouTube report disputed by Google's Dan Taylor",
-  "tldr": "Trade Desk shares jump 7% on 15 Dec 2026 following a YouTube report disputed by Google's Dan Taylor.",
-  "terms": [
-   "shares_jump",
-   "jump_youtube",
-   "youtube_google",
-   "google_dan",
-   "dan_taylor",
-   "taylor_disputes",
-   "desk_shares",
-   "dan",
-   "taylor",
-   "disputes",
-   "jump",
-   "trade_desk"
-  ],
-  "events": [
-   {
-    "date": "17 Dec",
-    "text": "Trade Desk shares jump 7% on 15 Dec 2026 following a YouTube report disputed by Google's Dan Taylor.",
-    "cites": []
-   }
-  ],
-  "outlets": [
-   {
-    "date": "2026-12-17",
-    "n": 1
-   }
-  ],
-  "dates": [
-   "2026-12-17"
-  ],
-  "first_seen": "2026-12-17",
-  "last_seen": "2026-12-17"
  },
  {
   "id": "s-2026-12-18-c474",
@@ -8767,23 +8135,28 @@
  },
  {
   "id": "s-2026-12-27-c17",
-  "headline": "AppLovin makes a $1.5 billion bid for Criteo to accelerate ad tech consolidation",
-  "tldr": "AppLovin made a $1.5 billion bid for Criteo on 26 December 2026.",
+  "headline": "AppLovin stock falls 20% in 2026 despite $1.5B Criteo bid",
+  "tldr": "AppLovin falls 20% in 2026 while pursuing a $1.5 billion bid for Criteo.",
   "terms": [
-   "adtech_consolidation",
-   "consolidation_applovin",
-   "applovin_$1.5",
    "$1.5_billion",
-   "billion_bid",
-   "bid_criteo",
-   "adtech",
-   "consolidation",
    "$1.5",
    "bid",
    "criteo",
+   "billion",
+   "applovin_$1.5",
+   "billion_bid",
+   "bid_criteo",
+   "criteo_redraws",
+   "redraws_ad-tech",
+   "ad-tech_map",
    "applovin"
   ],
   "events": [
+   {
+    "date": "1 Jan",
+    "text": "AppLovin drops 20% in 2026 while maintaining its $1.5 billion Criteo acquisition strategy.",
+    "cites": []
+   },
    {
     "date": "27 Dec",
     "text": "AppLovin made a $1.5 billion bid for Criteo on 26 December to drive ad tech consolidation.",
@@ -8803,14 +8176,19 @@
    {
     "date": "2026-12-28",
     "n": 1
+   },
+   {
+    "date": "2027-01-01",
+    "n": 2
    }
   ],
   "dates": [
    "2026-12-27",
-   "2026-12-28"
+   "2026-12-28",
+   "2027-01-01"
   ],
   "first_seen": "2026-12-27",
-  "last_seen": "2026-12-28"
+  "last_seen": "2027-01-01"
  },
  {
   "id": "s-2026-12-27-c241",
@@ -11089,23 +10467,28 @@
  },
  {
   "id": "s-2026-12-30-c756",
-  "headline": "US stocks fall as a weak $44 billion Treasury auction pushes 10-year yields to 5 percent",
-  "tldr": "US stock indices fall as a weak $44 billion Treasury auction pushes the 10-year yield above 5 percent.",
+  "headline": "US stock market falls for third straight session as a weak $44 billion Treasury auction pushes yields",
+  "tldr": "US stocks fall for a third straight session on 31 Dec as a weak $44 billion Treasury auction pushes yields.",
   "terms": [
-   "market_dow",
    "stock_market",
-   "dow",
-   "dow_nasdaq",
    "market",
-   "nasdaq",
    "stock",
+   "market_dec",
+   "dow",
+   "dec",
+   "nasdaq",
+   "market_dow",
+   "dow_nasdaq",
    "nasdaq_focus",
-   "focus_opening",
-   "opening_bell",
-   "treasury",
-   "bell"
+   "focus_morning",
+   "morning"
   ],
   "events": [
+   {
+    "date": "1 Jan",
+    "text": "US equities extend losses into a third session as the Dow drops below 50,000.",
+    "cites": []
+   },
    {
     "date": "30 Dec",
     "text": "US stock indices fall as a weak $44 billion Treasury auction pushes the 10-year yield above 5 percent.",
@@ -11116,13 +10499,18 @@
    {
     "date": "2026-12-30",
     "n": 4
+   },
+   {
+    "date": "2027-01-01",
+    "n": 5
    }
   ],
   "dates": [
-   "2026-12-30"
+   "2026-12-30",
+   "2027-01-01"
   ],
   "first_seen": "2026-12-30",
-  "last_seen": "2026-12-30"
+  "last_seen": "2027-01-01"
  },
  {
   "id": "s-2026-12-30-c246",
@@ -11609,8 +10997,8 @@
  },
  {
   "id": "s-2026-12-31-c422",
-  "headline": "OpenAI unveils ChatGPT for marketing ahead of reported initial public offering",
-  "tldr": "OpenAI unveils ChatGPT for marketing ahead of an initial public offering.",
+  "headline": "OpenAI unveils ChatGPT for marketing on 21 Dec ahead of an initial public offering",
+  "tldr": "OpenAI unveils ChatGPT for marketing on 21 Dec ahead of a reported IPO.",
   "terms": [
    "openai_unveils",
    "unveils_chatgpt",
@@ -11626,6 +11014,11 @@
   ],
   "events": [
    {
+    "date": "1 Jan",
+    "text": "OpenAI builds marketing feature sets into its enterprise lineup ahead of an IPO.",
+    "cites": []
+   },
+   {
     "date": "31 Dec",
     "text": "OpenAI unveils ChatGPT for marketing ahead of an initial public offering.",
     "cites": []
@@ -11635,33 +11028,43 @@
    {
     "date": "2026-12-31",
     "n": 1
+   },
+   {
+    "date": "2027-01-01",
+    "n": 1
    }
   ],
   "dates": [
-   "2026-12-31"
+   "2026-12-31",
+   "2027-01-01"
   ],
   "first_seen": "2026-12-31",
-  "last_seen": "2026-12-31"
+  "last_seen": "2027-01-01"
  },
  {
   "id": "s-2026-12-31-c574",
   "headline": "Mozilla adds 8 million Firefox users through EU DMA choice screens and targets $800M",
-  "tldr": "Mozilla gains 8 million Firefox users through EU DMA choice screens and targets $800 million.",
+  "tldr": "Firefox gained over 8 million users in 2026 after EU rules mandated browser choice screens.",
   "terms": [
    "million_users",
+   "users",
    "firefox",
    "million",
-   "users",
    "mozilla",
-   "choice_screens",
+   "firefox_gains",
+   "gains_million",
+   "browser",
+   "choice",
    "helped_firefox",
    "firefox_gain",
-   "gain_million",
-   "choice",
-   "screens",
-   "dma"
+   "gain_million"
   ],
   "events": [
+   {
+    "date": "1 Jan",
+    "text": "Mozilla CEO details specific user gains and losses across browser choice screens, including a loss of 1 million users from Microsoft Edge nudges.",
+    "cites": []
+   },
    {
     "date": "31 Dec",
     "text": "Mozilla gains 8 million Firefox users through EU DMA choice screens and targets $800 million.",
@@ -11672,33 +11075,43 @@
    {
     "date": "2026-12-31",
     "n": 11
+   },
+   {
+    "date": "2027-01-01",
+    "n": 13
    }
   ],
   "dates": [
-   "2026-12-31"
+   "2026-12-31",
+   "2027-01-01"
   ],
   "first_seen": "2026-12-31",
-  "last_seen": "2026-12-31"
+  "last_seen": "2027-01-01"
  },
  {
   "id": "s-2026-12-31-c423",
-  "headline": "Oracle arranges up to $15.7 billion from Broadcom to purchase OpenAI chips",
-  "tldr": "Oracle arranges up to $15.7 billion from Broadcom to buy chips for OpenAI.",
+  "headline": "Oracle borrows up to $15.7B from Broadcom to buy chips for OpenAI",
+  "tldr": "Oracle borrows up to $15.7 billion from Broadcom to buy OpenAI chips.",
   "terms": [
-   "openai_chips",
    "chips",
    "oracle",
-   "oracle_reportedly",
-   "broadcom_buy",
+   "borrowing",
    "buy_openai",
+   "oracle_borrowing",
+   "$16_billion",
    "openai",
-   "reportedly",
    "broadcom",
-   "oracle_arranges",
-   "arranges_$15.7b",
-   "$15.7b_openai"
+   "$16",
+   "oracle_reportedly",
+   "reportedly_borrowing",
+   "borrowing_$15.7bn"
   ],
   "events": [
+   {
+    "date": "1 Jan",
+    "text": "Oracle borrows up to $15.7 billion from Broadcom to buy Jalapeño chips for OpenAI.",
+    "cites": []
+   },
    {
     "date": "31 Dec",
     "text": "Oracle arranges up to $15.7 billion from Broadcom to buy chips for OpenAI.",
@@ -11709,18 +11122,23 @@
    {
     "date": "2026-12-31",
     "n": 7
+   },
+   {
+    "date": "2027-01-01",
+    "n": 3
    }
   ],
   "dates": [
-   "2026-12-31"
+   "2026-12-31",
+   "2027-01-01"
   ],
   "first_seen": "2026-12-31",
-  "last_seen": "2026-12-31"
+  "last_seen": "2027-01-01"
  },
  {
   "id": "s-2026-12-31-c44",
-  "headline": "Google and Meta redraw digital advertising on 30 Dec 2026 as artificial intelligence dominates",
-  "tldr": "Google and Meta redraw digital advertising on 30 Dec 2026 as artificial intelligence takes over.",
+  "headline": "Google and Meta redraw digital advertising as artificial intelligence takes over search, commerce",
+  "tldr": "Google and Meta redrew digital advertising on 30 Dec 2026 as artificial intelligence dominates search and commerce.",
   "terms": [
    "meta_redraw",
    "redraw_digital",
@@ -11733,9 +11151,14 @@
    "redraw",
    "commerce",
    "social",
-   "takes"
+   "search"
   ],
   "events": [
+   {
+    "date": "1 Jan",
+    "text": "Industry reporting highlights artificial intelligence taking over search, social, and commerce channels.",
+    "cites": []
+   },
    {
     "date": "31 Dec",
     "text": "Google and Meta redraw digital advertising on 30 Dec 2026 as artificial intelligence takes over.",
@@ -11746,18 +11169,23 @@
    {
     "date": "2026-12-31",
     "n": 1
+   },
+   {
+    "date": "2027-01-01",
+    "n": 1
    }
   ],
   "dates": [
-   "2026-12-31"
+   "2026-12-31",
+   "2027-01-01"
   ],
   "first_seen": "2026-12-31",
-  "last_seen": "2026-12-31"
+  "last_seen": "2027-01-01"
  },
  {
   "id": "s-2026-12-31-c5",
-  "headline": "iTWire examines in-app programmatic ad mechanics on 30 Dec 2026 across SDK mediation and fraud",
-  "tldr": "iTWire details in-app programmatic ad SDK mediation, fraud vectors and attribution nuances on 30 Dec 2026.",
+  "headline": "iTWire details in-app programmatic ad SDK mediation, fraud vectors, and attribution nuances",
+  "tldr": "iTWire details in-app programmatic ad SDK mediation, fraud vectors, and attribution nuances on 30 Dec 2026.",
   "terms": [
    "in-app_programmatic",
    "programmatic_ads",
@@ -11768,11 +11196,16 @@
    "vectors_attribution",
    "attribution_nuances",
    "in-app",
-   "programmatic",
    "sdk",
-   "mediation"
+   "mediation",
+   "vectors"
   ],
   "events": [
+   {
+    "date": "1 Jan",
+    "text": "Technical analysis updates the industry on emerging mobile ad fraud vectors and mediation complexities.",
+    "cites": []
+   },
    {
     "date": "31 Dec",
     "text": "iTWire details in-app programmatic ad SDK mediation, fraud vectors and attribution nuances on 30 Dec 2026.",
@@ -11783,13 +11216,18 @@
    {
     "date": "2026-12-31",
     "n": 1
+   },
+   {
+    "date": "2027-01-01",
+    "n": 1
    }
   ],
   "dates": [
-   "2026-12-31"
+   "2026-12-31",
+   "2027-01-01"
   ],
   "first_seen": "2026-12-31",
-  "last_seen": "2026-12-31"
+  "last_seen": "2027-01-01"
  },
  {
   "id": "s-2026-12-31-c162",
@@ -11904,7 +11342,7 @@
  {
   "id": "s-2026-12-31-c639",
   "headline": "Federal Reserve officials signal more US rate increases for 2027 as inflation persists",
-  "tldr": "Federal Reserve minutes show broad support for more US rate increases in 2027.",
+  "tldr": "Federal Reserve meeting minutes reveal nearly all officials expect more US rate rises in 2027.",
   "terms": [
    "rate_hikes",
    "rate",
@@ -11912,14 +11350,19 @@
    "fed",
    "minutes",
    "fed_minutes",
-   "fed_officials",
    "officials",
    "minutes_show",
-   "officials_see",
+   "fed_officials",
    "hikes_inflation",
-   "inflation"
+   "interest_rate",
+   "minutes_signal"
   ],
   "events": [
+   {
+    "date": "1 Jan",
+    "text": "Morgan Stanley analysts expect three consecutive interest rate hikes in 2027 following the release of Federal Reserve minutes.",
+    "cites": []
+   },
    {
     "date": "31 Dec",
     "text": "Federal Reserve minutes show broad support for more US rate increases in 2027.",
@@ -11930,13 +11373,18 @@
    {
     "date": "2026-12-31",
     "n": 46
+   },
+   {
+    "date": "2027-01-01",
+    "n": 40
    }
   ],
   "dates": [
-   "2026-12-31"
+   "2026-12-31",
+   "2027-01-01"
   ],
   "first_seen": "2026-12-31",
-  "last_seen": "2026-12-31"
+  "last_seen": "2027-01-01"
  },
  {
   "id": "s-2026-12-31-c167",
@@ -12015,7 +11463,7 @@
  {
   "id": "s-2026-12-31-c100",
   "headline": "Nigerian media lose over 60 percent of advertising revenue to big tech, says Ishiekwene",
-  "tldr": "Ishiekwene stated on 30 December that Nigerian media lose over 60 percent of ad revenue to big tech.",
+  "tldr": "Ishiekwene states on 30 December that Nigerian media lose over 60 percent of ad revenue to big tech.",
   "terms": [
    "nigerian_media",
    "media_lose",
@@ -12026,11 +11474,16 @@
    "tech_ishiekwene",
    "big_tech",
    "nigerian",
-   "lose",
    "ishiekwene",
+   "lose",
    "60%"
   ],
   "events": [
+   {
+    "date": "1 Jan",
+    "text": "Industry discussions highlight the shift in advertising revenue toward global tech platforms in Nigeria.",
+    "cites": []
+   },
    {
     "date": "31 Dec",
     "text": "Ishiekwene stated on 30 December that Nigerian media lose over 60 percent of ad revenue to big tech.",
@@ -12041,21 +11494,25 @@
    {
     "date": "2026-12-31",
     "n": 1
+   },
+   {
+    "date": "2027-01-01",
+    "n": 1
    }
   ],
   "dates": [
-   "2026-12-31"
+   "2026-12-31",
+   "2027-01-01"
   ],
   "first_seen": "2026-12-31",
-  "last_seen": "2026-12-31"
+  "last_seen": "2027-01-01"
  },
  {
   "id": "s-2026-12-31-c164",
-  "headline": "Albertsons Media Collective and Razorfish partner to combine retail media and merchandising",
-  "tldr": "Albertsons Media Collective and Razorfish partner to merge retail media and merchandising.",
+  "headline": "Albertsons Media Collective and Razorfish partner on 30 Dec to merge retail media and merchandising",
+  "tldr": "Albertsons Media Collective and Razorfish partner on 30 Dec to combine retail media and merchandising.",
   "terms": [
    "media",
-   "retail_media",
    "media_meets",
    "meets_merchandising",
    "merchandising_albertsons",
@@ -12064,10 +11521,16 @@
    "collective_razorfish",
    "razorfish_driving",
    "driving_sales",
+   "retail_media",
    "merchandising",
    "albertsons"
   ],
   "events": [
+   {
+    "date": "1 Jan",
+    "text": "Albertsons and Razorfish formalize their combined merchandising and retail media structure.",
+    "cites": []
+   },
    {
     "date": "31 Dec",
     "text": "Albertsons Media Collective and Razorfish partner to merge retail media and merchandising.",
@@ -12078,13 +11541,18 @@
    {
     "date": "2026-12-31",
     "n": 1
+   },
+   {
+    "date": "2027-01-01",
+    "n": 1
    }
   ],
   "dates": [
-   "2026-12-31"
+   "2026-12-31",
+   "2027-01-01"
   ],
   "first_seen": "2026-12-31",
-  "last_seen": "2026-12-31"
+  "last_seen": "2027-01-01"
  },
  {
   "id": "s-2026-12-31-c394",
@@ -12159,5 +11627,375 @@
   ],
   "first_seen": "2026-12-31",
   "last_seen": "2026-12-31"
+ },
+ {
+  "id": "s-2027-01-01-c0",
+  "headline": "US Google Search appeal puts counterfactuals in antitrust spotlight with legal experts",
+  "tldr": "The US Google Search appeal places counterfactual economic arguments into the antitrust spotlight.",
+  "terms": [
+   "search_appeal",
+   "appeal_puts",
+   "puts_counterfactuals",
+   "counterfactuals_antitrust",
+   "antitrust_spotlight",
+   "google_search",
+   "counterfactuals",
+   "spotlight",
+   "antitrust",
+   "appeal",
+   "puts",
+   "search"
+  ],
+  "events": [
+   {
+    "date": "1 Jan",
+    "text": "The US Google Search appeal places counterfactual economic arguments into the antitrust spotlight.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2027-01-01",
+    "n": 1
+   }
+  ],
+  "dates": [
+   "2027-01-01"
+  ],
+  "first_seen": "2027-01-01",
+  "last_seen": "2027-01-01"
+ },
+ {
+  "id": "s-2027-01-01-c89",
+  "headline": "Meta integrates Muse tool data to personalize ads across platforms",
+  "tldr": "Meta deploys user data from its Muse application to personalize platform ads.",
+  "terms": [
+   "meta_muse",
+   "muse",
+   "meta",
+   "muse_hungers",
+   "hungers_data",
+   "hungers",
+   "platforms",
+   "tell_meta",
+   "muse_soon",
+   "soon_used",
+   "used_personalise",
+   "personalise_ads"
+  ],
+  "events": [
+   {
+    "date": "1 Jan",
+    "text": "Meta deploys user data from its Muse application to personalize platform ads.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2027-01-01",
+    "n": 3
+   }
+  ],
+  "dates": [
+   "2027-01-01"
+  ],
+  "first_seen": "2027-01-01",
+  "last_seen": "2027-01-01"
+ },
+ {
+  "id": "s-2027-01-01-c143",
+  "headline": "California mandates browser privacy switch by 2027 to govern tracking",
+  "tldr": "California mandates internet browsers add a privacy switch in 2027.",
+  "terms": [
+   "privacy_switch",
+   "add_privacy",
+   "switch",
+   "privacy",
+   "add",
+   "browser_add",
+   "every_browser",
+   "california",
+   "california_require",
+   "require_browsers",
+   "browsers_add",
+   "switch_engadget"
+  ],
+  "events": [
+   {
+    "date": "1 Jan",
+    "text": "California mandates internet browsers add a privacy switch in 2027.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2027-01-01",
+    "n": 3
+   }
+  ],
+  "dates": [
+   "2027-01-01"
+  ],
+  "first_seen": "2027-01-01",
+  "last_seen": "2027-01-01"
+ },
+ {
+  "id": "s-2027-01-01-c258",
+  "headline": "Judge rejects Google, Meta, and TikTok bid to block California youth social media law",
+  "tldr": "A federal judge rejects Google, Meta, and TikTok requests to block a California youth social media law.",
+  "terms": [
+   "judge_rejects",
+   "rejects_google",
+   "tiktok_bid",
+   "bid_block",
+   "block_california",
+   "california_youth",
+   "youth_social",
+   "media_law",
+   "google_meta",
+   "meta_tiktok",
+   "social_media",
+   "youth"
+  ],
+  "events": [
+   {
+    "date": "1 Jan",
+    "text": "A federal judge rejects Google, Meta, and TikTok requests to block a California youth social media law.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2027-01-01",
+    "n": 1
+   }
+  ],
+  "dates": [
+   "2027-01-01"
+  ],
+  "first_seen": "2027-01-01",
+  "last_seen": "2027-01-01"
+ },
+ {
+  "id": "s-2027-01-01-c474",
+  "headline": "OpenAI prohibits Instagram URLs for ChatGPT ads as Pakistan joins 89 supported markets",
+  "tldr": "OpenAI prohibits Instagram URLs for ChatGPT ads and launches ads in Pakistan as markets reach 89.",
+  "terms": [
+   "chatgpt_ads",
+   "now",
+   "chatgpt",
+   "openai",
+   "ads",
+   "ads_now",
+   "now_pakistan",
+   "pakistan_openai",
+   "openai_hits",
+   "hits_markets",
+   "openai_now",
+   "now_prohibits"
+  ],
+  "events": [
+   {
+    "date": "1 Jan",
+    "text": "OpenAI prohibits Instagram URLs for ChatGPT ads and launches ads in Pakistan as markets reach 89.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2027-01-01",
+    "n": 2
+   }
+  ],
+  "dates": [
+   "2027-01-01"
+  ],
+  "first_seen": "2027-01-01",
+  "last_seen": "2027-01-01"
+ },
+ {
+  "id": "s-2027-01-01-c203",
+  "headline": "Amazon deprecates ad-pacing metrics on 31 Dec, citing unreliable delivery data",
+  "tldr": "Amazon deprecates ad-pacing metrics on 31 Dec because it deems the underlying data unreliable.",
+  "terms": [
+   "ad-pacing_metrics",
+   "metrics_data",
+   "data_unreliable",
+   "ad-pacing",
+   "unreliable",
+   "metrics",
+   "amazon",
+   "amazon_deprecates",
+   "deprecates_ad-pacing",
+   "amazon_removes",
+   "removes_some",
+   "some_ad-pacing"
+  ],
+  "events": [
+   {
+    "date": "1 Jan",
+    "text": "Amazon deprecates ad-pacing metrics on 31 Dec because it deems the underlying data unreliable.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2027-01-01",
+    "n": 2
+   }
+  ],
+  "dates": [
+   "2027-01-01"
+  ],
+  "first_seen": "2027-01-01",
+  "last_seen": "2027-01-01"
+ },
+ {
+  "id": "s-2027-01-01-c95",
+  "headline": "AppLovin stock slips on rate fears and growth concerns as Criteo clears US move",
+  "tldr": "AppLovin stock slips on 31 Dec 2026 due to rate fears and growth concerns.",
+  "terms": [
+   "applovin_stock",
+   "applovin",
+   "stock",
+   "stock_sliding",
+   "shareholders",
+   "sliding",
+   "stock_criteo",
+   "criteo_shareholders",
+   "shareholders_clear",
+   "clear_move",
+   "stock_business",
+   "business_reset"
+  ],
+  "events": [
+   {
+    "date": "1 Jan",
+    "text": "AppLovin stock slips on 31 Dec 2026 due to rate fears and growth concerns.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2027-01-01",
+    "n": 4
+   }
+  ],
+  "dates": [
+   "2027-01-01"
+  ],
+  "first_seen": "2027-01-01",
+  "last_seen": "2027-01-01"
+ },
+ {
+  "id": "s-2027-01-01-c225",
+  "headline": "The Trade Desk falls 3.8% as Safari blocking risks cloud five-year growth outlook",
+  "tldr": "The Trade Desk falls 3.8% on 30 Dec 2026 with an 84/100 GF Score.",
+  "terms": [
+   "desk_ttd",
+   "trade_desk",
+   "ttd",
+   "desk",
+   "trade",
+   "ttd_stock",
+   "stock_forecasts",
+   "ttd_falls",
+   "falls_3.8%",
+   "3.8%_score",
+   "stock",
+   "stock_undervalued"
+  ],
+  "events": [
+   {
+    "date": "1 Jan",
+    "text": "The Trade Desk falls 3.8% on 30 Dec 2026 with an 84/100 GF Score.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2027-01-01",
+    "n": 3
+   }
+  ],
+  "dates": [
+   "2027-01-01"
+  ],
+  "first_seen": "2027-01-01",
+  "last_seen": "2027-01-01"
+ },
+ {
+  "id": "s-2027-01-01-c228",
+  "headline": "Freedom Broker initiates coverage on Magnite with a new price target",
+  "tldr": "Freedom Broker initiates coverage on Magnite on 31 Dec 2026.",
+  "terms": [
+   "freedom_broker",
+   "freedom",
+   "broker",
+   "magnite",
+   "broker_initiated",
+   "initiated_coverage",
+   "coverage_magnite",
+   "magnite_price",
+   "price_target",
+   "magnite_nasdaq",
+   "nasdaq_mgni",
+   "mgni_now"
+  ],
+  "events": [
+   {
+    "date": "1 Jan",
+    "text": "Freedom Broker initiates coverage on Magnite on 31 Dec 2026.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2027-01-01",
+    "n": 2
+   }
+  ],
+  "dates": [
+   "2027-01-01"
+  ],
+  "first_seen": "2027-01-01",
+  "last_seen": "2027-01-01"
+ },
+ {
+  "id": "s-2027-01-01-c254",
+  "headline": "Meta AI chief apologizes after using a slur at a private event",
+  "tldr": "Meta AI chief apologizes on 30 Dec 2026 for using a slur at a private event.",
+  "terms": [
+   "meta_chief",
+   "chief",
+   "meta",
+   "humans",
+   "chief_apologizes",
+   "using_slur",
+   "slur_private",
+   "private_event",
+   "apologizes",
+   "slur",
+   "event",
+   "private"
+  ],
+  "events": [
+   {
+    "date": "1 Jan",
+    "text": "Meta AI chief apologizes on 30 Dec 2026 for using a slur at a private event.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2027-01-01",
+    "n": 5
+   }
+  ],
+  "dates": [
+   "2027-01-01"
+  ],
+  "first_seen": "2027-01-01",
+  "last_seen": "2027-01-01"
  }
 ]
