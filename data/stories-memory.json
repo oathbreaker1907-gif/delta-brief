@@ -7503,21 +7503,21 @@
  },
  {
   "id": "s-2026-12-25-c120",
-  "headline": "Dutch court orders immediate sales ban on Meta smart glasses over GDPR and privacy breaches",
-  "tldr": "A Dutch court ordered Meta on 24 December to halt smart glasses sales over privacy and GDPR concerns.",
+  "headline": "Dutch court bans Meta smart glasses sales on 24 December over GDPR breaches",
+  "tldr": "A Dutch court ordered Meta on 24 December to halt smart glasses sales over privacy breaches.",
   "terms": [
+   "glasses_privacy",
    "smart_glasses",
    "glasses",
-   "meta_smart",
-   "dutch_court",
    "smart",
-   "dutch",
-   "glasses_privacy",
-   "court",
-   "meta",
-   "court_bans",
    "privacy",
-   "bans"
+   "spain_enforce",
+   "enforce_smart",
+   "privacy_employers",
+   "employers_barely",
+   "barely_meta",
+   "netherlands_court",
+   "court_halts"
   ],
   "events": [
    {
@@ -7534,6 +7534,11 @@
     "date": "27 Dec",
     "text": "Netherlands becomes the first country to issue a formal sales ban.",
     "cites": []
+   },
+   {
+    "date": "31 Dec",
+    "text": "Spain stated on 30 December that its privacy enforcement against Meta remains limited compared to employer rules.",
+    "cites": []
    }
   ],
   "outlets": [
@@ -7548,15 +7553,20 @@
    {
     "date": "2026-12-27",
     "n": 11
+   },
+   {
+    "date": "2026-12-31",
+    "n": 2
    }
   ],
   "dates": [
    "2026-12-25",
    "2026-12-26",
-   "2026-12-27"
+   "2026-12-27",
+   "2026-12-31"
   ],
   "first_seen": "2026-12-25",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-31"
  },
  {
   "id": "s-2026-12-25-c6",
@@ -9447,26 +9457,31 @@
  },
  {
   "id": "s-2026-12-27-c638",
-  "headline": "India's Startup Funding Holds Steady at $11.9 Billion in 2026 Despite Fewer Deals",
-  "tldr": "Indian startups raised $11.9 billion in 2026 across fewer deals, according to Bold News.",
+  "headline": "Software, financial services, and retail capture 51 percent of Indian startup funding in 2026",
+  "tldr": "Software, financial services, and retail secure 51 percent of Indian startup funding in 2026.",
   "terms": [
-   "startup_funding",
-   "funding",
    "india_startup",
    "startup",
-   "$11.9_billion",
    "india",
-   "$11.9",
-   "billion",
-   "india_$11.9",
-   "billion_startup",
-   "funding_flat",
-   "flat_$11.9bn"
+   "startup_funding",
+   "corner",
+   "startup_revival",
+   "revival_carry",
+   "revival",
+   "carry",
+   "funding",
+   "fintech_corner",
+   "corner_nearly"
   ],
   "events": [
    {
     "date": "27 Dec",
     "text": "Indian startups raised $11.9 billion in 2026 across fewer deals, according to Bold News.",
+    "cites": []
+   },
+   {
+    "date": "31 Dec",
+    "text": "Software, financial services, and retail secure 51 percent of Indian startup funding in 2026.",
     "cites": []
    }
   ],
@@ -9474,13 +9489,18 @@
    {
     "date": "2026-12-27",
     "n": 7
+   },
+   {
+    "date": "2026-12-31",
+    "n": 2
    }
   ],
   "dates": [
-   "2026-12-27"
+   "2026-12-27",
+   "2026-12-31"
   ],
   "first_seen": "2026-12-27",
-  "last_seen": "2026-12-27"
+  "last_seen": "2026-12-31"
  },
  {
   "id": "s-2026-12-27-c251",
@@ -10875,14 +10895,14 @@
  {
   "id": "s-2026-12-30-c219",
   "headline": "Viant measurement data shows over half of YouTube connected TV ads play to empty rooms",
-  "tldr": "Viant states that over half of YouTube connected TV ads play to empty rooms on 30 Dec 2026.",
+  "tldr": "Viant stated on 30 December that over half of YouTube connected TV ads play to empty rooms.",
   "terms": [
    "half_youtube",
    "youtube_ads",
    "ads_play",
    "half",
-   "youtube",
    "play",
+   "youtube",
    "play_empty",
    "empty_room",
    "room_rival",
@@ -10898,7 +10918,7 @@
    },
    {
     "date": "31 Dec",
-    "text": "Viant published measurement data on 30 Dec 2026 stating half of YouTube connected TV ads play to empty rooms.",
+    "text": "Measurement comparisons highlight ongoing industry disputes over connected TV viewability and audience presence.",
     "cites": []
    }
   ],
@@ -11265,9 +11285,8 @@
  {
   "id": "s-2026-12-30-c473",
   "headline": "Google tests conversational in-feed ads with Gemini following up on purchases",
-  "tldr": "Google tests conversational in-feed ads with Gemini following up on purchases.",
+  "tldr": "Google tests conversational in-feed ads with Gemini actively following up on purchases.",
   "terms": [
-   "google",
    "answers_backfire",
    "backfire_google",
    "google_cash",
@@ -11278,11 +11297,17 @@
    "testing_conversational",
    "conversational_in-feed",
    "in-feed_ads",
-   "ads_gemini"
+   "ads_gemini",
+   "gemini_actively"
   ],
   "events": [
    {
     "date": "30 Dec",
+    "text": "Google tests conversational in-feed ads with Gemini following up on purchases.",
+    "cites": []
+   },
+   {
+    "date": "31 Dec",
     "text": "Google tests conversational in-feed ads with Gemini following up on purchases.",
     "cites": []
    }
@@ -11291,13 +11316,18 @@
    {
     "date": "2026-12-30",
     "n": 1
+   },
+   {
+    "date": "2026-12-31",
+    "n": 1
    }
   ],
   "dates": [
-   "2026-12-30"
+   "2026-12-30",
+   "2026-12-31"
   ],
   "first_seen": "2026-12-30",
-  "last_seen": "2026-12-30"
+  "last_seen": "2026-12-31"
  },
  {
   "id": "s-2026-12-30-c86",
@@ -11375,26 +11405,31 @@
  },
  {
   "id": "s-2026-12-30-c515",
-  "headline": "South Korea Fair Trade Commission blocks Naver Financial and Dunamu merger, scuttling $14 billion deal",
-  "tldr": "South Korea's Fair Trade Commission blocks the Naver Financial and Dunamu merger on 30 Dec 2026.",
+  "headline": "South Korea's Fair Trade Commission blocks Naver Financial and Dunamu merger",
+  "tldr": "South Korea's FTC blocks the 15.1 trillion won Naver Financial and Dunamu merger.",
   "terms": [
    "blocks_naver",
-   "naver_financial",
-   "financial_dunamu",
-   "dunamu_merger",
-   "dunamu",
-   "naver",
    "blocks",
-   "financial",
+   "naver",
+   "korea_blocks",
+   "naver_financial",
+   "south_korea",
+   "korea",
    "merger",
-   "fair_trade",
-   "trade_commission",
-   "commission_blocks"
+   "dunamu",
+   "naver_financial-dunamu",
+   "south",
+   "financial"
   ],
   "events": [
    {
     "date": "30 Dec",
     "text": "South Korea's Fair Trade Commission blocks the Naver Financial and Dunamu merger on 30 Dec 2026.",
+    "cites": []
+   },
+   {
+    "date": "31 Dec",
+    "text": "Additional financial details confirm the 15.1 trillion won valuation and 13-month review duration.",
     "cites": []
    }
   ],
@@ -11402,13 +11437,18 @@
    {
     "date": "2026-12-30",
     "n": 2
+   },
+   {
+    "date": "2026-12-31",
+    "n": 5
    }
   ],
   "dates": [
-   "2026-12-30"
+   "2026-12-30",
+   "2026-12-31"
   ],
   "first_seen": "2026-12-30",
-  "last_seen": "2026-12-30"
+  "last_seen": "2026-12-31"
  },
  {
   "id": "s-2026-12-30-c604",
@@ -11570,7 +11610,7 @@
  {
   "id": "s-2026-12-31-c422",
   "headline": "OpenAI unveils ChatGPT for marketing ahead of reported initial public offering",
-  "tldr": "OpenAI unveils ChatGPT for marketing ahead of a reported initial public offering.",
+  "tldr": "OpenAI unveils ChatGPT for marketing ahead of an initial public offering.",
   "terms": [
    "openai_unveils",
    "unveils_chatgpt",
@@ -11587,7 +11627,7 @@
   "events": [
    {
     "date": "31 Dec",
-    "text": "OpenAI unveils ChatGPT for marketing ahead of a reported initial public offering.",
+    "text": "OpenAI unveils ChatGPT for marketing ahead of an initial public offering.",
     "cites": []
    }
   ],
@@ -11605,33 +11645,33 @@
  },
  {
   "id": "s-2026-12-31-c574",
-  "headline": "Mozilla targets $800M after EU DMA choice screens add 8 million Firefox users",
-  "tldr": "Mozilla adds 8 million Firefox users through EU DMA choice screens and targets $800 million.",
+  "headline": "Mozilla adds 8 million Firefox users through EU DMA choice screens and targets $800M",
+  "tldr": "Mozilla gains 8 million Firefox users through EU DMA choice screens and targets $800 million.",
   "terms": [
    "million_users",
    "firefox",
    "million",
    "users",
    "mozilla",
-   "$800_million",
-   "dma",
-   "$800",
-   "firefox_gained",
-   "gained_million",
-   "firefox_million",
-   "firefox_gains"
+   "choice_screens",
+   "helped_firefox",
+   "firefox_gain",
+   "gain_million",
+   "choice",
+   "screens",
+   "dma"
   ],
   "events": [
    {
     "date": "31 Dec",
-    "text": "Mozilla adds 8 million Firefox users through EU DMA choice screens and targets $800 million.",
+    "text": "Mozilla gains 8 million Firefox users through EU DMA choice screens and targets $800 million.",
     "cites": []
    }
   ],
   "outlets": [
    {
     "date": "2026-12-31",
-    "n": 9
+    "n": 11
    }
   ],
   "dates": [
@@ -11643,32 +11683,32 @@
  {
   "id": "s-2026-12-31-c423",
   "headline": "Oracle arranges up to $15.7 billion from Broadcom to purchase OpenAI chips",
-  "tldr": "Oracle arranges up to $15.7 billion from Broadcom to purchase chips for OpenAI.",
+  "tldr": "Oracle arranges up to $15.7 billion from Broadcom to buy chips for OpenAI.",
   "terms": [
    "openai_chips",
-   "oracle",
    "chips",
-   "openai",
-   "broadcom",
+   "oracle",
    "oracle_reportedly",
    "broadcom_buy",
    "buy_openai",
-   "billion_broadcom",
-   "borrowing",
+   "openai",
    "reportedly",
-   "oracle_arranges"
+   "broadcom",
+   "oracle_arranges",
+   "arranges_$15.7b",
+   "$15.7b_openai"
   ],
   "events": [
    {
     "date": "31 Dec",
-    "text": "Oracle arranges up to $15.7 billion from Broadcom to purchase chips for OpenAI.",
+    "text": "Oracle arranges up to $15.7 billion from Broadcom to buy chips for OpenAI.",
     "cites": []
    }
   ],
   "outlets": [
    {
     "date": "2026-12-31",
-    "n": 4
+    "n": 7
    }
   ],
   "dates": [
@@ -11679,8 +11719,8 @@
  },
  {
   "id": "s-2026-12-31-c44",
-  "headline": "Google and Meta reshape digital advertising on 30 Dec 2026 as artificial intelligence dominates",
-  "tldr": "Google and Meta redraw digital advertising on 30 Dec 2026 as artificial intelligence takes over search, social and commerce.",
+  "headline": "Google and Meta redraw digital advertising on 30 Dec 2026 as artificial intelligence dominates",
+  "tldr": "Google and Meta redraw digital advertising on 30 Dec 2026 as artificial intelligence takes over.",
   "terms": [
    "meta_redraw",
    "redraw_digital",
@@ -11698,7 +11738,7 @@
   "events": [
    {
     "date": "31 Dec",
-    "text": "Google and Meta redraw digital advertising on 30 Dec 2026 as artificial intelligence takes over search, social and commerce.",
+    "text": "Google and Meta redraw digital advertising on 30 Dec 2026 as artificial intelligence takes over.",
     "cites": []
    }
   ],
@@ -11753,8 +11793,8 @@
  },
  {
   "id": "s-2026-12-31-c162",
-  "headline": "Local CTV Ad Spend Rises 14.3% Next Year to Expand Connected Television Budgets",
-  "tldr": "Local CTV ad spend rises 14.3% next year according to reports published on 30 Dec 2026.",
+  "headline": "Local connected TV ad spend rises 14.3 percent next year according to reports",
+  "tldr": "Reports published on 30 December show local CTV ad spend rises 14.3 percent next year.",
   "terms": [
    "local_ctv",
    "ctv_spend",
@@ -11762,16 +11802,16 @@
    "rise_14.3%",
    "14.3%_next",
    "14.3%",
+   "next",
    "local",
    "ctv",
    "spend",
-   "next",
    "rise"
   ],
   "events": [
    {
     "date": "31 Dec",
-    "text": "Local CTV ad spend rises 14.3% next year according to reports published on 30 Dec 2026.",
+    "text": "Reports published on 30 December show local CTV ad spend rises 14.3 percent next year.",
     "cites": []
    }
   ],
@@ -11853,6 +11893,265 @@
    {
     "date": "2026-12-31",
     "n": 2
+   }
+  ],
+  "dates": [
+   "2026-12-31"
+  ],
+  "first_seen": "2026-12-31",
+  "last_seen": "2026-12-31"
+ },
+ {
+  "id": "s-2026-12-31-c639",
+  "headline": "Federal Reserve officials signal more US rate increases for 2027 as inflation persists",
+  "tldr": "Federal Reserve minutes show broad support for more US rate increases in 2027.",
+  "terms": [
+   "rate_hikes",
+   "rate",
+   "hikes",
+   "fed",
+   "minutes",
+   "fed_minutes",
+   "fed_officials",
+   "officials",
+   "minutes_show",
+   "officials_see",
+   "hikes_inflation",
+   "inflation"
+  ],
+  "events": [
+   {
+    "date": "31 Dec",
+    "text": "Federal Reserve minutes show broad support for more US rate increases in 2027.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-31",
+    "n": 46
+   }
+  ],
+  "dates": [
+   "2026-12-31"
+  ],
+  "first_seen": "2026-12-31",
+  "last_seen": "2026-12-31"
+ },
+ {
+  "id": "s-2026-12-31-c167",
+  "headline": "Google tells AI agents to ask first on six ad platforms, excluding Google Ads",
+  "tldr": "Google tells AI agents to ask first on six ad platforms while omitting Google Ads.",
+  "terms": [
+   "google_tells",
+   "tells_agents",
+   "agents_ask",
+   "ask_first",
+   "first_six",
+   "six_platforms",
+   "platforms_google",
+   "google_ads",
+   "ads_one",
+   "google",
+   "tells",
+   "agents"
+  ],
+  "events": [
+   {
+    "date": "31 Dec",
+    "text": "Google tells AI agents to ask first on six ad platforms while omitting Google Ads.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-31",
+    "n": 1
+   }
+  ],
+  "dates": [
+   "2026-12-31"
+  ],
+  "first_seen": "2026-12-31",
+  "last_seen": "2026-12-31"
+ },
+ {
+  "id": "s-2026-12-31-c208",
+  "headline": "FBI investigates Google following Christmas cyberattack and theft of Gemini 4 AI code",
+  "tldr": "The FBI investigates a Christmas cyberattack on Google that compromised Gemini 4 AI code.",
+  "terms": [
+   "gemini_code",
+   "gemini",
+   "code",
+   "google",
+   "christmas",
+   "google_hacker",
+   "hacker_stole",
+   "stole_gemini",
+   "code_christmas",
+   "christmas_intrusion",
+   "fbi",
+   "code_breach"
+  ],
+  "events": [
+   {
+    "date": "31 Dec",
+    "text": "The FBI investigates a Christmas cyberattack on Google that compromised Gemini 4 AI code.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-31",
+    "n": 3
+   }
+  ],
+  "dates": [
+   "2026-12-31"
+  ],
+  "first_seen": "2026-12-31",
+  "last_seen": "2026-12-31"
+ },
+ {
+  "id": "s-2026-12-31-c100",
+  "headline": "Nigerian media lose over 60 percent of advertising revenue to big tech, says Ishiekwene",
+  "tldr": "Ishiekwene stated on 30 December that Nigerian media lose over 60 percent of ad revenue to big tech.",
+  "terms": [
+   "nigerian_media",
+   "media_lose",
+   "lose_60%",
+   "60%_advertising",
+   "advertising_revenue",
+   "revenue_big",
+   "tech_ishiekwene",
+   "big_tech",
+   "nigerian",
+   "lose",
+   "ishiekwene",
+   "60%"
+  ],
+  "events": [
+   {
+    "date": "31 Dec",
+    "text": "Ishiekwene stated on 30 December that Nigerian media lose over 60 percent of ad revenue to big tech.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-31",
+    "n": 1
+   }
+  ],
+  "dates": [
+   "2026-12-31"
+  ],
+  "first_seen": "2026-12-31",
+  "last_seen": "2026-12-31"
+ },
+ {
+  "id": "s-2026-12-31-c164",
+  "headline": "Albertsons Media Collective and Razorfish partner to combine retail media and merchandising",
+  "tldr": "Albertsons Media Collective and Razorfish partner to merge retail media and merchandising.",
+  "terms": [
+   "media",
+   "retail_media",
+   "media_meets",
+   "meets_merchandising",
+   "merchandising_albertsons",
+   "albertsons_media",
+   "media_collective",
+   "collective_razorfish",
+   "razorfish_driving",
+   "driving_sales",
+   "merchandising",
+   "albertsons"
+  ],
+  "events": [
+   {
+    "date": "31 Dec",
+    "text": "Albertsons Media Collective and Razorfish partner to merge retail media and merchandising.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-31",
+    "n": 1
+   }
+  ],
+  "dates": [
+   "2026-12-31"
+  ],
+  "first_seen": "2026-12-31",
+  "last_seen": "2026-12-31"
+ },
+ {
+  "id": "s-2026-12-31-c394",
+  "headline": "Reserve Bank of India tightens digital fraud rules and mandates up to Rs 25,000 compensation",
+  "tldr": "Reserve Bank of India tightens digital fraud rules and mandates up to Rs 25,000 compensation on January 1.",
+  "terms": [
+   "rbi_tightens",
+   "fraud",
+   "fraud_rules",
+   "rbi",
+   "tightens",
+   "rules",
+   "digital_fraud",
+   "digital",
+   "tightens_digital",
+   "rules_indian",
+   "indian_banks",
+   "cyber_fraud"
+  ],
+  "events": [
+   {
+    "date": "31 Dec",
+    "text": "Reserve Bank of India tightens digital fraud rules and mandates up to Rs 25,000 compensation on January 1.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-31",
+    "n": 15
+   }
+  ],
+  "dates": [
+   "2026-12-31"
+  ],
+  "first_seen": "2026-12-31",
+  "last_seen": "2026-12-31"
+ },
+ {
+  "id": "s-2026-12-31-c725",
+  "headline": "India clears satellite internet licences for Starlink, Jio and OneWeb, but spectrum approval waits",
+  "tldr": "India grants satellite communication licences to Starlink, Jio, and OneWeb on 30 Dec 2026, pending spectrum allocation.",
+  "terms": [
+   "starlink_jio",
+   "jio_oneweb",
+   "oneweb",
+   "licences",
+   "starlink",
+   "jio",
+   "clears",
+   "satcom_licences",
+   "spectrum",
+   "govt_clears",
+   "licences_starlink",
+   "oneweb_spectrum"
+  ],
+  "events": [
+   {
+    "date": "31 Dec",
+    "text": "India grants satellite communication licences to Starlink, Jio, and OneWeb on 30 Dec 2026, pending spectrum allocation.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2026-12-31",
+    "n": 4
    }
   ],
   "dates": [
