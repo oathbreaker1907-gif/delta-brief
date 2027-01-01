@@ -1,99 +1,5 @@
 [
  {
-  "id": "s-2026-12-01-c32",
-  "headline": "Mizuho initiates The Trade Desk at Underperform with a $12 price target on 16 Dec",
-  "tldr": "Mizuho initiated The Trade Desk at Underperform with a $12 price target while the company sunsets Solimar on 17 Dec 2026.",
-  "terms": [
-   "trade",
-   "trade_desk",
-   "desk",
-   "mizuho",
-   "price_target",
-   "desk_stock",
-   "mizuho_initiates",
-   "underperform",
-   "target",
-   "stock",
-   "price",
-   "coverage"
-  ],
-  "events": [
-   {
-    "date": "6 Dec",
-    "text": "Simply Wall St publishes fair valuation analysis driven by YouTube buzz on 6 December 2026.",
-    "cites": []
-   },
-   {
-    "date": "7 Dec",
-    "text": "Simply Wall St publishes fair valuation analysis driven by YouTube buzz on 6 December 2026.",
-    "cites": []
-   },
-   {
-    "date": "11 Dec",
-    "text": "The Trade Desk stock extends losses past 60 percent for 2026 amid persistent downward momentum.",
-    "cites": []
-   },
-   {
-    "date": "16 Dec",
-    "text": "GuruFocus analyzes The Trade Desk stock as potentially undervalued following a 3.1% decline on 16 Dec 2026.",
-    "cites": []
-   },
-   {
-    "date": "17 Dec",
-    "text": "Mizuho initiates coverage on The Trade Desk at Underperform with a $12 price target and AppLovin at Outperform on 16 Dec 2026.",
-    "cites": []
-   },
-   {
-    "date": "18 Dec",
-    "text": "Mizuho initiated coverage at Underperform with a $12 target, and Truist adjusted its price target to $17.",
-    "cites": []
-   }
-  ],
-  "outlets": [
-   {
-    "date": "2026-12-03",
-    "n": 8
-   },
-   {
-    "date": "2026-12-06",
-    "n": 3
-   },
-   {
-    "date": "2026-12-07",
-    "n": 3
-   },
-   {
-    "date": "2026-12-11",
-    "n": 7
-   },
-   {
-    "date": "2026-12-16",
-    "n": 2
-   },
-   {
-    "date": "2026-12-17",
-    "n": 16
-   },
-   {
-    "date": "2026-12-18",
-    "n": 13
-   }
-  ],
-  "dates": [
-   "2026-12-01",
-   "2026-12-02",
-   "2026-12-03",
-   "2026-12-06",
-   "2026-12-07",
-   "2026-12-11",
-   "2026-12-16",
-   "2026-12-17",
-   "2026-12-18"
-  ],
-  "first_seen": "2026-12-01",
-  "last_seen": "2026-12-18"
- },
- {
   "id": "s-2026-12-09-c659",
   "headline": "Federal Reserve signals further interest rate hikes in 2027 as inflation persists",
   "tldr": "The Federal Reserve signals further interest rate hikes in 2027, citing persistent inflation risks.",
@@ -344,187 +250,6 @@
   ],
   "first_seen": "2026-12-15",
   "last_seen": "2026-12-23"
- },
- {
-  "id": "s-2026-12-15-c31",
-  "headline": "Nielsen integrates Microsoft Advertising into Nielsen ONE Ads on 15 Dec for measurement",
-  "tldr": "Nielsen integrated Microsoft Advertising into Nielsen ONE Ads on 15 December 2026 for cross-platform measurement.",
-  "terms": [
-   "nielsen",
-   "nielsen_integrates",
-   "integrates_microsoft",
-   "microsoft_advertising",
-   "integrates",
-   "nielsen_one",
-   "one_ads",
-   "microsoft",
-   "advertising",
-   "one",
-   "advertising_expand",
-   "expand_cross-media"
-  ],
-  "events": [
-   {
-    "date": "15 Dec",
-    "text": "Nielsen integrates Microsoft Advertising into Nielsen ONE Ads on 15 Dec for cross-platform measurement.",
-    "cites": []
-   },
-   {
-    "date": "16 Dec",
-    "text": "Nielsen added Microsoft Advertising to Nielsen ONE Ads on 15 Dec for cross-screen metrics.",
-    "cites": []
-   },
-   {
-    "date": "17 Dec",
-    "text": "Nielsen added Microsoft Advertising to Nielsen ONE Ads on 15 Dec for cross-screen metrics.",
-    "cites": []
-   },
-   {
-    "date": "18 Dec",
-    "text": "Nielsen added Microsoft Advertising into Nielsen ONE Ads for cross-screen measurement metrics.",
-    "cites": []
-   }
-  ],
-  "outlets": [
-   {
-    "date": "2026-12-15",
-    "n": 11
-   },
-   {
-    "date": "2026-12-16",
-    "n": 12
-   },
-   {
-    "date": "2026-12-17",
-    "n": 5
-   },
-   {
-    "date": "2026-12-18",
-    "n": 3
-   }
-  ],
-  "dates": [
-   "2026-12-15",
-   "2026-12-16",
-   "2026-12-17",
-   "2026-12-18"
-  ],
-  "first_seen": "2026-12-15",
-  "last_seen": "2026-12-18"
- },
- {
-  "id": "s-2026-12-16-c5",
-  "headline": "France fines Meta €275 million on 16 Dec for ad market dominance abuse",
-  "tldr": "France fines Meta €275 million on 16 Dec 2026 over ad verification practices.",
-  "terms": [
-   "france_fines",
-   "fines_meta",
-   "france",
-   "fines",
-   "meta_275m",
-   "275m_verification",
-   "verification_check",
-   "meta",
-   "meta_million",
-   "million_discriminatory",
-   "discriminatory_digital",
-   "advertising_practices"
-  ],
-  "events": [
-   {
-    "date": "16 Dec",
-    "text": "France fined Meta €275 million on 16 December 2026 for abusing online ad market dominance.",
-    "cites": []
-   },
-   {
-    "date": "17 Dec",
-    "text": "France fined Meta €275 million on 16 December 2026 for ad market abuse.",
-    "cites": []
-   },
-   {
-    "date": "18 Dec",
-    "text": "France issues a formal €275 million financial penalty against Meta.",
-    "cites": []
-   }
-  ],
-  "outlets": [
-   {
-    "date": "2026-12-16",
-    "n": 55
-   },
-   {
-    "date": "2026-12-17",
-    "n": 18
-   },
-   {
-    "date": "2026-12-18",
-    "n": 2
-   }
-  ],
-  "dates": [
-   "2026-12-16",
-   "2026-12-17",
-   "2026-12-18"
-  ],
-  "first_seen": "2026-12-16",
-  "last_seen": "2026-12-18"
- },
- {
-  "id": "s-2026-12-16-c2",
-  "headline": "The New York Times signs multi-year AI content licensing agreement with Google on 16 Dec",
-  "tldr": "The New York Times signs a multi-year AI content licensing and model training deal with Google on 16 Dec 2026.",
-  "terms": [
-   "york_times",
-   "york",
-   "times",
-   "licensing",
-   "deal_york",
-   "licensing_deal",
-   "google",
-   "deal",
-   "signs",
-   "google_secures",
-   "secures_content",
-   "content_licensing"
-  ],
-  "events": [
-   {
-    "date": "16 Dec",
-    "text": "The New York Times licenses its journalism to Google for AI products on 16 Dec 2026.",
-    "cites": []
-   },
-   {
-    "date": "17 Dec",
-    "text": "The New York Times signed a multi-year AI content licensing agreement with Google on 16 December 2026.",
-    "cites": []
-   },
-   {
-    "date": "18 Dec",
-    "text": "The New York Times formalizes a direct commercial partnership with Google covering model training data and AI product integration.",
-    "cites": []
-   }
-  ],
-  "outlets": [
-   {
-    "date": "2026-12-16",
-    "n": 18
-   },
-   {
-    "date": "2026-12-17",
-    "n": 17
-   },
-   {
-    "date": "2026-12-18",
-    "n": 4
-   }
-  ],
-  "dates": [
-   "2026-12-16",
-   "2026-12-17",
-   "2026-12-18"
-  ],
-  "first_seen": "2026-12-16",
-  "last_seen": "2026-12-18"
  },
  {
   "id": "s-2026-12-16-c262",
@@ -837,117 +562,6 @@
   "last_seen": "2026-12-19"
  },
  {
-  "id": "s-2026-12-18-c559",
-  "headline": "Google places ads inside AI search answers in Brazil and Mexico markets",
-  "tldr": "Google placed ads inside AI search answers in Brazil and Mexico on 17 December 2026.",
-  "terms": [
-   "brazil_mexico",
-   "mexico",
-   "brazil",
-   "google_brings",
-   "brings_ads",
-   "ads_mode",
-   "mode_overviews",
-   "overviews_brazil",
-   "google_puts",
-   "puts_ads",
-   "ads_inside",
-   "inside_search"
-  ],
-  "events": [
-   {
-    "date": "18 Dec",
-    "text": "Google placed ads inside AI search answers in Brazil and Mexico on 17 December 2026.",
-    "cites": []
-   }
-  ],
-  "outlets": [
-   {
-    "date": "2026-12-18",
-    "n": 2
-   }
-  ],
-  "dates": [
-   "2026-12-18"
-  ],
-  "first_seen": "2026-12-18",
-  "last_seen": "2026-12-18"
- },
- {
-  "id": "s-2026-12-18-c310",
-  "headline": "OpenAI hires Meta executive Nitin Nair to lead ChatGPT Ads partnerships in India",
-  "tldr": "OpenAI hired Nitin Nair from Meta to lead agency partnerships for ChatGPT Ads in India on 17 December 2026.",
-  "terms": [
-   "nitin_nair",
-   "nitin",
-   "nair",
-   "chatgpt_ads",
-   "agency_partnerships",
-   "partnerships_chatgpt",
-   "ads_india",
-   "partnerships",
-   "nair_lead",
-   "lead_agency",
-   "chatgpt",
-   "openai"
-  ],
-  "events": [
-   {
-    "date": "18 Dec",
-    "text": "OpenAI hired Nitin Nair from Meta to lead agency partnerships for ChatGPT Ads in India on 17 December 2026.",
-    "cites": []
-   }
-  ],
-  "outlets": [
-   {
-    "date": "2026-12-18",
-    "n": 5
-   }
-  ],
-  "dates": [
-   "2026-12-18"
-  ],
-  "first_seen": "2026-12-18",
-  "last_seen": "2026-12-18"
- },
- {
-  "id": "s-2026-12-18-c323",
-  "headline": "Amazon rebuilds nine conversion tracking API calls in Ads API version one",
-  "tldr": "Amazon rebuilds nine conversion tracking API calls for Ads API v1 on 17 Dec 2026.",
-  "terms": [
-   "api",
-   "events_api",
-   "amazon",
-   "events",
-   "amazon_events",
-   "api_gives",
-   "gives_advertisers",
-   "advertisers_sales",
-   "amazon_help",
-   "help_pages",
-   "pages_drop",
-   "drop_conversions"
-  ],
-  "events": [
-   {
-    "date": "18 Dec",
-    "text": "Amazon rebuilds nine conversion tracking API calls for Ads API v1 on 17 Dec 2026.",
-    "cites": []
-   }
-  ],
-  "outlets": [
-   {
-    "date": "2026-12-18",
-    "n": 1
-   }
-  ],
-  "dates": [
-   "2026-12-18"
-  ],
-  "first_seen": "2026-12-18",
-  "last_seen": "2026-12-18"
- },
- {
   "id": "s-2026-12-18-c574",
   "headline": "Amazon Marketing Cloud extends memory to five years on 17 Dec 2026",
   "tldr": "Amazon Marketing Cloud extends memory from 13 months to 5 years on 17 Dec 2026.",
@@ -1042,43 +656,6 @@
   "last_seen": "2026-12-19"
  },
  {
-  "id": "s-2026-12-18-c462",
-  "headline": "Newsweek files proposed class action against OpenAI over AI training content",
-  "tldr": "Newsweek files a proposed class action against OpenAI on 17 Dec 2026 over AI training.",
-  "terms": [
-   "class_action",
-   "action_against",
-   "class",
-   "action",
-   "newsweek_files",
-   "against_openai",
-   "openai_training",
-   "against",
-   "newsweek",
-   "putative_securities",
-   "training",
-   "fraud_class"
-  ],
-  "events": [
-   {
-    "date": "18 Dec",
-    "text": "Newsweek files a proposed class action against OpenAI on 17 Dec 2026 over AI training.",
-    "cites": []
-   }
-  ],
-  "outlets": [
-   {
-    "date": "2026-12-18",
-    "n": 3
-   }
-  ],
-  "dates": [
-   "2026-12-18"
-  ],
-  "first_seen": "2026-12-18",
-  "last_seen": "2026-12-18"
- },
- {
   "id": "s-2026-12-18-c560",
   "headline": "Google cuts desktop search results for logged-out users in a new 17 Dec rollout",
   "tldr": "Google restricts desktop search results for logged-out users on 17 Dec 2026.",
@@ -1124,43 +701,6 @@
   ],
   "first_seen": "2026-12-18",
   "last_seen": "2026-12-19"
- },
- {
-  "id": "s-2026-12-18-c519",
-  "headline": "YouTube features in 30% of Google AI Overviews according to Scrunch study",
-  "tldr": "Scrunch finds YouTube cited in 30% of Google AI Overviews on 17 Dec 2026.",
-  "terms": [
-   "youtube_cited",
-   "cited",
-   "finds",
-   "youtube",
-   "cited_30%",
-   "30%_google",
-   "overviews_scrunch",
-   "scrunch_finds",
-   "google_overviews",
-   "cited_any",
-   "any_other",
-   "other_domain"
-  ],
-  "events": [
-   {
-    "date": "18 Dec",
-    "text": "Scrunch finds YouTube cited in 30% of Google AI Overviews on 17 Dec 2026.",
-    "cites": []
-   }
-  ],
-  "outlets": [
-   {
-    "date": "2026-12-18",
-    "n": 2
-   }
-  ],
-  "dates": [
-   "2026-12-18"
-  ],
-  "first_seen": "2026-12-18",
-  "last_seen": "2026-12-18"
  },
  {
   "id": "s-2026-12-18-c26",
@@ -1210,43 +750,6 @@
   "last_seen": "2026-12-19"
  },
  {
-  "id": "s-2026-12-18-c236",
-  "headline": "Google combines retail media and artificial intelligence into one buy in 2026",
-  "tldr": "Google launches an ad push bringing retail media and artificial intelligence into one buy on 17 Dec 2026.",
-  "terms": [
-   "google_push",
-   "push_brings",
-   "brings_retail",
-   "media_one",
-   "one_buy",
-   "retail_media",
-   "brings",
-   "push",
-   "one",
-   "retail",
-   "buy",
-   "media"
-  ],
-  "events": [
-   {
-    "date": "18 Dec",
-    "text": "Google launches an ad push bringing retail media and artificial intelligence into one buy on 17 Dec 2026.",
-    "cites": []
-   }
-  ],
-  "outlets": [
-   {
-    "date": "2026-12-18",
-    "n": 1
-   }
-  ],
-  "dates": [
-   "2026-12-18"
-  ],
-  "first_seen": "2026-12-18",
-  "last_seen": "2026-12-18"
- },
- {
   "id": "s-2026-12-18-c198",
   "headline": "Walmart Tests Creator Ad Program With Procter & Gamble as Launch Partner",
   "tldr": "Walmart tests a creator ad program with Procter & Gamble on 18 Dec 2026.",
@@ -1292,154 +795,6 @@
   ],
   "first_seen": "2026-12-18",
   "last_seen": "2026-12-19"
- },
- {
-  "id": "s-2026-12-18-c704",
-  "headline": "US stocks surge as Nasdaq leaps more than 4% on artificial intelligence optimism",
-  "tldr": "The Nasdaq leaps more than 4% as technology stocks surge on 17 Dec 2026.",
-  "terms": [
-   "stocks_surge",
-   "surge",
-   "surge_nasdaq",
-   "tech_powers",
-   "powers_rally",
-   "stocks",
-   "powers",
-   "nasdaq_leaps",
-   "leaps_tech",
-   "tech",
-   "rally",
-   "leaps"
-  ],
-  "events": [
-   {
-    "date": "18 Dec",
-    "text": "The Nasdaq leaps more than 4% as technology stocks surge on 17 Dec 2026.",
-    "cites": []
-   }
-  ],
-  "outlets": [
-   {
-    "date": "2026-12-18",
-    "n": 6
-   }
-  ],
-  "dates": [
-   "2026-12-18"
-  ],
-  "first_seen": "2026-12-18",
-  "last_seen": "2026-12-18"
- },
- {
-  "id": "s-2026-12-18-c321",
-  "headline": "PubMatic and Magnite stocks hit new 52-week highs on 17 Dec 2026",
-  "tldr": "PubMatic stock hits a 52-week high at $23.50 on 17 Dec 2026.",
-  "terms": [
-   "52-week_high",
-   "52-week",
-   "stock_hits",
-   "hits_52-week",
-   "high",
-   "magnite",
-   "magnite_nasdaq",
-   "nasdaq_mgni",
-   "hits",
-   "stock",
-   "mgni",
-   "magnite_stock"
-  ],
-  "events": [
-   {
-    "date": "18 Dec",
-    "text": "PubMatic stock hits a 52-week high at $23.50 on 17 Dec 2026.",
-    "cites": []
-   }
-  ],
-  "outlets": [
-   {
-    "date": "2026-12-18",
-    "n": 2
-   }
-  ],
-  "dates": [
-   "2026-12-18"
-  ],
-  "first_seen": "2026-12-18",
-  "last_seen": "2026-12-18"
- },
- {
-  "id": "s-2026-12-18-c776",
-  "headline": "Gold rebounds 1.3% from a two-week low as the dollar slips on 17 Dec",
-  "tldr": "BigGo Finance reported gold rose 1.3% from a two-week low on 17 Dec as the dollar slipped.",
-  "terms": [
-   "two-week_low",
-   "two-week",
-   "low",
-   "gold",
-   "low_dollar",
-   "fed",
-   "gold_rebounds",
-   "outlook",
-   "dollar",
-   "rebounds_two-week",
-   "low_markets",
-   "rebounds"
-  ],
-  "events": [
-   {
-    "date": "18 Dec",
-    "text": "BigGo Finance reported gold rose 1.3% from a two-week low on 17 Dec as the dollar slipped.",
-    "cites": []
-   }
-  ],
-  "outlets": [
-   {
-    "date": "2026-12-18",
-    "n": 6
-   }
-  ],
-  "dates": [
-   "2026-12-18"
-  ],
-  "first_seen": "2026-12-18",
-  "last_seen": "2026-12-18"
- },
- {
-  "id": "s-2026-12-18-c72",
-  "headline": "MEPs grill the European Commission over spyware hidden in online ads on 17 Dec",
-  "tldr": "Euronews reported MEPs grilled the Commission on 17 Dec over spyware hidden in online ads.",
-  "terms": [
-   "online_ads",
-   "spyware",
-   "meps_grill",
-   "grill_commission",
-   "commission_spyware",
-   "spyware_hidden",
-   "hidden_online",
-   "commission",
-   "online",
-   "meps",
-   "grill",
-   "hidden"
-  ],
-  "events": [
-   {
-    "date": "18 Dec",
-    "text": "Euronews reported MEPs grilled the Commission on 17 Dec over spyware hidden in online ads.",
-    "cites": []
-   }
-  ],
-  "outlets": [
-   {
-    "date": "2026-12-18",
-    "n": 2
-   }
-  ],
-  "dates": [
-   "2026-12-18"
-  ],
-  "first_seen": "2026-12-18",
-  "last_seen": "2026-12-18"
  },
  {
   "id": "s-2026-12-19-c588",
@@ -8135,28 +7490,23 @@
  },
  {
   "id": "s-2026-12-27-c17",
-  "headline": "AppLovin stock falls 20% in 2026 despite $1.5B Criteo bid",
-  "tldr": "AppLovin falls 20% in 2026 while pursuing a $1.5 billion bid for Criteo.",
+  "headline": "AppLovin stock falls 20% in 2026 despite maintaining its $1.5 billion Criteo bid",
+  "tldr": "AppLovin stock fell 20% in 2026 while pursuing a $1.5 billion acquisition of Criteo.",
   "terms": [
    "$1.5_billion",
    "$1.5",
    "bid",
    "criteo",
    "billion",
+   "applovin",
    "applovin_$1.5",
    "billion_bid",
    "bid_criteo",
    "criteo_redraws",
    "redraws_ad-tech",
-   "ad-tech_map",
-   "applovin"
+   "ad-tech_map"
   ],
   "events": [
-   {
-    "date": "1 Jan",
-    "text": "AppLovin drops 20% in 2026 while maintaining its $1.5 billion Criteo acquisition strategy.",
-    "cites": []
-   },
    {
     "date": "27 Dec",
     "text": "AppLovin made a $1.5 billion bid for Criteo on 26 December to drive ad tech consolidation.",
@@ -8165,6 +7515,16 @@
    {
     "date": "28 Dec",
     "text": "AppLovin targets Criteo with a multi-billion dollar acquisition offer.",
+    "cites": []
+   },
+   {
+    "date": "1 Jan",
+    "text": "AppLovin drops 20% in 2026 while maintaining its $1.5 billion Criteo acquisition strategy.",
+    "cites": []
+   },
+   {
+    "date": "2 Jan",
+    "text": "AppLovin stock fell 20% in 2026 while pursuing a $1.5 billion acquisition of Criteo.",
     "cites": []
    }
   ],
@@ -8180,15 +7540,20 @@
    {
     "date": "2027-01-01",
     "n": 2
+   },
+   {
+    "date": "2027-01-02",
+    "n": 2
    }
   ],
   "dates": [
    "2026-12-27",
    "2026-12-28",
-   "2027-01-01"
+   "2027-01-01",
+   "2027-01-02"
   ],
   "first_seen": "2026-12-27",
-  "last_seen": "2027-01-01"
+  "last_seen": "2027-01-02"
  },
  {
   "id": "s-2026-12-27-c241",
@@ -10467,31 +9832,36 @@
  },
  {
   "id": "s-2026-12-30-c756",
-  "headline": "US stock market falls for third straight session as a weak $44 billion Treasury auction pushes yields",
-  "tldr": "US stocks fall for a third straight session on 31 Dec as a weak $44 billion Treasury auction pushes yields.",
+  "headline": "US stock market ends 2026 with fourth straight loss as tech shares slide",
+  "tldr": "The US stock market ends 2026 with a fourth straight loss as tech shares slide.",
   "terms": [
    "stock_market",
    "market",
    "stock",
-   "market_dec",
+   "market_predictions",
    "dow",
-   "dec",
    "nasdaq",
-   "market_dow",
-   "dow_nasdaq",
-   "nasdaq_focus",
-   "focus_morning",
-   "morning"
+   "coming",
+   "oil_prices",
+   "market_open",
+   "open_eve",
+   "eve_voo",
+   "slide"
   ],
   "events": [
+   {
+    "date": "30 Dec",
+    "text": "US stock indices fall as a weak $44 billion Treasury auction pushes the 10-year yield above 5 percent.",
+    "cites": []
+   },
    {
     "date": "1 Jan",
     "text": "US equities extend losses into a third session as the Dow drops below 50,000.",
     "cites": []
    },
    {
-    "date": "30 Dec",
-    "text": "US stock indices fall as a weak $44 billion Treasury auction pushes the 10-year yield above 5 percent.",
+    "date": "2 Jan",
+    "text": "US stock markets extended losses into a fourth consecutive session on 31 December 2026.",
     "cites": []
    }
   ],
@@ -10503,14 +9873,19 @@
    {
     "date": "2027-01-01",
     "n": 5
+   },
+   {
+    "date": "2027-01-02",
+    "n": 9
    }
   ],
   "dates": [
    "2026-12-30",
-   "2027-01-01"
+   "2027-01-01",
+   "2027-01-02"
   ],
   "first_seen": "2026-12-30",
-  "last_seen": "2027-01-01"
+  "last_seen": "2027-01-02"
  },
  {
   "id": "s-2026-12-30-c246",
@@ -11341,21 +10716,21 @@
  },
  {
   "id": "s-2026-12-31-c639",
-  "headline": "Federal Reserve minutes reveal nearly all officials expect more US rate rises in 2027",
-  "tldr": "Federal Reserve officials signal more US rate increases for 2027 as inflation persists.",
+  "headline": "Federal Reserve minutes show nearly all officials expect more US rate rises in 2027",
+  "tldr": "Federal Reserve minutes released on 31 December show almost all officials expect further US rate rises in 2027.",
   "terms": [
    "rate_hikes",
    "rate",
-   "hikes",
-   "fed",
    "minutes",
-   "fed_officials",
-   "officials",
-   "hikes_inflation",
-   "fed_minutes",
-   "minutes_show",
+   "federal_reserve",
+   "hikes",
+   "reserve",
    "interest_rate",
-   "inflation"
+   "hikes_inflation",
+   "federal",
+   "officials_expect",
+   "expect_rate",
+   "reserve_minutes"
   ],
   "events": [
    {
@@ -11367,6 +10742,11 @@
     "date": "1 Jan",
     "text": "Federal Reserve meeting minutes reveal nearly all officials expect more US rate rises in 2027.",
     "cites": []
+   },
+   {
+    "date": "2 Jan",
+    "text": "Federal Reserve minutes reveal nearly all officials expect more US rate rises.",
+    "cites": []
    }
   ],
   "outlets": [
@@ -11377,14 +10757,19 @@
    {
     "date": "2027-01-01",
     "n": 38
+   },
+   {
+    "date": "2027-01-02",
+    "n": 14
    }
   ],
   "dates": [
    "2026-12-31",
-   "2027-01-01"
+   "2027-01-01",
+   "2027-01-02"
   ],
   "first_seen": "2026-12-31",
-  "last_seen": "2027-01-01"
+  "last_seen": "2027-01-02"
  },
  {
   "id": "s-2026-12-31-c167",
@@ -11630,8 +11015,8 @@
  },
  {
   "id": "s-2027-01-01-c0",
-  "headline": "US Google Search appeal puts counterfactuals in antitrust spotlight with legal experts",
-  "tldr": "The US Google Search appeal places counterfactual economic arguments into the antitrust spotlight.",
+  "headline": "US Google Search antitrust appeal places counterfactual economic arguments into legal spotlight",
+  "tldr": "The US Google Search appeal put counterfactual economic arguments into the antitrust spotlight on 31 December.",
   "terms": [
    "search_appeal",
    "appeal_puts",
@@ -11641,9 +11026,9 @@
    "google_search",
    "counterfactuals",
    "spotlight",
+   "puts",
    "antitrust",
    "appeal",
-   "puts",
    "search"
   ],
   "events": [
@@ -11651,23 +11036,33 @@
     "date": "1 Jan",
     "text": "The US Google Search appeal places counterfactual economic arguments into the antitrust spotlight.",
     "cites": []
+   },
+   {
+    "date": "2 Jan",
+    "text": "The US Google Search appeal put counterfactual economic arguments into the antitrust spotlight on 31 December.",
+    "cites": []
    }
   ],
   "outlets": [
    {
     "date": "2027-01-01",
     "n": 1
+   },
+   {
+    "date": "2027-01-02",
+    "n": 1
    }
   ],
   "dates": [
-   "2027-01-01"
+   "2027-01-01",
+   "2027-01-02"
   ],
   "first_seen": "2027-01-01",
-  "last_seen": "2027-01-01"
+  "last_seen": "2027-01-02"
  },
  {
   "id": "s-2027-01-01-c89",
-  "headline": "Meta integrates Muse tool data to personalize ads across platforms",
+  "headline": "Meta integrates Muse tool data to personalize ads across platforms, boosting application value",
   "tldr": "Meta deploys user data from its Muse application to personalize platform ads.",
   "terms": [
    "meta_muse",
@@ -11676,16 +11071,21 @@
    "muse_hungers",
    "hungers_data",
    "hungers",
-   "platforms",
-   "tell_meta",
-   "muse_soon",
-   "soon_used",
-   "used_personalise",
-   "personalise_ads"
+   "amazon_partners",
+   "partners_shopping",
+   "shopping_agent",
+   "agent_instinct",
+   "instinct_meta",
+   "muse_next"
   ],
   "events": [
    {
     "date": "1 Jan",
+    "text": "Meta deploys user data from its Muse application to personalize platform ads.",
+    "cites": []
+   },
+   {
+    "date": "2 Jan",
     "text": "Meta deploys user data from its Muse application to personalize platform ads.",
     "cites": []
    }
@@ -11694,13 +11094,18 @@
    {
     "date": "2027-01-01",
     "n": 3
+   },
+   {
+    "date": "2027-01-02",
+    "n": 3
    }
   ],
   "dates": [
-   "2027-01-01"
+   "2027-01-01",
+   "2027-01-02"
   ],
   "first_seen": "2027-01-01",
-  "last_seen": "2027-01-01"
+  "last_seen": "2027-01-02"
  },
  {
   "id": "s-2027-01-01-c143",
@@ -11778,26 +11183,31 @@
  },
  {
   "id": "s-2027-01-01-c474",
-  "headline": "OpenAI prohibits Instagram URLs for ChatGPT ads as Pakistan joins 89 supported markets",
-  "tldr": "OpenAI prohibits Instagram URLs for ChatGPT ads and launches ads in Pakistan as markets reach 89.",
+  "headline": "OpenAI bans Instagram URLs in ChatGPT ads while expanding ad markets to Pakistan",
+  "tldr": "OpenAI prohibits Instagram URLs in ChatGPT ads and launches ads in Pakistan, reaching 89 markets on 31 Dec 2026.",
   "terms": [
+   "openai_now",
+   "now_prohibits",
+   "prohibits_instagram",
+   "instagram_urls",
+   "urls_chatgpt",
    "chatgpt_ads",
+   "prohibits",
+   "instagram",
+   "urls",
    "now",
    "chatgpt",
-   "openai",
-   "ads",
-   "ads_now",
-   "now_pakistan",
-   "pakistan_openai",
-   "openai_hits",
-   "hits_markets",
-   "openai_now",
-   "now_prohibits"
+   "ads"
   ],
   "events": [
    {
     "date": "1 Jan",
     "text": "OpenAI prohibits Instagram URLs for ChatGPT ads and launches ads in Pakistan as markets reach 89.",
+    "cites": []
+   },
+   {
+    "date": "2 Jan",
+    "text": "OpenAI blocks Instagram URLs in ads and adds Pakistan to supported advertising markets.",
     "cites": []
    }
   ],
@@ -11805,13 +11215,18 @@
    {
     "date": "2027-01-01",
     "n": 2
+   },
+   {
+    "date": "2027-01-02",
+    "n": 1
    }
   ],
   "dates": [
-   "2027-01-01"
+   "2027-01-01",
+   "2027-01-02"
   ],
   "first_seen": "2027-01-01",
-  "last_seen": "2027-01-01"
+  "last_seen": "2027-01-02"
  },
  {
   "id": "s-2027-01-01-c203",
@@ -11836,35 +11251,45 @@
     "date": "1 Jan",
     "text": "Amazon deprecated ad-pacing metrics on 31 December 2026 due to unreliable delivery data.",
     "cites": []
+   },
+   {
+    "date": "2 Jan",
+    "text": "Amazon deprecated ad-pacing metrics on 31 December 2026 due to unreliable delivery data.",
+    "cites": []
    }
   ],
   "outlets": [
    {
     "date": "2027-01-01",
     "n": 2
+   },
+   {
+    "date": "2027-01-02",
+    "n": 2
    }
   ],
   "dates": [
-   "2027-01-01"
+   "2027-01-01",
+   "2027-01-02"
   ],
   "first_seen": "2027-01-01",
-  "last_seen": "2027-01-01"
+  "last_seen": "2027-01-02"
  },
  {
   "id": "s-2027-01-01-c95",
-  "headline": "AppLovin stock slips on rate fears and growth concerns as Criteo clears US move on 31 Dec 2026",
+  "headline": "AppLovin stock slips on 31 Dec 2026 due to rate fears and growth concerns",
   "tldr": "AppLovin stock slips on rate fears and growth concerns while Criteo clears US move on 31 Dec 2026.",
   "terms": [
    "applovin_stock",
    "applovin",
-   "stock_sliding",
    "stock",
+   "stock_sliding",
    "sliding",
-   "stock_criteo",
-   "criteo_shareholders",
-   "shareholders_clear",
-   "clear_move",
+   "stock_topped",
+   "topped_comes",
+   "comes_next",
    "slips_rate",
+   "rate_fears",
    "fears_growth",
    "growth_concern"
   ],
@@ -11873,24 +11298,34 @@
     "date": "1 Jan",
     "text": "AppLovin stock slips on rate fears and growth concerns while Criteo clears US move on 31 Dec 2026.",
     "cites": []
+   },
+   {
+    "date": "2 Jan",
+    "text": "Interest rate anxieties and growth limits trigger a pullback in AppLovin shares at year-end.",
+    "cites": []
    }
   ],
   "outlets": [
    {
     "date": "2027-01-01",
     "n": 3
+   },
+   {
+    "date": "2027-01-02",
+    "n": 3
    }
   ],
   "dates": [
-   "2027-01-01"
+   "2027-01-01",
+   "2027-01-02"
   ],
   "first_seen": "2027-01-01",
-  "last_seen": "2027-01-01"
+  "last_seen": "2027-01-02"
  },
  {
   "id": "s-2027-01-01-c225",
-  "headline": "The Trade Desk falls 3.8% as Safari blocking risks cloud five-year growth outlook",
-  "tldr": "The Trade Desk falls 3.8% on 30 Dec 2026 with an 84/100 GF Score.",
+  "headline": "The Trade Desk falls 3.8% on 30 Dec 2026 as Safari tracking blocks cloud outlook",
+  "tldr": "The Trade Desk falls 3.8% on 30 Dec 2026 as Safari blocking risks cloud five-year growth outlook.",
   "terms": [
    "trade",
    "trade_desk",
@@ -11900,15 +11335,20 @@
    "ttd_stock",
    "stock",
    "undervalued",
-   "falls",
-   "quality",
    "stock_forecasts",
-   "investing"
+   "quality",
+   "ttd_looks",
+   "looks_83%"
   ],
   "events": [
    {
     "date": "1 Jan",
     "text": "The Trade Desk falls 3.8% on 30 Dec 2026 with an 84/100 GF Score.",
+    "cites": []
+   },
+   {
+    "date": "2 Jan",
+    "text": "Analyst evaluations split sharply regarding whether browser-level ad blocking makes the ad tech firm overvalued or undervalued.",
     "cites": []
    }
   ],
@@ -11916,13 +11356,18 @@
    {
     "date": "2027-01-01",
     "n": 8
+   },
+   {
+    "date": "2027-01-02",
+    "n": 7
    }
   ],
   "dates": [
-   "2027-01-01"
+   "2027-01-01",
+   "2027-01-02"
   ],
   "first_seen": "2027-01-01",
-  "last_seen": "2027-01-01"
+  "last_seen": "2027-01-02"
  },
  {
   "id": "s-2027-01-01-c228",
@@ -12186,7 +11631,7 @@
  {
   "id": "s-2027-01-01-c5",
   "headline": "TAM AdEx reports 18 percent growth for television personal accessories advertising, with jewellery leading",
-  "tldr": "TAM AdEx reports TV personal accessories advertising grew 18 percent while digital insertions fell 2 percent.",
+  "tldr": "TAM AdEx reports television personal accessories advertising grew 18 percent while digital insertions fell 2 percent.",
   "terms": [
    "personal_accessories",
    "accessories",
@@ -12194,17 +11639,22 @@
    "18%",
    "tam",
    "tam_adex",
+   "grows",
    "jewellery",
-   "adex",
+   "grows_across",
+   "leads_personal",
    "accessories_advertising",
-   "accessories_growth",
-   "18%_tam",
-   "grows"
+   "advertising_grows"
   ],
   "events": [
    {
     "date": "1 Jan",
     "text": "TAM AdEx reports TV personal accessories advertising grew 18 percent while digital insertions fell 2 percent.",
+    "cites": []
+   },
+   {
+    "date": "2 Jan",
+    "text": "TAM AdEx specifies jewellery brands hold a 78 percent share and names Titan, Malabar Gold, and Kalyan Jewellers as top advertisers.",
     "cites": []
    }
   ],
@@ -12212,35 +11662,45 @@
    {
     "date": "2027-01-01",
     "n": 5
+   },
+   {
+    "date": "2027-01-02",
+    "n": 6
    }
   ],
   "dates": [
-   "2027-01-01"
+   "2027-01-01",
+   "2027-01-02"
   ],
   "first_seen": "2027-01-01",
-  "last_seen": "2027-01-01"
+  "last_seen": "2027-01-02"
  },
  {
   "id": "s-2027-01-01-c9",
   "headline": "FMCG brands shift ad budgets to retail media networks for verified sales proof by 31 Dec 2026",
   "tldr": "FMCG brands shift ad budgets to retail media networks for verified sales proof by 31 Dec 2026.",
   "terms": [
-   "retail_media",
-   "retail",
-   "osmos_retail",
-   "media_operating",
-   "operating_system",
-   "media",
+   "fmcg",
    "virality_retail",
    "media_fmcg",
    "fmcg_rupee",
    "rupee_wants",
    "wants_proof",
-   "osmos"
+   "retail_media",
+   "virality",
+   "proof",
+   "rupee",
+   "wants",
+   "retail"
   ],
   "events": [
    {
     "date": "1 Jan",
+    "text": "FMCG brands shift ad budgets to retail media networks for verified sales proof by 31 Dec 2026.",
+    "cites": []
+   },
+   {
+    "date": "2 Jan",
     "text": "FMCG brands shift ad budgets to retail media networks for verified sales proof by 31 Dec 2026.",
     "cites": []
    }
@@ -12249,13 +11709,18 @@
    {
     "date": "2027-01-01",
     "n": 2
+   },
+   {
+    "date": "2027-01-02",
+    "n": 2
    }
   ],
   "dates": [
-   "2027-01-01"
+   "2027-01-01",
+   "2027-01-02"
   ],
   "first_seen": "2027-01-01",
-  "last_seen": "2027-01-01"
+  "last_seen": "2027-01-02"
  },
  {
   "id": "s-2027-01-01-c190",
@@ -12332,20 +11797,20 @@
  },
  {
   "id": "s-2027-01-01-c611",
-  "headline": "Reserve Bank of India implements new banking regulations on 1 January 2027",
-  "tldr": "Reserve Bank of India enforces new banking rules for customers and borrowers on 1 January 2027.",
+  "headline": "Reserve Bank of India enforces new banking rules for cyber fraud and loans",
+  "tldr": "Reserve Bank of India implements new banking regulations on 1 January 2027.",
   "terms": [
-   "rbi_rules",
-   "rules",
-   "rules_january",
-   "january_key",
    "bank_customers",
-   "customers_borrowers",
-   "borrowers",
-   "rbi",
-   "key",
+   "rbi_rules",
    "customers",
+   "changes_bank",
+   "rules_january",
+   "rules",
+   "key_changes",
    "bank",
+   "rbi",
+   "customers_borrowers",
+   "january_key",
    "changes"
   ],
   "events": [
@@ -12353,18 +11818,324 @@
     "date": "1 Jan",
     "text": "Reserve Bank of India enforces new banking rules for customers and borrowers on 1 January 2027.",
     "cites": []
+   },
+   {
+    "date": "2 Jan",
+    "text": "The Reserve Bank of India officially enforces new rules on cyber fraud compensation and digital lending on 1 January 2027.",
+    "cites": []
    }
   ],
   "outlets": [
    {
     "date": "2027-01-01",
     "n": 3
+   },
+   {
+    "date": "2027-01-02",
+    "n": 11
    }
   ],
   "dates": [
-   "2027-01-01"
+   "2027-01-01",
+   "2027-01-02"
   ],
   "first_seen": "2027-01-01",
-  "last_seen": "2027-01-01"
+  "last_seen": "2027-01-02"
+ },
+ {
+  "id": "s-2027-01-02-c127",
+  "headline": "China drafts an 81-article artificial intelligence law while global regulators debate rules",
+  "tldr": "China released an 81-article draft law on artificial intelligence as global data privacy rules take shape.",
+  "terms": [
+   "artificial_intelligence",
+   "artificial",
+   "intelligence",
+   "law",
+   "microsoft_predictions",
+   "predictions_artificial",
+   "intelligence_december",
+   "december_views",
+   "views_past",
+   "china_81-article",
+   "81-article_draft",
+   "draft_law"
+  ],
+  "events": [
+   {
+    "date": "2 Jan",
+    "text": "China released an 81-article draft law on artificial intelligence as global data privacy rules take shape.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2027-01-02",
+    "n": 7
+   }
+  ],
+  "dates": [
+   "2027-01-02"
+  ],
+  "first_seen": "2027-01-02",
+  "last_seen": "2027-01-02"
+ },
+ {
+  "id": "s-2027-01-02-c562",
+  "headline": "Eight US states implement updated data privacy rules on 1 January 2027",
+  "tldr": "USA Today reports eight states change data privacy rules on 1 January 2027.",
+  "terms": [
+   "data_privacy",
+   "privacy",
+   "states_changing",
+   "changing_data",
+   "privacy_rules",
+   "major_data",
+   "privacy_regulatory",
+   "regulatory_developments",
+   "data",
+   "developments",
+   "regulatory",
+   "states"
+  ],
+  "events": [
+   {
+    "date": "2 Jan",
+    "text": "USA Today reports eight states change data privacy rules on 1 January 2027.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2027-01-02",
+    "n": 2
+   }
+  ],
+  "dates": [
+   "2027-01-02"
+  ],
+  "first_seen": "2027-01-02",
+  "last_seen": "2027-01-02"
+ },
+ {
+  "id": "s-2027-01-02-c281",
+  "headline": "California court rejects Google, Meta and TikTok challenge to child safety law",
+  "tldr": "Quartz reports Google, Meta and TikTok lose a bid to block California's social media law.",
+  "terms": [
+   "meta_tiktok",
+   "google_meta",
+   "social_media",
+   "tiktok",
+   "social",
+   "california",
+   "google",
+   "meta",
+   "tiktok_lose",
+   "lose_bid",
+   "bid_block",
+   "california_social"
+  ],
+  "events": [
+   {
+    "date": "2 Jan",
+    "text": "Quartz reports Google, Meta and TikTok lose a bid to block California's social media law.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2027-01-02",
+    "n": 2
+   }
+  ],
+  "dates": [
+   "2027-01-02"
+  ],
+  "first_seen": "2027-01-02",
+  "last_seen": "2027-01-02"
+ },
+ {
+  "id": "s-2027-01-02-c264",
+  "headline": "Google Ads updates reporting tools to separate new brand searches from repeat queries",
+  "tldr": "Google Ads splits brand search reporting into new and repeat categories on 1 Jan 2027.",
+  "terms": [
+   "ads_now",
+   "now_separate",
+   "separate_repeat",
+   "repeat_brand",
+   "brand_searches",
+   "google_ads",
+   "searches",
+   "separate",
+   "repeat",
+   "now",
+   "brand",
+   "ads"
+  ],
+  "events": [
+   {
+    "date": "2 Jan",
+    "text": "Google Ads splits brand search reporting into new and repeat categories on 1 Jan 2027.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2027-01-02",
+    "n": 1
+   }
+  ],
+  "dates": [
+   "2027-01-02"
+  ],
+  "first_seen": "2027-01-02",
+  "last_seen": "2027-01-02"
+ },
+ {
+  "id": "s-2027-01-02-c297",
+  "headline": "Amazon sets campaign health threshold at 98% of budget spent and maintains the gauge",
+  "tldr": "Amazon establishes a campaign health benchmark requiring 98% budget expenditure on 1 Jan 2027.",
+  "terms": [
+   "98%_budget",
+   "98%",
+   "budget",
+   "campaign",
+   "amazon_healthy",
+   "healthy_campaign",
+   "campaign_one",
+   "one_spends",
+   "spends_98%",
+   "amazon",
+   "amazon_sets",
+   "sets_campaign"
+  ],
+  "events": [
+   {
+    "date": "2 Jan",
+    "text": "Amazon establishes a campaign health benchmark requiring 98% budget expenditure on 1 Jan 2027.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2027-01-02",
+    "n": 1
+   }
+  ],
+  "dates": [
+   "2027-01-02"
+  ],
+  "first_seen": "2027-01-02",
+  "last_seen": "2027-01-02"
+ },
+ {
+  "id": "s-2027-01-02-c142",
+  "headline": "Omantel AdTech launches data-driven advertising campaign in partnership with XHAWI",
+  "tldr": "Omantel AdTech powers a data-driven advertising campaign for XHAWI on 31 Dec 2026.",
+  "terms": [
+   "omantel_adtech",
+   "omantel",
+   "data-driven",
+   "xhawi",
+   "adtech",
+   "campaign",
+   "adtech_powers",
+   "powers_data-driven",
+   "data-driven_advertising",
+   "campaign_xhawi",
+   "adtech_launches",
+   "launches_data-driven"
+  ],
+  "events": [
+   {
+    "date": "2 Jan",
+    "text": "Omantel AdTech powers a data-driven advertising campaign for XHAWI on 31 Dec 2026.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2027-01-02",
+    "n": 2
+   }
+  ],
+  "dates": [
+   "2027-01-02"
+  ],
+  "first_seen": "2027-01-02",
+  "last_seen": "2027-01-02"
+ },
+ {
+  "id": "s-2027-01-02-c256",
+  "headline": "Criteo submits Nasdaq delisting notice on 31 Dec 2026 for ordinary shares",
+  "tldr": "Criteo S.A. submits a Nasdaq delisting notice for ordinary shares via Form 25 on 31 Dec 2026.",
+  "terms": [
+   "ordinary_shares",
+   "ordinary",
+   "criteo",
+   "shares",
+   "criteo_files",
+   "files_voluntarily",
+   "voluntarily_delist",
+   "delist_ordinary",
+   "shares_nasdaq",
+   "nasdaq",
+   "voluntarily",
+   "delist"
+  ],
+  "events": [
+   {
+    "date": "2 Jan",
+    "text": "Criteo S.A. submits a Nasdaq delisting notice for ordinary shares via Form 25 on 31 Dec 2026.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2027-01-02",
+    "n": 2
+   }
+  ],
+  "dates": [
+   "2027-01-02"
+  ],
+  "first_seen": "2027-01-02",
+  "last_seen": "2027-01-02"
+ },
+ {
+  "id": "s-2027-01-02-c433",
+  "headline": "Pune police freeze Rs 23 crore and arrest 10 in Bank of Maharashtra Rs 92.54 crore fraud",
+  "tldr": "Pune police freeze Rs 23 crore and arrest 10 people in a Rs 92.54 crore cyber fraud.",
+  "terms": [
+   "bank_maharashtra",
+   "maharashtra",
+   "chinese_link",
+   "bank",
+   "fraud",
+   "link",
+   "crore",
+   "chinese",
+   "police",
+   "maharashtra_fraud",
+   "fraud_probe",
+   "probe_widens"
+  ],
+  "events": [
+   {
+    "date": "2 Jan",
+    "text": "Pune police freeze Rs 23 crore and arrest 10 people in a Rs 92.54 crore cyber fraud.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2027-01-02",
+    "n": 2
+   }
+  ],
+  "dates": [
+   "2027-01-02"
+  ],
+  "first_seen": "2027-01-02",
+  "last_seen": "2027-01-02"
  }
 ]
