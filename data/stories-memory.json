@@ -11044,30 +11044,30 @@
  {
   "id": "s-2026-12-31-c574",
   "headline": "Mozilla adds 8 million Firefox users through EU DMA choice screens and targets $800M",
-  "tldr": "Firefox gained over 8 million users in 2026 after EU rules mandated browser choice screens.",
+  "tldr": "Mozilla gained over 8 million Firefox users through EU DMA choice screens.",
   "terms": [
    "million_users",
    "users",
    "firefox",
    "million",
    "mozilla",
-   "firefox_gains",
-   "gains_million",
-   "browser",
-   "choice",
    "helped_firefox",
    "firefox_gain",
-   "gain_million"
+   "gain_million",
+   "browser",
+   "helped",
+   "firefox_gains",
+   "gains_million"
   ],
   "events": [
    {
-    "date": "1 Jan",
-    "text": "Mozilla CEO details specific user gains and losses across browser choice screens, including a loss of 1 million users from Microsoft Edge nudges.",
+    "date": "31 Dec",
+    "text": "Mozilla gains 8 million Firefox users through EU DMA choice screens and targets $800 million.",
     "cites": []
    },
    {
-    "date": "31 Dec",
-    "text": "Mozilla gains 8 million Firefox users through EU DMA choice screens and targets $800 million.",
+    "date": "1 Jan",
+    "text": "Mozilla CEO details specific user gains and losses across browser choice screens, including a loss of 1 million users from Microsoft Edge nudges.",
     "cites": []
    }
   ],
@@ -11078,7 +11078,7 @@
    },
    {
     "date": "2027-01-01",
-    "n": 13
+    "n": 8
    }
   ],
   "dates": [
@@ -11090,31 +11090,31 @@
  },
  {
   "id": "s-2026-12-31-c423",
-  "headline": "Oracle borrows up to $15.7B from Broadcom to buy chips for OpenAI",
-  "tldr": "Oracle borrows up to $15.7 billion from Broadcom to buy OpenAI chips.",
+  "headline": "Oracle borrows up to $15.7 billion from Broadcom to purchase chips for OpenAI",
+  "tldr": "Oracle borrows up to $15.7 billion from Broadcom to finance chips for OpenAI on 1 January 2027.",
   "terms": [
-   "chips",
+   "openai_chips",
    "oracle",
-   "borrowing",
-   "buy_openai",
-   "oracle_borrowing",
-   "$16_billion",
+   "chips",
+   "$15.7_billion",
    "openai",
    "broadcom",
-   "$16",
+   "$15.7",
+   "billion",
    "oracle_reportedly",
-   "reportedly_borrowing",
-   "borrowing_$15.7bn"
+   "reportedly_borrow",
+   "borrow_$16b",
+   "$16b_broadcom"
   ],
   "events": [
    {
-    "date": "1 Jan",
-    "text": "Oracle borrows up to $15.7 billion from Broadcom to buy Jalapeño chips for OpenAI.",
+    "date": "31 Dec",
+    "text": "Oracle arranges up to $15.7 billion from Broadcom to buy chips for OpenAI.",
     "cites": []
    },
    {
-    "date": "31 Dec",
-    "text": "Oracle arranges up to $15.7 billion from Broadcom to buy chips for OpenAI.",
+    "date": "1 Jan",
+    "text": "Oracle secures up to $15.7 billion from Broadcom to buy chips for OpenAI.",
     "cites": []
    }
   ],
@@ -11184,8 +11184,8 @@
  },
  {
   "id": "s-2026-12-31-c5",
-  "headline": "iTWire details in-app programmatic ad SDK mediation, fraud vectors, and attribution nuances",
-  "tldr": "iTWire details in-app programmatic ad SDK mediation, fraud vectors, and attribution nuances on 30 Dec 2026.",
+  "headline": "iTWire details mobile programmatic SDK mediation, fraud vectors, and attribution nuances",
+  "tldr": "iTWire details in-app programmatic ad SDK mediation and fraud vectors on 30 December 2026.",
   "terms": [
    "in-app_programmatic",
    "programmatic_ads",
@@ -11202,13 +11202,13 @@
   ],
   "events": [
    {
-    "date": "1 Jan",
-    "text": "Technical analysis updates the industry on emerging mobile ad fraud vectors and mediation complexities.",
+    "date": "31 Dec",
+    "text": "iTWire details in-app programmatic ad SDK mediation, fraud vectors and attribution nuances on 30 Dec 2026.",
     "cites": []
    },
    {
-    "date": "31 Dec",
-    "text": "iTWire details in-app programmatic ad SDK mediation, fraud vectors and attribution nuances on 30 Dec 2026.",
+    "date": "1 Jan",
+    "text": "Technical analysis updates the industry on emerging mobile ad fraud vectors and mediation complexities.",
     "cites": []
    }
   ],
@@ -11341,31 +11341,31 @@
  },
  {
   "id": "s-2026-12-31-c639",
-  "headline": "Federal Reserve officials signal more US rate increases for 2027 as inflation persists",
-  "tldr": "Federal Reserve meeting minutes reveal nearly all officials expect more US rate rises in 2027.",
+  "headline": "Federal Reserve minutes reveal nearly all officials expect more US rate rises in 2027",
+  "tldr": "Federal Reserve officials signal more US rate increases for 2027 as inflation persists.",
   "terms": [
    "rate_hikes",
    "rate",
    "hikes",
    "fed",
    "minutes",
-   "fed_minutes",
-   "officials",
-   "minutes_show",
    "fed_officials",
+   "officials",
    "hikes_inflation",
+   "fed_minutes",
+   "minutes_show",
    "interest_rate",
-   "minutes_signal"
+   "inflation"
   ],
   "events": [
    {
-    "date": "1 Jan",
-    "text": "Morgan Stanley analysts expect three consecutive interest rate hikes in 2027 following the release of Federal Reserve minutes.",
+    "date": "31 Dec",
+    "text": "Federal Reserve minutes show broad support for more US rate increases in 2027.",
     "cites": []
    },
    {
-    "date": "31 Dec",
-    "text": "Federal Reserve minutes show broad support for more US rate increases in 2027.",
+    "date": "1 Jan",
+    "text": "Federal Reserve meeting minutes reveal nearly all officials expect more US rate rises in 2027.",
     "cites": []
    }
   ],
@@ -11376,7 +11376,7 @@
    },
    {
     "date": "2027-01-01",
-    "n": 40
+    "n": 38
    }
   ],
   "dates": [
@@ -11815,8 +11815,8 @@
  },
  {
   "id": "s-2027-01-01-c203",
-  "headline": "Amazon deprecates ad-pacing metrics on 31 Dec, citing unreliable delivery data",
-  "tldr": "Amazon deprecates ad-pacing metrics on 31 Dec because it deems the underlying data unreliable.",
+  "headline": "Amazon deprecates ad-pacing metrics on 31 December, citing unreliable delivery data",
+  "tldr": "Amazon deprecated ad-pacing metrics on 31 December 2026 due to unreliable delivery data.",
   "terms": [
    "ad-pacing_metrics",
    "metrics_data",
@@ -11834,7 +11834,7 @@
   "events": [
    {
     "date": "1 Jan",
-    "text": "Amazon deprecates ad-pacing metrics on 31 Dec because it deems the underlying data unreliable.",
+    "text": "Amazon deprecated ad-pacing metrics on 31 December 2026 due to unreliable delivery data.",
     "cites": []
    }
   ],
@@ -11852,33 +11852,33 @@
  },
  {
   "id": "s-2027-01-01-c95",
-  "headline": "AppLovin stock slips on rate fears and growth concerns as Criteo clears US move",
-  "tldr": "AppLovin stock slips on 31 Dec 2026 due to rate fears and growth concerns.",
+  "headline": "AppLovin stock slips on rate fears and growth concerns as Criteo clears US move on 31 Dec 2026",
+  "tldr": "AppLovin stock slips on rate fears and growth concerns while Criteo clears US move on 31 Dec 2026.",
   "terms": [
    "applovin_stock",
    "applovin",
-   "stock",
    "stock_sliding",
-   "shareholders",
+   "stock",
    "sliding",
    "stock_criteo",
    "criteo_shareholders",
    "shareholders_clear",
    "clear_move",
-   "stock_business",
-   "business_reset"
+   "slips_rate",
+   "fears_growth",
+   "growth_concern"
   ],
   "events": [
    {
     "date": "1 Jan",
-    "text": "AppLovin stock slips on 31 Dec 2026 due to rate fears and growth concerns.",
+    "text": "AppLovin stock slips on rate fears and growth concerns while Criteo clears US move on 31 Dec 2026.",
     "cites": []
    }
   ],
   "outlets": [
    {
     "date": "2027-01-01",
-    "n": 4
+    "n": 3
    }
   ],
   "dates": [
@@ -11892,18 +11892,18 @@
   "headline": "The Trade Desk falls 3.8% as Safari blocking risks cloud five-year growth outlook",
   "tldr": "The Trade Desk falls 3.8% on 30 Dec 2026 with an 84/100 GF Score.",
   "terms": [
-   "desk_ttd",
-   "trade_desk",
-   "ttd",
-   "desk",
    "trade",
+   "trade_desk",
+   "desk",
+   "desk_ttd",
+   "ttd",
    "ttd_stock",
-   "stock_forecasts",
-   "ttd_falls",
-   "falls_3.8%",
-   "3.8%_score",
    "stock",
-   "stock_undervalued"
+   "undervalued",
+   "falls",
+   "quality",
+   "stock_forecasts",
+   "investing"
   ],
   "events": [
    {
@@ -11915,7 +11915,7 @@
   "outlets": [
    {
     "date": "2027-01-01",
-    "n": 3
+    "n": 8
    }
   ],
   "dates": [
@@ -11990,6 +11990,375 @@
    {
     "date": "2027-01-01",
     "n": 5
+   }
+  ],
+  "dates": [
+   "2027-01-01"
+  ],
+  "first_seen": "2027-01-01",
+  "last_seen": "2027-01-01"
+ },
+ {
+  "id": "s-2027-01-01-c351",
+  "headline": "Perplexity reaches a $35 billion valuation driven by AI answer engine economics",
+  "tldr": "Perplexity reaches a $35 billion valuation driven by AI answer engine economics.",
+  "terms": [
+   "$35_billion",
+   "perplexity",
+   "$35",
+   "billion",
+   "perplexity_$35",
+   "billion_economics",
+   "economics_answer",
+   "answer_engine",
+   "perplexity_path",
+   "path_startup",
+   "startup_$35",
+   "billion_founders"
+  ],
+  "events": [
+   {
+    "date": "1 Jan",
+    "text": "Perplexity reaches a $35 billion valuation driven by AI answer engine economics.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2027-01-01",
+    "n": 2
+   }
+  ],
+  "dates": [
+   "2027-01-01"
+  ],
+  "first_seen": "2027-01-01",
+  "last_seen": "2027-01-01"
+ },
+ {
+  "id": "s-2027-01-01-c147",
+  "headline": "US judge refuses to block California AB 1709 social media feed ban",
+  "tldr": "A US judge rejects Google, Meta, and TikTok bids to block California AB 1709 on 31 December 2026.",
+  "terms": [
+   "block_california",
+   "block",
+   "judge",
+   "california",
+   "judge_refuses",
+   "refuses_block",
+   "california_feed",
+   "feed_ban",
+   "refuses",
+   "feed",
+   "judge_rejects",
+   "rejects_google"
+  ],
+  "events": [
+   {
+    "date": "1 Jan",
+    "text": "A US judge rejects Google, Meta, and TikTok bids to block California AB 1709 on 31 December 2026.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2027-01-01",
+    "n": 2
+   }
+  ],
+  "dates": [
+   "2027-01-01"
+  ],
+  "first_seen": "2027-01-01",
+  "last_seen": "2027-01-01"
+ },
+ {
+  "id": "s-2027-01-01-c61",
+  "headline": "Snap agrees to pay up to $500 million in US settlement over teen safety",
+  "tldr": "Snap agrees to a settlement of up to $500 million over teen safety on 31 December 2026.",
+  "terms": [
+   "snap_agrees",
+   "teen_safety",
+   "agrees",
+   "teen",
+   "snap",
+   "settlement",
+   "safety",
+   "agrees_settlement",
+   "settlement_states",
+   "states_teen",
+   "agrees_$350",
+   "$350_settlement"
+  ],
+  "events": [
+   {
+    "date": "1 Jan",
+    "text": "Snap agrees to a settlement of up to $500 million over teen safety on 31 December 2026.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2027-01-01",
+    "n": 5
+   }
+  ],
+  "dates": [
+   "2027-01-01"
+  ],
+  "first_seen": "2027-01-01",
+  "last_seen": "2027-01-01"
+ },
+ {
+  "id": "s-2027-01-01-c503",
+  "headline": "India favours platform-led child safety over blanket social media bans",
+  "tldr": "India proposes algorithm transparency and child safety safeguards on 1 January 2027.",
+  "terms": [
+   "india_favours",
+   "favours_platform-led",
+   "platform-led_child",
+   "safety_blanket",
+   "blanket_social",
+   "media_ban",
+   "ban_proposes",
+   "proposes_algorithm",
+   "algorithm_transparency",
+   "transparency_tighter",
+   "tighter_safeguards",
+   "child_safety"
+  ],
+  "events": [
+   {
+    "date": "1 Jan",
+    "text": "India proposes algorithm transparency and child safety safeguards on 1 January 2027.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2027-01-01",
+    "n": 1
+   }
+  ],
+  "dates": [
+   "2027-01-01"
+  ],
+  "first_seen": "2027-01-01",
+  "last_seen": "2027-01-01"
+ },
+ {
+  "id": "s-2027-01-01-c117",
+  "headline": "Google enforces strict account pauses for uncertified advertisers starting January 2027",
+  "tldr": "Google enforces account pauses for restricted advertisers lacking certification starting 1 January 2027.",
+  "terms": [
+   "google_ads",
+   "ads",
+   "certification",
+   "ads_certification",
+   "certification_rules",
+   "rules_account",
+   "account_pauses",
+   "google",
+   "ads_pause",
+   "pause_restricted",
+   "restricted_ads",
+   "ads_accounts"
+  ],
+  "events": [
+   {
+    "date": "1 Jan",
+    "text": "Google enforces account pauses for restricted advertisers lacking certification starting 1 January 2027.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2027-01-01",
+    "n": 2
+   }
+  ],
+  "dates": [
+   "2027-01-01"
+  ],
+  "first_seen": "2027-01-01",
+  "last_seen": "2027-01-01"
+ },
+ {
+  "id": "s-2027-01-01-c5",
+  "headline": "TAM AdEx reports 18 percent growth for television personal accessories advertising, with jewellery leading",
+  "tldr": "TAM AdEx reports TV personal accessories advertising grew 18 percent while digital insertions fell 2 percent.",
+  "terms": [
+   "personal_accessories",
+   "accessories",
+   "personal",
+   "18%",
+   "tam",
+   "tam_adex",
+   "jewellery",
+   "adex",
+   "accessories_advertising",
+   "accessories_growth",
+   "18%_tam",
+   "grows"
+  ],
+  "events": [
+   {
+    "date": "1 Jan",
+    "text": "TAM AdEx reports TV personal accessories advertising grew 18 percent while digital insertions fell 2 percent.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2027-01-01",
+    "n": 5
+   }
+  ],
+  "dates": [
+   "2027-01-01"
+  ],
+  "first_seen": "2027-01-01",
+  "last_seen": "2027-01-01"
+ },
+ {
+  "id": "s-2027-01-01-c9",
+  "headline": "FMCG brands shift ad budgets to retail media networks for verified sales proof by 31 Dec 2026",
+  "tldr": "FMCG brands shift ad budgets to retail media networks for verified sales proof by 31 Dec 2026.",
+  "terms": [
+   "retail_media",
+   "retail",
+   "osmos_retail",
+   "media_operating",
+   "operating_system",
+   "media",
+   "virality_retail",
+   "media_fmcg",
+   "fmcg_rupee",
+   "rupee_wants",
+   "wants_proof",
+   "osmos"
+  ],
+  "events": [
+   {
+    "date": "1 Jan",
+    "text": "FMCG brands shift ad budgets to retail media networks for verified sales proof by 31 Dec 2026.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2027-01-01",
+    "n": 2
+   }
+  ],
+  "dates": [
+   "2027-01-01"
+  ],
+  "first_seen": "2027-01-01",
+  "last_seen": "2027-01-01"
+ },
+ {
+  "id": "s-2027-01-01-c190",
+  "headline": "Google launches Google Zero pay-per-click advertising initiative to reshape search marketing on 30 Dec 2026",
+  "tldr": "Google launches Google Zero pay-per-click advertising initiative on 30 Dec 2026.",
+  "terms": [
+   "google_zero",
+   "zero",
+   "google",
+   "zero_insights",
+   "insights_future",
+   "future_pay-per-click",
+   "pay-per-click_advertising",
+   "future",
+   "pay-per-click",
+   "insights",
+   "advertising"
+  ],
+  "events": [
+   {
+    "date": "1 Jan",
+    "text": "Google launches Google Zero pay-per-click advertising initiative on 30 Dec 2026.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2027-01-01",
+    "n": 2
+   }
+  ],
+  "dates": [
+   "2027-01-01"
+  ],
+  "first_seen": "2027-01-01",
+  "last_seen": "2027-01-01"
+ },
+ {
+  "id": "s-2027-01-01-c279",
+  "headline": "Hackers steal customer contact and billing records in Zoho data breach on 31 Dec 2026",
+  "tldr": "Hackers steal customer contact and billing records in a Zoho data breach on 31 Dec 2026.",
+  "terms": [
+   "zoho_data",
+   "data_breach",
+   "zoho",
+   "records",
+   "breach",
+   "customer",
+   "breach_customer",
+   "customer_records",
+   "records_stolen",
+   "stolen_attack",
+   "stolen",
+   "data"
+  ],
+  "events": [
+   {
+    "date": "1 Jan",
+    "text": "Hackers steal customer contact and billing records in a Zoho data breach on 31 Dec 2026.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2027-01-01",
+    "n": 2
+   }
+  ],
+  "dates": [
+   "2027-01-01"
+  ],
+  "first_seen": "2027-01-01",
+  "last_seen": "2027-01-01"
+ },
+ {
+  "id": "s-2027-01-01-c611",
+  "headline": "Reserve Bank of India implements new banking regulations on 1 January 2027",
+  "tldr": "Reserve Bank of India enforces new banking rules for customers and borrowers on 1 January 2027.",
+  "terms": [
+   "rbi_rules",
+   "rules",
+   "rules_january",
+   "january_key",
+   "bank_customers",
+   "customers_borrowers",
+   "borrowers",
+   "rbi",
+   "key",
+   "customers",
+   "bank",
+   "changes"
+  ],
+  "events": [
+   {
+    "date": "1 Jan",
+    "text": "Reserve Bank of India enforces new banking rules for customers and borrowers on 1 January 2027.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2027-01-01",
+    "n": 3
    }
   ],
   "dates": [

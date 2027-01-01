@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T20:01:04.958Z",
+ "generated_at": "2027-01-01T07:06:33.852Z",
  "edition_date": "2027-01-01",
  "sample": false,
  "model": "gemini-flash-lite-latest",
@@ -7,201 +7,180 @@
  "funnel": {
   "feeds_ok": 47,
   "feeds_total": 49,
-  "fetched": 1633,
-  "in_window": 1264,
-  "unique": 1038,
-  "clusters": 842,
-  "multi_outlet_clusters": 74,
-  "triaged": 51,
-  "summarized": 20,
-  "outlets": 432
+  "fetched": 1397,
+  "in_window": 916,
+  "unique": 791,
+  "clusters": 640,
+  "multi_outlet_clusters": 52,
+  "triaged": 46,
+  "summarized": 17,
+  "outlets": 369
  },
  "cost": {
-  "gemini_calls": 7,
-  "naive_calls": 1264,
-  "actual_tokens": 40546,
-  "naive_tokens": 1327200,
-  "actual_usd": 0.0601,
-  "naive_usd": 0.8153,
+  "gemini_calls": 8,
+  "naive_calls": 916,
+  "actual_tokens": 41297,
+  "naive_tokens": 961800,
+  "actual_usd": 0.0561,
+  "naive_usd": 0.5908,
   "price_note": "Illustrative at Gemini Flash paid-tier list price; this prototype runs on the free tier."
  },
- "runtime_seconds": 412,
+ "runtime_seconds": 372,
  "grounded": true,
  "digests": {
   "ceo": {
-   "big_picture": "Regulatory actions and artificial intelligence deployments reshape market distribution across search and contextual display. These platform shifts alter publisher traffic and require strategic adjustments in our search ads syndicated through Yahoo and Bing.",
+   "big_picture": "Federal Reserve officials project more US interest rate increases for 2027 and Mozilla adds 8 million users through EU choices. These developments alter distribution channels and capital costs for publisher network acquisitions.",
    "themes": [
     {
-     "name": "Platform AI Domination",
-     "take": "Google and Meta integrate artificial intelligence into search and ads, disrupting publisher traffic and yield stability.",
-     "ids": [
-      "s-2026-12-31-c44",
-      "s-2027-01-01-c89"
-     ]
+     "name": "Platform Distribution Shifts",
+     "take": "Mozilla user gains and browser choice mandates alter distribution channels for search ads syndicated through the Yahoo/Bing network.",
+     "ids": []
     },
     {
-     "name": "Antitrust and Compliance",
-     "take": "Federal court decisions and state laws alter distribution terms and compliance costs for digital advertising operations.",
-     "ids": [
-      "s-2027-01-01-c0",
-      "s-2027-01-01-c258",
-      "s-2026-12-31-c423"
-     ]
+     "name": "Regulatory Pressures",
+     "take": "Court decisions on feed restrictions and platform safety settlements increase compliance scrutiny across ad-supported applications.",
+     "ids": []
     }
    ],
    "moves": [
-    "Review search distribution terms with Yahoo and Bing executives by Friday.",
-    "Audit publisher network traffic retention against AI search features by January 15.",
-    "Instruct legal counsel to assess California youth social media compliance by Monday."
+    "Audit Media.net compliance pipelines for search ads syndicated through Yahoo and Bing by Friday.",
+    "Review programmatic ad tech architecture against reported SDK mediation vulnerabilities by Wednesday.",
+    "Assess vendor data security compliance across all publisher network operations by Friday."
    ],
    "move_ids": [
-    "s-2027-01-01-c0",
-    "s-2026-12-31-c44",
-    "s-2027-01-01-c258"
+    "s-2027-01-01-c117",
+    "s-2026-12-31-c5",
+    "s-2027-01-01-c279"
    ],
    "tea": [
     {
-     "id": "s-2027-01-01-c0",
-     "line": "The US Google Search appeal places counterfactual economic arguments into the antitrust spotlight.",
-     "so_what": "Antitrust rulings alter distribution terms in the search ads line of business."
-    },
-    {
-     "id": "s-2026-12-31-c44",
-     "line": "Google and Meta redrew digital advertising on 30 Dec 2026 as artificial intelligence dominates search.",
-     "so_what": "AI search features disrupt traffic in the publisher network line of business."
-    },
-    {
-     "id": "s-2027-01-01-c89",
-     "line": "Meta deploys user data from its Muse application to personalize platform ads.",
-     "so_what": "Meta expands ad targeting options, increasing competition for contextual display ads."
-    },
-    {
-     "id": "s-2027-01-01-c258",
-     "line": "A federal judge rejects Google, Meta, and TikTok requests to block a California youth social media law.",
-     "so_what": "Compliance costs rise for contextual display ads and publisher networks targeting younger users."
-    },
-    {
-     "id": "s-2026-12-31-c423",
-     "line": "Oracle borrows up to $15.7 billion from Broadcom to buy OpenAI chips.",
-     "so_what": "Infrastructure debt deals shift enterprise cloud pricing, affecting our search ads syndicated through Yahoo and Bing."
-    }
-   ]
-  },
-  "sales": {
-   "big_picture": "Platform consolidation and AI-driven ad formats alter how agencies allocate budgets across digital channels. Publishers in emerging regions seek alternative monetization partners to counter big tech dominance.",
-   "themes": [
-    {
-     "name": "AI Ad Formats",
-     "take": "Advertisers shift budgets toward platform AI tools and conversational search ad campaigns.",
-     "ids": [
-      "s-2026-12-31-c44",
-      "s-2027-01-01-c89",
-      "s-2027-01-01-c474"
-     ]
-    },
-    {
-     "name": "Publisher Monetization Shifts",
-     "take": "Consolidation and revenue losses to big tech drive publishers toward alternative monetization networks.",
-     "ids": [
-      "s-2026-12-31-c100",
-      "s-2026-12-27-c17"
-     ]
-    }
-   ],
-   "moves": [
-    "Pitch alternative monetization to top Nigerian publishers by Friday.",
-    "Brief agency clients on AI-driven ad format competition by January 10.",
-    "Update publisher network rate cards for AppLovin consolidation impacts by Friday."
-   ],
-   "move_ids": [
-    "s-2026-12-31-c100",
-    "s-2026-12-31-c44",
-    "s-2026-12-27-c17"
-   ],
-   "tea": [
-    {
-     "id": "s-2026-12-31-c44",
-     "line": "Google and Meta redrew digital advertising on 30 Dec 2026 as artificial intelligence dominates search and commerce.",
-     "so_what": "Advertisers shift budgets toward AI-driven ad formats on major platforms."
-    },
-    {
-     "id": "s-2027-01-01-c89",
-     "line": "Meta deploys user data from its Muse application to personalize platform ads.",
-     "so_what": "Advertisers gain deeper behavioral targeting tools inside Meta ecosystems, shifting budgets away from contextual display."
-    },
-    {
-     "id": "s-2026-12-31-c100",
-     "line": "Ishiekwene states on 30 December that Nigerian media lose over 60 percent of ad revenue to big tech.",
-     "so_what": "Local publishers seek alternative monetization partners to counter big tech ad dominance."
-    },
-    {
-     "id": "s-2026-12-27-c17",
-     "line": "AppLovin falls 20% in 2026 while pursuing a $1.5 billion bid for Criteo.",
-     "so_what": "Competitor consolidation changes publisher network bidding dynamics and vendor choices for agencies."
-    },
-    {
-     "id": "s-2027-01-01-c474",
-     "line": "OpenAI prohibits Instagram URLs for ChatGPT ads and launches ads in Pakistan as markets reach 89.",
-     "so_what": "Advertisers adjust cross-platform linking strategies for conversational search ad campaigns."
-    }
-   ]
-  },
-  "cfo": {
-   "big_picture": "Rising interest rates and weak Treasury auctions increase borrowing costs and pressure equity valuations across the ad tech sector. Massive infrastructure debt deals and consolidations introduce counterparty exposure risks for search ads syndicated through Yahoo and Bing.",
-   "themes": [
-    {
-     "name": "Macro Rate Pressures",
-     "take": "Federal Reserve rate hikes and weak Treasury auctions increase working capital costs and discount rates.",
-     "ids": [
-      "s-2026-12-31-c639",
-      "s-2026-12-30-c756"
-     ]
-    },
-    {
-     "name": "Sector Valuations and Debt",
-     "take": "Infrastructure borrowing and stock declines shift ad tech valuations and counterparty risks.",
-     "ids": [
-      "s-2026-12-31-c423",
-      "s-2026-12-27-c17",
-      "s-2027-01-01-c225"
-     ]
-    }
-   ],
-   "moves": [
-    "Recalculate cash flow yield models for search ads under 2027 rate hikes by Friday.",
-    "Audit counterparty exposure on infrastructure debt partners by January 15.",
-    "Adjust discount rate assumptions for search ads syndicated through Yahoo and Bing by Monday."
-   ],
-   "move_ids": [
-    "s-2026-12-31-c639",
-    "s-2026-12-31-c423",
-    "s-2026-12-30-c756"
-   ],
-   "tea": [
-    {
-     "id": "s-2026-12-31-c639",
-     "line": "Federal Reserve meeting minutes reveal nearly all officials expect more US rate rises in 2027.",
-     "so_what": "Higher rates increase working capital costs and pressure cash flow yields in search ads."
-    },
-    {
-     "id": "s-2026-12-31-c423",
-     "line": "Oracle borrows up to $15.7 billion from Broadcom to buy OpenAI chips.",
-     "so_what": "Massive infrastructure debt increases counterparty exposure risks across search ads syndicated through Yahoo and Bing."
-    },
-    {
-     "id": "s-2026-12-30-c756",
-     "line": "US stocks fall for a third straight session on 31 Dec as a weak $44 billion Treasury auction pushes yields.",
-     "so_what": "Higher discount rates and falling equity valuations increase cost of capital for search ads syndicated through Yahoo and Bing."
-    },
-    {
-     "id": "s-2026-12-27-c17",
-     "line": "AppLovin falls 20% in 2026 while pursuing a $1.5 billion bid for Criteo.",
-     "so_what": "Market valuations shift as ad tech consolidators deploy multi-billion dollar capital for European assets."
+     "id": "s-2026-12-31-c574",
+     "line": "Mozilla gained over 8 million Firefox users through EU DMA choice screens.",
+     "so_what": "Browser choice mandates alter distribution channels for search ads syndicated through the Yahoo/Bing network."
     },
     {
      "id": "s-2027-01-01-c225",
      "line": "The Trade Desk falls 3.8% on 30 Dec 2026 with an 84/100 GF Score.",
-     "so_what": "Browser privacy changes alter programmatic ad tech margins."
+     "so_what": "Browser tracking restrictions impact programmatic ad tech valuations and demand for deterministic identifiers."
+    },
+    {
+     "id": "s-2027-01-01-c351",
+     "line": "Perplexity reaches a $35 billion valuation driven by AI answer engine economics.",
+     "so_what": "AI answer engines alter user search behavior, threatening search ads syndicated through the Yahoo/Bing network."
+    },
+    {
+     "id": "s-2027-01-01-c147",
+     "line": "A US judge rejects Google, Meta, and TikTok bids to block California AB 1709 on 31 December 2026.",
+     "so_what": "State-level feed restrictions impact contextual display ads targeting younger demographics."
+    },
+    {
+     "id": "s-2026-12-31-c639",
+     "line": "Federal Reserve officials project more US rate increases for 2027 as inflation persists.",
+     "so_what": "Higher interest rates raise capital costs for publisher network acquisitions and programmatic ad tech investments."
+    }
+   ]
+  },
+  "sales": {
+   "big_picture": "Google enforces account pauses for restricted advertisers lacking certification and Amazon deprecates ad-pacing metrics. These operational shifts require direct client communication to protect campaign budgets across publisher monetization.",
+   "themes": [
+    {
+     "name": "Compliance and Account Management",
+     "take": "Strict certification checks and account pauses demand proactive communication to protect search and publisher campaign budgets.",
+     "ids": []
+    },
+    {
+     "name": "Budget Allocation Shifts",
+     "take": "Advertisers shift budgets away from Safari-restricted channels toward contextual display ads and retail media networks.",
+     "ids": []
+    }
+   ],
+   "moves": [
+    "Warn publisher and advertiser clients about strict compliance checks to protect campaign budgets by Friday.",
+    "Address publisher questions regarding in-app attribution accuracy and mediation transparency by Thursday.",
+    "Pitch jewellery and personal accessories brands to offset the 2 percent digital ad decline by Wednesday."
+   ],
+   "move_ids": [
+    "s-2027-01-01-c117",
+    "s-2026-12-31-c5",
+    "s-2027-01-01-c5"
+   ],
+   "tea": [
+    {
+     "id": "s-2027-01-01-c117",
+     "line": "Google enforces account pauses for restricted advertisers lacking certification starting 1 January 2027.",
+     "so_what": "Warn publisher and advertiser clients about strict compliance checks to protect campaign budgets."
+    },
+    {
+     "id": "s-2026-12-31-c5",
+     "line": "iTWire details in-app programmatic ad SDK mediation and fraud vectors on 30 December 2026.",
+     "so_what": "Address publisher questions regarding in-app attribution accuracy and mediation transparency."
+    },
+    {
+     "id": "s-2027-01-01-c5",
+     "line": "TAM AdEx reports TV personal accessories advertising grew 18 percent while digital insertions fell 2 percent.",
+     "so_what": "Pitch jewellery and personal accessories brands to offset the 2 percent digital ad decline."
+    },
+    {
+     "id": "s-2027-01-01-c203",
+     "line": "Amazon deprecated ad-pacing metrics on 31 December 2026 due to unreliable delivery data.",
+     "so_what": "Reassure clients about Media.net delivery transparency following Amazon metric deprecation."
+    },
+    {
+     "id": "s-2027-01-01-c9",
+     "line": "FMCG brands shift ad budgets to retail media networks for verified sales proof by 31 Dec 2026.",
+     "so_what": "Pitch brand advertisers on conversion-backed contextual placements instead of vanity metrics."
+    }
+   ]
+  },
+  "cfo": {
+   "big_picture": "Federal Reserve officials project more US rate increases for 2027 and Zoho suffers a customer data breach. These events increase borrowing costs and require immediate vendor contract audits across publisher monetization.",
+   "themes": [
+    {
+     "name": "Cost of Capital and Returns",
+     "take": "Rising interest rates reduce the present value of future cash flows from publisher monetization and programmatic ad tech.",
+     "ids": []
+    },
+    {
+     "name": "Vendor Risk and Compliance",
+     "take": "Data breaches and strict platform certifications require immediate audits of third-party vendor contracts and client revenue risks.",
+     "ids": []
+    }
+   ],
+   "moves": [
+    "Assess potential revenue risk if client accounts face automated pauses due to certification delays by Friday.",
+    "Audit third-party vendor contracts for data breach indemnity clauses following the Zoho incident by Thursday.",
+    "Audit programmatic ad tech margins for leakage caused by mediation fees and fraud vectors by Wednesday."
+   ],
+   "move_ids": [
+    "s-2027-01-01-c117",
+    "s-2027-01-01-c279",
+    "s-2026-12-31-c5"
+   ],
+   "tea": [
+    {
+     "id": "s-2026-12-31-c639",
+     "line": "Federal Reserve officials project more US rate increases for 2027 as inflation persists.",
+     "so_what": "Higher discount rates reduce the present value of future cash flows from publisher monetization."
+    },
+    {
+     "id": "s-2027-01-01-c279",
+     "line": "Hackers steal customer contact and billing records in a Zoho data breach on 31 Dec 2026.",
+     "so_what": "Audit third-party vendor contracts for data breach indemnity clauses."
+    },
+    {
+     "id": "s-2027-01-01-c117",
+     "line": "Google enforces account pauses for restricted advertisers lacking certification starting 1 January 2027.",
+     "so_what": "Assess potential revenue risk if client accounts face automated pauses due to certification delays."
+    },
+    {
+     "id": "s-2027-01-01-c61",
+     "line": "Snap agrees to a settlement of up to $500 million over teen safety on 31 December 2026.",
+     "so_what": "Large settlements deplete cash reserves for mid-tier social platforms."
+    },
+    {
+     "id": "s-2026-12-31-c5",
+     "line": "iTWire details in-app programmatic ad SDK mediation and fraud vectors on 30 December 2026.",
+     "so_what": "Audit programmatic ad tech margins for leakage caused by mediation fees and fraud vectors."
     }
    ]
   }
@@ -209,77 +188,76 @@
  "stories": [
   {
    "id": "s-2026-12-31-c639",
-   "headline": "Federal Reserve officials signal more US rate increases for 2027 as inflation persists",
-   "one_liner": "Federal Reserve meeting minutes reveal nearly all officials expect more US rate rises in 2027.",
-   "tldr": "Federal Reserve meeting minutes reveal nearly all officials expect more US rate rises in 2027.",
-   "dek": "Federal Reserve meeting minutes show broad support for more US rate increases in 2027. Higher borrowing costs change capital expenditure models across search and contextual advertising.",
+   "headline": "Federal Reserve minutes reveal nearly all officials expect more US rate rises in 2027",
+   "one_liner": "Federal Reserve officials signal more US rate increases for 2027 as inflation persists.",
+   "tldr": "Federal Reserve officials signal more US rate increases for 2027 as inflation persists.",
+   "dek": "Federal Reserve officials signal more US rate increases for 2027 as inflation persists. Morgan Stanley analysts expect three consecutive rate hikes following the release.",
    "what_happened": [
     {
-     "text": "Federal Reserve officials signaled further rate hikes in 2027 as inflation remains elevated.",
+     "text": "Federal Reserve meeting minutes reveal nearly all officials expect more US rate rises in 2027 [5].",
      "cites": [
-      6
+      5
      ]
     },
     {
-     "text": "Morgan Stanley expects three consecutive interest rate hikes in 2027 based on Fed minutes.",
+     "text": "Morgan Stanley analysts expect three consecutive interest rate hikes in 2027 following the release of Federal Reserve minutes [4].",
+     "cites": [
+      4
+     ]
+    },
+    {
+     "text": "Gold sets its biggest annual loss since 2013 as the Federal Reserve signals more rate hikes [3].",
      "cites": [
       3
-     ]
-    },
-    {
-     "text": "Gold fell 0.4% on 30 Dec 2026 as Federal Reserve minutes pointed to rate rises.",
-     "cites": [
-      16
      ]
     }
    ],
    "bullets": [
     {
-     "text": "Federal Reserve officials signaled further rate hikes in 2027 as inflation remains elevated.",
+     "text": "Federal Reserve meeting minutes reveal nearly all officials expect more US rate rises in 2027 [5].",
      "cites": [
-      6
+      5
      ]
     },
     {
-     "text": "Morgan Stanley expects three consecutive interest rate hikes in 2027 based on Fed minutes.",
+     "text": "Morgan Stanley analysts expect three consecutive interest rate hikes in 2027 following the release of Federal Reserve minutes [4].",
+     "cites": [
+      4
+     ]
+    },
+    {
+     "text": "Gold sets its biggest annual loss since 2013 as the Federal Reserve signals more rate hikes [3].",
      "cites": [
       3
-     ]
-    },
-    {
-     "text": "Gold fell 0.4% on 30 Dec 2026 as Federal Reserve minutes pointed to rate rises.",
-     "cites": [
-      16
      ]
     }
    ],
    "numbers": [
     {
-     "value": "2027",
-     "label": "Rate hike year"
+     "value": "2013",
+     "label": "Biggest annual gold loss year"
     },
     {
-     "value": "0.4%",
-     "label": "Gold drop on 30 Dec"
+     "value": "2027",
+     "label": "Rate hike target year"
     }
    ],
-   "context": "Federal Reserve policy shifts influence global liquidity, advertiser budgets, and publisher yields across Media.net's search and display networks.",
-   "before": "Federal Reserve officials signaled more US rate increases for 2027 as inflation persists.",
-   "watch_next": "The next Federal Reserve policy meeting and interest rate decision in 2027.",
+   "context": "Federal Reserve policy shifts alter borrowing costs across search ads syndicated through the Yahoo/Bing network and publisher monetization lines.",
+   "before": "Federal Reserve officials signaled more US rate increases for 2027 as inflation persists, and Morgan Stanley analysts expected three consecutive hikes.",
+   "watch_next": "The next Federal Reserve meeting scheduled for upcoming months.",
    "timeline": [
     {
-     "date": "30 Dec",
-     "text": "Gold prices fell 0.4% as Federal Reserve minutes pointed to rate rises.",
+     "date": "31 Dec",
+     "text": "Federal Reserve minutes show broad support for more US rate increases in 2027 [2].",
      "cites": [
-      16
+      2
      ]
     },
     {
-     "date": "31 Dec",
-     "text": "Federal Reserve meeting minutes showed almost all officials expect more US rate increases in 2027.",
+     "date": "1 Jan",
+     "text": "Morgan Stanley analysts expect three consecutive interest rate hikes in 2027 [4].",
      "cites": [
-      4,
-      5
+      4
      ]
     }
    ],
@@ -288,56 +266,62 @@
     {
      "stance": "nuanced",
      "who": "Morgan Stanley",
-     "text": "Morgan Stanley expects three consecutive interest rate hikes in 2027 based on Federal Reserve minutes.",
-     "cite": 3
+     "text": "Analysts expect three consecutive interest rate hikes in 2027 following Federal Reserve minutes [4].",
+     "cite": 4
     }
    ],
    "terms": [
     {
-     "term": "Basis point",
-     "meaning": "One hundredth of a percentage point, used to measure interest rate changes."
+     "term": "Basis points",
+     "meaning": "Hundredths of a percentage point used to measure interest rate changes."
     }
    ],
    "opinion_cites": [
-    3
+    4
    ],
    "trend": "fading",
    "why": {
-    "ceo": "Higher interest rates tighten macro liquidity, reducing brand and performance marketing budgets across the search ads syndicated through Yahoo and Bing. Review credit facilities and lock in working capital lines before rate hikes materialize.",
-    "sales": "Advertisers trim campaign spending when borrowing costs rise, lowering CPMs in the publisher network. Audit top agency contracts and secure upfront spend commitments now.",
-    "cfo": "Higher rates increase debt service costs and reduce cash yields across operating accounts. Stress test the cash flow model against three consecutive rate hikes in 2027."
+    "ceo": "Higher interest rates tighten corporate liquidity, depressing advertiser demand across search ads syndicated through the Yahoo/Bing network. Review capital expenditure plans and hold cash reserves to protect operating margins against rising debt servicing costs.",
+    "sales": "Macroeconomic tightening causes brands to pare back digital ad spending. Re-engage clients with flexible performance-based pricing models on search ads syndicated through the Yahoo/Bing network to protect campaign volumes.",
+    "cfo": "Elevated interest rates increase the cost of capital and reduce valuations across programmatic ad tech assets. Stress-test cash flow projections against higher borrowing costs and defer non-essential expenditures."
    },
    "topic": "Macro",
    "iab": "Business and Finance",
-   "importance": 70,
+   "importance": 75,
    "relevance": {
-    "ceo": 75,
+    "ceo": 70,
     "sales": 60,
     "cfo": 85
    },
-   "novelty": 65,
+   "novelty": 40,
    "day": 2,
-   "new_today": "Morgan Stanley analysts expect three consecutive interest rate hikes in 2027 following the release of Federal Reserve minutes.",
+   "new_today": "Federal Reserve meeting minutes reveal nearly all officials expect more US rate rises in 2027.",
    "consensus": "consistent",
-   "consensus_note": "All sources agree Federal Reserve minutes point to further rate hikes.",
+   "consensus_note": null,
    "entities": [
     "Federal Reserve",
     "Morgan Stanley"
    ],
    "sentiment": "negative",
    "so_what": {
-    "ceo": "Higher interest rates reduce advertiser budgets in the search ads line of business.",
-    "sales": "Client spending slows as borrowing costs rise across agency portfolios.",
-    "cfo": "Higher rates increase working capital costs and pressure cash flow yields."
+    "ceo": "Higher interest rates raise capital costs for publisher network acquisitions and programmatic ad tech investments.",
+    "sales": "Advertisers trim budgets as borrowing costs rise across search ads syndicated through the Yahoo/Bing network.",
+    "cfo": "Higher discount rates reduce the present value of future cash flows from publisher monetization."
    },
    "ask_team": {
-    "ceo": "How do higher 2027 interest rates affect our publisher guarantee commitments in search ads?",
-    "sales": "Which top ten agency clients are signaling budget cuts due to rising borrowing costs?",
-    "cfo": "What is our exact cash exposure if interest rates rise by seventy-five basis points in 2027?"
+    "ceo": "How do higher interest rates impact our upcoming publisher network acquisition targets?",
+    "sales": "Which enterprise advertisers are cutting search ad budgets due to Fed rate expectations?",
+    "cfo": "What is our current exposure to variable-rate debt across publisher monetization operations?"
    },
-   "outlet_count": 40,
-   "article_count": 43,
+   "outlet_count": 38,
+   "article_count": 39,
    "sources": [
+    {
+     "outlet": "재경일보",
+     "title": "Federal Reserve Outlines Path for Additional Interest Rate Hikes by 2027",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9sU0FNTklERnhqQk9haFotRWZsU3JyeDUxaVpjRTZGSkFJdmJBd2FMZTV0Qks1eFVFa2U1TzF3d3gyR2cyR2tKYjJ6NEV0OFdod2lXRE9IalFkckJ2UGZURXZn?oc=5",
+     "published": "2027-01-01T00:05:04.000Z"
+    },
     {
      "outlet": "Investor Junkie",
      "title": "Fed signals more rate hikes into 2027 — here's why",
@@ -348,19 +332,13 @@
      "outlet": "Arise News",
      "title": "Gold Set For Biggest Annual Loss Since 2013 As Fed Signals More Rate Hikes",
      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPcy1OQ1FUOEd4X0ZadFJVeV9MTWlVT0lqQmhYZkdyNWVpQ2pNMUxqdkdMM1hwcVJVV0RfNEtONGhKLXBYaUhiRjVaSDU3czA1ZUdPa1JWR3lmSVZYQXdBVnpuaUQtNEFCR2pFUy1VbWZDZzlrUEF2ZzAzTE1RTjQ5YTY5OWpiUUJYWnFqOXBtMFNQSzFqNXpWY2dFNjM?oc=5",
-     "published": "2026-12-31T16:53:00.000Z"
+     "published": "2026-12-31T16:56:45.000Z"
     },
     {
      "outlet": "Cryptonews.net",
      "title": "Morgan Stanley Analyzes FED Minutes! Expects Three Consecutive Interest Rate Hikes in 2027!",
      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFAzaDhXMkRDTXp5OHlkem9vVVFJRWdGbnhhNUdpaDNUMllPTnlPbDczYWFPUkRaWkhaSVpuaVJEMmU4eTRvY0xrZnIxMzY1SHNGaVdrQ0QyeG0?oc=5",
      "published": "2026-12-31T16:33:50.000Z"
-    },
-    {
-     "outlet": "FinanceFeeds",
-     "title": "Interest Rates in 2027: Fed Minutes Show Almost All Officials Expect More Hikes",
-     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOdjcydElFeHgzR2VMdHAtN01jdlg5MUcycXdLNWQwTzR0bm9iZEJWQ09tdzM5VjYtSnd5RjlYemoxQWdpN1pzTmJHWVVaeTFtZjktalBxUk9zYjF4cVIwMldHbW1ia0JCOTBjWGdGOENBd0xBSFdpd1BFdjIzSW51M2VYMXdza2lnbnQtd3RYNnd1a2NHaTc5VnZ1VkFtemwwckpmaDVwSQ?oc=5",
-     "published": "2026-12-31T16:14:44.000Z"
     },
     {
      "outlet": "Taipei Times",
@@ -390,233 +368,48 @@
    "is_bubble_candidate": false
   },
   {
-   "id": "s-2027-01-01-c0",
-   "headline": "US Google Search appeal puts counterfactuals in antitrust spotlight with legal experts",
-   "one_liner": "The US Google Search appeal places counterfactual economic arguments into the antitrust spotlight.",
-   "tldr": "The US Google Search appeal places counterfactual economic arguments into the antitrust spotlight.",
-   "dek": "The US Google Search antitrust appeal brings counterfactual analysis to the center of legal scrutiny. This review shapes regulatory standards for major technology platforms.",
-   "what_happened": [
-    {
-     "text": "The US Google Search appeal puts counterfactuals in the antitrust spotlight.",
-     "cites": [
-      1
-     ]
-    }
-   ],
-   "bullets": [
-    {
-     "text": "The US Google Search appeal puts counterfactuals in the antitrust spotlight.",
-     "cites": [
-      1
-     ]
-    }
-   ],
-   "numbers": [],
-   "context": "Antitrust enforcement actions against major search engines directly impact distribution agreements and syndicated search monetization models.",
-   "before": null,
-   "watch_next": "The upcoming appellate court rulings in the US Google Search antitrust case.",
-   "timeline": [
-    {
-     "date": "31 Dec",
-     "text": "MLex reported that the US Google Search appeal highlights counterfactuals in antitrust law.",
-     "cites": [
-      1
-     ]
-    }
-   ],
-   "sides": [],
-   "perspectives": [],
-   "terms": [
-    {
-     "term": "Counterfactual",
-     "meaning": "An economic analysis showing what would have happened in a market absent specific conduct."
-    }
-   ],
-   "opinion_cites": [],
-   "trend": "new",
-   "why": {
-    "ceo": "Antitrust remedies against dominant search engines rewrite browser distribution and default search agreements, directly altering the search ads syndicated through Yahoo and Bing. Map out alternative distribution channels for publisher partners immediately.",
-    "sales": "Publishers express anxiety over search referral traffic stability during ongoing antitrust litigation. Reassure agency clients with diversified inventory reports across our publisher network.",
-    "cfo": "Legal precedents established in search antitrust cases threaten core revenue-share economics. Model out financial impacts under various search distribution remedies."
-   },
-   "topic": "Regulation",
-   "iab": "Law, Government & Politics",
-   "importance": 85,
-   "relevance": {
-    "ceo": 90,
-    "sales": 70,
-    "cfo": 80
-   },
-   "novelty": 100,
-   "day": 1,
-   "new_today": null,
-   "consensus": "single-source",
-   "consensus_note": null,
-   "entities": [
-    "Google",
-    "US Department of Justice"
-   ],
-   "sentiment": "neutral",
-   "so_what": {
-    "ceo": "Antitrust rulings alter distribution terms in the search ads line of business.",
-    "sales": "Publisher partners adjust traffic acquisition strategies pending antitrust remedies.",
-    "cfo": "Legal outcomes introduce volatility into long-term partnership revenue forecasts."
-   },
-   "ask_team": {
-    "ceo": "What structural remedies are legal counsel expecting from the Google Search antitrust appeal?",
-    "sales": "Are publisher partners asking about search distribution changes following the antitrust proceedings?",
-    "cfo": "What contingency reserves do we hold against potential search syndication changes?"
-   },
-   "outlet_count": 1,
-   "article_count": 1,
-   "sources": [
-    {
-     "outlet": "MLex",
-     "title": "US Google Search appeal puts counterfactuals in antitrust spotlight",
-     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMkNBeWhTNlU4TU81UV9hZFBheEpYZ1BienBiYnlRMjEyQVhZa0dCcmNHTnRoMldBXzJhUEo5d3lzampGN01ZRGpSOWIwRXNQZ2tHTEVHdW9uMTdXWlZyR05sSmJValk2djJDRmdkZTdEckY3QTRocnhmVmJaWlltYWhmcG9qaklacC1aazcxdGlfc1JyMGRNRS1NcFJabjlrYms2SXNlbmktSGxzWHVF0gFaQVVfeXFMTy1uNVo0aDNVTVoxa1RVYWNPN1JBd3lkWjBUOFNLdlUyUERpcEZfTjhYWHRHb04tclhQQVlQVllGNWRaQjk3cHU3UmgtWEdKWFpOQWNvS0Myb3R3?oc=5",
-     "published": "2026-12-31T16:00:09.000Z"
-    }
-   ],
-   "is_bubble_candidate": false
-  },
-  {
-   "id": "s-2026-12-31-c44",
-   "headline": "Google and Meta redraw digital advertising as artificial intelligence takes over search, commerce",
-   "one_liner": "Google and Meta redrew digital advertising on 30 Dec 2026 as artificial intelligence dominates search and commerce.",
-   "tldr": "Google and Meta redrew digital advertising on 30 Dec 2026 as artificial intelligence dominates search and commerce.",
-   "dek": "Google and Meta redraw digital advertising on 30 Dec 2026 as artificial intelligence takes over search, social, and commerce. This shift alters monetization paths for publishers.",
-   "what_happened": [
-    {
-     "text": "Google and Meta redrew digital advertising on 30 Dec 2026 as artificial intelligence takes over search, social, and commerce.",
-     "cites": [
-      1
-     ]
-    }
-   ],
-   "bullets": [
-    {
-     "text": "Google and Meta redrew digital advertising on 30 Dec 2026 as artificial intelligence takes over search, social, and commerce.",
-     "cites": [
-      1
-     ]
-    }
-   ],
-   "numbers": [],
-   "context": "Artificial intelligence integration across search and social platforms changes user discovery patterns, affecting traditional contextual display ads and publisher monetization.",
-   "before": "Google and Meta redraw digital advertising on 30 Dec 2026 as artificial intelligence dominates.",
-   "watch_next": "Platform feature deployments and publisher traffic shifts through early 2027.",
-   "timeline": [
-    {
-     "date": "30 Dec",
-     "text": "Google and Meta redrew digital advertising as artificial intelligence takes over search, social, and commerce.",
-     "cites": [
-      1
-     ]
-    },
-    {
-     "date": "31 Dec",
-     "text": "Google and Meta redraw digital advertising on 30 Dec 2026 as artificial intelligence takes over.",
-     "cites": []
-    }
-   ],
-   "sides": [],
-   "perspectives": [],
-   "terms": [
-    {
-     "term": "Contextual display ads",
-     "meaning": "Advertisements placed on web pages based on the content of the page."
-    }
-   ],
-   "opinion_cites": [],
-   "trend": "steady",
-   "why": {
-    "ceo": "Artificial intelligence changes how users consume web content, reducing direct referral traffic to our publisher network. Accelerate our proprietary contextual display ads technology to maintain publisher yield.",
-    "sales": "Brands demand AI-driven campaign optimization features matching Google and Meta capabilities. Package our programmatic ad tech solutions as direct alternatives to closed ecosystem tools.",
-    "cfo": "Platform shifts compress publisher RPMs and squeeze gross margins in contextual display. Reallocate engineering resources toward high-margin programmatic formats."
-   },
-   "topic": "AI & search",
-   "iab": "Technology & Computing",
-   "importance": 85,
-   "relevance": {
-    "ceo": 90,
-    "sales": 85,
-    "cfo": 75
-   },
-   "novelty": 65,
-   "day": 2,
-   "new_today": "Industry reporting highlights artificial intelligence taking over search, social, and commerce channels.",
-   "consensus": "single-source",
-   "consensus_note": null,
-   "entities": [
-    "Google",
-    "Meta"
-   ],
-   "sentiment": "mixed",
-   "so_what": {
-    "ceo": "AI search features disrupt traffic in the publisher network line of business.",
-    "sales": "Advertisers shift budgets toward AI-driven ad formats on major platforms.",
-    "cfo": "Publisher yield compression impacts margin stability in contextual display."
-   },
-   "ask_team": {
-    "ceo": "How do AI-driven search overhauls impact publisher traffic retention across our network?",
-    "sales": "What specific AI ad capabilities are agency clients demanding from our programmatic ad tech?",
-    "cfo": "What is the gross margin impact if publisher RPMs decline by ten percent?"
-   },
-   "outlet_count": 1,
-   "article_count": 1,
-   "sources": [
-    {
-     "outlet": "Storyboard18",
-     "title": "Google and Meta redraw digital advertising as AI takes over search, social and commerce",
-     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPRlMtVnQ1ZzBvUGRPWEJmYlJYSGZlYjktWFhLM2lrV2o2ZHgybEdNQXVTMG1BdXVqTk13M3dnMnY1V2xZS2VGR01wNlBSNDcyMVEzZGJSRHRvX2Y5Wkttc1ZtcThteTMxTlRVSmVpSjRqZjBiTnNjbV9qcmxxQVl3YUNBajZ2YW5wd2M3SlhFakIwNWFPVHIxbVE5UkZ2a1oyekZVVDd5QkkxejFNVHfSAbMBQVVfeXFMUFkxeWtNVElPbU9OZUYzaGdNNXVZem4wNTRmQWJIQmstTTFHMldCQkxqNVFQWkdGUmRVdVlmYm9WbWd5aHZVT3dSRTByZ2QxMTRMZkNjMllNdXFuaWJZUXhtbGhXZWVIS2Q5dWNxZDd3dGpNV21yWHk5d1VTODQyLTBwS0JETkhPMGZjdXdxczdkMHdvb09UX0Y5c1B3S1YzX20yQjA5TGlKbFRuT2ZIVE1SUk0?oc=5",
-     "published": "2026-12-30T10:46:02.000Z"
-    }
-   ],
-   "is_bubble_candidate": false
-  },
-  {
    "id": "s-2026-12-31-c574",
    "headline": "Mozilla adds 8 million Firefox users through EU DMA choice screens and targets $800M",
-   "one_liner": "Firefox gained over 8 million users in 2026 after EU rules mandated browser choice screens.",
-   "tldr": "Firefox gained over 8 million users in 2026 after EU rules mandated browser choice screens.",
-   "dek": "Mozilla gained over 8 million users after EU rules required phones to offer browser choice screens. This regulatory shift opens new distribution channels for alternative browsers.",
+   "one_liner": "Mozilla gained over 8 million Firefox users through EU DMA choice screens.",
+   "tldr": "Mozilla gained over 8 million Firefox users through EU DMA choice screens.",
+   "dek": "Firefox gained over 8 million users in 2026 after EU rules mandated browser choice screens. Mozilla CEO details specific user gains and losses across choice screens.",
    "what_happened": [
     {
-     "text": "Firefox gained over 8 million users after EU law made phones ask users which browser they want.",
+     "text": "Firefox gained over 8 million users in 2026 after EU rules mandated browser choice screens [1].",
      "cites": [
       1
      ]
     },
     {
-     "text": "Mozilla CEO credits EU choice screens for over 8 million new Firefox users while blaming an Edge nudge for losing 1 million.",
+     "text": "Mozilla CEO details specific user gains and losses across browser choice screens, including a loss of 1 million users from Microsoft Edge nudges [3].",
      "cites": [
-      4
+      3
      ]
     },
     {
-     "text": "Firefox gains 8 million users from EU choice screens as Mozilla targets 800 million dollars.",
+     "text": "Mozilla targets $800 million following European Union Digital Markets Act enforcement [4].",
      "cites": [
-      11
+      4
      ]
     }
    ],
    "bullets": [
     {
-     "text": "Firefox gained over 8 million users after EU law made phones ask users which browser they want.",
+     "text": "Firefox gained over 8 million users in 2026 after EU rules mandated browser choice screens [1].",
      "cites": [
       1
      ]
     },
     {
-     "text": "Mozilla CEO credits EU choice screens for over 8 million new Firefox users while blaming an Edge nudge for losing 1 million.",
+     "text": "Mozilla CEO details specific user gains and losses across browser choice screens, including a loss of 1 million users from Microsoft Edge nudges [3].",
      "cites": [
-      4
+      3
      ]
     },
     {
-     "text": "Firefox gains 8 million users from EU choice screens as Mozilla targets 800 million dollars.",
+     "text": "Mozilla targets $800 million following European Union Digital Markets Act enforcement [4].",
      "cites": [
-      11
+      4
      ]
     }
    ],
@@ -626,31 +419,36 @@
      "label": "New Firefox users"
     },
     {
-     "value": "$800M",
+     "value": "$800 million",
      "label": "Mozilla revenue target"
     },
     {
      "value": "1 million",
-     "label": "Users lost to Edge nudge"
+     "label": "Users lost to Microsoft Edge"
     }
    ],
-   "context": "European Union Digital Markets Act enforcement mandates default browser and search engine choice screens on mobile devices, altering traffic distribution.",
-   "before": "Mozilla adds 8 million Firefox users through EU DMA choice screens and targets $800M.",
-   "watch_next": "European Commission regulatory compliance enforcement actions throughout 2027.",
+   "context": "Browser distribution shifts impact publisher monetization and contextual display ads by altering default search and traffic referral channels.",
+   "before": "Mozilla added 8 million Firefox users through EU DMA choice screens and targeted $800M.",
+   "watch_next": "European Commission regulatory updates regarding Digital Markets Act compliance enforcement.",
    "timeline": [
     {
      "date": "30 Dec",
-     "text": "Firefox gained 8 million users through EU Digital Markets Act rules.",
+     "text": "Firefox gains 8 million users through EU DMA rules [6].",
      "cites": [
-      7
+      6
      ]
     },
     {
      "date": "31 Dec",
-     "text": "Mozilla reported crossing 8 million new users via EU browser choice screens.",
+     "text": "Mozilla CEO credits EU choice screens for 8M+ new Firefox users and blames Edge nudge for losing 1M [3].",
      "cites": [
-      1
+      3
      ]
+    },
+    {
+     "date": "1 Jan",
+     "text": "Mozilla CEO details specific user gains and losses across browser choice screens, including a loss of 1 million users from Microsoft Edge nudges.",
+     "cites": []
     }
    ],
    "sides": [],
@@ -658,72 +456,66 @@
     {
      "stance": "for",
      "who": "Mozilla CEO",
-     "text": "Mozilla CEO credits EU choice screens for 8 million new Firefox users.",
-     "cite": 4
+     "text": "Credits EU choice screens for 8 million new Firefox users while noting losses from Microsoft Edge nudges [3].",
+     "cite": 3
     }
    ],
    "terms": [
     {
      "term": "Digital Markets Act",
-     "meaning": "EU regulation ensuring contestable and fair markets in the digital sector."
+     "meaning": "EU regulation targeting gatekeeper platforms to ensure fair digital competition."
     }
    ],
    "opinion_cites": [],
-   "trend": "rising",
+   "trend": "fading",
    "why": {
-    "ceo": "European Union Digital Markets Act browser choice screens weaken default monopoly lock-in, expanding independent browser market share. Secure default search partnerships with growing independent browsers like Firefox to capture syndicated search traffic.",
-    "sales": "Alternative browsers represent fresh, compliant inventory pools for our publisher network. Pitch these growing browser audiences to brands seeking non-Google reach.",
-    "cfo": "Regulatory enforcement opens zero-acquisition-cost user streams for alternative browser partners. Model revenue upside from increased non-Google browser market share in Europe."
+    "ceo": "Regulatory enforcement changes browser market share, shifting default search traffic distribution across search ads syndicated through the Yahoo/Bing network. Audit partnership agreements with alternative browser providers to secure search syndication distribution.",
+    "sales": "Firefox user growth creates new inventory pools for contextual display ads and publisher monetization partners. Pitch advertisers on reaching newly acquired European audiences through expanded publisher network placements.",
+    "cfo": "Changes in browser default settings alter traffic acquisition economics and partner revenue shares for search ads syndicated through the Yahoo/Bing network. Model the financial impact of shifting user acquisition costs."
    },
-   "topic": "Privacy",
-   "iab": "Law, Government & Politics",
-   "importance": 85,
+   "topic": "Big Tech",
+   "iab": "Technology & Computing",
+   "importance": 80,
    "relevance": {
-    "ceo": 80,
-    "sales": 65,
-    "cfo": 70
+    "ceo": 85,
+    "sales": 70,
+    "cfo": 60
    },
-   "novelty": 65,
+   "novelty": 40,
    "day": 2,
    "new_today": "Mozilla CEO details specific user gains and losses across browser choice screens, including a loss of 1 million users from Microsoft Edge nudges.",
    "consensus": "consistent",
-   "consensus_note": "Sources agree Firefox gained over 8 million users via EU choice screens.",
+   "consensus_note": null,
    "entities": [
     "Mozilla",
-    "European Commission",
-    "Microsoft"
+    "Microsoft",
+    "European Union"
    ],
    "sentiment": "positive",
    "so_what": {
-    "ceo": "EU browser choice rules expand independent search distribution in the search ads line of business.",
-    "sales": "Alternative browsers offer new publisher network inventory and direct user reach.",
-    "cfo": "Regulatory compliance creates new traffic acquisition channels without direct media spend."
+    "ceo": "Browser choice mandates alter distribution channels for search ads syndicated through the Yahoo/Bing network.",
+    "sales": "Firefox growth expands addressable inventory for publisher monetization and contextual display ads.",
+    "cfo": "Shifting browser share changes traffic acquisition costs across search ads syndicated through the Yahoo/Bing network."
    },
    "ask_team": {
-    "ceo": "What partnership terms can we offer Firefox and other independent browsers gaining share via the DMA?",
-    "sales": "How can we package European browser choice screen traffic for our advertiser clients?",
-    "cfo": "What are our projected search revenue gains from EU browser market share shifts in 2027?"
+    "ceo": "How does Firefox's user growth alter our search syndication agreement terms?",
+    "sales": "Can we package the new Firefox user cohorts for contextual display advertisers?",
+    "cfo": "What is the projected revenue variance from browser choice screen shifts?"
    },
-   "outlet_count": 13,
-   "article_count": 13,
+   "outlet_count": 8,
+   "article_count": 8,
    "sources": [
     {
      "outlet": "Dexerto",
      "title": "Firefox gained over 8 million users after EU law made phones ask users which browser they want",
      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQNG9xcndDQlExZ1BhR19oSGxPNm1NbGRqM1lPcFA0MWZQZEdQbnBjS2VkdTFhZU1GcHBzbGNRYVZUQW5fYnR6REQ1SnJ3ekYyR2E3TjRuWmFYd0k5bEZYM08yVXpRR0xJcDhibFRrQzkzNnJDaERWYXRrUlFia3BEamc5QjhHMm5nTHlFQm5fVVFFOWdQVFk2RmhacjRWdHAxRVlWdmZDNGh4MUZwMlZkeEI1YW5kLS11TW1MMnN2S2pRaHRRdjZ5bjVfV0R2UDUxckwtZGx3dWE?oc=5",
-     "published": "2026-12-31T19:26:42.000Z"
+     "published": "2026-12-31T21:25:38.000Z"
     },
     {
      "outlet": "Pasquale Pillitteri",
      "title": "Firefox gains 8 million users thanks to the EU browser choice screen",
      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNLWZYd2RqOGJtNC1nTHVENG9xcTVOZm5oUFB3c3ljUlBoX2JiaXJ6N2tlQWpTRkVha1hDMV9TMjdaRzhLQmxnWEZYeFphWEUybGVZQXRGR05TRmRadjBaa1JWWFZYeFNtOEtmYzNLOHc5c1B6RE9qZ1A1X1hlcG5za3lNMXFDTy1WWWpRYnV3?oc=5",
      "published": "2026-12-31T10:06:02.000Z"
-    },
-    {
-     "outlet": "UrduPoint",
-     "title": "Firefox Gains 8 Million New Users Through EU Browser Choice Rules",
-     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNSXA3cTJXTFo1dDgyek5EcUxjM3pGanZ6dHhaeWRZYlR1ZWJYSVY4V2dfazNqdnFPdG9hdnNwY3ZiX21wZVlpU3FDQ05LN2FRZ2xwQ3Awclp6Q1dJbGZDT1UtUlV4cS1Gd0ppOGtyWmt2QjNDWWtPbjl0VVcxclgxdW9VRmN6bVpJYXpWbHNremxubWJEYk5TbTZ0MUVxTUczRXZhNUdFdkJEWnp5OWUwUTNSYnVVMFRsb2J4ZDhoU3BXcnFtdVpsM0tqLXFIZlpaMmJJdA?oc=5",
-     "published": "2026-12-31T06:55:01.000Z"
     },
     {
      "outlet": "Digg",
@@ -754,44 +546,385 @@
      "title": "Mozilla says Europe’s DMA helped Firefox gain 8 million users",
      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPTjdSTVJidHNaNTNiWERNZThmT21YMHVYdWNnczRWUktRU3VpWjZOSTQ0cHlqa1ZDUGd1c05wVmJhY0QxQnBFNFpnYmhFb25lbEY2TWY2dzdoWHBnODJ0eFVTT2NkWm83VC04amhMTVlQcENTeWhPQ0RFNFN5VVUwMm5jUi15WVBhSVY0VmotcjhhNHlkWTd3?oc=5",
      "published": "2026-12-30T23:09:00.000Z"
+    },
+    {
+     "outlet": "Arageek",
+     "title": "Firefox gained over 8 million users from EU browser choice screens, Mozilla CEO says",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQRXRsMk1FdmJNNmhmNEZDbWN3dVVQMEdnTnU3OXBFVTl1V0FJbmhTRW5tUGNKOG1CSndSVjZnVnVqYmdEN0EyNlh3VG5Bc1UxOWhNVWxvQjRBOUtaZkg0SjhCV0J0TDVsVjFCZjFtdDRfNEZkY09CUkxwREdSb29ZRDdGcFhRRVh2VlZ0aUxKNFRUSF9admJKS1ZEWWNoYWVTNlBCQ0liZVBHY1RnOVM4?oc=5",
+     "published": "2026-12-30T21:14:41.000Z"
     }
    ],
    "is_bubble_candidate": false
   },
   {
-   "id": "s-2026-12-31-c423",
-   "headline": "Oracle borrows up to $15.7B from Broadcom to buy chips for OpenAI",
-   "one_liner": "Oracle borrows up to $15.7 billion from Broadcom to buy OpenAI chips.",
-   "tldr": "Oracle borrows up to $15.7 billion from Broadcom to buy OpenAI chips.",
-   "dek": "Oracle secures up to $15.7 billion from Broadcom to purchase Jalapeño chips for OpenAI. This transaction alters cloud infrastructure financing and compute supply chains.",
+   "id": "s-2027-01-01-c225",
+   "headline": "The Trade Desk falls 3.8% as Safari blocking risks cloud five-year growth outlook",
+   "one_liner": "The Trade Desk falls 3.8% on 30 Dec 2026 with an 84/100 GF Score.",
+   "tldr": "The Trade Desk falls 3.8% on 30 Dec 2026 with an 84/100 GF Score.",
+   "dek": "The Trade Desk falls 3.8% on 30 Dec 2026 with an 84/100 GF Score. Safari blocking risks cloud the five-year growth outlook for programmatic ad tech.",
    "what_happened": [
     {
-     "text": "Oracle borrows up to $15.7 billion from Broadcom to finance chip purchases.",
+     "text": "The Trade Desk falls 3.8% on 30 Dec 2026 with an 84/100 GF Score [4].",
      "cites": [
-      1,
-      3
+      4
      ]
     },
     {
-     "text": "Oracle buys Jalapeño chips to rent them back to OpenAI.",
+     "text": "Simply Wall St reports Trade Desk could be 58% overvalued as Safari blocking risks cloud growth [4].",
      "cites": [
-      1,
+      4
+     ]
+    },
+    {
+     "text": "GuruFocus lists The Trade Desk as 83% undervalued despite growth risks [2].",
+     "cites": [
       2
      ]
     }
    ],
    "bullets": [
     {
-     "text": "Oracle borrows up to $15.7 billion from Broadcom to finance chip purchases.",
+     "text": "The Trade Desk falls 3.8% on 30 Dec 2026 with an 84/100 GF Score [4].",
      "cites": [
-      1,
+      4
+     ]
+    },
+    {
+     "text": "Simply Wall St reports Trade Desk could be 58% overvalued as Safari blocking risks cloud growth [4].",
+     "cites": [
+      4
+     ]
+    },
+    {
+     "text": "GuruFocus lists The Trade Desk as 83% undervalued despite growth risks [2].",
+     "cites": [
+      2
+     ]
+    }
+   ],
+   "numbers": [
+    {
+     "value": "3.8%",
+     "label": "Stock price fall"
+    },
+    {
+     "value": "84/100",
+     "label": "GF Score"
+    },
+    {
+     "value": "58%",
+     "label": "Overvaluation estimate"
+    }
+   ],
+   "context": "Identifier restrictions on Safari directly impact programmatic ad tech and contextual display ad targeting effectiveness.",
+   "before": "The Trade Desk fell 3.8% as Safari blocking risks clouded its five-year growth outlook.",
+   "watch_next": "The Trade Desk quarterly earnings release scheduled for upcoming reporting periods.",
+   "timeline": [
+    {
+     "date": "30 Dec",
+     "text": "The Trade Desk falls 3.8% on 30 Dec 2026 with an 84/100 GF Score [4].",
+     "cites": [
+      4
+     ]
+    },
+    {
+     "date": "31 Dec",
+     "text": "Simply Wall St notes Trade Desk could be 58% overvalued as Safari blocking risks cloud growth [4].",
+     "cites": [
+      4
+     ]
+    },
+    {
+     "date": "1 Jan",
+     "text": "The Trade Desk falls 3.8% on 30 Dec 2026 with an 84/100 GF Score.",
+     "cites": []
+    }
+   ],
+   "sides": [
+    {
+     "cite": 4,
+     "claim": "Trade Desk could be 58% overvalued as Safari blocking risks cloud growth."
+    },
+    {
+     "cite": 2,
+     "claim": "The Trade Desk looks 83% undervalued based on quality metrics."
+    }
+   ],
+   "perspectives": [
+    {
+     "stance": "against",
+     "who": "Simply Wall St",
+     "text": "Trade Desk could be 58% overvalued as Safari blocking risks cloud growth [4].",
+     "cite": 4
+    },
+    {
+     "stance": "for",
+     "who": "GuruFocus",
+     "text": "The Trade Desk looks 83% undervalued based on financial quality scores [2].",
+     "cite": 2
+    }
+   ],
+   "terms": [
+    {
+     "term": "GF Score",
+     "meaning": "Proprietary stock evaluation system measuring financial strength and profitability."
+    }
+   ],
+   "opinion_cites": [
+    1,
+    2,
+    4,
+    6
+   ],
+   "trend": "rising",
+   "why": {
+    "ceo": "Safari tracking limitations reduce programmatic targeting efficiency, validating our strategic focus on contextual display ads. Accelerate investments in privacy-safe contextual targeting capabilities to capture migrating advertiser budgets.",
+    "sales": "Clients seeking alternatives to blocked Safari inventory need clear attribution metrics. Pitch contextual display ads as a resilient alternative that bypasses browser-level cookie and tracker restrictions.",
+    "cfo": "Industry valuation compression across programmatic ad tech affects our competitive positioning and valuation multiples. Monitor competitor pricing pressures in programmatic ad tech and protect gross margins."
+   },
+   "topic": "Competitors",
+   "iab": "Advertising",
+   "importance": 70,
+   "relevance": {
+    "ceo": 80,
+    "sales": 75,
+    "cfo": 65
+   },
+   "novelty": 100,
+   "day": 1,
+   "new_today": null,
+   "consensus": "contested",
+   "consensus_note": "Analysts disagree on whether valuation is overvalued due to Safari risks or undervalued based on quality metrics.",
+   "entities": [
+    "The Trade Desk",
+    "GuruFocus",
+    "Simply Wall St"
+   ],
+   "sentiment": "mixed",
+   "so_what": {
+    "ceo": "Browser tracking restrictions impact programmatic ad tech valuations and demand for deterministic identifiers.",
+    "sales": "Advertisers shift budgets away from Safari-restricted channels toward contextual display ads.",
+    "cfo": "Valuation contractions in programmatic ad tech peers impact sector-wide fundraising and cost of capital."
+   },
+   "ask_team": {
+    "ceo": "How do Safari tracking restrictions affect our programmatic ad tech roadmap?",
+    "sales": "What percentage of clients are shifting budgets from programmatic to contextual display ads?",
+    "cfo": "How does The Trade Desk valuation multiple compare to our internal programmatic ad tech benchmarks?"
+   },
+   "outlet_count": 8,
+   "article_count": 12,
+   "sources": [
+    {
+     "outlet": "Yahoo Finance",
+     "title": "Stalled Revenue Outlook Might Change The Case For Investing In Trade Desk Stock (TTD)",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOS1pQTldTQU9nOEp3RXZ6SE5MbXVrYXg0YWFEVnRfNnNhWk42YUhtWFk5dHpPWE9QeS1LbW5Ga0ptTDNLVi1YaTAzMzV1R2poVHh0YmRVX2FuTkpkbks3bTVDTDV6RG01bjZfMnNxd1pISXRmblVwdkdTWkt2bUZLZU1SMkpHNmc0Zk4xR0FOUVd4R3dIN25SMVN6QVVBcElzWW00?oc=5",
+     "published": "2027-01-01T00:10:00.000Z"
+    },
+    {
+     "outlet": "GuruFocus",
+     "title": "The Trade Desk (TTD) Looks 83% Undervalued",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQWHFjUVlEdjBxR3o2bWZQZzRtTTNuT2x1WGNzbVd0aXpUN3V3T2NzMmVWUExqemdha1Z0bkg0ZmVfaDFxUll5ZlU0ZXhBa1RnZFhLRG4tY01HbW5wZ3BLRVZ5MlhyMWFIbU9YOGo5d0FSSG5pY2V4blpWblRzREVaellEU2g?oc=5",
+     "published": "2026-12-31T23:57:45.000Z"
+    },
+    {
+     "outlet": "tastylive",
+     "title": "Trade of the Day TP",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPek5NSDNZQURfenZJRXZ0dHBnak5BajF5amI1NHVUTjh0cDE4bEVtbmYxendLQ3lOUEQxR0dUTF9sdWFaMTU1QVo2c0dpZnNDSHZKN3JoN1hMeENDQ2MyMHF6dVVPdE9SNkN0MjE0V3RFQ0JLTWtaeXdUT2hoa0tlZGNrdXhHT0hrYVFkdkptS0ZfUQ?oc=5",
+     "published": "2026-12-31T19:30:49.000Z"
+    },
+    {
+     "outlet": "Simply Wall St",
+     "title": "Trade Desk (TTD) Could Be 58% Overvalued As Safari Blocking Risks Cloud Growth",
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQUHl1UXpWcU1DOU0tenN1bjRzSFZ0N201S1pHeTQyeUJzUWNOVFEwT2RmSDBhQVhTY3VnT0lxZ25tVnZ4Tzlvak80UTB1eHVNdnVJNDNCdmZhVXR5aGZjbmsyNHdXU0M5aUgxZy0yQk9YSlJkeTJmR0ZiRmVPdl9OWjhBeGxtVGpnaW1RLUVxaUJ4VHlyazlIeFlQZTB1eWktUGwwNVVoRC1nZzlPZGgxMmhYajFwTlhhNEpTTDdZMlhnU1XSAcgBQVVfeXFMTVFpZzlsR1RWLWZESUllemdkQk8wb0kzNTMtclFscV9JNzlmQlMxOF9hQjZaU0FjU0N5WW9reFg5YWtQOEljVGZtMTFxSDA0YmtJcy11allCVTN6alZUOFJaRUN5WXhPa1p0bkVvMTFtZ0x1bTBqN0w3MGpGUUhXTktkV1hVWEY3dlYtVVZ6V1Y2eDNyQW1Lcy15MlNLX2pwVzZWdTluc2RIQ09rQ2RyR1RuLVR5M19tMG9HdjhtdWh1ZVBYQmh5VnU?oc=5",
+     "published": "2026-12-31T19:11:35.000Z"
+    },
+    {
+     "outlet": "TIKR.com",
+     "title": "Trade Desk and Uber Are Down 30%+ From Their Highs: Which Is the Better Buy?",
+     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQUFpVUUphZ2tackpuMVk2cFVuR2JZLTZYU0wtRE5zLUpyX210RkI3MlVmbVN2ZExkZnRZYV9RVC0yMC1ZUC0yd25HMTFPNmlCLTdFdWt1MlFzZ05oY1hLUnd0ZWg5azBRaTl5blQ2a0tyckJRTDQ3RC1VUmRYX3ZHQ0xLalRkWW1CN3VaUV9FSkE4X3V1aXZBaUhCRGJXclBpSXMxbTRlbVpMSEIxYXY0c2VwODBKRUNjeWlGYWhQcXNhbXhPbWZFSEFWWnZlY05VM1JwY1hB?oc=5",
+     "published": "2026-12-31T17:48:45.000Z"
+    },
+    {
+     "outlet": "Yahoo Finance Australia",
+     "title": "The Trade Desk, Inc. (TTD) Stock forecasts",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPYXl1SUR4Q3FoSjI2NEszRUtFbUt3UWhnTV9NSUdiV3ZwYlNUb1hfUHFtLW1tZDVvNFRvOE5kNi0yTHVPV0RMY3VFdFpfcFhqbWcwLU9wRkJXTTdwNW1IMW9ZVDJNNzJXdU14RXBBVlNCVVR6OFhpQjJkOFRYU1Q3SDE2ektnOEM4dlNUWVNqUjA?oc=5",
+     "published": "2026-12-31T14:42:41.000Z"
+    },
+    {
+     "outlet": "ChartMill",
+     "title": "Trade Desk (NASDAQ:TTD) as a Quality Stock: Evaluating Its Quality Investing Metrics",
+     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNS3g3dlhSTktaLTJySk9GMjhwbmczME1XV3RzNHBpVG5lQ1lPcjlBOXFONTJmSEFaSk5fUHRQRWE4TGhTcDhfY3JjUmVSclBmSTZETUV0YzA4M2t6MklDYVdjN21mRDR6X0dIVkxKcFljZWptT29udDBxcFBNS05aLVc3ZFdIM0lwMmZlYW5kQjNWYzM1eVNfRlpzajRVV3NPSDFXMVVXNTlSNDJNYjNEVVhmQmI3MEdUV1I5dDNmZkY1UXB4MnRWN1MwVQ?oc=5",
+     "published": "2026-12-31T13:10:42.000Z"
+    },
+    {
+     "outlet": "TradingView",
+     "title": "The Trade Desk's Global Growth: Can APAC and EMEA Lead Recovery?",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNSzFVaTV0LTJ2a3dwWDdwMVRCR3dVQUlNMUdpRzNrR1JQVEtvTGFYQWZkUHVwSE5raXIwTGtRMVRrZW1rYXNTWDJEQkcxdGpYMkxnYjRHeFhRTmNLSHJHbmpVY3JuMkFrOFNNdnA3SjVibS1TNmdwTjZqTnFPcXJpWTYtNjl2am4zYnJLSGptd3ZYX0JpYng2SWxhVzdPbDB0eGpjSTFlTFB2OVRDZGpOcEtGVFZibnFM?oc=5",
+     "published": "2026-12-31T03:34:53.000Z"
+    }
+   ],
+   "is_bubble_candidate": false
+  },
+  {
+   "id": "s-2027-01-01-c351",
+   "headline": "Perplexity reaches a $35 billion valuation driven by AI answer engine economics",
+   "one_liner": "Perplexity reaches a $35 billion valuation driven by AI answer engine economics.",
+   "tldr": "Perplexity reaches a $35 billion valuation driven by AI answer engine economics.",
+   "dek": "Perplexity achieves a $35 billion valuation as artificial intelligence answer engines transform search monetization. TechRound examines Perplexity's rapid ascent from a 2022 startup.",
+   "what_happened": [
+    {
+     "text": "Perplexity reaches a $35 billion valuation driven by artificial intelligence answer engine economics [1].",
+     "cites": [
+      1
+     ]
+    },
+    {
+     "text": "TechRound examines Perplexity's path from a 2022 startup to a $35 billion valuation [2].",
+     "cites": [
+      2
+     ]
+    }
+   ],
+   "bullets": [
+    {
+     "text": "Perplexity reaches a $35 billion valuation driven by artificial intelligence answer engine economics [1].",
+     "cites": [
+      1
+     ]
+    },
+    {
+     "text": "TechRound examines Perplexity's path from a 2022 startup to a $35 billion valuation [2].",
+     "cites": [
+      2
+     ]
+    }
+   ],
+   "numbers": [
+    {
+     "value": "$35 billion",
+     "label": "Valuation"
+    },
+    {
+     "value": "2022",
+     "label": "Startup founding year"
+    }
+   ],
+   "context": "AI answer engines disrupt traditional search mechanics, directly impacting search ads syndicated through the Yahoo/Bing network and publisher monetization models.",
+   "before": null,
+   "watch_next": "Perplexity funding announcements and publisher partnership filings.",
+   "timeline": [
+    {
+     "date": "31 Dec",
+     "text": "Dailyhunt and TechRound report on Perplexity reaching a $35 billion valuation [1].",
+     "cites": [
+      1
+     ]
+    }
+   ],
+   "sides": [],
+   "perspectives": [
+    {
+     "stance": "nuanced",
+     "who": "TechRound",
+     "text": "Analyzes Perplexity's path from a 2022 startup to a $35 billion valuation and lessons for founders [2].",
+     "cite": 2
+    }
+   ],
+   "terms": [
+    {
+     "term": "AI answer engine",
+     "meaning": "Search system utilizing artificial intelligence to synthesize direct answers instead of link lists."
+    }
+   ],
+   "opinion_cites": [
+    1,
+    2
+   ],
+   "trend": "new",
+   "why": {
+    "ceo": "Perplexity's growth threatens traditional search query volume across search ads syndicated through the Yahoo/Bing network. Integrate conversational AI features into our search interfaces to retain user engagement and query volume.",
+    "sales": "Publishers in our network face traffic diversion from AI answer engines. Offer publishers enhanced contextual display monetization tools to offset losses from declining referral traffic.",
+    "cfo": "High compute costs for generative AI search query processing compress operating margins. Audit our publisher monetization revenue-share models against rising AI data-indexing costs."
+   },
+   "topic": "AI & search",
+   "iab": "Technology & Computing",
+   "importance": 75,
+   "relevance": {
+    "ceo": 80,
+    "sales": 65,
+    "cfo": 70
+   },
+   "novelty": 100,
+   "day": 1,
+   "new_today": null,
+   "consensus": "consistent",
+   "consensus_note": null,
+   "entities": [
+    "Perplexity",
+    "TechRound",
+    "Dailyhunt"
+   ],
+   "sentiment": "positive",
+   "so_what": {
+    "ceo": "AI answer engines alter user search behavior, threatening search ads syndicated through the Yahoo/Bing network.",
+    "sales": "Publishers demand compensation for content indexed by AI answer engines, affecting publisher monetization partnerships.",
+    "cfo": "Rising AI infrastructure costs alter margin profiles across search and contextual ad tech competitors."
+   },
+   "ask_team": {
+    "ceo": "What is our strategic response to AI answer engines displacing search ads syndicated through Yahoo/Bing?",
+    "sales": "How are publisher network partners reacting to traffic losses from AI search tools like Perplexity?",
+    "cfo": "What are the projected infrastructure costs of integrating AI search answer capabilities into our platform?"
+   },
+   "outlet_count": 2,
+   "article_count": 2,
+   "sources": [
+    {
+     "outlet": "Dailyhunt",
+     "title": "Perplexity at $35 billion: the economics of an AI answer engine",
+     "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPSEZMOTI1RWJHcEFiTzNVYnhsSVIyUVotMEU4SzFPRzJoUm03OXVDenlXWFdrNV9vbkFpRlhBRUptemVTdW5KbURQMHdQeUJqWkJDdlpmNldTb05acHNHS1gzN2t6TVl6WGJ0bnQycEdHb0RaM1JtRU5MNW5sMkI5Wmx0bU5uZEJweTdjb1hhX29kTHgxZWJUbzBqeTRYQVZXVWtIeXI0OWREbXFySU9hVXBpOGd5REh5RWN1a25meUpxQ1gzWDVITGdIMVkzaXRfckhZS054WHd3NUNpNUM1dHZ5SnNyRVZFb09v?oc=5",
+     "published": "2026-12-31T14:40:02.000Z"
+    },
+    {
+     "outlet": "TechRound",
+     "title": "Perplexity's Path From 2022 Startup To $35 Billion And What UK Founders Can Learn From It",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOVXNNWFZ3bHd0S2ppcEhkbU9PM1RyN3l1SmZlQWd2WGs4QjBhdkhxNjJ1OWFlZnJ6MHRqbUxNUUN0WXlOOUQzR1RydmlTcWMyU05hUXF2TUN1c3BuSGpGMzZnLUJ5NFh6QUtpY09ENVBkelZ0TFU1NFJLUGNwcElpa21HRG9fQ21pajljNWRDdlRIU0twSVhJ?oc=5",
+     "published": "2026-12-31T02:26:47.000Z"
+    }
+   ],
+   "is_bubble_candidate": false
+  },
+  {
+   "id": "s-2026-12-31-c423",
+   "headline": "Oracle borrows up to $15.7 billion from Broadcom to purchase chips for OpenAI",
+   "one_liner": "Oracle borrows up to $15.7 billion from Broadcom to finance chips for OpenAI on 1 January 2027.",
+   "tldr": "Oracle borrows up to $15.7 billion from Broadcom to finance chips for OpenAI on 1 January 2027.",
+   "dek": "Oracle arranges a massive loan from Broadcom to secure hardware for OpenAI. This transaction funds large-scale infrastructure expansion.",
+   "what_happened": [
+    {
+     "text": "Oracle arranges a loan of up to $15.7 billion from Broadcom to purchase specialized chips for OpenAI.",
+     "cites": [
+      2,
       3
      ]
     },
     {
-     "text": "Oracle buys Jalapeño chips to rent them back to OpenAI.",
+     "text": "Larry Ellison's company secures financing to accelerate artificial intelligence infrastructure deployment.",
      "cites": [
-      1,
+      2
+     ]
+    }
+   ],
+   "bullets": [
+    {
+     "text": "Oracle arranges a loan of up to $15.7 billion from Broadcom to purchase specialized chips for OpenAI.",
+     "cites": [
+      2,
+      3
+     ]
+    },
+    {
+     "text": "Larry Ellison's company secures financing to accelerate artificial intelligence infrastructure deployment.",
+     "cites": [
       2
      ]
     }
@@ -803,536 +936,173 @@
     },
     {
      "value": "$16B",
-     "label": "Approximate borrowing ceiling"
+     "label": "Reported loan amount"
     }
    ],
-   "context": "Cloud providers finance massive artificial intelligence hardware deployments through vendor-backed debt structures, linking silicon suppliers directly to AI model developers.",
-   "before": "Oracle arranges up to $15.7 billion from Broadcom to purchase OpenAI chips.",
-   "watch_next": "Review Q1 2027 capital expenditure disclosures from Oracle for infrastructure debt updates.",
+   "context": "Cloud providers continue heavy debt financing to secure scarce hardware for artificial intelligence development.",
+   "before": "Oracle previously discussed hardware acquisitions for artificial intelligence workloads.",
+   "watch_next": "Review Oracle quarterly capital expenditure disclosures for hardware delivery timelines.",
    "timeline": [
     {
-     "date": "30 Dec 2026",
-     "text": "Oracle borrows up to $15.7 billion from Broadcom to buy OpenAI chips.",
+     "date": "31 Dec",
+     "text": "Oracle arranges up to $15.7 billion from Broadcom.",
      "cites": [
-      1,
       2,
       3
      ]
     },
     {
-     "date": "31 Dec",
-     "text": "Oracle arranges up to $15.7 billion from Broadcom to buy chips for OpenAI.",
-     "cites": []
+     "date": "1 Jan",
+     "text": "Reports confirm Oracle borrows up to $16 billion from Broadcom.",
+     "cites": [
+      1
+     ]
     }
    ],
    "sides": [],
    "perspectives": [],
    "terms": [
     {
-     "term": "Jalapeño chips",
-     "meaning": "Custom AI processors used to train and run large language models."
+     "term": "Chip financing",
+     "meaning": "Debt raised specifically to purchase semiconductor hardware."
     }
    ],
    "opinion_cites": [],
    "trend": "fading",
    "why": {
-    "ceo": "Oracle funding its compute capacity through vendor debt alters cloud hosting costs for partners. Track infrastructure pricing changes to protect search ads syndicated through Yahoo and Bing margins. Audit our vendor contracts for unexpected compute surcharges.",
-    "sales": "High infrastructure costs for AI partners trickle down into platform pricing and ad rates. Verify publisher network yield stability with account teams.",
-    "cfo": "Large hardware loans signal concentrated leverage in the AI stack. Review our credit exposure to major cloud partners and tighten cash-flow forecasts for search ads syndicated through Yahoo and Bing."
+    "ceo": "Hardware concentration affects infrastructure costs across contextual display ads. Audit compute supplier concentration.",
+    "sales": "Infrastructure investments shift platform capabilities in programmatic ad tech. Track vendor pricing updates.",
+    "cfo": "Debt-funded chip purchases influence cloud pricing. Model server hosting cost inflation."
    },
    "topic": "AI & search",
    "iab": "Technology & Computing",
-   "importance": 85,
+   "importance": 70,
    "relevance": {
-    "ceo": 85,
-    "sales": 60,
-    "cfo": 90
+    "ceo": 75,
+    "sales": 40,
+    "cfo": 70
    },
-   "novelty": 65,
+   "novelty": 40,
    "day": 2,
-   "new_today": "Oracle borrows up to $15.7 billion from Broadcom to buy Jalapeño chips for OpenAI.",
+   "new_today": "Oracle secures up to $15.7 billion from Broadcom to buy chips for OpenAI.",
    "consensus": "consistent",
    "consensus_note": null,
    "entities": [
     "Oracle",
     "Broadcom",
-    "OpenAI"
+    "OpenAI",
+    "Larry Ellison"
    ],
    "sentiment": "neutral",
    "so_what": {
-    "ceo": "Infrastructure debt deals shift enterprise cloud pricing, affecting our search ads syndicated through Yahoo and Bing.",
-    "sales": "Hardware financing terms influence partner cloud costs, changing publisher margins across our publisher network.",
-    "cfo": "Massive infrastructure debt increases counterparty exposure risks across search ads syndicated through Yahoo and Bing."
+    "ceo": "Hardware availability dictates compute costs across programmatic ad tech.",
+    "sales": "Infrastructure buildouts support high-margin generative AI advertising features.",
+    "cfo": "Massive hardware debt loads alter industry capital costs."
    },
    "ask_team": {
-    "ceo": "Does Oracle's Broadcom financing arrangement change our cloud hosting rates for search ads syndicated through Yahoo and Bing?",
-    "sales": "Are publishers in our publisher network reporting any cost pressures from underlying AI compute deals?",
-    "cfo": "What is our financial exposure to cloud providers utilizing vendor-backed chip financing?"
+    "ceo": "What are our alternative hosting options if hardware costs rise?",
+    "sales": "How do supplier price hikes affect our programmatic margins?",
+    "cfo": "What is our exposure to cloud infrastructure price changes?"
    },
    "outlet_count": 3,
    "article_count": 3,
    "sources": [
     {
-     "outlet": "Euronext Markets: Real-time Stock Market Data | live",
-     "title": "Oracle borrowing up to $16 billion to buy OpenAI's Jalapeño chips, the Information reports - Euronext Markets: Real-time Stock Market Data | live",
-     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNYmJXVlBJcGRYYnFUUlhiYnlRQUFjeHlYcE9ocmljd010SFhpd0l6OXIxajJqaVRhUzVTLVBsNkx5ZzMxaTFPSVpOaF82bzk2cHBfbk9VSjVPeTlnWlJDMnZsS1hnaXYtbllnRlJwdXJWMTd3a0NrdzE3UDAtclV3R2tJalY0dlNzTEdtbEtYQWNCeVNYWUxrRTZYVGJmUEZMemk1THBNTnVZenVWSnZ3N1l2a0hic1VaNGc?oc=5",
-     "published": "2026-12-30T13:31:03.000Z"
+     "outlet": "Wowtale",
+     "title": "Oracle Reportedly to Borrow $16B From Broadcom for OpenAI Chips",
+     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFA4czZPc0JxR2J5YzM4QS1ZVWd4Z1JWa1ZYZ3dFWUh1c0hnQV9uMzkxWEpSVmNWa0tPakRmY3Zob21SOENBSzhKYlgyLUpwY3VWNnZZ?oc=5",
+     "published": "2027-01-01T04:32:18.000Z"
     },
     {
-     "outlet": "India Today",
-     "title": "Oracle is borrowing nearly $16 billion from Broadcom just to rent OpenAI its own chips",
-     "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxObGFvdDlCOXlhbXIzajBvbHVSRXE0VFBQOTAwNGVOVTZSNm1iZTFaQnA0cWZvWnVUN3BVdTBmUk9IeF8xN3lQQnRKWDh6Z0dxcS1hQ3NGc0xYRjRLMy1SdUxZYUlxcFNWN0Q0UTRLcU9neW9Da1hEYXE0eUJDSGU3M0l0RnJoRzlOYVpPM0Jnc1pkMFFUNU1QV09CdTFXWUx0VHcxSzI2MGVOdk45NkRkclI4V3U0cVBHdE9uTmI2V05rN3FlUUNqSS1WblFsdm1OMmNRQ09UazF0UGF5WnNaZXgxYWlTV0Zuam51WNIB7AFBVV95cUxObGFvdDlCOXlhbXIzajBvbHVSRXE0VFBQOTAwNGVOVTZSNm1iZTFaQnA0cWZvWnVUN3BVdTBmUk9IeF8xN3lQQnRKWDh6Z0dxcS1hQ3NGc0xYRjRLMy1SdUxZYUlxcFNWN0Q0UTRLcU9neW9Da1hEYXE0eUJDSGU3M0l0RnJoRzlOYVpPM0Jnc1pkMFFUNU1QV09CdTFXWUx0VHcxSzI2MGVOdk45NkRkclI4V3U0cVBHdE9uTmI2V05rN3FlUUNqSS1WblFsdm1OMmNRQ09UazF0UGF5WnNaZXgxYWlTV0Zuam51WA?oc=5",
-     "published": "2026-12-30T10:49:47.000Z"
+     "outlet": "Billionaires.Africa",
+     "title": "Oracle billionaire Larry Ellison's company lines up $15.7 billion loan for OpenAI chips",
+     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNSjdHdjloR2syVEZpMHNVeDltWmZUSHNkVWJkOEJka1BLaFlhb0ROVlFMcGhSYzR3dHJxOElJZXNqb21ibmQ0UXJ6OXZBOGhCekxnd1lIbkRETEhrb1ZwWGNrQlgxRVZoZzBfUWsxQVJudUsxdGlkMl90bXRXRFFzMTBQQUo1Z1M5czlBOHJWWDlweldFNzFjaGZ0VU50a2s0VkU1VnNaR2ZRYUotQm16aEViRWRTSy0wUTIxaUlNNUplZTFpdEFMbg?oc=5",
+     "published": "2026-12-31T17:33:38.000Z"
     },
     {
-     "outlet": "AskTraders.com",
-     "title": "Oracle Reportedly Borrowing Up to $15.7bn From Broadcom to Buy OpenAI Chips",
-     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQOVRreHRIN1Z6OXpfSnlNQ1BLY3BJa3ZCUkN0SWd5OHJJTXJFQXl6SEtvcWdyM1BEX1JOWklCUUtVZ21aTkhnaUNPdDVpTm5FaUpUU3ViYlhFM2t4WkpaZVRGUDh1UHl4RGE0WnRmb0Rtenplbkhva3ptY1NqRFNlbEtjSDVBM1pCcW9hZkFqNW1aT1EzbUNQcm1jRlF3UlRhWjIzWERvbGtmZU16Q2tEcw?oc=5",
-     "published": "2026-12-30T07:59:56.000Z"
+     "outlet": "varindia",
+     "title": "Oracle seeks up to $15.7 billion from Broadcom to finance OpenAI chips",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPSUxJS295a2l3LWpEcUF5M0FvaXZoeGZ6QkJtVDdEb1ZfZlJSTXl3VUNWNUNXQ19TUEQ1NFZ2UnN3VVJ5M1NQR2J3UlZVeWhCaW0xNU1NclJPcDlKVk5uTm1RWFVtRC1sM2VHbnJ6N0RpcVVfaXRrZHZBY0dSSjVyWUhWWjlabmVPVEs3b29RX2o4RGhDbE02WmVXcnFwcUhC?oc=5",
+     "published": "2026-12-31T06:46:41.000Z"
     }
    ],
    "is_bubble_candidate": false
   },
   {
-   "id": "s-2027-01-01-c89",
-   "headline": "Meta integrates Muse tool data to personalize ads across platforms",
-   "one_liner": "Meta deploys user data from its Muse application to personalize platform ads.",
-   "tldr": "Meta deploys user data from its Muse application to personalize platform ads.",
-   "dek": "Meta plans to use data gathered from its Muse application to personalize advertising across its platforms. This update expands behavioral targeting capabilities for advertisers.",
+   "id": "s-2027-01-01-c147",
+   "headline": "US judge refuses to block California AB 1709 social media feed ban",
+   "one_liner": "A US judge rejects Google, Meta, and TikTok bids to block California AB 1709 on 31 December 2026.",
+   "tldr": "A US judge rejects Google, Meta, and TikTok bids to block California AB 1709 on 31 December 2026.",
+   "dek": "A federal judge rejects a bid by major technology companies to halt California law. The ruling allows state youth protection rules to proceed.",
    "what_happened": [
     {
-     "text": "Meta uses data collected from its Muse application to personalize ads on its platforms.",
+     "text": "A US judge refuses to block California law AB 1709 restricting algorithmic feeds for minors.",
      "cites": [
-      3
+      1
      ]
     },
     {
-     "text": "RGA highlights Meta's Muse as a primary driver of application value.",
+     "text": "Google, Meta, and TikTok fail to secure an injunction against the youth social media legislation.",
      "cites": [
-      1
+      2
      ]
     }
    ],
    "bullets": [
     {
-     "text": "Meta uses data collected from its Muse application to personalize ads on its platforms.",
+     "text": "A US judge refuses to block California law AB 1709 restricting algorithmic feeds for minors.",
      "cites": [
-      3
+      1
      ]
     },
     {
-     "text": "RGA highlights Meta's Muse as a primary driver of application value.",
+     "text": "Google, Meta, and TikTok fail to secure an injunction against the youth social media legislation.",
      "cites": [
-      1
+      2
      ]
     }
    ],
    "numbers": [],
-   "context": "Large social platforms continuously integrate generative conversational tools with core advertising systems to improve behavioral profiling and ad relevance.",
-   "before": null,
-   "watch_next": null,
+   "context": "States pursue standalone legislation to regulate platform algorithms and protect minors online.",
+   "before": "Technology companies filed legal challenges against California state youth protection legislation.",
+   "watch_next": "The federal court schedules further proceedings on the constitutionality of California AB 1709.",
    "timeline": [
     {
-     "date": "30 Dec 2026",
-     "text": "Meta prepares to use Muse user data for ad personalization.",
+     "date": "31 Dec",
+     "text": "Judge rejects Google, Meta, and TikTok bid to block California AB 1709.",
      "cites": [
-      3
+      1,
+      2
      ]
     }
    ],
    "sides": [],
-   "perspectives": [
-    {
-     "stance": "nuanced",
-     "who": "RGA",
-     "text": "Muse application value emerges beyond initial artificial intelligence capital expenditures.",
-     "cite": 1
-    }
-   ],
+   "perspectives": [],
    "terms": [
     {
-     "term": "Muse",
-     "meaning": "Meta's generative application that collects user data for ad personalization."
+     "term": "Algorithmic feed",
+     "meaning": "Chronological or personalized content stream ordered by automated systems."
     }
    ],
-   "opinion_cites": [
-    1
-   ],
-   "trend": "rising",
+   "opinion_cites": [],
+   "trend": "new",
    "why": {
-    "ceo": "Meta turning conversational tool interactions into ad-targeting data concentrates user insights inside walled gardens. Enhance our publisher network data differentiation to compete with walled gardens.",
-    "sales": "Advertisers seek granular targeting options on Meta platforms. Pitch our contextual display ads on contextual relevance rather than behavioral tracking.",
-    "cfo": "Broader use of proprietary application data for targeting compresses third-party ad yields. Monitor campaign return on investment shifts in contextual display ads."
+    "ceo": "Feed restrictions alter user engagement across the publisher network. Review audience age verification workflows.",
+    "sales": "Publishers targeting younger demographics face yield fluctuations. Brief agency clients on state compliance.",
+    "cfo": "Fragmented state rules increase legal overhead. Quantify potential audience reach losses."
    },
-   "topic": "AI & search",
-   "iab": "Technology & Computing",
-   "importance": 80,
+   "topic": "Regulation",
+   "iab": "Law, Gov & Politics",
+   "importance": 70,
    "relevance": {
-    "ceo": 85,
-    "sales": 75,
+    "ceo": 75,
+    "sales": 60,
     "cfo": 60
    },
    "novelty": 100,
    "day": 1,
    "new_today": null,
    "consensus": "consistent",
-   "consensus_note": null,
-   "entities": [
-    "Meta Platforms",
-    "RGA",
-    "Muse"
-   ],
-   "sentiment": "positive",
-   "so_what": {
-    "ceo": "Meta expands ad targeting options, increasing competition for contextual display ads.",
-    "sales": "Advertisers gain deeper behavioral targeting tools inside Meta ecosystems, shifting budgets away from our contextual display ads.",
-    "cfo": "Platform-level data integration alters digital ad pricing dynamics, risking yield in contextual display ads."
-   },
-   "ask_team": {
-    "ceo": "How does Meta's integration of Muse data impact pricing power in contextual display ads?",
-    "sales": "Which clients are shifting budgets toward Meta's newly targeted advertising inventory?",
-    "cfo": "What is our modeled margin impact if walled gardens capture more behavioral advertising spend?"
-   },
-   "outlet_count": 3,
-   "article_count": 3,
-   "sources": [
-    {
-     "outlet": "Yahoo Finance",
-     "title": "Beyond AI Capex: RGA Points to Meta Platforms’ (META) Muse as Application Value Emerges",
-     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOVlVyaF9aZFhvSGdnMnhzQjh2V3h2OXdCN3dBT041R3BGLTFzTm5aZkpXd0hIOEZENkFtMnhyOWtMZ3dLaWpWSFktbHBtSWNIQTZWenVMa1NSbVUtZmEzdWEyb3k5dFdUaUxqb2JXdUdteU5YN0hzYlozb1BrQ0ZRTURyVENkQmdnVlgtWk1oX3BobTBoa3c?oc=5",
-     "published": "2026-12-31T15:00:38.000Z"
-    },
-    {
-     "outlet": "MediaPost",
-     "title": "Meta's Muse Hungers For Data 12/22/2026",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNVGNVWG9IMFg2dkJyeHBJQVp0NW9LamplVDA2TWhEVkhmU21lM2hXemZXX1FRNHhqSXdzMmVjQmVVemdlZWVZVW1LR2NNMmM3SzYyTTJVRXhOSlEwcnJPdGRkeGhOS0p2bzFtZkp2NEdlaVNSZlo5VlZoRVZsTjVEX2FFazVRT3J3WjZZZlpyRklnMmtrZ3BoX0Z5WWFrSll4eERr?oc=5",
-     "published": "2026-12-31T09:30:17.000Z"
-    },
-    {
-     "outlet": "Medical Marketing and Media",
-     "title": "What you tell Meta’s Muse can soon be used to personalise ads on its platforms",
-     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxONXYybk9vbjNFX09CYmdKRmRsOHplZ1BrZ0ZGR1RseVNLdlJzM3U2dFp5R24zMjFRcHd4TWl0dmE2THphVjlLb2ZCVkppQm9BZTBGbjM3ZVJYN2xyMHlWS1RfSUQyTFMxcVZXcnhYZk1uTE53al9ZZkVPNkVsTDlyNFZ3NWRkbDN2TVZURktpSUloMzE0TlBYdWZWeFQ2Y3ZJQ2d4X1RvWjFRQ1BJeGQ4?oc=5",
-     "published": "2026-12-30T15:04:27.000Z"
-    }
-   ],
-   "is_bubble_candidate": false
-  },
-  {
-   "id": "s-2027-01-01-c143",
-   "headline": "California mandates browser privacy switch by 2027 to govern tracking",
-   "one_liner": "California mandates internet browsers add a privacy switch in 2027.",
-   "tldr": "California mandates internet browsers add a privacy switch in 2027.",
-   "dek": "California requires internet browsers to incorporate a standardized privacy switch starting in 2027. This regulation forces software developers to alter data collection defaults.",
-   "what_happened": [
-    {
-     "text": "California mandates that web browsers include a privacy switch by 2027.",
-     "cites": [
-      1
-     ]
-    },
-    {
-     "text": "Engadget reports on California's upcoming browser privacy switch requirements.",
-     "cites": [
-      1
-     ]
-    }
-   ],
-   "bullets": [
-    {
-     "text": "California mandates that web browsers include a privacy switch by 2027.",
-     "cites": [
-      1
-     ]
-    },
-    {
-     "text": "Engadget reports on California's upcoming browser privacy switch requirements.",
-     "cites": [
-      1
-     ]
-    }
-   ],
-   "numbers": [
-    {
-     "value": "2027",
-     "label": "Compliance deadline year"
-    }
-   ],
-   "context": "State-level data privacy legislation increasingly targets browser infrastructure to enforce tracking opt-outs without relying solely on website-level consent banners.",
-   "before": null,
-   "watch_next": "Review California privacy regulatory guidance texts ahead of the 2027 browser implementation.",
-   "timeline": [
-    {
-     "date": "30 Dec 2026",
-     "text": "California establishes browser privacy switch mandate for 2027.",
-     "cites": [
-      1
-     ]
-    }
-   ],
-   "sides": [],
-   "perspectives": [],
-   "terms": [
-    {
-     "term": "Privacy switch",
-     "meaning": "A browser setting that communicates user tracking opt-out preferences to websites."
-    }
-   ],
-   "opinion_cites": [],
-   "trend": "rising",
-   "why": {
-    "ceo": "California forcing browsers to include a privacy switch limits persistent user tracking. Upgrade our programmatic ad tech attribution models to handle browser-level opt-outs. Audit technical compliance for all browser extensions.",
-    "sales": "Clients face stricter consent requirements on browser traffic. Reassure agency partners about our contextual targeting solutions inside programmatic ad tech.",
-    "cfo": "Regulatory compliance updates require engineering investment and can depress ad impressions. Set aside capital reserves for programmatic ad tech privacy adaptations."
-   },
-   "topic": "Privacy",
-   "iab": "Law, Government & Politics",
-   "importance": 80,
-   "relevance": {
-    "ceo": 85,
-    "sales": 70,
-    "cfo": 70
-   },
-   "novelty": 100,
-   "day": 1,
-   "new_today": null,
-   "consensus": "consistent",
-   "consensus_note": null,
-   "entities": [
-    "California",
-    "Engadget"
-   ],
-   "sentiment": "negative",
-   "so_what": {
-    "ceo": "State-level browser mandates disrupt programmatic ad tech tracking mechanisms across California users.",
-    "sales": "Agencies adjust tracking parameters to comply with browser-level privacy switches, affecting our programmatic ad tech campaigns.",
-    "cfo": "Compliance engineering costs rise as programmatic ad tech adapts to mandatory browser privacy settings."
-   },
-   "ask_team": {
-    "ceo": "Are our programmatic ad tech systems ready to process California's mandatory browser privacy switch by 2027?",
-    "sales": "How are media agencies preparing client campaigns for the upcoming California browser privacy switch?",
-    "cfo": "What are the projected engineering costs to update programmatic ad tech for California's 2027 rule?"
-   },
-   "outlet_count": 3,
-   "article_count": 3,
-   "sources": [
-    {
-     "outlet": "UA.NEWS",
-     "title": "California to require browsers to add privacy switch in 2027 — Engadget",
-     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxONlNSalUtOGZXWDlmaC1GcHRtQ2lJUGx5MUt6ZmhxVVdDQUdBck1iTUNPVnlFbWJoVVB1Rm1HWEt1c1dDOF9lRjNLVnJlZUdtUlMyRW85MDVnUmR6cGRHZ01Wa2ZJQnl0QVZMa05xWFJWUmVjLUs5bnI3RG5wZEJEMDYtUl91a3VocUwtWlk0ZTRQWWhva3JFelpkanlNN0NKUmZCQVRNVWdTc2dXVHNFOTFwWFpWOEE?oc=5",
-     "published": "2026-12-31T13:24:26.000Z"
-    },
-    {
-     "outlet": "Yahoo Tech",
-     "title": "Every Browser Has To Add This Privacy Switch In 2027",
-     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNVFFqTy1Vb2syZ2k0aFF0Vml4R0tqZlJJejRGWVJndFY3Wm5TaEprS0lDQWp6WGdkMGNaaFJtT3JTdktQTF9DNmtNbW1xSGZSaUJ5Z3pNaHJYUzVBUWVrMzdWOWQ2WnRwanp6S0tIMVNid0tCZEVNOVJZMmVPTEhjdjc4cUdPdTZZQi1ETnpNTHhYRWJjM2tfZg?oc=5",
-     "published": "2026-12-31T13:15:00.000Z"
-    },
-    {
-     "outlet": "All About Cookies",
-     "title": "Outside California? Here's How to Get the Privacy Switch Chrome Won't Give You",
-     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPRWdubGxYQjViaHFqa2ZjdVZkbFUwWWlKUmtPd3BIeXpJeEdzRnFERU5EMUhXckJyeXpRblpCTC0yVF94NTRQMXNDR0NoT0hCckFwNmNjdGtxQ2xzTGRWOGRRWWZocUF0QnNVc0dXLW9XYVZJOFNTdGVaZFhoVkFhbFRR?oc=5",
-     "published": "2026-12-30T16:47:00.000Z"
-    }
-   ],
-   "is_bubble_candidate": false
-  },
-  {
-   "id": "s-2026-12-27-c17",
-   "headline": "AppLovin stock falls 20% in 2026 despite $1.5B Criteo bid",
-   "one_liner": "AppLovin falls 20% in 2026 while pursuing a $1.5 billion bid for Criteo.",
-   "tldr": "AppLovin falls 20% in 2026 while pursuing a $1.5 billion bid for Criteo.",
-   "dek": "AppLovin's stock drops 20% through 2026 despite posting 55% growth and pursuing a $1.5 billion acquisition of Criteo. This move accelerates ad tech consolidation in Europe.",
-   "what_happened": [
-    {
-     "text": "AppLovin drops 20% in 2026 despite reporting 55% growth.",
-     "cites": [
-      1
-     ]
-    },
-    {
-     "text": "AppLovin targets Europe with a $1.5 billion acquisition bid for Criteo.",
-     "cites": [
-      1,
-      2
-     ]
-    }
-   ],
-   "bullets": [
-    {
-     "text": "AppLovin drops 20% in 2026 despite reporting 55% growth.",
-     "cites": [
-      1
-     ]
-    },
-    {
-     "text": "AppLovin targets Europe with a $1.5 billion acquisition bid for Criteo.",
-     "cites": [
-      1,
-      2
-     ]
-    }
-   ],
-   "numbers": [
-    {
-     "value": "$1.5B",
-     "label": "Criteo acquisition bid"
-    },
-    {
-     "value": "-20%",
-     "label": "AppLovin stock return in 2026"
-    },
-    {
-     "value": "55%",
-     "label": "AppLovin growth rate"
-    }
-   ],
-   "context": "Ad tech market consolidation accelerates as large platforms use equity and debt to acquire scaled monetization networks, particularly targeting European assets.",
-   "before": "AppLovin makes a $1.5 billion bid for Criteo to accelerate ad tech consolidation.",
-   "watch_next": "Review Criteo shareholder filings for responses to AppLovin's takeover proposal.",
-   "timeline": [
-    {
-     "date": "26 Dec 2026",
-     "text": "AppLovin makes a $1.5 billion bid for Criteo.",
-     "cites": [
-      1
-     ]
-    },
-    {
-     "date": "27 Dec",
-     "text": "AppLovin made a $1.5 billion bid for Criteo on 26 December to drive ad tech consolidation.",
-     "cites": []
-    },
-    {
-     "date": "28 Dec",
-     "text": "AppLovin targets Criteo with a multi-billion dollar acquisition offer.",
-     "cites": []
-    },
-    {
-     "date": "31 Dec 2026",
-     "text": "AppLovin shares trade down 20% for the year despite 55% growth.",
-     "cites": [
-      1
-     ]
-    }
-   ],
-   "sides": [],
-   "perspectives": [],
-   "terms": [
-    {
-     "term": "Ad tech consolidation",
-     "meaning": "The merger of advertising technology companies to capture larger market share."
-    }
-   ],
-   "opinion_cites": [],
-   "trend": "rising",
-   "why": {
-    "ceo": "AppLovin pursuing Criteo creates a larger programmatic ad tech competitor. Strengthen publisher relationships to defend our publisher monetization market share. Evaluate potential counter-cyclical partnership opportunities.",
-    "sales": "Publishers ask about stability when competitors merge. Highlight our independence and yield performance across the publisher monetization network.",
-    "cfo": "Consolidation in ad tech re-prices market assets. Monitor valuation multiples for programmatic ad tech and ensure our balance sheet remains flexible."
-   },
-   "topic": "Ad tech",
-   "iab": "Business and Finance",
-   "importance": 80,
-   "relevance": {
-    "ceo": 85,
-    "sales": 75,
-    "cfo": 80
-   },
-   "novelty": 65,
-   "day": 3,
-   "new_today": "AppLovin drops 20% in 2026 while maintaining its $1.5 billion Criteo acquisition strategy.",
-   "consensus": "consistent",
-   "consensus_note": null,
-   "entities": [
-    "AppLovin",
-    "Criteo"
-   ],
-   "sentiment": "mixed",
-   "so_what": {
-    "ceo": "AppLovin consolidating Criteo reshapes competition in programmatic ad tech and publisher monetization.",
-    "sales": "Competitor consolidation changes publisher network bidding dynamics and ad tech vendor choices for agencies.",
-    "cfo": "Market valuations shift as ad tech consolidators deploy multi-billion dollar capital for European assets."
-   },
-   "ask_team": {
-    "ceo": "Does AppLovin's proposed acquisition of Criteo alter our competitive strategy in programmatic ad tech?",
-    "sales": "Are publishers expressing concern over vendor consolidation following the AppLovin bid?",
-    "cfo": "How do current ad tech valuation multiples impact our organic growth versus acquisition strategy?"
-   },
-   "outlet_count": 2,
-   "article_count": 2,
-   "sources": [
-    {
-     "outlet": "TIKR.com",
-     "title": "AppLovin Is Down 20% in 2026 Despite 55% Growth. Its $1.5 Billion Criteo Bid Targets Europe",
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOUnoxQ2ZIWktxZEZhUW01NkNhZG1WVmNyNEZhVkJmaFdGNzh4QTl3QVZPcjc4YWUwRU1TYjhJTV9iZVk1UUxSTDUxdXVLNWp1MDZqeHFnQlg4ZUYwSWFqa0VoS1NUcVFLQVl1Z2U2OW5fdVJSdmQySkJyMGFqb0JkejRZQTBLR2lCOG93bl9DbGZrRDVhQU1aQnNuNDQ1RUhOX29zN1l3d3lCZ0RXWFB3ZHBfbXQ?oc=5",
-     "published": "2026-12-31T17:24:12.000Z"
-    },
-    {
-     "outlet": "MarkHub24",
-     "title": "AppLovin’s $1.5 Billion Bid for Criteo Redraws the Ad-Tech Map",
-     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNbTlKdmNaYnoxUmVKbHRpb3drVjhHLVNoWFVkWG56X0tJMGJKR09fRUM5aWoxclFscGFJNW9IVHVoNDU5M3ZPOEpqQzZ5Rnh2Uk5VZXF2NW9nbWczbG53R3Q0VkJBNXBzUXZXclhPZFhPUFp5R09HWEpiMTJOUnNwcy1nalJ3ajFHUmJvUHF1Rzc4VC1fMkNv?oc=5",
-     "published": "2026-12-31T06:36:04.000Z"
-    }
-   ],
-   "is_bubble_candidate": false
-  },
-  {
-   "id": "s-2027-01-01-c258",
-   "headline": "Judge rejects Google, Meta, and TikTok bid to block California youth social media law",
-   "one_liner": "A federal judge rejects Google, Meta, and TikTok requests to block a California youth social media law.",
-   "tldr": "A federal judge rejects Google, Meta, and TikTok requests to block a California youth social media law.",
-   "dek": "A federal judge denies tech companies' request to block California's youth social media protection law. The ruling clears the path for state enforcement.",
-   "what_happened": [
-    {
-     "text": "A federal judge rejects a bid by Google, Meta, and TikTok to block California's youth social media law. [1]"
-    },
-    {
-     "text": "The court ruling allows the state of California to proceed with enforcement of the youth protection legislation. [1]"
-    }
-   ],
-   "bullets": [
-    {
-     "text": "A federal judge rejects a bid by Google, Meta, and TikTok to block California's youth social media law. [1]"
-    },
-    {
-     "text": "The court ruling allows the state of California to proceed with enforcement of the youth protection legislation. [1]"
-    }
-   ],
-   "numbers": [],
-   "context": "California passed legislation to restrict certain features for minors on social media platforms, drawing legal challenges from major technology companies.",
-   "before": "none",
-   "watch_next": null,
-   "timeline": [
-    {
-     "date": "31 Dec 2026",
-     "text": "Judge rejects Google, Meta, and TikTok bid to block California youth social media law.",
-     "cites": [
-      1
-     ]
-    }
-   ],
-   "sides": [],
-   "perspectives": [],
-   "terms": [],
-   "opinion_cites": [],
-   "trend": "new",
-   "why": {
-    "ceo": "California regulations on youth platforms set a compliance precedent that affects our contextual display ads and publisher network monetization. Audit data collection practices across publisher sites immediately.",
-    "sales": "Advertisers shift youth budgets away from non-compliant inventory, impacting our publisher network yields. Review client targeting parameters with agency partners today.",
-    "cfo": "State-level restrictions increase legal and compliance overhead for our publisher network. Quantify potential yield impact from restricted youth targeting by tomorrow."
-   },
-   "topic": "Regulation",
-   "iab": "Law, Government & Politics",
-   "importance": 80,
-   "relevance": {
-    "ceo": 85,
-    "sales": 70,
-    "cfo": 75
-   },
-   "novelty": 100,
-   "day": 1,
-   "new_today": null,
-   "consensus": "single-source",
    "consensus_note": null,
    "entities": [
     "Google",
@@ -1342,18 +1112,24 @@
    ],
    "sentiment": "negative",
    "so_what": {
-    "ceo": "Compliance costs rise for contextual display ads and publisher networks targeting younger users.",
-    "sales": "Agencies adjust youth-targeted campaigns on publisher networks to align with California rules.",
-    "cfo": "Legal compliance outlays increase across platforms operating in the California market."
+    "ceo": "State-level feed restrictions impact contextual display ads targeting younger demographics.",
+    "sales": "Publishers face traffic shifts if youth feeds alter engagement.",
+    "cfo": "Compliance costs rise as state regulations fragment US markets."
    },
    "ask_team": {
-    "ceo": "What is our exact exposure to California youth traffic across the publisher network?",
-    "sales": "Which agency clients are altering youth-targeted ad spend following the ruling?",
-    "cfo": "What is the estimated compliance cost for adjusting our ad serving mechanisms in California?"
+    "ceo": "Which publisher network sites rely on algorithmic feeds affected by state laws?",
+    "sales": "Are advertisers shifting budgets away from youth-targeted inventory?",
+    "cfo": "What is our estimated compliance budget for state privacy and feed laws?"
    },
-   "outlet_count": 1,
-   "article_count": 1,
+   "outlet_count": 2,
+   "article_count": 2,
    "sources": [
+    {
+     "outlet": "Digital Watch Observatory",
+     "title": ": US judge refuses to block California AB 1709 feed ban",
+     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5PNjRvN3BienZ3eXozNExOSUg4a2JoeG9aaWo5bGpuQkswRDVETkRWS1dvZmpDUUYzcEpibi1FMTEwTjRRcy1YS1Y0OTBkOV9SLTRQRC1LTDhMR2xUYXRHRG5OeF82SjdEMWhmaFQweVlCNnBuZC1LVA?oc=5",
+     "published": "2026-12-31T21:16:22.000Z"
+    },
     {
      "outlet": "The Indian Express",
      "title": "Judge rejects Google, Meta, TikTok bid to block California youth social media law",
@@ -1364,139 +1140,429 @@
    "is_bubble_candidate": false
   },
   {
-   "id": "s-2026-12-31-c100",
-   "headline": "Nigerian media lose over 60 percent of advertising revenue to big tech, says Ishiekwene",
-   "one_liner": "Ishiekwene states on 30 December that Nigerian media lose over 60 percent of ad revenue to big tech.",
-   "tldr": "Ishiekwene states on 30 December that Nigerian media lose over 60 percent of ad revenue to big tech.",
-   "dek": "Nigerian media lose more than sixty percent of ad revenue to big tech platforms. Industry leaders report severe pressure on traditional publishing income.",
+   "id": "s-2027-01-01-c61",
+   "headline": "Snap agrees to pay up to $500 million in US settlement over teen safety",
+   "one_liner": "Snap agrees to a settlement of up to $500 million over teen safety on 31 December 2026.",
+   "tldr": "Snap agrees to a settlement of up to $500 million over teen safety on 31 December 2026.",
+   "dek": "Snap resolves multi-state legal claims regarding platform design and youth mental health. The company incurs substantial financial penalties.",
    "what_happened": [
     {
-     "text": "Ishiekwene states on 30 December that Nigerian media lose over 60 percent of advertising revenue to big tech platforms. [1]"
+     "text": "Snap agrees to pay up to $500 million to settle US state investigations into addictive design and teen safety.",
+     "cites": [
+      3,
+      4,
+      5
+     ]
     },
     {
-     "text": "Traditional media outlets face severe financial pressure as digital ad dollars flow to major technology firms. [1]"
+     "text": "Snap resolves claims regarding teen mental health and platform design features.",
+     "cites": [
+      1,
+      2,
+      5
+     ]
     }
    ],
    "bullets": [
     {
-     "text": "Ishiekwene states on 30 December that Nigerian media lose over 60 percent of advertising revenue to big tech platforms. [1]"
+     "text": "Snap agrees to pay up to $500 million to settle US state investigations into addictive design and teen safety.",
+     "cites": [
+      3,
+      4,
+      5
+     ]
     },
     {
-     "text": "Traditional media outlets face severe financial pressure as digital ad dollars flow to major technology firms. [1]"
+     "text": "Snap resolves claims regarding teen mental health and platform design features.",
+     "cites": [
+      1,
+      2,
+      5
+     ]
     }
    ],
    "numbers": [
     {
-     "value": "60%",
-     "label": "Ad revenue loss"
+     "value": "$350M",
+     "label": "Reported settlement amount"
+    },
+    {
+     "value": "$500M",
+     "label": "Maximum settlement amount"
+    },
+    {
+     "value": "$550M",
+     "label": "Stock market gain"
     }
    ],
-   "context": "Publishers in emerging markets experience declining advertising revenues as global technology platforms capture the majority of digital ad spend.",
-   "before": "Ishiekwene stated on 30 December that Nigerian media lose over 60 percent of ad revenue to big tech.",
-   "watch_next": "Track publisher monetization strategies and local regulatory responses in Nigeria.",
+   "context": "State attorneys general target social media user interfaces and design features marketed to minors.",
+   "before": "States investigated social media design practices concerning underage users.",
+   "watch_next": "Snap files its annual financial report detailing settlement payment schedules.",
    "timeline": [
     {
-     "date": "30 Dec 2026",
-     "text": "Ishiekwene reports Nigerian media lose over 60 percent of ad revenue to big tech.",
+     "date": "30 Dec",
+     "text": "Snap agrees settlement with US states over teen safety.",
+     "cites": [
+      2
+     ]
+    },
+    {
+     "date": "31 Dec",
+     "text": "Snap agrees to pay up to $500 million in US settlement.",
+     "cites": [
+      3,
+      4,
+      5
+     ]
+    }
+   ],
+   "sides": [],
+   "perspectives": [],
+   "terms": [
+    {
+     "term": "Addictive design",
+     "meaning": "User interface elements intended to maximize time spent on platform."
+    }
+   ],
+   "opinion_cites": [],
+   "trend": "rising",
+   "why": {
+    "ceo": "Platform design settlements affect social media publisher network partners. Review partner risk profiles.",
+    "sales": "Advertisers reallocate budgets from social platforms to contextual display ads. Pitch direct publisher inventory.",
+    "cfo": "Social platform liabilities shift competitive ad spend. Track partner cash flow health."
+   },
+   "topic": "Regulation",
+   "iab": "Law, Gov & Politics",
+   "importance": 75,
+   "relevance": {
+    "ceo": 70,
+    "sales": 60,
+    "cfo": 80
+   },
+   "novelty": 100,
+   "day": 1,
+   "new_today": null,
+   "consensus": "consistent",
+   "consensus_note": null,
+   "entities": [
+    "Snap",
+    "US States"
+   ],
+   "sentiment": "mixed",
+   "so_what": {
+    "ceo": "Platform liability settlements increase regulatory scrutiny on ad-supported social applications.",
+    "sales": "Social media ad inventory pricing fluctuates following platform policy changes.",
+    "cfo": "Large settlements deplete cash reserves for mid-tier social platforms."
+   },
+   "ask_team": {
+    "ceo": "How do social platform settlements alter our publisher acquisition strategy?",
+    "sales": "Are clients asking about brand safety risks on social platforms?",
+    "cfo": "What are the cash flow impacts on our social advertising partners?"
+   },
+   "outlet_count": 5,
+   "article_count": 5,
+   "sources": [
+    {
+     "outlet": "BW Marketing World",
+     "title": "Snap Agrees To $350 Mn Settlement Over Alleged Addictive Design, Teen Safety",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQVHYyOWg0SHNGdFVKOFQ2QVBCdUhhUE4tSmt3NmtRY1ZXUFFUTDVNTHBhdjg4aExIWlZTSWpXTlJXTENYUFJNcFFZNVNfUTJNY1FfX0RoYm5RWWJjMDVQWkwwVnhKWC1LUC1KNjZLbWFrVklmdGVXcE16V1lSOTNCYnJkZVhYbVBmRWQ0MllXLU15M2dGeXBqS1ZmNGdfbXJhQTZ4OG9QSGNuVnFHSlZqdUhoZGJ0RlV4R3pxUHI5RQ?oc=5",
+     "published": "2027-01-01T04:20:37.000Z"
+    },
+    {
+     "outlet": "Digital Watch Observatory",
+     "title": "Snap agrees settlement with US states over teen safety",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5RVm1MLTRYbDVKMUpzaGt4M2M3QzRNbDlNWGsyZGg1MS1VU1pGLWJjZFJBSWQxODh2TjdCbEZxZ2dwdV9KUUEya05MYVRGZXhBUXVhS3YyVUo5cFdHamUyOXVJTTV4ZUpXT3MyM2NRdnE?oc=5",
+     "published": "2026-12-30T23:07:55.000Z"
+    },
+    {
+     "outlet": "24/7 Wall St.",
+     "title": "Snap Agreed to Pay Up to $500 Million, and Its Stock Gained $550 Million the Same Day",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOOTF1SnQ0NzRGRFlZeUhPbmxkOTZZcHVwWG5nTWVSbjREajM5dFRRbE9iRkswNTB0Ni1ZWkRJUV9VeER5YXlERHcwVXpnUHByVFI0UGxuVl9zdHdzNDRKS1h6UWxBVnFneF94LWdwM3BxWHZ6V09hQS1qYmsyQVptVHNCUGFjQTJCeUN2RUlxTGFBNU8yOFNMRUxaRzRFRlM4SUFKUm9WNmZfeks0ZnhtRFpoVkN6ZmZNNGRpM1NZWlhSMVdZ?oc=5",
+     "published": "2026-12-31T15:08:00.000Z"
+    },
+    {
+     "outlet": "Irish Examiner",
+     "title": "Snap settlement: social media platform to pay up to $500 million over teen addiction claims",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1EZHVFVnBSdmZsdmRLU0tKVExfc0MxOU1tV3UzZnBOOE83a3EwM0VadGc3cS00OXF4eE1BRnZTdkxjeE05aVZmaG51cHVucnUyS0lRX2NlZWZMd2ltX0R0RTNmc0tyaUh1eDBRdnZDcXZLNlVWUnc?oc=5",
+     "published": "2026-12-31T12:53:00.000Z"
+    },
+    {
+     "outlet": "Exchange4Media",
+     "title": "Snap to pay up to $500 million in US settlement over teen mental health claims",
+     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOZmZoOE9KblhQNHQycXlrcEtQa0xCRVMyUGlRNDJqWUVpTXlZdVlFbHB4TnF0T0dmSkZLNi0zNlAwdHhUZXVhclVyS0RGcGkxbzFBMXBKbzA1SlZNZ1dHV2Q5TlNKMGJsNFg1ZVoyZ0t0VVY4SC1OQndSVE5mQUwtajVKZFJVM2FvalJhS1F2R0xweUgxai1mUzBSaWJGdmk2NU0yYVcwZGo0TWRzSGp1NHRWWVFWcC0yeFEzZHJ3YTZLMUtLRlRKdDhVV0lZUQ?oc=5",
+     "published": "2026-12-31T06:01:15.000Z"
+    }
+   ],
+   "is_bubble_candidate": false
+  },
+  {
+   "id": "s-2027-01-01-c503",
+   "headline": "India favours platform-led child safety over blanket social media bans",
+   "one_liner": "India proposes algorithm transparency and child safety safeguards on 1 January 2027.",
+   "tldr": "India proposes algorithm transparency and child safety safeguards on 1 January 2027.",
+   "dek": "India proposes regulatory measures focusing on algorithmic transparency and safeguards. The approach avoids total platform prohibitions.",
+   "what_happened": [
+    {
+     "text": "India rejects blanket social media bans in favour of platform-led child safety rules.",
      "cites": [
       1
      ]
     },
     {
-     "date": "31 Dec",
-     "text": "Ishiekwene stated on 30 December that Nigerian media lose over 60 percent of ad revenue to big tech.",
-     "cites": []
+     "text": "India proposes algorithm transparency and tighter safeguards for minor users.",
+     "cites": [
+      1
+     ]
+    }
+   ],
+   "bullets": [
+    {
+     "text": "India rejects blanket social media bans in favour of platform-led child safety rules.",
+     "cites": [
+      1
+     ]
+    },
+    {
+     "text": "India proposes algorithm transparency and tighter safeguards for minor users.",
+     "cites": [
+      1
+     ]
+    }
+   ],
+   "numbers": [],
+   "context": "Asian markets build regulatory frameworks targeting platform transparency rather than outright prohibitions.",
+   "before": "Regulators debated various mechanisms to address youth internet usage.",
+   "watch_next": "India releases draft rules for formal industry consultation.",
+   "timeline": [
+    {
+     "date": "1 Jan",
+     "text": "India favours platform-led child safety over blanket bans.",
+     "cites": [
+      1
+     ]
     }
    ],
    "sides": [],
-   "perspectives": [
+   "perspectives": [],
+   "terms": [
     {
-     "stance": "nuanced",
-     "who": "Ishiekwene",
-     "text": "Nigerian media lose over 60 percent of advertising revenue to big tech.",
-     "cite": 1
+     "term": "Algorithm transparency",
+     "meaning": "Requirement for platforms to disclose content recommendation logic."
     }
    ],
-   "terms": [],
-   "opinion_cites": [
-    1
-   ],
-   "trend": "steady",
+   "opinion_cites": [],
+   "trend": "new",
    "why": {
-    "ceo": "Big tech dominance over publisher revenue in Nigeria restricts our publisher network growth. Pitch alternative revenue shares to local publishers immediately.",
-    "sales": "Local publishers struggle with margin compression, creating opportunities for our monetization tools. Offer yield optimization audits to Nigerian publishers this week.",
-    "cfo": "Ad spend concentration in big tech reduces regional publisher margins. Model revenue potential for alternative publisher deals in West Africa."
+    "ceo": "Regulatory clarity in India protects search ads syndicated through Yahoo and Bing. Engage local policy teams.",
+    "sales": "Publisher monetization in India continues without disruption. Target regional advertisers with contextual inventory.",
+    "cfo": "Transparent safeguards avoid disruptive market bans. Model compliance costs for the region."
    },
-   "topic": "Big Tech",
-   "iab": "Advertising",
-   "importance": 75,
+   "topic": "Regulation",
+   "iab": "Law, Gov & Politics",
+   "importance": 70,
    "relevance": {
-    "ceo": 80,
-    "sales": 85,
-    "cfo": 70
+    "ceo": 75,
+    "sales": 60,
+    "cfo": 60
    },
-   "novelty": 65,
-   "day": 2,
-   "new_today": "Industry discussions highlight the shift in advertising revenue toward global tech platforms in Nigeria.",
+   "novelty": 100,
+   "day": 1,
+   "new_today": null,
    "consensus": "single-source",
    "consensus_note": null,
    "entities": [
-    "Ishiekwene",
-    "Nigeria"
+    "India"
    ],
-   "sentiment": "negative",
+   "sentiment": "positive",
    "so_what": {
-    "ceo": "Publisher network expansion in West Africa encounters fierce competition from big tech platforms.",
-    "sales": "Local publishers seek alternative monetization partners to counter big tech ad dominance.",
-    "cfo": "Yields in emerging publisher markets face downward pressure from platform aggregation."
+    "ceo": "India's transparent safeguarding approach supports search ads syndicated through Yahoo and Bing.",
+    "sales": "Indian publisher monetization remains stable without platform bans.",
+    "cfo": "Compliance costs adjust based on final algorithmic transparency rules."
    },
    "ask_team": {
-    "ceo": "How do we capture publisher supply in Nigeria against big tech competition?",
-    "sales": "What alternative monetization terms do Nigerian publishers request?",
-    "cfo": "What is our current revenue exposure in the West African publisher market?"
+    "ceo": "What compliance measures do we need for Indian algorithmic transparency rules?",
+    "sales": "How can we expand publisher monetization in India under the new proposals?",
+    "cfo": "What is the projected cost of compliance for Indian operations?"
    },
    "outlet_count": 1,
    "article_count": 1,
    "sources": [
     {
-     "outlet": "LEADERSHIP Newspapers",
-     "title": "Nigerian Media Lose Over 60% Advertising Revenue To Big Tech – Ishiekwene",
-     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOWlR2cnhOS1VpeENuX2VSeE9ycF8tRmhYamViLW4tTTJsOFlqeUlSeTMxWmUwSE40M1Utb1lXOXEwcGFrRjZWaFUwMjUzU2dnazZmTEpkdFBvNnprMXpBS1dxNG5qMUVCa2tZQ2lRU0VLeUUyTERoZldCRXpjaS16TGF6WEZ3M00yUjdUeENaXzJ0NEZCSnozVA?oc=5",
-     "published": "2026-12-30T20:19:34.000Z"
+     "outlet": "Livemint",
+     "title": "India favours platform-led child safety over blanket social media ban; proposes algorithm transparency, tighter safeguards",
+     "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNeHZPa284bHdud0R2cGx6Ql9EcGdPYjU4czBJalRVSGptN2UxZ25fajBINzFtTktYWFN6S2k2Z3QwWXpZTnl3a1QwSkRrb2dOU2R3TGNOS2ZMYkJGWWZrdmVLNGpKMmRYWWVZZ2hCcFVuN3VJdWtnU2o2S040YUIyNDhoWW00MWtGbm9vcGYtQ0t6NnJaTTNSR2FHNDlsa2tVZ19JVVVueDB5WERHTnd3X255SUZSSTQ3VTZZWVpWeEh3UU1MWjMyQUk2Tm9MN0I1VDdhUHM4Q3BsUnp5eGhQallNQ09zYmxDcUhQaTQ2UlNnUjdYSGJUUzlzLVNXNXVWYzE1aFAza9IBjAJBVV95cUxPemNZZVJGOHhuOXNrR241Q0NUc2dEVUFUWTN0TU5NaTFqc2FGcEV0OUQ3aHM2UnhBTVN5ZU56NmRYc0Jrc3NndWxsM3VENWtHOENlN1VtTWp2TWRVVV96bzhZLUtPdnR3ZnB1dEFTTTZ0Z0dQclg2Ul91dlVfU3lUaFFqWU4zdTJzMDA0MDNnSW8xV1MtTGVEMkFfTUZzQXp0OC1SZ1dTWktLWlZETjJxNzljN1RRY1Y1djZhWDFiT1lzQWNidkxCSGE0QjczdWs3aFhkSlBKWWx4elpmNGhaLUxCajNjbjN1TF9adDBPV2xkLTlNSXJzdnFaclE4b1AwZExGdEo4TTRqZnJQ?oc=5",
+     "published": "2027-01-01T03:37:32.000Z"
+    }
+   ],
+   "is_bubble_candidate": false
+  },
+  {
+   "id": "s-2027-01-01-c117",
+   "headline": "Google enforces strict account pauses for uncertified advertisers starting January 2027",
+   "one_liner": "Google enforces account pauses for restricted advertisers lacking certification starting 1 January 2027.",
+   "tldr": "Google enforces account pauses for restricted advertisers lacking certification starting 1 January 2027.",
+   "dek": "Google implements account pauses for restricted advertisers lacking proper certification. This shift alters compliance standards across digital ad networks.",
+   "what_happened": [
+    {
+     "text": "Google implements account pauses for restricted ad accounts lacking proper certification.",
+     "cites": [
+      2
+     ]
+    },
+    {
+     "text": "ContentGrip reports on the new Google Ads certification requirements on 1 January 2027.",
+     "cites": [
+      1
+     ]
+    }
+   ],
+   "bullets": [
+    {
+     "text": "Google implements account pauses for restricted ad accounts lacking proper certification.",
+     "cites": [
+      2
+     ]
+    },
+    {
+     "text": "ContentGrip reports on the new Google Ads certification requirements on 1 January 2027.",
+     "cites": [
+      1
+     ]
+    }
+   ],
+   "numbers": [
+    {
+     "value": "1 Jan 2027",
+     "label": "Enforcement date"
+    }
+   ],
+   "context": "Google regulates ad categories by demanding specific certifications. Lacking credentials now triggers immediate account suspensions.",
+   "before": "Advertisers operated under legacy verification frameworks without automated account suspensions for missing credentials.",
+   "watch_next": "Google issues enforcement updates or expanded category restrictions in Q1 2027.",
+   "timeline": [
+    {
+     "date": "30 Dec 2026",
+     "text": "Search Engine Roundtable details upcoming Google Ads account pause rules for uncertified accounts.",
+     "cites": [
+      2
+     ]
+    },
+    {
+     "date": "1 Jan 2027",
+     "text": "ContentGrip publishes details on Google Ads certification mandates.",
+     "cites": [
+      1
+     ]
+    }
+   ],
+   "sides": [],
+   "perspectives": [],
+   "terms": [
+    {
+     "term": "Restricted Ads",
+     "meaning": "Ad categories requiring specific regulatory or platform-approved certifications before running."
+    }
+   ],
+   "opinion_cites": [],
+   "trend": "new",
+   "why": {
+    "ceo": "Platform-level policy enforcement creates unexpected friction for syndicated search and programmatic accounts. Audit all partner compliance workflows immediately.",
+    "sales": "Clients face sudden account freezes if certifications lag, directly freezing ad spend. Contact top accounts to verify certification status today.",
+    "cfo": "Account suspensions directly impact revenue velocity. Quantify exposure across high-risk accounts and verify remediation timelines with engineering."
+   },
+   "topic": "Ad tech",
+   "iab": "Advertising",
+   "importance": 75,
+   "relevance": {
+    "ceo": 70,
+    "sales": 85,
+    "cfo": 80
+   },
+   "novelty": 100,
+   "day": 1,
+   "new_today": null,
+   "consensus": "consistent",
+   "consensus_note": "",
+   "entities": [
+    "Google",
+    "ContentGrip"
+   ],
+   "sentiment": "negative",
+   "so_what": {
+    "ceo": "Audit Media.net compliance pipelines for search ads syndicated through Yahoo and Bing to prevent sudden partner account suspensions.",
+    "sales": "Warn publisher and advertiser clients about strict compliance checks to protect campaign budgets.",
+    "cfo": "Assess potential revenue risk if client accounts face automated pauses due to certification delays."
+   },
+   "ask_team": {
+    "ceo": "Which syndicated search accounts currently lack the new Google certifications?",
+    "sales": "Have we notified all active advertisers about the new account pause rules?",
+    "cfo": "What is our estimated revenue exposure if 5 percent of restricted accounts face automated pauses?"
+   },
+   "outlet_count": 2,
+   "article_count": 2,
+   "sources": [
+    {
+     "outlet": "ContentGrip",
+     "title": "Google Ads certification rules and account pauses",
+     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5nSnlFS3d5aExEbEI3Nm8tOG9KOHdFMXVIZk9uVzVLNV9mY3JHQjVBZXFUdk1zNzNZN0Zoc2Z4MEpQaXhEaHZHMHc2Rm12SC1FT2tLTnZxNVgwUVJENUU0WFBjc3F3dy05OUJSUEx4VnlpQWpuc0diOA?oc=5",
+     "published": "2027-01-01T05:49:31.000Z"
+    },
+    {
+     "outlet": "Search Engine Roundtable",
+     "title": "Google Ads To Pause Restricted Ads Accounts Without Certification",
+     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9xLVp5aWJHQXA4N1VHTmxtMExUOWZrNkczTlBsb2EtdDdsSUc1UWlGTXc1RU9waFdXZlpkUHc2SklQand6V0FZMkFXNjhTdDZyckZMdXJRcDZOOTgxeDhPTnZ3cHBYbUZGbmxmYzJlTDA4Ui1sMlEzbg?oc=5",
+     "published": "2026-12-30T22:27:00.000Z"
     }
    ],
    "is_bubble_candidate": false
   },
   {
    "id": "s-2026-12-31-c5",
-   "headline": "iTWire details in-app programmatic ad SDK mediation, fraud vectors, and attribution nuances",
-   "one_liner": "iTWire details in-app programmatic ad SDK mediation, fraud vectors, and attribution nuances on 30 Dec 2026.",
-   "tldr": "iTWire details in-app programmatic ad SDK mediation, fraud vectors, and attribution nuances on 30 Dec 2026.",
-   "dek": "iTWire analyzes in-app programmatic advertising mechanics, focusing on SDK mediation and fraud vectors. The review highlights attribution challenges in mobile environments.",
+   "headline": "iTWire details mobile programmatic SDK mediation, fraud vectors, and attribution nuances",
+   "one_liner": "iTWire details in-app programmatic ad SDK mediation and fraud vectors on 30 December 2026.",
+   "tldr": "iTWire details in-app programmatic ad SDK mediation and fraud vectors on 30 December 2026.",
+   "dek": "iTWire breaks down mobile ad SDK mediation complexities and fraud vectors. This analysis refines mobile attribution standards.",
    "what_happened": [
     {
-     "text": "iTWire details in-app programmatic ad SDK mediation mechanics on 30 Dec 2026. [1]"
+     "text": "iTWire publishes an analysis of in-app programmatic ad SDK mediation on 30 December 2026.",
+     "cites": [
+      1
+     ]
     },
     {
-     "text": "The analysis examines fraud vectors and attribution nuances affecting mobile ad delivery. [1]"
+     "text": "The report details mobile ad fraud vectors and attribution nuances for programmatic buyers.",
+     "cites": [
+      1
+     ]
     }
    ],
    "bullets": [
     {
-     "text": "iTWire details in-app programmatic ad SDK mediation mechanics on 30 Dec 2026. [1]"
+     "text": "iTWire publishes an analysis of in-app programmatic ad SDK mediation on 30 December 2026.",
+     "cites": [
+      1
+     ]
     },
     {
-     "text": "The analysis examines fraud vectors and attribution nuances affecting mobile ad delivery. [1]"
+     "text": "The report details mobile ad fraud vectors and attribution nuances for programmatic buyers.",
+     "cites": [
+      1
+     ]
     }
    ],
-   "numbers": [],
-   "context": "In-app programmatic advertising relies on Software Development Kits for ad mediation, exposing networks to distinct fraud and attribution challenges.",
-   "before": "iTWire details in-app programmatic ad SDK mediation, fraud vectors and attribution nuances on 30 Dec 2026.",
-   "watch_next": "Review programmatic ad tech security protocols against reported fraud vectors.",
+   "numbers": [
+    {
+     "value": "30 Dec 2026",
+     "label": "Publication date"
+    }
+   ],
+   "context": "In-app programmatic advertising relies on complex SDK mediation layers, creating distinct attribution and fraud challenges.",
+   "before": "Industry stakeholders lacked unified clarity on mobile in-app SDK mediation attribution nuances.",
+   "watch_next": "Industry groups release updated mobile SDK mediation guidelines in Q1 2027.",
    "timeline": [
     {
      "date": "30 Dec 2026",
-     "text": "iTWire publishes analysis on in-app programmatic ad SDK mediation and fraud vectors.",
+     "text": "iTWire details in-app programmatic ad SDK mediation and attribution nuances.",
      "cites": [
       1
      ]
@@ -1505,53 +1571,54 @@
      "date": "31 Dec",
      "text": "iTWire details in-app programmatic ad SDK mediation, fraud vectors and attribution nuances on 30 Dec 2026.",
      "cites": []
+    },
+    {
+     "date": "1 Jan",
+     "text": "Technical analysis updates the industry on emerging mobile ad fraud vectors and mediation complexities.",
+     "cites": []
     }
    ],
    "sides": [],
    "perspectives": [],
    "terms": [
     {
-     "term": "SDK mediation",
-     "meaning": "Software that manages multiple ad networks to maximize publisher fill rates."
-    },
-    {
-     "term": "Fraud vector",
-     "meaning": "A method used by bad actors to generate fake ad impressions or clicks."
+     "term": "SDK Mediation",
+     "meaning": "Software development kit tools managing multiple ad networks to maximize publisher fill rates."
     }
    ],
    "opinion_cites": [],
    "trend": "steady",
    "why": {
-    "ceo": "SDK mediation vulnerabilities directly threaten programmatic ad tech delivery and publisher trust. Audit our in-app SDK integrations for fraud vectors today.",
-    "sales": "Agency clients scrutinize attribution metrics for in-app campaigns. Share our fraud prevention protocols with key accounts this week.",
-    "cfo": "Invalid traffic reduces programmatic ad tech yields. Calculate the cost of enhanced SDK fraud filtering."
+    "ceo": "Mediation complexity directly impacts programmatic ad tech yield and publisher trust. Audit our SDK integration layers against emerging fraud vectors.",
+    "sales": "Publishers ask about mediation efficiency after recent technical reports. Share our attribution accuracy metrics with key partners.",
+    "cfo": "Fraud vectors in mobile mediation erode gross margins. Quantify verification costs and adjust net yield projections."
    },
    "topic": "Ad tech",
    "iab": "Advertising",
-   "importance": 80,
+   "importance": 75,
    "relevance": {
-    "ceo": 75,
+    "ceo": 70,
     "sales": 80,
-    "cfo": 75
+    "cfo": 70
    },
-   "novelty": 65,
+   "novelty": 40,
    "day": 2,
    "new_today": "Technical analysis updates the industry on emerging mobile ad fraud vectors and mediation complexities.",
    "consensus": "single-source",
-   "consensus_note": null,
+   "consensus_note": "",
    "entities": [
     "iTWire"
    ],
    "sentiment": "neutral",
    "so_what": {
-    "ceo": "Programmatic ad tech security requires continuous upgrades against emerging SDK fraud vectors.",
-    "sales": "Clients demand verified attribution and low fraud rates in in-app programmatic campaigns.",
-    "cfo": "Ad fraud mitigation investments protect programmatic ad tech margins from invalid traffic losses."
+    "ceo": "Review Media.net programmatic ad tech architecture against reported SDK mediation vulnerabilities.",
+    "sales": "Address publisher questions regarding in-app attribution accuracy and mediation transparency.",
+    "cfo": "Audit programmatic ad tech margins for leakage caused by mediation fees and fraud vectors."
    },
    "ask_team": {
-    "ceo": "What safeguards protect our programmatic ad tech from newly reported SDK fraud vectors?",
-    "sales": "Which clients ask for enhanced attribution verification on in-app campaigns?",
-    "cfo": "What is our loss rate from invalid traffic in programmatic ad tech?"
+    "ceo": "What steps secure our programmatic ad tech SDK against reported mediation fraud vectors?",
+    "sales": "Which publisher partners raise mediation transparency concerns?",
+    "cfo": "How do SDK mediation fees impact our net programmatic ad tech margins?"
    },
    "outlet_count": 1,
    "article_count": 1,
@@ -1566,160 +1633,73 @@
    "is_bubble_candidate": false
   },
   {
-   "id": "s-2027-01-01-c474",
-   "headline": "OpenAI prohibits Instagram URLs for ChatGPT ads as Pakistan joins 89 supported markets",
-   "one_liner": "OpenAI prohibits Instagram URLs for ChatGPT ads and launches ads in Pakistan as markets reach 89.",
-   "tldr": "OpenAI prohibits Instagram URLs for ChatGPT ads and launches ads in Pakistan as markets reach 89.",
-   "dek": "OpenAI bans Instagram URLs in ChatGPT ads while expanding ad availability to Pakistan. The changes alter platform distribution rules for advertisers.",
+   "id": "s-2027-01-01-c5",
+   "headline": "TAM AdEx reports 18 percent growth for television personal accessories advertising, with jewellery leading",
+   "one_liner": "TAM AdEx reports TV personal accessories advertising grew 18 percent while digital insertions fell 2 percent.",
+   "tldr": "TAM AdEx reports TV personal accessories advertising grew 18 percent while digital insertions fell 2 percent.",
+   "dek": "Television personal accessories advertising surges 18 percent while digital insertions decline 2 percent. Jewellery retailers capture 78 percent share.",
    "what_happened": [
     {
-     "text": "OpenAI prohibits Instagram URLs in ChatGPT ads. [1]"
+     "text": "TAM AdEx reports television personal accessories advertising grew 18 percent in recent data.",
+     "cites": [
+      1
+     ]
     },
     {
-     "text": "OpenAI launches ChatGPT ads in Pakistan as the platform hits 89 markets. [2]"
+     "text": "Jewellery retailers captured 78 percent share of personal accessories advertising.",
+     "cites": [
+      2
+     ]
+    },
+    {
+     "text": "Digital ad insertions for personal accessories declined 2 percent across measured media.",
+     "cites": [
+      4
+     ]
     }
    ],
    "bullets": [
     {
-     "text": "OpenAI prohibits Instagram URLs in ChatGPT ads. [1]"
+     "text": "TAM AdEx reports television personal accessories advertising grew 18 percent in recent data.",
+     "cites": [
+      1
+     ]
     },
     {
-     "text": "OpenAI launches ChatGPT ads in Pakistan as the platform hits 89 markets. [2]"
+     "text": "Jewellery retailers captured 78 percent share of personal accessories advertising.",
+     "cites": [
+      2
+     ]
+    },
+    {
+     "text": "Digital ad insertions for personal accessories declined 2 percent across measured media.",
+     "cites": [
+      4
+     ]
     }
    ],
    "numbers": [
     {
-     "value": "89",
-     "label": "Supported markets"
+     "value": "18%",
+     "label": "TV ad volume growth"
+    },
+    {
+     "value": "78%",
+     "label": "Jewellery retailer share"
+    },
+    {
+     "value": "2%",
+     "label": "Digital insertion decline"
     }
    ],
-   "context": "OpenAI expands commercial monetization of ChatGPT through global ad rollouts while restricting competitor platform links.",
-   "before": "none",
-   "watch_next": "Track OpenAI ad network expansion metrics and platform policy updates across new markets.",
+   "context": "TAM AdEx tracks advertising volume shifts across traditional and digital media for specific retail categories.",
+   "before": "Personal accessories brands allocated budgets evenly across traditional and digital formats.",
+   "watch_next": "TAM AdEx releases Q1 2027 retail ad expenditure reports in April 2027.",
    "timeline": [
-    {
-     "date": "30 Dec 2026",
-     "text": "TechJuice reports ChatGPT ads live in Pakistan as OpenAI hits 89 markets.",
-     "cites": [
-      2
-     ]
-    },
     {
      "date": "31 Dec 2026",
-     "text": "Search Engine Roundtable reports OpenAI prohibits Instagram URLs for ChatGPT ads.",
+     "text": "TAM AdEx and trade outlets publish personal accessories ad growth reports.",
      "cites": [
-      1
-     ]
-    }
-   ],
-   "sides": [],
-   "perspectives": [],
-   "terms": [],
-   "opinion_cites": [],
-   "trend": "new",
-   "why": {
-    "ceo": "OpenAI expanding ChatGPT ads to 89 markets increases competition for search ads syndicated through Yahoo and Bing. Evaluate our geographic expansion strategy in emerging regions today.",
-    "sales": "Advertisers face restrictions on Instagram URLs within ChatGPT ads, altering campaign structuring. Offer alternative landing page strategies to agency clients this week.",
-    "cfo": "Global rollout of ChatGPT ads alters search advertising yield dynamics. Model the revenue impact of OpenAI entering Pakistan and 88 other markets."
-   },
-   "topic": "AI & search",
-   "iab": "Technology & Computing",
-   "importance": 75,
-   "relevance": {
-    "ceo": 80,
-    "sales": 80,
-    "cfo": 65
-   },
-   "novelty": 100,
-   "day": 1,
-   "new_today": null,
-   "consensus": "consistent",
-   "consensus_note": null,
-   "entities": [
-    "OpenAI",
-    "Instagram",
-    "ChatGPT",
-    "Pakistan",
-    "TechJuice",
-    "Search Engine Roundtable"
-   ],
-   "sentiment": "mixed",
-   "so_what": {
-    "ceo": "Search ads syndicated through Yahoo and Bing face direct competition as OpenAI expands ad markets.",
-    "sales": "Advertisers adjust cross-platform linking strategies for conversational search ad campaigns.",
-    "cfo": "Geographic expansion of OpenAI ads shifts search ad budgets in international markets."
-   },
-   "ask_team": {
-    "ceo": "How does OpenAI reaching 89 markets impact our search ads syndicated through Yahoo and Bing?",
-    "sales": "Are clients shifting search budgets to ChatGPT ads following the Pakistan rollout?",
-    "cfo": "What is our revenue exposure in markets where OpenAI recently launched ads?"
-   },
-   "outlet_count": 2,
-   "article_count": 2,
-   "sources": [
-    {
-     "outlet": "Search Engine Roundtable",
-     "title": "OpenAI Now Prohibits Instagram URLs For ChatGPT Ads",
-     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQVUxGYmVrbDFFZGlYZm9wNl9ZemFoS05rdUFucjFBQ1RsbndqWjJuX21zTld6NXIxdEctdGV4SXliRmx1VHYwdkFLODhXR0pWWVd0eWR5VGZ5TWI1a1llOEw2VENWa2hfMVhIZ3JoQzV3SU1YLVRrLUFtbTllcENXa01xNzNjMEdOaFVV?oc=5",
-     "published": "2026-12-31T12:41:00.000Z"
-    },
-    {
-     "outlet": "TechJuice",
-     "title": "ChatGPT Ads Now Live in Pakistan as OpenAI Hits 89 Markets",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBqTTVtUHdCRDdOT0c0MEhacHhMQmFUOFZLc0xyeTlrWEE5UzdLQVUySTB6cVVUQzlmWFpWM3BCcWY3NEpIZDU3RnpPbFBrRlY1cUJpeDh5RktSdUhXbk1TUFFVTk01Wm9lVy00Y0ZSSjI?oc=5",
-     "published": "2026-12-30T16:48:47.000Z"
-    }
-   ],
-   "is_bubble_candidate": false
-  },
-  {
-   "id": "s-2027-01-01-c203",
-   "headline": "Amazon deprecates ad-pacing metrics on 31 Dec, citing unreliable delivery data",
-   "one_liner": "Amazon deprecates ad-pacing metrics on 31 Dec because it deems the underlying data unreliable.",
-   "tldr": "Amazon deprecates ad-pacing metrics on 31 Dec because it deems the underlying data unreliable.",
-   "dek": "Amazon removes ad-pacing metrics from its platform, stating the underlying data is unreliable. Advertisers lose automated delivery pacing visibility.",
-   "what_happened": [
-    {
-     "text": "Amazon deprecates ad-pacing metrics on 31 Dec.",
-     "cites": [
-      1,
-      2
-     ]
-    },
-    {
-     "text": "Amazon states that the underlying data for the ad-pacing metrics is unreliable.",
-     "cites": [
-      1,
-      2
-     ]
-    }
-   ],
-   "bullets": [
-    {
-     "text": "Amazon deprecates ad-pacing metrics on 31 Dec.",
-     "cites": [
-      1,
-      2
-     ]
-    },
-    {
-     "text": "Amazon states that the underlying data for the ad-pacing metrics is unreliable.",
-     "cites": [
-      1,
-      2
-     ]
-    }
-   ],
-   "numbers": [],
-   "context": "Platform operators periodically adjust reporting metrics when data integrity falls short of internal standards.",
-   "before": null,
-   "watch_next": "Amazon issues alternative reporting documentation.",
-   "timeline": [
-    {
-     "date": "31 Dec",
-     "text": "Amazon deprecates ad-pacing metrics, citing unreliable data.",
-     "cites": [
-      1,
       2
      ]
     }
@@ -1728,30 +1708,179 @@
    "perspectives": [],
    "terms": [
     {
-     "term": "ad-pacing metrics",
-     "meaning": "Data tracking how fast an advertising budget is spent over a campaign schedule."
+     "term": "TAM AdEx",
+     "meaning": "Advertising expenditure tracking division of TAM Media Research."
     }
    ],
    "opinion_cites": [],
-   "trend": "new",
+   "trend": "rising",
    "why": {
-    "ceo": "Changes in major platform metrics shift advertiser focus toward alternative inventory providers. Audit our programmatic ad tech pipeline for similar telemetry gaps.",
-    "sales": "Clients running campaigns on Amazon face visibility drops. Pitch our contextual display ads as an alternative.",
-    "cfo": "Unreliable pacing data can cause underdelivery or budget overruns. Review client campaign spend velocity."
+    "ceo": "Shifting budgets toward television challenge digital display growth. Reposition contextual display ads to capture high-margin jewellery campaigns.",
+    "sales": "Jewellery brands hold 78 percent share but digital insertions fell 2 percent. Pitch direct-response contextual display packages to reclaim budgets.",
+    "cfo": "A 2 percent drop in digital personal accessories insertions pressures display yields. Adjust sales quotas toward high-growth segments."
    },
    "topic": "Ad tech",
    "iab": "Advertising",
-   "importance": 75,
+   "importance": 60,
    "relevance": {
-    "ceo": 70,
+    "ceo": 50,
     "sales": 80,
-    "cfo": 70
+    "cfo": 60
    },
    "novelty": 100,
    "day": 1,
    "new_today": null,
    "consensus": "consistent",
-   "consensus_note": "Reporting agrees on the metric deprecation.",
+   "consensus_note": "",
+   "entities": [
+    "TAM AdEx",
+    "BW Marketing World",
+    "Social Samosa"
+   ],
+   "sentiment": "mixed",
+   "so_what": {
+    "ceo": "Adjust contextual display ads strategy to capture shifting luxury and jewellery brand budgets.",
+    "sales": "Pitch jewellery and personal accessories brands to offset the 2 percent digital ad decline.",
+    "cfo": "Factor retail ad rotation toward television into our contextual display revenue forecasts."
+   },
+   "ask_team": {
+    "ceo": "How do we capture jewellery brand budgets moving toward television?",
+    "sales": "Which jewellery accounts reduced digital ad spend this quarter?",
+    "cfo": "What is the revenue impact of the 2 percent digital insertion decline in personal accessories?"
+   },
+   "outlet_count": 5,
+   "article_count": 5,
+   "sources": [
+    {
+     "outlet": "BW Marketing World",
+     "title": "Personal Accessories Adv Grows Across Traditional Media, TV Leads At 18%: TAM",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNVFdiX2V5YXBXUTZ3NFUyMzFUcWVtX3JrUmxjYTB3UTVEbm8yYVhtYjhWSGthZDV6VG45VUx5RUIxcUJYZHZrTW5zUjczMWVLX1Q4LV9uZDlvUi13TDVNRDVIYjRBek5sZExva3F2X0haOFRJYkgxMUpRd1B4YzBuMlBlY3VIVkdaR3J3OV80QzhZN3E2Yjh6TEtHdmx0QnhsSmZBYTNCM1VsNnVDTlVwRDNZdTRrQndCUnctb3JvUQ?oc=5",
+     "published": "2027-01-01T04:30:40.000Z"
+    },
+    {
+     "outlet": "Social Samosa",
+     "title": "TV leads personal accessories ad growth at 18%, jewellery retailers hold 78% share: Report",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOYUtlNUtxSnRVMjI2aVZFOTcxdTNDZmUwbmc2RVdBbElvczd2OGJma0xWRy1SNUd6dkQtc1U5ZVhYWkt4eW85QUJsNVIybU5aR2k3UXFVRjRPXy1fX1pqM3BNSkFXbjdFUVZDTTZIM2pydnJUZlNGai15Vm1wWnNzNHlXOEp2ajNrTjlhU2FYRVdhRTI3eHR3ajdyYzhXT3ZPNHVBS2tTWTU5bFhBdndrcTR6Z01xZXfSAbcBQVVfeXFMTmFLZTVLcUp0VTIyNmlWRTk3MXUzQ2ZlMG5nNkVXQWxJb3M3djhiZmtMVkctUjVHenZELXNVOWVYWFpLeHlvOUFCbDVSMm1OWkdpN1FxVUY0T18tX19aajNwTUpBV243RVFWQ002SDNqcnZyVGZTRmoteVZtcFpzczR5VzhKdmoza045YVNhWEVXYUUyN3h0d2o3cmM4V092TzR1QUtrU1k1OWxYQXZ3a3E0emdNcWV3?oc=5",
+     "published": "2026-12-31T12:06:33.000Z"
+    },
+    {
+     "outlet": "afaqs!",
+     "title": "Jewellery dominates Personal Accessories advertising across media: TAM AdEx",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQWWRSRWhUSTR1Sjd1QmtlTnZvaTBqOUc3cU8zQm1rWHl5NVgtcE1Td3U1czRNR29RSWhUU1g5YWRwSTNoQkw5RmxWQTU0U2dwWUhPSnU0c0g4XzZtOEkwQzF3LWNGWGhSNFlmejNOOFFhQ0hfOFRjZVJTa2J1Q1dSLXNSWFpiS1BVaXEtR29FV1NKUVNnVFRWQS1MbHlxZmpoZGhtS3E1Ql9DZ2dJYlYxM1M0ZHJ6NFV3MExKQkdBNA?oc=5",
+     "published": "2026-12-31T11:28:12.000Z"
+    },
+    {
+     "outlet": "MediaNews4U",
+     "title": "Personal Accessories Advertising Grows 18% on Television, Digital Insertions Decline 2%: TAM AdEx",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPTjF6dUE2ZDhEZUQ3UnlmYW9lUi04VzNFdzgwSm0yMnhETUxEeGw3LXI4dHpiYzlCdzNHRTJDNUpLNFJYbFNhVUptZVlESF83bHk5bHdIWUFNbXlMdGtaS2NFMWRyc3Y3S1k3Wl9hT0lROEVHd0k0eUFUY2hGV3hjTnVKMWFTcUVWRVJCMzNERGdWVjRqZkg3UXQ5cS01dkh0Q2JTdVYyMXZWV1NSWXBRU1dUS0tRMWJjZlU4Ni1ROA?oc=5",
+     "published": "2026-12-31T10:44:13.000Z"
+    },
+    {
+     "outlet": "Exchange4Media",
+     "title": "Jewellery brands drive personal accessories ad growth, TV ad volumes surge 18%: TAM AdEx",
+     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxONmZ6aTlhNlFnTXhEOTlEZGJzYmNUVldzcDJvbkVod2p0aTlmU0VPQnN2empUeFpVcGdncW5lSElhMjV5cDlraXZwTkVSWm5KM0tQSk12OV9CcDFkVjM3dGJyLVMzQWtuRkI2bHJKclZzZnFLX0JuTC11a3JRbVR3N1NUSGxXWmltb3hPM1I5RXlPT3ljbkpiWW42Q1loTjRfSm14ckc3bDZDc2FoaVFTOGEtV18wLVNrTHdKNWxHZHFWWmEwdVExM0lMY2ZiOHFyalVTV0h0ZmJTRnpzT0E?oc=5",
+     "published": "2026-12-31T10:17:59.000Z"
+    }
+   ],
+   "is_bubble_candidate": false
+  },
+  {
+   "id": "s-2027-01-01-c203",
+   "headline": "Amazon deprecates ad-pacing metrics on 31 December, citing unreliable delivery data",
+   "one_liner": "Amazon deprecated ad-pacing metrics on 31 December 2026 due to unreliable delivery data.",
+   "tldr": "Amazon deprecated ad-pacing metrics on 31 December 2026 due to unreliable delivery data.",
+   "dek": "Amazon removes specific ad-pacing metrics due to unreliable underlying data. Advertisers adjust pacing strategies following the deprecation.",
+   "what_happened": [
+    {
+     "text": "Amazon deprecated specific ad-pacing metrics on 31 December 2026.",
+     "cites": [
+      1
+     ]
+    },
+    {
+     "text": "Amazon cites unreliable underlying delivery data as the reason for deprecating the metrics.",
+     "cites": [
+      1
+     ]
+    },
+    {
+     "text": "MediaPost and Yahoo Finance report the deprecation of Amazon ad-pacing metrics.",
+     "cites": [
+      1
+     ]
+    }
+   ],
+   "bullets": [
+    {
+     "text": "Amazon deprecated specific ad-pacing metrics on 31 December 2026.",
+     "cites": [
+      1
+     ]
+    },
+    {
+     "text": "Amazon cites unreliable underlying delivery data as the reason for deprecating the metrics.",
+     "cites": [
+      1
+     ]
+    },
+    {
+     "text": "MediaPost and Yahoo Finance report the deprecation of Amazon ad-pacing metrics.",
+     "cites": [
+      1
+     ]
+    }
+   ],
+   "numbers": [
+    {
+     "value": "31 Dec 2026",
+     "label": "Deprecation date"
+    }
+   ],
+   "context": "Ad platforms periodically deprecate reporting metrics when underlying data collection fails to meet internal accuracy standards.",
+   "before": "Advertisers relied on Amazon ad-pacing metrics to monitor real-time campaign delivery velocity.",
+   "watch_next": "Amazon releases alternative delivery reporting tools in Q1 2027.",
+   "timeline": [
+    {
+     "date": "31 Dec 2026",
+     "text": "Amazon deprecates ad-pacing metrics due to unreliable data.",
+     "cites": [
+      1
+     ]
+    },
+    {
+     "date": "1 Jan",
+     "text": "Amazon deprecates ad-pacing metrics on 31 Dec because it deems the underlying data unreliable.",
+     "cites": []
+    }
+   ],
+   "sides": [],
+   "perspectives": [],
+   "terms": [
+    {
+     "term": "Ad-Pacing",
+     "meaning": "The speed at which an ad campaign spends its budget over a scheduled timeframe."
+    }
+   ],
+   "opinion_cites": [],
+   "trend": "new",
+   "why": {
+    "ceo": "Data reliability issues force platform changes. Audit our programmatic ad tech delivery reporting to maintain advertiser trust.",
+    "sales": "Advertisers face blind spots after Amazon removed pacing metrics. Highlight our delivery transparency during client meetings.",
+    "cfo": "Accurate pacing prevents over-delivery penalties. Verify that our reporting systems maintain high data fidelity to protect margins."
+   },
+   "topic": "Ad tech",
+   "iab": "Advertising",
+   "importance": 70,
+   "relevance": {
+    "ceo": 65,
+    "sales": 75,
+    "cfo": 65
+   },
+   "novelty": 100,
+   "day": 1,
+   "new_today": null,
+   "consensus": "consistent",
+   "consensus_note": "",
    "entities": [
     "Amazon",
     "MediaPost",
@@ -1759,14 +1888,14 @@
    ],
    "sentiment": "negative",
    "so_what": {
-    "ceo": "Programmatic ad tech: platform metric reliability affects advertiser trust across channels.",
-    "sales": "Advertisers require manual pacing checks following Amazon metric removals.",
-    "cfo": "Data adjustments introduce campaign delivery risks for clients."
+    "ceo": "Audit Media.net programmatic ad tech pacing tools to ensure high data reliability for advertisers.",
+    "sales": "Reassure clients about Media.net delivery transparency following Amazon metric deprecation.",
+    "cfo": "Evaluate reporting infrastructure costs required to maintain robust pacing analytics for advertisers."
    },
    "ask_team": {
-    "ceo": "Do our programmatic ad tech platforms rely on similar pacing data streams?",
-    "sales": "Are clients complaining about Amazon metric changes?",
-    "cfo": "What financial exposure do we face from pacing discrepancies?"
+    "ceo": "Are our programmatic ad tech pacing metrics free from the data flaws Amazon reported?",
+    "sales": "Have clients asked about ad-pacing data reliability since Amazon removed its metrics?",
+    "cfo": "What engineering resources are needed to ensure absolute accuracy in our delivery reporting?"
    },
    "outlet_count": 2,
    "article_count": 2,
@@ -1774,8 +1903,8 @@
     {
      "outlet": "MediaPost",
      "title": "Amazon Deprecates Ad-Pacing Metrics, Says Data Unreliable 12/31/2026",
-     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNS25kMHp2c0hCTUQ5U1RLb0FfNVowUVFUbHc1V3ppYWJKN2NhT0w4V2dQNDdOZkM2WXBPbkdNNU1VUFZZSE41d21JaWFnSk1TM2NXMkdqT0s5OGNTcmpNcEs3c3dwbkFncXRwZXVpS3dYVzNRVHdzWGlUVFcxWkkzZlNTS1VESmQya0c5alpEd1RDcVJKWGRtbXhjRkxoblJRQW9hQ3c1RUZVdWlkckp2MUxUYlM4eHpDWWc?oc=5",
-     "published": "2026-12-31T13:38:52.000Z"
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRFdvMzlDazYwbFRPVTl5S0s2QzhQYVVaV0N2dEM4cUVWakZOLUJyaTNmT3UxZHd6dThwaHlBU3lRSW9jSWpjR0xfUlUwVGRodElsYTc3V1k2em9Kc2lYbkw4TF96TUNPejZPbGdEQnNWbExRVF84dml4R2xDVGFjZjZ0RzVrT2lET0dVVy11bDFQSHNvbTdTdVlMVFZ0THlLT1RYdEhTUUR5Rlk1?oc=5",
+     "published": "2026-12-31T13:42:24.000Z"
     },
     {
      "outlet": "Yahoo Finance",
@@ -1787,297 +1916,152 @@
    "is_bubble_candidate": false
   },
   {
-   "id": "s-2026-12-31-c422",
-   "headline": "OpenAI unveils ChatGPT for marketing on 21 Dec ahead of an initial public offering",
-   "one_liner": "OpenAI unveils ChatGPT for marketing on 21 Dec ahead of a reported IPO.",
-   "tldr": "OpenAI unveils ChatGPT for marketing on 21 Dec ahead of a reported IPO.",
-   "dek": "OpenAI launches ChatGPT for marketing tools. The release precedes a reported initial public offering.",
+   "id": "s-2027-01-01-c9",
+   "headline": "FMCG brands shift ad budgets to retail media networks for verified sales proof by 31 Dec 2026",
+   "one_liner": "FMCG brands shift ad budgets to retail media networks for verified sales proof by 31 Dec 2026.",
+   "tldr": "FMCG brands shift ad budgets to retail media networks for verified sales proof by 31 Dec 2026.",
+   "dek": "Fast-moving consumer goods companies abandon vanity metrics to demand purchase proof. Brands shift 2027 ad budgets into retail media networks.",
    "what_happened": [
     {
-     "text": "OpenAI unveils ChatGPT for marketing on 21 Dec.",
+     "text": "Fast-moving consumer goods brands cut spending on social media virality to demand transaction data by 31 Dec 2026.",
      "cites": [
       1
      ]
     },
     {
-     "text": "OpenAI schedules the tool release ahead of a reported initial public offering.",
+     "text": "Osmos launches a retail media operating system to manage retail ad inventory and measurement on 31 Dec 2026.",
      "cites": [
-      1
+      2
      ]
     }
    ],
    "bullets": [
     {
-     "text": "OpenAI unveils ChatGPT for marketing on 21 Dec.",
+     "text": "Fast-moving consumer goods brands cut spending on social media virality to demand transaction data by 31 Dec 2026.",
      "cites": [
       1
      ]
     },
     {
-     "text": "OpenAI schedules the tool release ahead of a reported initial public offering.",
+     "text": "Osmos launches a retail media operating system to manage retail ad inventory and measurement on 31 Dec 2026.",
      "cites": [
-      1
+      2
      ]
     }
    ],
    "numbers": [],
-   "context": "AI firms expand commercial enterprise offerings to build revenue before public market debuts.",
-   "before": "OpenAI unveils ChatGPT for marketing ahead of an initial public offering.",
-   "watch_next": "OpenAI files initial public offering registration documents.",
+   "context": "Advertisers demand direct attribution between advertising spend and retail purchases, bypassing traditional display networks that lack transaction loops.",
+   "before": null,
+   "watch_next": "Retail media network quarterly earnings reports in Q1 2027.",
    "timeline": [
     {
-     "date": "21 Dec",
-     "text": "OpenAI unveils ChatGPT for marketing ahead of an IPO.",
+     "date": "31 Dec 2026",
+     "text": "FMCG brands demand verified sales proof for ad budgets and Osmos launches retail media operating system.",
      "cites": [
-      1
+      1,
+      2
      ]
-    },
-    {
-     "date": "31 Dec",
-     "text": "OpenAI unveils ChatGPT for marketing ahead of an initial public offering.",
-     "cites": []
     }
    ],
    "sides": [],
    "perspectives": [],
    "terms": [
     {
-     "term": "initial public offering",
-     "meaning": "The first time a company sells shares of stock to the public."
+     "term": "Retail media network",
+     "meaning": "Advertising infrastructure operated by retailers to sell sponsored product placements and measure direct purchases."
     }
    ],
    "opinion_cites": [],
-   "trend": "steady",
+   "trend": "new",
    "why": {
-    "ceo": "OpenAI's marketing push alters enterprise software competition. Evaluate our contextual display ads targeting against generative AI workflows.",
-    "sales": "Marketers use ChatGPT features for campaign creation. Position our publisher network inventory for AI-driven buying platforms.",
-    "cfo": "Public market pricing of AI infrastructure affects our cost of capital. Monitor OpenAI's IPO filing."
-   },
-   "topic": "AI & search",
-   "iab": "Technology & Computing",
-   "importance": 75,
-   "relevance": {
-    "ceo": 80,
-    "sales": 80,
-    "cfo": 70
-   },
-   "novelty": 65,
-   "day": 2,
-   "new_today": "OpenAI builds marketing feature sets into its enterprise lineup ahead of an IPO.",
-   "consensus": "single-source",
-   "consensus_note": "Sources confirm the product launch and IPO context.",
-   "entities": [
-    "OpenAI",
-    "MediaPost"
-   ],
-   "sentiment": "positive",
-   "so_what": {
-    "ceo": "Programmatic ad tech: generative AI tools enter the marketing workflow directly.",
-    "sales": "Agency clients adopt AI-driven copywriting and campaign generation tools.",
-    "cfo": "Valuation benchmarks shift as AI providers enter public markets."
-   },
-   "ask_team": {
-    "ceo": "How does OpenAI's marketing tool affect our programmatic ad tech roadmap?",
-    "sales": "Are advertisers asking for AI-generated marketing content integration?",
-    "cfo": "What valuation multiples apply to AI marketing platforms?"
-   },
-   "outlet_count": 1,
-   "article_count": 1,
-   "sources": [
-    {
-     "outlet": "MediaPost",
-     "title": "OpenAI Unveils 'ChatGPT For Marketing' Ahead Of IPO 12/21/2026",
-     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPOE16eDdEWllySzQ2QmdQaGQ3Zk9TaGIteVU3S1hFV1FKZ3RpUEFPb2dlNEh0YUs3WmZ5VWNLVnZBbjZLRjQ2NGU2eDdSZldvZi03MWxGNUxXQ050eXNPLU1DQVpaS01XbnpKSmY0akxmR1IxQmI3bmoyeS1mOXBNODZ2dmZBcEtSTHNPQjhPWjIxTGo1RlktYlBMd0VFVXgzX1hoLWd3?oc=5",
-     "published": "2026-12-30T13:54:03.000Z"
-    }
-   ],
-   "is_bubble_candidate": false
-  },
-  {
-   "id": "s-2026-12-31-c164",
-   "headline": "Albertsons Media Collective and Razorfish partner on 30 Dec to merge retail media and merchandising",
-   "one_liner": "Albertsons Media Collective and Razorfish partner on 30 Dec to combine retail media and merchandising.",
-   "tldr": "Albertsons Media Collective and Razorfish partner on 30 Dec to combine retail media and merchandising.",
-   "dek": "Albertsons Media Collective and Razorfish partner to combine retail media networks and merchandising. The alliance targets sales growth.",
-   "what_happened": [
-    {
-     "text": "Albertsons Media Collective and Razorfish partner on 30 Dec.",
-     "cites": [
-      1
-     ]
-    },
-    {
-     "text": "The partnership combines retail media and merchandising strategies to drive sales.",
-     "cites": [
-      1
-     ]
-    }
-   ],
-   "bullets": [
-    {
-     "text": "Albertsons Media Collective and Razorfish partner on 30 Dec.",
-     "cites": [
-      1
-     ]
-    },
-    {
-     "text": "The partnership combines retail media and merchandising strategies to drive sales.",
-     "cites": [
-      1
-     ]
-    }
-   ],
-   "numbers": [],
-   "context": "Retail media networks integrate direct merchandising data to prove return on ad spend for consumer packaged goods brands.",
-   "before": "Albertsons Media Collective and Razorfish partner to merge retail media and merchandising.",
-   "watch_next": "Albertsons Media Collective releases campaign performance case studies.",
-   "timeline": [
-    {
-     "date": "30 Dec",
-     "text": "Albertsons Media Collective and Razorfish partner to combine retail media and merchandising.",
-     "cites": [
-      1
-     ]
-    },
-    {
-     "date": "31 Dec",
-     "text": "Albertsons Media Collective and Razorfish partner to merge retail media and merchandising.",
-     "cites": []
-    }
-   ],
-   "sides": [],
-   "perspectives": [],
-   "terms": [
-    {
-     "term": "retail media",
-     "meaning": "Advertising sold directly on retailer websites and apps."
-    }
-   ],
-   "opinion_cites": [],
-   "trend": "steady",
-   "why": {
-    "ceo": "Merging merchandising data with retail media strengthens closed-loop attribution. Defend our publisher network by emphasizing direct contextual reach.",
-    "sales": "Advertisers demand combined merchandising data from media partners. Bundle our publisher network inventory with retail data providers.",
-    "cfo": "Retail media partnerships command premium margins. Track pricing pressure on our contextual display ads."
+    "ceo": "FMCG advertisers abandon brand display for closed-loop retail media. Audit Media.net publisher network attribution capabilities immediately.",
+    "sales": "Sell direct purchase attribution features to brand clients migrating budgets to retail networks.",
+    "cfo": "Monitor brand budget shifts away from display advertising to protect publisher revenue margins."
    },
    "topic": "Ad tech",
    "iab": "Advertising",
-   "importance": 70,
+   "importance": 65,
    "relevance": {
-    "ceo": 65,
-    "sales": 80,
+    "ceo": 60,
+    "sales": 75,
     "cfo": 60
    },
-   "novelty": 65,
-   "day": 2,
-   "new_today": "Albertsons and Razorfish formalize their combined merchandising and retail media structure.",
-   "consensus": "single-source",
-   "consensus_note": "ADWEEK details the partnership structure.",
+   "novelty": 100,
+   "day": 1,
+   "new_today": null,
+   "consensus": "consistent",
+   "consensus_note": null,
    "entities": [
-    "Albertsons Media Collective",
-    "Razorfish",
-    "ADWEEK"
+    "Osmos"
    ],
-   "sentiment": "positive",
+   "sentiment": "neutral",
    "so_what": {
-    "ceo": "The publisher network: retail media networks capture brand budgets that previously funded open-web display.",
-    "sales": "CPG brands shift ad budgets into combined retail media and merchandising packages.",
-    "cfo": "Retail media margins impact broader publisher network monetization yields."
+    "ceo": "Protect Media.net publisher network value by offering deterministic retail attribution.",
+    "sales": "Pitch brand advertisers on conversion-backed contextual placements instead of vanity metrics.",
+    "cfo": "Track brand budget migration away from standard display into retail networks."
    },
    "ask_team": {
-    "ceo": "How do we compete with closed-loop retail media networks like Albertsons?",
-    "sales": "Which CPG clients are shifting budgets to Razorfish and Albertsons?",
-    "cfo": "What is the margin impact of retail media integration on publisher monetization?"
+    "ceo": "What concrete attribution features do our publisher network inventory partners deploy against retail media networks?",
+    "sales": "Which FMCG clients shifted display budgets to retail media networks this week?",
+    "cfo": "What revenue exposure does Media.net face from FMCG brand budget reallocations?"
    },
-   "outlet_count": 1,
-   "article_count": 1,
+   "outlet_count": 2,
+   "article_count": 2,
    "sources": [
     {
-     "outlet": "ADWEEK",
-     "title": "Retail Media Meets Merchandising: How Albertsons Media Collective and Razorfish Are Driving Sales",
-     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxORGJpT1BDU0N2Q08tT1c4V1RoVmdwQ2lrRWw4UFhtNVVqa2FjbEE1OHhtTVdBejFNbkxuMHIydGZFaHJUb2IzUnpJM241RnhLZHlob3VHQ193OXplRVV6NG80RlZENlh1aUM1Ymd6MmlyUlRLQmdCNzJHWG92a0VaZ0twdXRDSXRONmJ4cFMxeXdMLWZRUm5JbE9Dc2hTWVhGejRZajBSMWxUTkUtUjlxWTNKTG1jVFVvQWI2dUF0dUh4S054Z2pCTlJfUE50dGQwT2c?oc=5",
-     "published": "2026-12-30T17:04:52.000Z"
+     "outlet": "Storyboard18",
+     "title": "Virality out, Retail Media In? FMCG's 2027 ad rupee wants proof",
+     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPdGRld1BzT3Y1WkxFR0FhSjB5V0RidHpqaDU0Qko5NkphZUhVQVlUZGRwMUU1b0V1bDdLbU1oQ3RyVFgzQkxrc0gydllZTWdFYlJhRHlreDFDUmxxZnZvUU9lVFpDUnY3ZEZtODlLbTdfYklScVZ4Y3FTOUJ4R25jOExJd01ZcC0xc1o4SFdhMFg5MWlYM2ZYSnhSOFVuWEQydWdxX2tVZmw1Nk0xSk1fd3BLeUszb1Fvb3pIeS1CVnNOdjRxZlZ4StIBzgFBVV95cUxOM0dEcVRKQzZYelJsNkJzTVRGZE41NTN4dk44MkJIRTlRYzNQbDlCS3l0VVpnTUo0aGNma3c0ZDRlbFFDSXpVSzl6V0VuU29uNnNJNGpqT2M0TXFzLWdtVm1FcGJCcmxsU3RPbWpYVGZJN0NWSjIxd096cUpMVkxMeVdlUUdfekdQSWJZcjFIZU1ES0drazFWMngxSmpUc0JWUnR3T2FKN1l0OS0xdnNISTVfVEh0VmxJY3dtZHk0MDFxUjVhaURVZnhzZ04xUQ?oc=5",
+     "published": "2026-12-31T09:31:02.000Z"
+    },
+    {
+     "outlet": "yespress.io",
+     "title": "Osmos - Retail Media Operating System",
+     "url": "https://news.google.com/rss/articles/CBMiPkFVX3lxTE1Cb2RRMWtCSGx1ak9MeHd1N1JvZzVaVTMwMVgtRmJMaUtSaDRZU1dZUTJiQVY2MHJwdzBma0N3?oc=5",
+     "published": "2026-12-31T07:30:29.000Z"
     }
    ],
    "is_bubble_candidate": false
   },
   {
-   "id": "s-2026-12-30-c756",
-   "headline": "US stock market falls for third straight session as a weak $44 billion Treasury auction pushes yields",
-   "one_liner": "US stocks fall for a third straight session on 31 Dec as a weak $44 billion Treasury auction pushes yields.",
-   "tldr": "US stocks fall for a third straight session on 31 Dec as a weak $44 billion Treasury auction pushes yields.",
-   "dek": "US stock indices fall as a weak $44 billion Treasury auction pushes the 10-year yield above 5 percent. The Dow drops below 50,000.",
+   "id": "s-2027-01-01-c190",
+   "headline": "Google launches Google Zero pay-per-click advertising initiative to reshape search marketing on 30 Dec 2026",
+   "one_liner": "Google launches Google Zero pay-per-click advertising initiative on 30 Dec 2026.",
+   "tldr": "Google launches Google Zero pay-per-click advertising initiative on 30 Dec 2026.",
+   "dek": "Google introduces Google Zero to redefine search engine results pages and pay-per-click dynamics. Advertisers adjust campaign models to match zero-click search features.",
    "what_happened": [
     {
-     "text": "US stock indices fall for the third straight session on 30 Dec.",
+     "text": "Google introduces Google Zero pay-per-click advertising framework on 30 Dec 2026.",
      "cites": [
-      3
-     ]
-    },
-    {
-     "text": "A weak $44 billion Treasury auction pushes the 10-year Treasury yield above 5 percent.",
-     "cites": [
-      1,
       2
-     ]
-    },
-    {
-     "text": "Nasdaq plunges 1.5 percent and the Dow drops 600 points below 50,000 on 31 Dec.",
-     "cites": [
-      1,
-      3
      ]
     }
    ],
    "bullets": [
     {
-     "text": "US stock indices fall for the third straight session on 30 Dec.",
+     "text": "Google introduces Google Zero pay-per-click advertising framework on 30 Dec 2026.",
      "cites": [
-      3
+      2
      ]
-    },
+    }
+   ],
+   "numbers": [],
+   "context": "Search engine result page changes alter paid traffic acquisition costs and publisher yield across the search syndication ecosystem.",
+   "before": null,
+   "watch_next": "Google rollout details for Google Zero in Q1 2027.",
+   "timeline": [
     {
-     "text": "A weak $44 billion Treasury auction pushes the 10-year Treasury yield above 5 percent.",
+     "date": "30 Dec 2026",
+     "text": "Google launches Google Zero pay-per-click advertising initiative.",
      "cites": [
-      1,
       2
      ]
     },
     {
-     "text": "Nasdaq plunges 1.5 percent and the Dow drops 600 points below 50,000 on 31 Dec.",
+     "date": "31 Dec 2026",
+     "text": "Publishers evaluate Google Zero search impacts on paid traffic monetization.",
      "cites": [
-      1,
-      3
-     ]
-    }
-   ],
-   "numbers": [
-    {
-     "value": "$44B",
-     "label": "Treasury auction size"
-    },
-    {
-     "value": "5%",
-     "label": "10-year yield"
-    },
-    {
-     "value": "1.5%",
-     "label": "Nasdaq plunge"
-    },
-    {
-     "value": "600",
-     "label": "Dow point drop"
-    }
-   ],
-   "context": "Rising bond yields increase borrowing costs, triggering equity selloffs across technology sectors.",
-   "before": "US stock indices fall as a weak $44 billion Treasury auction pushes the 10-year yield above 5 percent.",
-   "watch_next": "US Department of the Treasury holds its next scheduled debt auction.",
-   "timeline": [
-    {
-     "date": "30 Dec",
-     "text": "US stock market falls for third straight session; Dow drops below 50,000.",
-     "cites": [
-      3
+      1
      ]
     }
    ],
@@ -2085,99 +2069,185 @@
    "perspectives": [],
    "terms": [
     {
-     "term": "Treasury auction",
-     "meaning": "The US government sale of debt securities to fund operations."
+     "term": "Pay-per-click",
+     "meaning": "Advertising model where advertisers pay a fee each time a user clicks their ad."
     }
    ],
    "opinion_cites": [],
-   "trend": "rising",
+   "trend": "new",
    "why": {
-    "ceo": "Macroeconomic tightening reduces digital ad budgets across search ads syndicated through Yahoo and Bing. Protect cash reserves against prolonged market volatility.",
-    "sales": "Clients freeze campaign budgets during market downturns. Shorten sales cycles and offer flexible terms for search ads syndicated through Yahoo and Bing.",
-    "cfo": "A 5 percent 10-year yield raises debt financing costs. Audit all operating expenses and cash conversion cycles across all entities."
+    "ceo": "Google Zero alters search engine result pages and pay-per-click economics. Audit search syndication terms with Yahoo and Bing today.",
+    "sales": "Explain Google Zero mechanics to search advertisers before campaign renewals begin.",
+    "cfo": "Quantify potential yield shifts in search ads syndicated through Yahoo and Bing."
    },
-   "topic": "Markets",
-   "iab": "Business and Finance",
-   "importance": 75,
+   "topic": "Ad tech",
+   "iab": "Advertising",
+   "importance": 65,
+   "relevance": {
+    "ceo": 70,
+    "sales": 75,
+    "cfo": 60
+   },
+   "novelty": 100,
+   "day": 1,
+   "new_today": null,
+   "consensus": "consistent",
+   "consensus_note": null,
+   "entities": [
+    "Google"
+   ],
+   "sentiment": "mixed",
+   "so_what": {
+    "ceo": "Protect search ads syndicated through Yahoo and Bing against Google Zero search changes.",
+    "sales": "Brief advertisers on how Google Zero impacts pay-per-click pricing and campaign yields.",
+    "cfo": "Model potential yield fluctuations in search syndication revenue."
+   },
+   "ask_team": {
+    "ceo": "How does Google Zero alter our search syndication economics with Yahoo and Bing?",
+    "sales": "What objections do search advertisers raise regarding Google Zero changes?",
+    "cfo": "What revenue variance do we model for search ads syndicated through Yahoo and Bing under Google Zero?"
+   },
+   "outlet_count": 2,
+   "article_count": 2,
+   "sources": [
+    {
+     "outlet": "rswebsols",
+     "title": "Google Zero Insights, The Future of Pay-Per-Click Advertising",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNV1dfTXdkX2s4WktlbnpIaWV4UTRsLWt1S0VoMTh0OXYtTEZnTHcwYzlEYW1VN1hHdTVfVVpSZzhZdXJoMGhWVGJBNGZsSVQ5dnRCU3dUMk45M25oVXNZcmVMT3VCN2FIN3JzN0dTcHNKUkE0N0VoV0U4aFFra2lkalJNdkRSOUQzQUE?oc=5",
+     "published": "2026-12-31T13:00:00.000Z"
+    },
+    {
+     "outlet": "PPC Land",
+     "title": "Google Zero",
+     "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE5LSGdHZldqSjA2RnJ0V2hOY3dLY3BMRVZybHlEME1WOU9QU0xrLWozUV9ZZkJYSWNNel9XWHJ2REUtT1U?oc=5",
+     "published": "2026-12-30T21:52:47.000Z"
+    }
+   ],
+   "is_bubble_candidate": false
+  },
+  {
+   "id": "s-2027-01-01-c279",
+   "headline": "Hackers steal customer contact and billing records in Zoho data breach on 31 Dec 2026",
+   "one_liner": "Hackers steal customer contact and billing records in a Zoho data breach on 31 Dec 2026.",
+   "tldr": "Hackers steal customer contact and billing records in a Zoho data breach on 31 Dec 2026.",
+   "dek": "Unauthorized actors breach Zoho systems to steal customer contact and billing data. Legal experts assess corporate liabilities under the DPDP Act.",
+   "what_happened": [
+    {
+     "text": "Hackers steal customer contact and billing records in a Zoho data breach on 31 Dec 2026.",
+     "cites": [
+      1
+     ]
+    },
+    {
+     "text": "Legal analysts evaluate Zoho corporate liability under the DPDP Act on 31 Dec 2026.",
+     "cites": [
+      1
+     ]
+    }
+   ],
+   "bullets": [
+    {
+     "text": "Hackers steal customer contact and billing records in a Zoho data breach on 31 Dec 2026.",
+     "cites": [
+      1
+     ]
+    },
+    {
+     "text": "Legal analysts evaluate Zoho corporate liability under the DPDP Act on 31 Dec 2026.",
+     "cites": [
+      1
+     ]
+    }
+   ],
+   "numbers": [],
+   "context": "Enterprise software vendors process sensitive advertiser and publisher data, exposing platforms to regulatory penalties and operational liabilities following security incidents.",
+   "before": null,
+   "watch_next": "Zoho regulatory disclosure filings under the DPDP Act in January 2027.",
+   "timeline": [
+    {
+     "date": "31 Dec 2026",
+     "text": "Hackers steal customer records in Zoho data breach and legal experts review DPDP Act liabilities.",
+     "cites": [
+      1,
+      2
+     ]
+    }
+   ],
+   "sides": [],
+   "perspectives": [],
+   "terms": [
+    {
+     "term": "DPDP Act",
+     "meaning": "Digital Personal Data Protection Act governing data privacy and breach penalties."
+    }
+   ],
+   "opinion_cites": [],
+   "trend": "new",
+   "why": {
+    "ceo": "Data breaches at enterprise platforms trigger strict regulatory penalties under privacy laws. Audit all third-party vendor integrations in programmatic ad tech today.",
+    "sales": "Confirm platform data security protocols directly with enterprise clients.",
+    "cfo": "Review vendor indemnification terms to limit liability from third-party security failures."
+   },
+   "topic": "Privacy",
+   "iab": "Law, Gov & Politics",
+   "importance": 70,
    "relevance": {
     "ceo": 70,
     "sales": 50,
-    "cfo": 85
+    "cfo": 80
    },
-   "novelty": 65,
-   "day": 2,
-   "new_today": "US equities extend losses into a third session as the Dow drops below 50,000.",
+   "novelty": 100,
+   "day": 1,
+   "new_today": null,
    "consensus": "consistent",
-   "consensus_note": "Financial outlets report broad market declines linked to bond yields.",
+   "consensus_note": null,
    "entities": [
-    "Nasdaq",
-    "Dow",
-    "NDTV Profit",
-    "24/7 Wall St.",
-    "Kalkine"
+    "Zoho"
    ],
    "sentiment": "negative",
    "so_what": {
-    "ceo": "Search ads syndicated through Yahoo and Bing: macroeconomic downturns constrain enterprise ad spending.",
-    "sales": "Advertisers tighten quarterly budgets as borrowing costs rise and equity markets drop.",
-    "cfo": "Higher discount rates and falling equity valuations increase cost of capital."
+    "ceo": "Review vendor data security compliance across all publisher network and programmatic ad tech operations.",
+    "sales": "Assure enterprise clients of Media.net data isolation and security standards.",
+    "cfo": "Audit third-party vendor contracts for data breach indemnity clauses."
    },
    "ask_team": {
-    "ceo": "How do rising 10-year yields impact our search ads syndicated through Yahoo and Bing volume?",
-    "sales": "Are agency clients trimming Q1 ad spend due to stock market declines?",
-    "cfo": "What is our current exposure to floating-rate debt given 5 percent yields?"
+    "ceo": "What third-party vendor dependencies do we maintain in programmatic ad tech with similar risk profiles to Zoho?",
+    "sales": "Did any advertisers or publishers ask about data security following the Zoho breach?",
+    "cfo": "What maximum financial liabilities do our vendor contracts establish for data breaches?"
    },
-   "outlet_count": 5,
-   "article_count": 9,
+   "outlet_count": 2,
+   "article_count": 2,
    "sources": [
     {
-     "outlet": "NDTV Profit",
-     "title": "Three Reasons Why US Stock Market Is Crashing: Nasdaq Plunges 1.5%, Dow Down 600 Points",
-     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNMUN6YURkZHZrVnpXcFBpR3lqb3JNT3Nyc0FMQkN2cjQwUWV3YzZPV2kza2d4dTFlZHREWUFOWDhheWJ6aTlNR1pCNTJGcWdoNWpyUU5CZlY2dW1Zd0VpT3kwcmRkbGJzMFBvbElZVWxNSW55VmVWeXU3aEJVdE9QbGRKdVhMNG9nVXN4eUpwSDNsQVRaY3pEY3VhaldUcGY0VkdrOXAtcmYwbHpQeDBVT2NkQkhwMHBpVzdENU9memtvaERYanBJ0gHPAUFVX3lxTE4xUDBqNXhIejRIeklhc1VDSVV3a2dnclp3ZzlOWVZhY1Vodl9PVHFUejdCbmtuaDc5TlB4Qnp4ZEwxVnVDX2l0U0dfblR5Z0tCdHJ4WlNDV0xsLXdoU19sZWxhYXhlUWQ0TE85TnhHYWFGODFUV3hkY3p6eWI0cmlPWUVkdkpYN3NWYjc2UDVrSUJfcFdmRWliODB2NU5UblctdzJlZVN2ZFpoRFVXMWVPR0J6ay1DTy1PUFNYcUFYOE10ZWpmNHFlSVlkNHFzdw?oc=5",
-     "published": "2026-12-31T16:42:17.000Z"
+     "outlet": "Legal Maestros",
+     "title": "Zoho Data Breach 2026: Hackers Steal Customer Contact & Billing Records | What Legal Liability Does a Company Face Under DPDP Act?",
+     "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxNOFBRUGZaMjR4Q3VxcFBQN0dMOGtNeEtaM21EdlcxSS1mZTk2R0pialFMZFZKTEEzOTlnMS1XTW5jYl8tVFBGeV9MNUw2SzBjXzB5Zm1YRHN2UHp4VzVJZGNVNlhMNDNqOEVKVUpPaGltLVNFamdXQUlaeXdVblR6NDJ3UzZZQlNMcDRDZnFPN1BBMXN0R0RSSXF5VFBldEQ2RXFacGhQWElmMVVGVWlHR1I1aV9JZHJrQVE0T25qcmU0dTdiOU1oaUJfOUhsQVNVdzRNbE1EYkRnckRicE1zMXFpQ0taYmREcFQtSkRfbWhQYXZEZ0U0VFdPQ1lBY0c3b3ZBamlmTTRPRlNjVGdGWE5EM1VXbnYwNHZ2LVhn?oc=5",
+     "published": "2026-12-31T17:55:45.000Z"
     },
     {
-     "outlet": "24/7 Wall St.",
-     "title": "Stock Market Today: Dow, S&P 500, and Nasdaq in Focus This Morning",
-     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNMWNLZmxHOGRBZ21COFhJZTN0S1poY2dzaDBxNEJfb0VoNWhabHhhQWlJWGdkR2JpUXdJYWFtRU4xN0tPVXo0QmgyUEhMd2tia3J5V2JTZ0J6amhqcUdoblFHcmE1M0hQUE9uRGlWejJKSmpMbXRGTExXLXB5V1Y1T1l5b3YwMEI1YTRPNkkyS2ZWMGtqbU9vbHI2ODU0aTF0bTA2WUhRakVCT2V3?oc=5",
-     "published": "2026-12-31T15:02:00.000Z"
-    },
-    {
-     "outlet": "재경일보",
-     "title": "U.S. stock market falls for third straight session; Dow drops below 50,000",
-     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5jTEhfR3dwUFE1T0FZNWR3MWNRSzRlbE4yT1k3QWhrdWpvQ2JoU0dHWHR1SHg1V3VNTG15LW9Gci1kZS16MktBT1pBLWM5MHdmc3RFQVdkUzNTS1BoenZMYjVn?oc=5",
-     "published": "2026-12-30T23:20:00.000Z"
-    },
-    {
-     "outlet": "Nasdaq",
-     "title": "Stock Market Today, Dec. 30: IonQ Rises, Defying the Broader Market's Decline",
-     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQSHRUTXRnUy1xWXAtazBrRFFCblpBRHNCLVBqd1lCdVR3dUsxMDlIMi1JZDNocjNJTEhGS0FFYlJGOHBsUVM2ZFhacHVhV2N5ZzlINWh6MTdrd0JrMzRtemVLM1NYUEF5eHlsMDBhcVdkbzE2THEyenBKR0N1Z1JWRnZOSzlWOHN0UnZid21uOE14anpsRWVxeE41YmM1VkpYS1E?oc=5",
-     "published": "2026-12-30T22:12:00.000Z"
-    },
-    {
-     "outlet": "kalkine.com",
-     "title": "KLA (NASDAQ:KLAC) Stock Slips Premarket as Futures Fall After Tech-Led Decline",
-     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOd3RDT3ktbEdiZzRrMC1rZDIzN3A0bVk3NDg4aVdEa2ZtaF9BRFZ3V2NTYW1ka1NwX3lKZnc4c1FxOHVhTy1SeWE5eXNGSFBMbDVoUWRfVXVwSjAzQnoxT3RWaDdoT1NaUjhIcWVZT1pmUVctRlNkZnZsVnlmdTZVdU8xbkVqTU1fVk8wSnFweS02UVVRUDlwS3kxRVFUQzhoYnlOdTJfZjFrYzdqLW84UA?oc=5",
-     "published": "2026-12-31T14:40:00.000Z"
+     "outlet": "KarloBag.eu",
+     "title": "Zoho Data Breach: Customer Records Stolen in Attack",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNR2lPazdoWWtQZzNnMWR2dmJRbm5tQktJaG9wMmFyY1FyaXhtX2tjQnhFY3R4b2dUc0xLTnBIMWVzMTdCb1FndXB6ZzdpXzRhV3hZYll1bUdEdVV2cW1CM0tOemVYaF9CTmhydWFLeDFuTXhmU2M5eGpHSkZhSEsyb0VtQktrUzl0YUdLUTVaTkNWaGtCM3Z0TzZXODlFS3NZWjBwQ1l1SDlEcW1HR0ZuREdYLUd0Z19hMFB6bS1R?oc=5",
+     "published": "2026-12-31T02:56:34.000Z"
     }
    ],
    "is_bubble_candidate": false
   },
   {
    "id": "s-2027-01-01-c95",
-   "headline": "AppLovin stock slips on rate fears and growth concerns as Criteo clears US move",
-   "one_liner": "AppLovin stock slips on 31 Dec 2026 due to rate fears and growth concerns.",
-   "tldr": "AppLovin stock slips on 31 Dec 2026 due to rate fears and growth concerns.",
-   "dek": "AppLovin stock falls on interest rate fears and growth concerns. Criteo shareholders clear a move to the US.",
+   "headline": "AppLovin stock slips on rate fears and growth concerns as Criteo clears US move on 31 Dec 2026",
+   "one_liner": "AppLovin stock slips on rate fears and growth concerns while Criteo clears US move on 31 Dec 2026.",
+   "tldr": "AppLovin stock slips on rate fears and growth concerns while Criteo clears US move on 31 Dec 2026.",
+   "dek": "AppLovin shares decline due to macroeconomic interest rate fears and growth worries. Criteo shareholders approve a corporate US relocation plan.",
    "what_happened": [
     {
-     "text": "AppLovin stock slips on 31 Dec 2026 amid rate fears and growth concerns.",
+     "text": "AppLovin stock slips on 31 Dec 2026 due to interest rate fears and growth concerns.",
      "cites": [
       1
      ]
     },
     {
-     "text": "Criteo shareholders clear a US move on 31 Dec 2026.",
+     "text": "Criteo shareholders clear a corporate move to the United States on 31 Dec 2026.",
      "cites": [
       2
      ]
@@ -2185,37 +2255,35 @@
    ],
    "bullets": [
     {
-     "text": "AppLovin stock slips on 31 Dec 2026 amid rate fears and growth concerns.",
+     "text": "AppLovin stock slips on 31 Dec 2026 due to interest rate fears and growth concerns.",
      "cites": [
       1
      ]
     },
     {
-     "text": "Criteo shareholders clear a US move on 31 Dec 2026.",
+     "text": "Criteo shareholders clear a corporate move to the United States on 31 Dec 2026.",
      "cites": [
       2
      ]
     }
    ],
    "numbers": [],
-   "context": "AppLovin operates in ad tech and mobile monetization, while Criteo runs a commerce media platform.",
-   "before": null,
-   "watch_next": "AppLovin reports its next quarterly earnings release in early 2027.",
+   "context": "Public ad-tech valuations fluctuate in response to macroeconomic interest rate projections and corporate restructuring initiatives across programmatic markets.",
+   "before": "AppLovin stock slipped on 31 Dec 2026 due to rate fears and growth concerns.",
+   "watch_next": "Criteo SEC filings regarding its US market listing transition in Q1 2027.",
    "timeline": [
     {
-     "date": "30 Dec 2026",
-     "text": "Yahoo Finance reports on AppLovin stock ad business reset.",
-     "cites": [
-      4
-     ]
-    },
-    {
      "date": "31 Dec 2026",
-     "text": "AppLovin stock slips while Criteo shareholders clear US move.",
+     "text": "AppLovin stock declines on rate and growth fears, and Criteo shareholders clear US move.",
      "cites": [
       1,
       2
      ]
+    },
+    {
+     "date": "1 Jan",
+     "text": "AppLovin stock slips on 31 Dec 2026 due to rate fears and growth concerns.",
+     "cites": []
     }
    ],
    "sides": [],
@@ -2224,46 +2292,46 @@
    "opinion_cites": [],
    "trend": "rising",
    "why": {
-    "ceo": "AppLovin's valuation drop pressures programmatic ad tech pricing across the market. Audit our platform monetization margins against shifting competitor valuations now.",
-    "sales": "Publisher partners evaluate alternative ad networks when major players face growth concerns. Reassure key publisher accounts on our network stability.",
-    "cfo": "Macro rate fears compress ad tech multiples. Stress-test our cash reserves and working capital models."
+    "ceo": "Public ad-tech valuations shift with interest rates and competitor restructuring. Reassess valuation benchmarks for programmatic ad tech acquisition targets today.",
+    "sales": "Reassure publisher network partners that public stock volatility does not impact our operational commitments.",
+    "cfo": "Incorporate public ad-tech multiple compression into our cash flow models and funding costs."
    },
    "topic": "Competitors",
    "iab": "Business and Finance",
-   "importance": 75,
+   "importance": 60,
    "relevance": {
-    "ceo": 70,
-    "sales": 65,
-    "cfo": 80
+    "ceo": 65,
+    "sales": 50,
+    "cfo": 60
    },
    "novelty": 100,
    "day": 1,
    "new_today": null,
    "consensus": "consistent",
-   "consensus_note": "Sources agree on stock movement and shareholder vote.",
+   "consensus_note": null,
    "entities": [
     "AppLovin",
     "Criteo"
    ],
-   "sentiment": "negative",
+   "sentiment": "mixed",
    "so_what": {
-    "ceo": "AppLovin's valuation shifts affect programmatic ad tech sentiment.",
-    "sales": "Publisher clients watch AppLovin pricing changes.",
-    "cfo": "Interest rate fears impact ad tech sector valuations."
+    "ceo": "Monitor programmatic ad-tech market valuations and competitor restructuring plans for M&A opportunities.",
+    "sales": "Maintain deal momentum across publisher network accounts despite public market volatility.",
+    "cfo": "Evaluate cost of capital impacts on programmatic ad-tech valuations and M&A pricing."
    },
    "ask_team": {
-    "ceo": "How does AppLovin's current valuation shift impact our programmatic ad tech positioning?",
-    "sales": "Are publisher clients raising questions about ad network stability following AppLovin's stock drop?",
-    "cfo": "What is our exposure to rate-driven multiple compression in programmatic ad tech?"
+    "ceo": "How does Criteo's US relocation alter competitive dynamics in programmatic ad tech?",
+    "sales": "Did public market stock movements trigger budget hesitation among our programmatic clients?",
+    "cfo": "What valuation multiples do public ad-tech peers command following recent rate revisions?"
    },
-   "outlet_count": 4,
-   "article_count": 4,
+   "outlet_count": 3,
+   "article_count": 3,
    "sources": [
     {
      "outlet": "StreetInsider",
      "title": "AppLovin stock slips on rate fears and growth concern",
      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQUVQ2aW1VRTV0Wk5xSnNKMGZBaWVWX2hCWEVyaGpWSlJ2N2xoQWNvajlEaC1vMmhCRG9OcGFKZGlRMkFVTDZpN2ZGeXZsZk5mQWFRUjNLWlFNY19iS2ZuMVh2X3pQYl9pSENCMEZTUzU4NEg2XzJGQ3dpQUJSanpPYWFjNWxJemNoUk1rZWRYbEY1UXhCX0ZMYnZROUJKNGp3NFFXSlduMEM4c0E?oc=5",
-     "published": "2026-12-31T15:00:10.000Z"
+     "published": "2026-12-31T14:59:40.000Z"
     },
     {
      "outlet": "AD HOC NEWS",
@@ -2276,356 +2344,47 @@
      "title": "Why is Applovin stock sliding today?",
      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNSWdzbmtIVG1aUWtZcEQzV0pyWEk0eDE0RjFZbUo0dVlWQ0w1TDh0a2gxYWdhcDU1MDhCY2U5S3FJUnVsWHlrTUl6MUpBZHRRVjg2TjZ1aURfNHdTbFpNbGRFWnJjRkc5YVF4RFRNNDI0ZW9tX0RiS0lqWnllZnNMSWtJeGN1ZFdsRi03eTd4R3R3Q2o0R01scFM5ZmNnQQ?oc=5",
      "published": "2026-12-31T14:46:29.000Z"
-    },
-    {
-     "outlet": "Yahoo Finance",
-     "title": "What AppLovin Stock's Ad Business Reset Means For Shareholders",
-     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOU0FielpmZ2ZTVC1uZTVhUnpySG9DS0dDLWxEQjJMcUZrOGY4MGYtc0NHQk9zMGsyVXhaSVBtTHM4VnlZNUpEdWJjajR5bXhOY0cxdG41clc0aE5oODBxX0Z3ZlFObHJOWDdqaEVLWURFSzNYZU40NFJGNjNjbUVtc20tWGdkUUVadWJsZmljWW8tRkhUVHdINXh5d3NJR0E?oc=5",
-     "published": "2026-12-30T08:08:07.000Z"
     }
    ],
    "is_bubble_candidate": false
   },
   {
-   "id": "s-2027-01-01-c225",
-   "headline": "The Trade Desk falls 3.8% as Safari blocking risks cloud five-year growth outlook",
-   "one_liner": "The Trade Desk falls 3.8% on 30 Dec 2026 with an 84/100 GF Score.",
-   "tldr": "The Trade Desk falls 3.8% on 30 Dec 2026 with an 84/100 GF Score.",
-   "dek": "The Trade Desk falls 3.8% as Safari blocking risks cloud growth. Analysts debate whether the stock is overvalued or undervalued.",
+   "id": "s-2027-01-01-c611",
+   "headline": "Reserve Bank of India implements new banking regulations on 1 January 2027",
+   "one_liner": "Reserve Bank of India enforces new banking rules for customers and borrowers on 1 January 2027.",
+   "tldr": "Reserve Bank of India enforces new banking rules for customers and borrowers on 1 January 2027.",
+   "dek": "The Reserve Bank of India introduces revised regulations for bank customers and borrowers today. These changes alter compliance obligations across financial institutions.",
    "what_happened": [
     {
-     "text": "The Trade Desk falls 3.8% on 30 Dec 2026.",
-     "cites": [
-      3
-     ]
-    },
-    {
-     "text": "Simply Wall St warns The Trade Desk is 58% overvalued on 31 Dec 2026.",
+     "text": "Reserve Bank of India implements new banking regulations on 1 January 2027.",
      "cites": [
       1
-     ]
-    },
-    {
-     "text": "Yahoo Finance notes The Trade Desk stock sits 82% below its five-year peak on 31 Dec 2026.",
-     "cites": [
-      2
      ]
     }
    ],
    "bullets": [
     {
-     "text": "The Trade Desk falls 3.8% on 30 Dec 2026.",
-     "cites": [
-      3
-     ]
-    },
-    {
-     "text": "Simply Wall St warns The Trade Desk is 58% overvalued on 31 Dec 2026.",
+     "text": "Reserve Bank of India implements new banking regulations on 1 January 2027.",
      "cites": [
       1
-     ]
-    },
-    {
-     "text": "Yahoo Finance notes The Trade Desk stock sits 82% below its five-year peak on 31 Dec 2026.",
-     "cites": [
-      2
      ]
     }
    ],
    "numbers": [
     {
-     "value": "3.8%",
-     "label": "Stock drop"
-    },
-    {
-     "value": "58%",
-     "label": "Overvaluation risk"
-    },
-    {
-     "value": "82%",
-     "label": "Five-year fall"
-    },
-    {
-     "value": "84/100",
-     "label": "GF Score"
+     "value": "1 Jan 2027",
+     "label": "Effective date"
     }
    ],
-   "context": "The Trade Desk provides a demand-side platform in programmatic ad tech, facing cookie deprecation and browser tracking restrictions.",
-   "before": null,
-   "watch_next": "The Trade Desk reports Q4 earnings in February 2027.",
+   "context": "Reserve Bank of India updates operational guidelines periodically to govern retail banking and lending practices across domestic financial institutions.",
+   "before": "Bank customers and borrowers operated under previous Reserve Bank of India regulations through December 2026.",
+   "watch_next": "Review subsequent Reserve Bank of India circulars regarding compliance timelines.",
    "timeline": [
     {
-     "date": "30 Dec 2026",
-     "text": "The Trade Desk falls 3.8% to an 84/100 GF Score.",
+     "date": "1 Jan 2027",
+     "text": "Reserve Bank of India enforces new regulations for bank customers and borrowers.",
      "cites": [
-      3
-     ]
-    },
-    {
-     "date": "31 Dec 2026",
-     "text": "Analysts publish conflicting valuation reports on Trade Desk shares.",
-     "cites": [
-      1,
-      2
-     ]
-    }
-   ],
-   "sides": [
-    {
-     "cite": 1,
-     "claim": "The Trade Desk is 58% overvalued due to Safari blocking risks."
-    },
-    {
-     "cite": 2,
-     "claim": "The Trade Desk is undervalued following its 82% five-year fall."
-    }
-   ],
-   "perspectives": [
-    {
-     "stance": "against",
-     "who": "Simply Wall St",
-     "text": "The Trade Desk is 58% overvalued as Safari blocking risks cloud growth.",
-     "cite": 1
-    },
-    {
-     "stance": "for",
-     "who": "Yahoo Finance",
-     "text": "The Trade Desk stock may be undervalued on its 82% five-year fall.",
-     "cite": 2
-    }
-   ],
-   "terms": [
-    {
-     "term": "Demand-side platform",
-     "meaning": "Software that lets buyers purchase digital ad inventory automatically."
-    }
-   ],
-   "opinion_cites": [
-    1,
-    2
-   ],
-   "trend": "rising",
-   "why": {
-    "ceo": "Browser tracking restrictions on demand-side platforms threaten open web monetization. Audit our contextual display ads resilience against Safari blocking today.",
-    "sales": "Advertisers shift budgets when DSP tracking faces browser restrictions. Pitch our contextual targeting as a cookie-free alternative to agencies.",
-    "cfo": "Valuation compression in demand-side platforms affects sector-wide funding costs. Review our cash allocation for programmatic ad tech development."
-   },
-   "topic": "Competitors",
-   "iab": "Business and Finance",
-   "importance": 75,
-   "relevance": {
-    "ceo": 80,
-    "sales": 70,
-    "cfo": 80
-   },
-   "novelty": 100,
-   "day": 1,
-   "new_today": null,
-   "consensus": "contested",
-   "consensus_note": "Analysts disagree on whether Trade Desk is overvalued or undervalued.",
-   "entities": [
-    "The Trade Desk"
-   ],
-   "sentiment": "negative",
-   "so_what": {
-    "ceo": "The Trade Desk's valuation impacts programmatic ad tech sentiment.",
-    "sales": "Advertisers navigate Safari tracking limits on demand-side platforms.",
-    "cfo": "Browser privacy changes alter programmatic ad tech margins."
-   },
-   "ask_team": {
-    "ceo": "How do Safari blocking risks alter our strategy in contextual display ads?",
-    "sales": "Are agency clients shifting budgets away from DSPs toward contextual display ads?",
-    "cfo": "What financial impact do browser tracking limitations have on our programmatic ad tech margins?"
-   },
-   "outlet_count": 3,
-   "article_count": 4,
-   "sources": [
-    {
-     "outlet": "Simply Wall St",
-     "title": "Trade Desk (TTD) Could Be 58% Overvalued As Safari Blocking Risks Cloud Growth",
-     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQUHl1UXpWcU1DOU0tenN1bjRzSFZ0N201S1pHeTQyeUJzUWNOVFEwT2RmSDBhQVhTY3VnT0lxZ25tVnZ4Tzlvak80UTB1eHVNdnVJNDNCdmZhVXR5aGZjbmsyNHdXU0M5aUgxZy0yQk9YSlJkeTJmR0ZiRmVPdl9OWjhBeGxtVGpnaW1RLUVxaUJ4VHlyazlIeFlQZTB1eWktUGwwNVVoRC1nZzlPZGgxMmhYajFwTlhhNEpTTDdZMlhnU1XSAcgBQVVfeXFMTVFpZzlsR1RWLWZESUllemdkQk8wb0kzNTMtclFscV9JNzlmQlMxOF9hQjZaU0FjU0N5WW9reFg5YWtQOEljVGZtMTFxSDA0YmtJcy11allCVTN6alZUOFJaRUN5WXhPa1p0bkVvMTFtZ0x1bTBqN0w3MGpGUUhXTktkV1hVWEY3dlYtVVZ6V1Y2eDNyQW1Lcy15MlNLX2pwVzZWdTluc2RIQ09rQ2RyR1RuLVR5M19tMG9HdjhtdWh1ZVBYQmh5VnU?oc=5",
-     "published": "2026-12-31T19:11:35.000Z"
-    },
-    {
-     "outlet": "Yahoo Finance",
-     "title": "Trade Desk (TTD) Stock May Be Undervalued On Its 82% Five Year Fall",
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNdWl6T1dXeU9SNGpJVTZQRXAwX3RidVVzaE9nT05ybmdKWnRNejU1MVNnMUlaQ0pWazhjbkFOaWI0c3ZtUWI4NThzczVnSDAzTWtjcFphSVBrRXpGSE5qMGlYbUVPa0g0c1QyVzVWS28yS0M3c1IxVVN0SmViZzUxUmE1aVF2UE96ZTlxNllHWnB2ams?oc=5",
-     "published": "2026-12-31T10:08:02.000Z"
-    },
-    {
-     "outlet": "GuruFocus",
-     "title": "The Trade Desk (TTD) Falls 3.8%, GF Score 84/100",
-     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPbDhZVk1oM1I5MUVFbG10YzhIOE1yb010SGhCWWpUVVM0dUpIbWY3RGhBUGc2LVdhZnp2SkxzdlVFa3VudmhKYml4TFl1SUIxMi1BNGlmTDFSZTRoWGFlZDdYZDBTQ09RQzhTa0lydUxsd2R3TG5PbWJyZFZ4MXZjTHQ2Q19lMERY?oc=5",
-     "published": "2026-12-30T22:52:47.000Z"
-    }
-   ],
-   "is_bubble_candidate": false
-  },
-  {
-   "id": "s-2027-01-01-c228",
-   "headline": "Freedom Broker initiates coverage on Magnite with a new price target",
-   "one_liner": "Freedom Broker initiates coverage on Magnite on 31 Dec 2026.",
-   "tldr": "Freedom Broker initiates coverage on Magnite on 31 Dec 2026.",
-   "dek": "Freedom Broker initiates coverage on Magnite with a new price target. The supply-side platform expands its analyst tracking.",
-   "what_happened": [
-    {
-     "text": "Freedom Broker initiates coverage on Magnite on 31 Dec 2026 with a new price target.",
-     "cites": [
-      1,
-      2
-     ]
-    }
-   ],
-   "bullets": [
-    {
-     "text": "Freedom Broker initiates coverage on Magnite on 31 Dec 2026 with a new price target.",
-     "cites": [
-      1,
-      2
-     ]
-    }
-   ],
-   "numbers": [],
-   "context": "Magnite operates as a supply-side platform in programmatic ad tech, helping publishers sell video and display inventory.",
-   "before": null,
-   "watch_next": "Magnite releases its next financial results in February 2027.",
-   "timeline": [
-    {
-     "date": "31 Dec 2026",
-     "text": "Freedom Broker initiates coverage on Magnite with a price target.",
-     "cites": [
-      1,
-      2
-     ]
-    }
-   ],
-   "sides": [],
-   "perspectives": [
-    {
-     "stance": "nuanced",
-     "who": "Freedom Broker",
-     "text": "Initiates coverage on Magnite with a new price target.",
-     "cite": 1
-    }
-   ],
-   "terms": [
-    {
-     "term": "Supply-side platform",
-     "meaning": "Software that helps publishers manage and sell ad inventory."
-    }
-   ],
-   "opinion_cites": [],
-   "trend": "new",
-   "why": {
-    "ceo": "New analyst coverage on supply-side platforms highlights investor interest in publisher monetization. Benchmark our publisher network offerings against Magnite.",
-    "sales": "Publishers evaluate SSP performance when selecting monetization partners. Use Magnite's coverage to discuss publisher network yields with prospects.",
-    "cfo": "Analyst coverage changes capital market access for ad tech peers. Monitor equity valuations across the publisher network sector."
-   },
-   "topic": "Ad tech",
-   "iab": "Business and Finance",
-   "importance": 60,
-   "relevance": {
-    "ceo": 60,
-    "sales": 50,
-    "cfo": 70
-   },
-   "novelty": 100,
-   "day": 1,
-   "new_today": null,
-   "consensus": "consistent",
-   "consensus_note": "Sources agree on the initiation of coverage by Freedom Broker.",
-   "entities": [
-    "Magnite",
-    "Freedom Broker"
-   ],
-   "sentiment": "neutral",
-   "so_what": {
-    "ceo": "Magnite's analyst coverage affects publisher network valuations in programmatic ad tech.",
-    "sales": "Publisher clients monitor supply-side platform valuations and deal terms.",
-    "cfo": "Analyst coverage influences equity access for programmatic ad tech firms."
-   },
-   "ask_team": {
-    "ceo": "Does Freedom Broker's initiation on Magnite signal wider interest in our publisher network?",
-    "sales": "Are publishers discussing Magnite's coverage in upcoming contract renewals?",
-    "cfo": "How does analyst coverage of supply-side platforms impact sector fundraising terms?"
-   },
-   "outlet_count": 2,
-   "article_count": 2,
-   "sources": [
-    {
-     "outlet": "MarketBeat",
-     "title": "Magnite (NASDAQ:MGNI) Now Covered by Analysts at Freedom Broker",
-     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPMGdhVDIxUHljYTZTZkhmZHY1aUxDN3pFRzJPcnNvcm1CZTBndFFzMUxGcUcxMWpXb2FjNmNYY1ZIVXp0c0N0Mkt2ZzZHV1hvcTNUbTBJUExoV2Z2eVZESWhmVTVfcnVTVDRma2dHWVRpam10czA2NXRrNDk1Ri1TZThPYUJIMlBsWFVhNjFfdUVyUVE3UWI4aHhSc205MlM4SUxQbzY2Q2xQbTBPOEJoZjFJa21sQ1BOY0MtMEl1azQ?oc=5",
-     "published": "2026-12-31T17:15:19.000Z"
-    },
-    {
-     "outlet": "Quantisnow",
-     "title": "Freedom Broker initiated coverage on Magnite with a new price target",
-     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPTm0xaEY1MmZLVHlYMVVqRmYtTVN3amtITDlTZTAtdmgwWFk1eURTWWVUYnQwbXA1SUpKY2pOQ05uTldERFNrWlcxYWVrc0l6bl9TbVQ1TkFlVWVoek1iMDliTGo0Z2ZyVm0yV0lKVmtwUGpwSUpkZ29HeWx6Mzl5dXdZalFlNnN4dk04cXVLZzUzbE8xSzZpWUctZmdSMVJ3RlE?oc=5",
-     "published": "2026-12-31T17:05:29.000Z"
-    }
-   ],
-   "is_bubble_candidate": false
-  },
-  {
-   "id": "s-2027-01-01-c254",
-   "headline": "Meta AI chief apologizes after using a slur at a private event",
-   "one_liner": "Meta AI chief apologizes on 30 Dec 2026 for using a slur at a private event.",
-   "tldr": "Meta AI chief apologizes on 30 Dec 2026 for using a slur at a private event.",
-   "dek": "Meta AI chief apologizes after using a slur at a private event. The executive backpedals following widespread criticism.",
-   "what_happened": [
-    {
-     "text": "Meta AI chief uses a slur at a private event on 30 Dec 2026.",
-     "cites": [
-      1,
-      3
-     ]
-    },
-    {
-     "text": "Meta AI chief apologizes for disparaging humans on 30 Dec 2026.",
-     "cites": [
-      2
-     ]
-    },
-    {
-     "text": "Meta AI chief backpedals after calling humans stupid on 30 Dec 2026.",
-     "cites": [
-      5
-     ]
-    }
-   ],
-   "bullets": [
-    {
-     "text": "Meta AI chief uses a slur at a private event on 30 Dec 2026.",
-     "cites": [
-      1,
-      3
-     ]
-    },
-    {
-     "text": "Meta AI chief apologizes for disparaging humans on 30 Dec 2026.",
-     "cites": [
-      2
-     ]
-    },
-    {
-     "text": "Meta AI chief backpedals after calling humans stupid on 30 Dec 2026.",
-     "cites": [
-      5
-     ]
-    }
-   ],
-   "numbers": [],
-   "context": "Meta builds large language models and artificial intelligence systems used in digital advertising.",
-   "before": null,
-   "watch_next": "Meta leadership addresses AI safety and workplace standards in 2027.",
-   "timeline": [
-    {
-     "date": "30 Dec 2026",
-     "text": "Meta AI chief uses a slur and subsequently apologizes.",
-     "cites": [
-      1,
-      2
+      1
      ]
     }
    ],
@@ -2635,69 +2394,57 @@
    "opinion_cites": [],
    "trend": "rising",
    "why": {
-    "ceo": "Platform governance controversies affect enterprise AI adoption and partner trust. Review our AI safety protocols for contextual ad targeting today.",
-    "sales": "Brand safety concerns rise when major AI executives court controversy. Reassure advertisers on our brand-safe contextual display ads.",
-    "cfo": "Reputational risks at platform monopolies can trigger regulatory reviews across ad tech. Monitor compliance costs for AI systems."
+    "ceo": "Regulatory updates from the Reserve Bank of India target retail banking customers and borrowers rather than contextual advertising or search syndication. Verify domestic banking partner operations.",
+    "sales": "Advertiser cash flows and agency spending patterns face no immediate disruption from these retail banking changes. Confirm billing continuity with Indian clients.",
+    "cfo": "Banking fee structures and domestic interest calculations adjust under the new rules. Audit local subsidiary accounts for compliance modifications."
    },
-   "topic": "Big Tech",
-   "iab": "Careers",
-   "importance": 30,
+   "topic": "Macro",
+   "iab": "Business and Finance",
+   "importance": 40,
    "relevance": {
     "ceo": 30,
-    "sales": 10,
-    "cfo": 10
+    "sales": 30,
+    "cfo": 40
    },
    "novelty": 100,
    "day": 1,
    "new_today": null,
    "consensus": "consistent",
-   "consensus_note": "Reports agree on the remarks and subsequent apology.",
+   "consensus_note": "Sources agree on the implementation date and scope of the new regulations.",
    "entities": [
-    "Meta"
+    "Reserve Bank of India"
    ],
-   "sentiment": "negative",
+   "sentiment": "neutral",
    "so_what": {
-    "ceo": "Meta's executive conduct impacts industry-wide AI partnerships and regulatory scrutiny.",
-    "sales": "Brand advertisers review AI safety guidelines for contextual display ads.",
-    "cfo": "Executive controversies at platform giants alter tech sector risk profiles."
+    "ceo": "No direct impact on search ads syndicated through Yahoo and Bing.",
+    "sales": "Client advertising budgets remain unaffected by these retail banking updates.",
+    "cfo": "Domestic cash management costs stay stable under the updated banking rules."
    },
    "ask_team": {
-    "ceo": "How do executive controversies at Meta affect our AI deployment strategy?",
-    "sales": "Are advertisers asking about brand safety and AI governance in contextual display ads?",
-    "cfo": "Do platform governance issues increase compliance costs for our ad tech operations?"
+    "ceo": "Does our Indian banking partner require any account updates under the new rules?",
+    "sales": "Do our regional agency clients report any billing delays from the regulatory shift?",
+    "cfo": "What operational changes do our local bank accounts need for compliance?"
    },
-   "outlet_count": 5,
-   "article_count": 5,
+   "outlet_count": 3,
+   "article_count": 3,
    "sources": [
     {
-     "outlet": "PPC Land",
-     "title": "Meta's AI chief called humans \"retards\". Then he apologized to them",
-     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQZU1Hai1MRXhKSkRpUnczZTlLTXhEWUN0anBWRG5YVVlfZk5PTU5taV9wdEpMWHo5QTEyMzdRNklGd0wyVkloRzQtbTlDUkVkM0k1ZkN0cVBvYjQ0ZnZQSTRwMU02QTYzUERPSldaenZtU1B2bWloa0llUllOQ0x1bDFtalY3Yk1m?oc=5",
-     "published": "2026-12-30T16:54:53.000Z"
+     "outlet": "India TV News",
+     "title": "RBI rules 2027: New rules from today for bank customers and borrowers",
+     "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQUi1hZDAzT1pMSElYS1JrTzlGZnFQamhDREQwdVE0MHBCTkJ1d2IyRExPZ2NZdEM5VVFqVW10X1pwNzE2WVZqQXdseHBRakVTR1V2c0M5RWtYQXV0VWU1WmlnU1VtT2dCZUVhYmZsc0dHZTJKUk94QTB3R1l3SHZOdEM1SEhaNk9mUTBibS1BbVN3a2hVRzgwQU1aUWJfNkRzTzU0TGNzRkY0eURUR0NlYUFmcWo0bzAzRmVJUW9oWEk1R2hKd0xKQ3FVRHZMaXRvTV9ZSklHcXZXSWEzMDYzR0M5MFVCanFUT0Zz0gHwAUFVX3lxTE5tNlU5NzNxa3EtbmdOMmZLNUllS1VBY2JOdk5Kd0Zfc2d6aElxdU1yY2poeEJhaGlsQ1hRaUowcFQ0TEZVcG9uMVZQSHJrSW9hZ2l0UTQwRzR2OXlRal9FbW56MURYTkxPV3dySGNHeTBDZzJweG1FWUNDU2FWTUdUQ2JiRVU4ZHR4WGpVbmJkNmJrRkhxV3lwTXREeDlqU25IdDhlc1ZaUGlnanNodmwtLW9rNmRGbFlJeDc2NXlSOHkwaEFDN29IY25wTHg1OElJUXRCTXB4aXFXS0txcWpGMGl3d1NmcUVFaDhoR1Q1Sg?oc=5",
+     "published": "2027-01-01T06:35:11.000Z"
     },
     {
-     "outlet": "CNN",
-     "title": "Meta AI chief apologizes for disparaging humans",
-     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPZ1kwNkhoX1U3MjJwRWNubzV3NEVzN05BZnNoRi1VY2JnLUM2TXRzUkJqQnFpQUxmVVpSTUJuZ1FkeHlIVUYtOUtaa0h0RkMxWUg0SXhCYWlVQ1dmY3ZDNl82aFNCd3pPSFIzMXQ2cWppWmgxMnNsb0FfNU5WVFlOa05UaWlUeGNCWmlNQkxSLUxXU0FqZG1GM1JsYUVMeEI5Y2U5emtaMGI4b013MnlUSHRjMmVlcnlfYkFXNUZR?oc=5",
-     "published": "2026-12-30T16:23:00.000Z"
+     "outlet": "The Hindu",
+     "title": "New RBI rules from January 1: Key changes for bank customers and borrowers",
+     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQazdGUHFvOWdWLU9zMTJsX0tKYVhKeU5nYmVtRlpaZHpGYUcxUFJVT0VGaklaVURiQTJpVjkzY0ZMaU9Ca1A1R3laX0gtb1FwN3kzSlhWekM5NmQxTDV4V3NCdVRSREktX1MzcWFWUWhURmUwMTQ4M3ZHMW1HTXc4bmtJeXBGdEYyMXQ5Ym5ndVg5SnVRcnNUaGVOVXJTWDFkNlk2Vm1ZbWUxdXdYMl85U3dzWDdhY1ByU3hfWTJicnN5andhaklwZS1ZeWFGZnlB0gHXAUFVX3lxTE9ScUZLdmJvMkg0WXN2NVVQY24xTzg1eXpZR1pCOHNHZ2l4NGxZcnRYWDh3aGJjY0pzbjU4TmVNeWdKZnNBT0llamdyOTg4ZUhBWkJxVHp1VGtiWGo2VXZqVHJpY2txOWhYLXRUd0t6Y194ZmVYYlZTVzNRbmF4RmdjQUpIVVQtdHpOWHlndnVib3ZINGRmSGtaTElxdzR1S3hENHVNNHZlR1MwdG5SVE55bmFWYkw5Tl9mNFkzRmpEUkhKa3pJeEM2VWxzMG05dkRCcGo2Rkdz?oc=5",
+     "published": "2027-01-01T00:30:00.000Z"
     },
     {
-     "outlet": "Irish Examiner",
-     "title": "Meta AI chief apologises for using a slur at a private event",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBsTy1KaElwSG5lSXhZWlFocWlMUXJXbnZJT2RlU1JsSEdsS3FwY3VoVUhmblpGUDhZZThZQmhhdmdXNGphWGMtMDJfeWstdk4tTVZJN1pIYkVRUUlMc3k3YkppejI?oc=5",
-     "published": "2026-12-30T16:07:00.000Z"
-    },
-    {
-     "outlet": "Bozeman Daily Chronicle",
-     "title": "Meta AI chief apologizes for using a slur at a private event",
-     "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxONWhrQzJxbmo0cmJ0cmUzd3hLcC1YcEZUTTZLVGg1R2JOcTFhbjNnODBVWG04bFdtUVF6QnBqdXNPYmlaZHhoVXcwT0tJcEo0WTFXQ0ZZeHBtaFRSLTVzX1FpMEo0R1JNemRwR3RLUlAzTk9WZTBvR2V3TksxTVgtQ0tIa0ItU0dpZEJZMGdQWDY0eUlZX3ZKUWhnZDRQWGYxVV9WOWowYnZsRUdOMVpYME5qdjQ5R1h3M0RMNEp3Q1pKZE03OV9SbGVVbU02b0t3NE9LZlE3eHd2and4ZkxXekdUTC1wclMtazZ6YXQyLTNocEZ1RkptMUJpZWhWektpbEJrYVh1VHNmdUdwWHc?oc=5",
-     "published": "2026-12-30T15:28:00.000Z"
-    },
-    {
-     "outlet": "Business Plus",
-     "title": "Meta’s AI chief back pedals after calling humans ‘stupid’",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9NZXQ0eVJUZEVwYVI0dWNtRUY4blZzdWUzT1VIT1J4TXRnc0VCMlVGWnViQWhCWm1jTDlkY2t4R3B2dTUzQ1dWSU42N1g1dVFic003Zm9JWE9IWXdlTHJZY2lLOENSSjM2TVE?oc=5",
-     "published": "2026-12-30T11:57:24.000Z"
+     "outlet": "Adda247",
+     "title": "RBI New Rules from 1 January 2027: Key Banking Changes",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQM1pCelFMcnRJRTRQWHB6ckFxTS1tOHR4dDdvWUNhWmhDaXRXWEZWamR4UDh3SV81MmZXZVhVOFA2ZW9uczZwYW9yMjFldW81dGdJekxpTDQ2OG95VG5BSmpaZ0d4UDJjdlBzZ0NKb0JxeXVpSEZPYW5vSkFreVNWVWtKQU1wUnVINWIwWVJERWJJM1E?oc=5",
+     "published": "2026-12-31T04:35:05.000Z"
     }
    ],
    "is_bubble_candidate": true
