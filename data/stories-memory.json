@@ -9832,21 +9832,21 @@
  },
  {
   "id": "s-2026-12-30-c756",
-  "headline": "US stock market ends 2026 with fourth straight loss as tech shares slide",
-  "tldr": "The US stock market ends 2026 with a fourth straight loss as tech shares slide.",
+  "headline": "US stock market ends 2026 with fourth straight loss as tech shares slide and oil surges",
+  "tldr": "US stock markets record a fourth straight loss on December 31, 2026, driven by tech declines.",
   "terms": [
    "stock_market",
    "market",
    "stock",
    "market_predictions",
-   "dow",
-   "nasdaq",
-   "coming",
    "oil_prices",
-   "market_open",
-   "open_eve",
-   "eve_voo",
-   "slide"
+   "investment",
+   "outlook",
+   "predictions",
+   "market_stock",
+   "market_analysis",
+   "investing_stock",
+   "market_make"
   ],
   "events": [
    {
@@ -9861,7 +9861,7 @@
    },
    {
     "date": "2 Jan",
-    "text": "US stock markets extended losses into a fourth consecutive session on 31 December 2026.",
+    "text": "Equities finished 2026 with four consecutive declines driven by rising yields, technology sell-offs, and geopolitical oil spikes.",
     "cites": []
    }
   ],
@@ -9876,7 +9876,7 @@
    },
    {
     "date": "2027-01-02",
-    "n": 9
+    "n": 7
    }
   ],
   "dates": [
@@ -11324,21 +11324,21 @@
  },
  {
   "id": "s-2027-01-01-c225",
-  "headline": "The Trade Desk falls 3.8% on 30 Dec 2026 as Safari tracking blocks cloud outlook",
-  "tldr": "The Trade Desk falls 3.8% on 30 Dec 2026 as Safari blocking risks cloud five-year growth outlook.",
+  "headline": "The Trade Desk faces valuation debate as Safari tracking blocks cloud five-year growth outlook.",
+  "tldr": "The Trade Desk trades amid analyst debates on growth limits from Safari ad blocking.",
   "terms": [
    "trade",
    "trade_desk",
-   "desk",
    "desk_ttd",
+   "desk",
    "ttd",
-   "ttd_stock",
+   "desk_stock",
+   "stock_ttd",
    "stock",
-   "undervalued",
    "stock_forecasts",
-   "quality",
-   "ttd_looks",
-   "looks_83%"
+   "ttd_stock",
+   "change",
+   "ttd_looks"
   ],
   "events": [
    {
@@ -11348,7 +11348,7 @@
    },
    {
     "date": "2 Jan",
-    "text": "Analyst evaluations split sharply regarding whether browser-level ad blocking makes the ad tech firm overvalued or undervalued.",
+    "text": "Analysts split sharply on whether browser-level ad blocking makes the ad tech firm overvalued or undervalued.",
     "cites": []
    }
   ],
@@ -11359,7 +11359,7 @@
    },
    {
     "date": "2027-01-02",
-    "n": 7
+    "n": 5
    }
   ],
   "dates": [
@@ -11519,26 +11519,31 @@
  },
  {
   "id": "s-2027-01-01-c61",
-  "headline": "Snap agrees to pay up to $500 million in US settlement over teen safety",
-  "tldr": "Snap agrees to a settlement of up to $500 million over teen safety on 31 December 2026.",
+  "headline": "Snap agrees to settle US teen safety investigations for up to $500 million",
+  "tldr": "Snap agrees to a settlement of up to $500 million in the US over allegations of addictive design and teen safety.",
   "terms": [
    "snap_agrees",
    "teen_safety",
-   "agrees",
-   "teen",
    "snap",
+   "teen",
+   "agrees",
    "settlement",
    "safety",
-   "agrees_settlement",
-   "settlement_states",
-   "states_teen",
-   "agrees_$350",
-   "$350_settlement"
+   "agrees_$337m",
+   "$337m_settlement",
+   "settlement_snapchat",
+   "snapchat_teen",
+   "agrees_$350"
   ],
   "events": [
    {
     "date": "1 Jan",
     "text": "Snap agrees to a settlement of up to $500 million over teen safety on 31 December 2026.",
+    "cites": []
+   },
+   {
+    "date": "2 Jan",
+    "text": "Snap finalizes financial terms to resolve multi-state investigations into platform design and teen safety.",
     "cites": []
    }
   ],
@@ -11546,13 +11551,18 @@
    {
     "date": "2027-01-01",
     "n": 5
+   },
+   {
+    "date": "2027-01-02",
+    "n": 2
    }
   ],
   "dates": [
-   "2027-01-01"
+   "2027-01-01",
+   "2027-01-02"
   ],
   "first_seen": "2027-01-01",
-  "last_seen": "2027-01-01"
+  "last_seen": "2027-01-02"
  },
  {
   "id": "s-2027-01-01-c503",
@@ -11631,18 +11641,18 @@
  {
   "id": "s-2027-01-01-c5",
   "headline": "TAM AdEx reports 18 percent growth for television personal accessories advertising, with jewellery leading",
-  "tldr": "TAM AdEx reports television personal accessories advertising grew 18 percent while digital insertions fell 2 percent.",
+  "tldr": "TAM AdEx reported TV personal accessories advertising grew 18 percent while digital insertions fell 2 percent.",
   "terms": [
    "personal_accessories",
    "accessories",
-   "personal",
-   "18%",
-   "tam",
-   "tam_adex",
-   "grows",
-   "jewellery",
-   "grows_across",
+   "leads",
    "leads_personal",
+   "personal",
+   "grows_across",
+   "tam",
+   "grows",
+   "across",
+   "jewellery_leads",
    "accessories_advertising",
    "advertising_grows"
   ],
@@ -11665,7 +11675,7 @@
    },
    {
     "date": "2027-01-02",
-    "n": 6
+    "n": 3
    }
   ],
   "dates": [
@@ -11955,8 +11965,8 @@
  },
  {
   "id": "s-2027-01-02-c264",
-  "headline": "Google Ads updates reporting tools to separate new brand searches from repeat queries",
-  "tldr": "Google Ads splits brand search reporting into new and repeat categories on 1 Jan 2027.",
+  "headline": "Google Ads splits reporting tools to separate new brand searches from repeat queries",
+  "tldr": "Google Ads updated reporting tools on 1 January 2027 to separate new brand searches from repeat queries.",
   "terms": [
    "ads_now",
    "now_separate",
@@ -11964,17 +11974,17 @@
    "repeat_brand",
    "brand_searches",
    "google_ads",
-   "searches",
    "separate",
    "repeat",
-   "now",
+   "searches",
    "brand",
-   "ads"
+   "now",
+   "google"
   ],
   "events": [
    {
     "date": "2 Jan",
-    "text": "Google Ads splits brand search reporting into new and repeat categories on 1 Jan 2027.",
+    "text": "Google Ads updated reporting tools on 1 January 2027 to separate new brand searches from repeat queries.",
     "cites": []
    }
   ],
@@ -12066,12 +12076,12 @@
  },
  {
   "id": "s-2027-01-02-c256",
-  "headline": "Criteo submits Nasdaq delisting notice on 31 Dec 2026 for ordinary shares",
-  "tldr": "Criteo S.A. submits a Nasdaq delisting notice for ordinary shares via Form 25 on 31 Dec 2026.",
+  "headline": "Criteo submits Nasdaq delisting notice via Form 25 on 31 Dec 2026 for ordinary shares.",
+  "tldr": "Criteo S.A. submits a Nasdaq delisting notice for ordinary shares on 31 Dec 2026.",
   "terms": [
    "ordinary_shares",
-   "ordinary",
    "criteo",
+   "ordinary",
    "shares",
    "criteo_files",
    "files_voluntarily",
@@ -12085,7 +12095,7 @@
   "events": [
    {
     "date": "2 Jan",
-    "text": "Criteo S.A. submits a Nasdaq delisting notice for ordinary shares via Form 25 on 31 Dec 2026.",
+    "text": "Criteo S.A. submits a Nasdaq delisting notice for ordinary shares on 31 Dec 2026.",
     "cites": []
    }
   ],
@@ -12130,6 +12140,376 @@
    {
     "date": "2027-01-02",
     "n": 2
+   }
+  ],
+  "dates": [
+   "2027-01-02"
+  ],
+  "first_seen": "2027-01-02",
+  "last_seen": "2027-01-02"
+ },
+ {
+  "id": "s-2027-01-02-c536",
+  "headline": "Federal Reserve officials signal more rate hikes as traders price three increases by mid-year",
+  "tldr": "Federal Reserve officials signal rate hikes as traders price three increases by June 2027.",
+  "terms": [
+   "minutes",
+   "rate_hikes",
+   "fed_minutes",
+   "almost_all",
+   "all_officials",
+   "minutes_show",
+   "hikes",
+   "fed",
+   "almost",
+   "officials",
+   "rate",
+   "show"
+  ],
+  "events": [
+   {
+    "date": "2 Jan",
+    "text": "Federal Reserve officials signal rate hikes as traders price three increases by June 2027.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2027-01-02",
+    "n": 7
+   }
+  ],
+  "dates": [
+   "2027-01-02"
+  ],
+  "first_seen": "2027-01-02",
+  "last_seen": "2027-01-02"
+ },
+ {
+  "id": "s-2027-01-02-c289",
+  "headline": "United States and Israel strike Iran, pushing Bitcoin price down to $47,000",
+  "tldr": "United States and Israel strike Iran, and Bitcoin falls to $47,000 on January 2, 2027.",
+  "terms": [
+   "israel",
+   "iran",
+   "israel_strike",
+   "strike_iran",
+   "sirens_sound",
+   "israel_attack",
+   "attack_iran",
+   "strike",
+   "sirens",
+   "sound",
+   "attack",
+   "sound_kuwait"
+  ],
+  "events": [
+   {
+    "date": "2 Jan",
+    "text": "United States and Israel strike Iran, and Bitcoin falls to $47,000 on January 2, 2027.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2027-01-02",
+    "n": 2
+   }
+  ],
+  "dates": [
+   "2027-01-02"
+  ],
+  "first_seen": "2027-01-02",
+  "last_seen": "2027-01-02"
+ },
+ {
+  "id": "s-2027-01-02-c61",
+  "headline": "OpenAI Codex bug sends unfinished private user code to servers despite privacy opt-outs",
+  "tldr": "OpenAI Codex bug uploads local code and test passwords to servers despite disabled analytics since June.",
+  "terms": [
+   "code",
+   "local_code",
+   "sent",
+   "openai_codex",
+   "openai",
+   "sent_local",
+   "local",
+   "codex",
+   "bug_sent",
+   "bug",
+   "chatgpt_desktop",
+   "despite"
+  ],
+  "events": [
+   {
+    "date": "2 Jan",
+    "text": "OpenAI Codex bug uploads local code and test passwords to servers despite disabled analytics since June.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2027-01-02",
+    "n": 10
+   }
+  ],
+  "dates": [
+   "2027-01-02"
+  ],
+  "first_seen": "2027-01-02",
+  "last_seen": "2027-01-02"
+ },
+ {
+  "id": "s-2027-01-02-c338",
+  "headline": "RBI and U.K. authorities enforce new digital banking, advertising, and subscription rules on Jan 1",
+  "tldr": "Authorities in the U.K., US, and India implement new technology, advertising, and banking rules on January 1, 2027.",
+  "terms": [
+   "take_effect",
+   "effect",
+   "rules_take",
+   "take",
+   "effect_january",
+   "rules",
+   "rbi_banking",
+   "banking_rules",
+   "banking",
+   "rbi",
+   "january",
+   "technology_laws"
+  ],
+  "events": [
+   {
+    "date": "2 Jan",
+    "text": "Authorities in the U.K., US, and India implement new technology, advertising, and banking rules on January 1, 2027.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2027-01-02",
+    "n": 6
+   }
+  ],
+  "dates": [
+   "2027-01-02"
+  ],
+  "first_seen": "2027-01-02",
+  "last_seen": "2027-01-02"
+ },
+ {
+  "id": "s-2027-01-02-c245",
+  "headline": "Meta agrees to pay Texas $150 million to settle Cambridge Analytica privacy claims",
+  "tldr": "Meta agrees to pay Texas $150 million to settle Cambridge Analytica claims, while New Mexico demands $25 billion.",
+  "terms": [
+   "meta_agrees",
+   "agrees_pay",
+   "pay_texas",
+   "texas_$150",
+   "$150_million",
+   "cambridge_analytica",
+   "$150",
+   "cambridge",
+   "analytica",
+   "texas",
+   "agrees",
+   "pay"
+  ],
+  "events": [
+   {
+    "date": "2 Jan",
+    "text": "Meta agrees to pay Texas $150 million to settle Cambridge Analytica claims, while New Mexico demands $25 billion.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2027-01-02",
+    "n": 2
+   }
+  ],
+  "dates": [
+   "2027-01-02"
+  ],
+  "first_seen": "2027-01-02",
+  "last_seen": "2027-01-02"
+ },
+ {
+  "id": "s-2027-01-02-c497",
+  "headline": "Firefox gains 8 million EU users after DMA legislation forces mobile browser choice screens",
+  "tldr": "Firefox gains over 8 million users in the EU after Digital Markets Act rules mandate mobile browser selection screens.",
+  "terms": [
+   "users",
+   "firefox_gained",
+   "gained_million",
+   "million_users",
+   "gained",
+   "firefox",
+   "million",
+   "users_law",
+   "law_made",
+   "made_phones",
+   "phones_ask",
+   "ask_users"
+  ],
+  "events": [
+   {
+    "date": "2 Jan",
+    "text": "Firefox gains over 8 million users in the EU after Digital Markets Act rules mandate mobile browser selection screens.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2027-01-02",
+    "n": 2
+   }
+  ],
+  "dates": [
+   "2027-01-02"
+  ],
+  "first_seen": "2027-01-02",
+  "last_seen": "2027-01-02"
+ },
+ {
+  "id": "s-2027-01-02-c343",
+  "headline": "OpenAI signed 6,000 brands for ChatGPT Ads, but buyers report low conversion rates",
+  "tldr": "OpenAI signed 6,000 brands for ChatGPT Ads by 1 January 2027, but brands report low conversion rates.",
+  "terms": [
+   "chatgpt_ads",
+   "ads_reached",
+   "reached_brands",
+   "brands_still",
+   "still_struggle",
+   "struggle_convert",
+   "convert_marketing",
+   "marketing_skills",
+   "skills_teams",
+   "teams_need",
+   "convert",
+   "reached"
+  ],
+  "events": [
+   {
+    "date": "2 Jan",
+    "text": "OpenAI signed 6,000 brands for ChatGPT Ads by 1 January 2027, but brands report low conversion rates.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2027-01-02",
+    "n": 1
+   }
+  ],
+  "dates": [
+   "2027-01-02"
+  ],
+  "first_seen": "2027-01-02",
+  "last_seen": "2027-01-02"
+ },
+ {
+  "id": "s-2027-01-02-c431",
+  "headline": "Prompt Insider names top answer engine optimization platforms and agencies for 2027",
+  "tldr": "Prompt Insider published rankings of the top 5 AEO tools and top 10 AEO agencies on 1 January 2027.",
+  "terms": [
+   "best_aeo",
+   "prompt_insider",
+   "top_answer",
+   "answer_engine",
+   "engine_optimization",
+   "aeo",
+   "prompt",
+   "answer",
+   "optimization",
+   "agencies",
+   "insider",
+   "engine"
+  ],
+  "events": [
+   {
+    "date": "2 Jan",
+    "text": "Prompt Insider published rankings of the top 5 AEO tools and top 10 AEO agencies on 1 January 2027.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2027-01-02",
+    "n": 2
+   }
+  ],
+  "dates": [
+   "2027-01-02"
+  ],
+  "first_seen": "2027-01-02",
+  "last_seen": "2027-01-02"
+ },
+ {
+  "id": "s-2027-01-02-c429",
+  "headline": "ChatGPT, Google, and Perplexity deliver different search answers due to algorithmic variations.",
+  "tldr": "ChatGPT, Google, and Perplexity return divergent answers for identical queries on 1 Jan 2027.",
+  "terms": [
+   "chatgpt_google",
+   "google_perplexity",
+   "perplexity_don",
+   "don_give",
+   "give_same",
+   "same_answers",
+   "answers_here",
+   "perplexity",
+   "answers",
+   "don",
+   "same",
+   "give"
+  ],
+  "events": [
+   {
+    "date": "2 Jan",
+    "text": "ChatGPT, Google, and Perplexity return divergent answers for identical queries on 1 Jan 2027.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2027-01-02",
+    "n": 1
+   }
+  ],
+  "dates": [
+   "2027-01-02"
+  ],
+  "first_seen": "2027-01-02",
+  "last_seen": "2027-01-02"
+ },
+ {
+  "id": "s-2027-01-02-c156",
+  "headline": "AppLovin and Reddit face growth stock comparisons for 2027 performance.",
+  "tldr": "Analysts compare growth potential for AppLovin and Reddit heading into 2027.",
+  "terms": [
+   "stock_better",
+   "better_buy",
+   "better",
+   "applovin_reddit",
+   "buy",
+   "reddit",
+   "stock",
+   "applovin",
+   "growth",
+   "comparing_growth",
+   "growth_potential",
+   "potential_applovin"
+  ],
+  "events": [
+   {
+    "date": "2 Jan",
+    "text": "Analysts compare growth potential for AppLovin and Reddit heading into 2027.",
+    "cites": []
+   }
+  ],
+  "outlets": [
+   {
+    "date": "2027-01-02",
+    "n": 3
    }
   ],
   "dates": [
